@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-29T10:41:00.469Z",
+ "geradoEm": "2026-11-30T11:55:30.979Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-11-22",
-  "fim": "2026-11-29"
+  "inicio": "2026-11-23",
+  "fim": "2026-11-30"
  },
  "pautas": [
   {
@@ -1023,44 +1023,24 @@
    ],
    "tituloEmenta": "Institui o Plano Nacional de Cultura (PNC) para o decênio 2026-2036",
    "texto": {
-    "titulo": "Novo plano de cultura muda regras de repasse a estados e municípios",
-    "abertura": "Estados, Distrito Federal e municípios terão novas regras para receber recursos da cultura, com adesão ao Sistema Nacional de Cultura. O Senado aprovou o texto e ele vai à sanção.",
-    "detalhes": "O texto cria o Plano Nacional de Cultura para o período de 2026 a 2036, com diretrizes, objetivos e estratégias. Ele também altera a Lei nº 14.399, de 8 de julho de 2022, e trata de requisitos, obrigatoriedade e monitoramento para os entes que recebem recursos. Os senadores aprovaram a urgência e o texto por votação simbólica, sem registro do voto de cada senador. A redação final foi aprovada no mesmo dia e a matéria segue para sanção."
+    "titulo": "Plano Nacional de Cultura para 2026 a 2036 condiciona recursos à adesão",
+    "abertura": "Estados, Distrito Federal e municípios precisam cumprir requisitos para receber recursos da cultura. O Senado aprovou a proposta e ela segue para sanção.",
+    "detalhes": "A lei cria o Plano Nacional de Cultura para 2026 a 2036 e altera a Lei nº 14.399, de 8 de julho de 2022. A votação foi simbólica, sem registro do voto de cada senador. O Senado aprovou as Emendas nºs 19 a 22 e a redação final. Depois, o texto vai à sanção."
    },
    "glossario": [
-    {
-     "termo": "Sistema Nacional de Cultura",
-     "explicacao": "Rede que reúne União, estados e municípios para organizar as políticas culturais.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "Plano Nacional de Cultura",
-     "explicacao": "Documento que define metas e prioridades da cultura no país por dez anos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -1079,12 +1059,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "0e38875fb3cc54a45877d6a892ed13fb"
+   "hash": "b023e592b6c058286687b23cc4f240b0"
   },
   {
    "id": "camara:2516578",

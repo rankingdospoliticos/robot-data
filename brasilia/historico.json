@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-29T10:41:00.469Z",
+ "geradoEm": "2026-11-30T11:55:30.979Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-08-31",
-  "fim": "2026-11-29"
+  "inicio": "2026-09-01",
+  "fim": "2026-11-30"
  },
  "pautas": [
   {
@@ -4379,44 +4379,24 @@
    ],
    "tituloEmenta": "Institui o Plano Nacional de Cultura (PNC) para o decênio 2026-2036",
    "texto": {
-    "titulo": "Novo plano de cultura muda regras de repasse a estados e municípios",
-    "abertura": "Estados, Distrito Federal e municípios terão novas regras para receber recursos da cultura, com adesão ao Sistema Nacional de Cultura. O Senado aprovou o texto e ele vai à sanção.",
-    "detalhes": "O texto cria o Plano Nacional de Cultura para o período de 2026 a 2036, com diretrizes, objetivos e estratégias. Ele também altera a Lei nº 14.399, de 8 de julho de 2022, e trata de requisitos, obrigatoriedade e monitoramento para os entes que recebem recursos. Os senadores aprovaram a urgência e o texto por votação simbólica, sem registro do voto de cada senador. A redação final foi aprovada no mesmo dia e a matéria segue para sanção."
+    "titulo": "Plano Nacional de Cultura para 2026 a 2036 condiciona recursos à adesão",
+    "abertura": "Estados, Distrito Federal e municípios precisam cumprir requisitos para receber recursos da cultura. O Senado aprovou a proposta e ela segue para sanção.",
+    "detalhes": "A lei cria o Plano Nacional de Cultura para 2026 a 2036 e altera a Lei nº 14.399, de 8 de julho de 2022. A votação foi simbólica, sem registro do voto de cada senador. O Senado aprovou as Emendas nºs 19 a 22 e a redação final. Depois, o texto vai à sanção."
    },
    "glossario": [
-    {
-     "termo": "Sistema Nacional de Cultura",
-     "explicacao": "Rede que reúne União, estados e municípios para organizar as políticas culturais.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "Plano Nacional de Cultura",
-     "explicacao": "Documento que define metas e prioridades da cultura no país por dez anos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -4435,12 +4415,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "0e38875fb3cc54a45877d6a892ed13fb"
+   "hash": "b023e592b6c058286687b23cc4f240b0"
   },
   {
    "id": "camara:1194323",
@@ -9893,327 +9878,6 @@
    "hash": "ee1c5016980a54b0102da8374ca12afb"
   },
   {
-   "id": "camara:2231069",
-   "casa": "Câmara",
-   "data": "2026-08-31",
-   "sigla": "PL",
-   "numero": 6231,
-   "ano": 2019,
-   "identificacao": "PL 6231/2019",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Altera a Lei nº 12.715, de 17 de setembro de 2012, para tornar permanentes o Programa Nacional de Apoio à Atenção Oncológica - PRONON e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência - PRONAS/PCD.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2231069",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1838610",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 6.231, de 2019, adotado pelo relator da Comissão de Finanças e Tributação.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.231, de 2019, adotado pelo relator da Comissão de Finanças e Tributação.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Antonio Brito (PSD-BA).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Altera a Lei nº 12.715, de 17 de setembro de 2012, para tornar permanentes o Programa Nacional de…",
-   "texto": {
-    "titulo": "Abatimento no IR para ajudar tratamento de câncer e deficiência fica permanente",
-    "abertura": "Doações e patrocínios a esses programas podem abater o Imposto de Renda, sem prazo final. A Câmara dos Deputados aprovou a medida, e ela já virou lei.",
-    "detalhes": "A lei altera a Lei nº 12.715, de 2012. Ela torna permanentes o Programa Nacional de Apoio à Atenção Oncológica (PRONON) e o Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (PRONAS/PCD). A votação foi simbólica, sem registro de voto de cada deputado. Foi aprovado um substitutivo do relator da Comissão de Finanças e Tributação, e a redação final foi assinada pelo relator Antonio Brito (PSD-BA)."
-   },
-   "glossario": [
-    {
-     "termo": "PRONON",
-     "explicacao": "Programa que apoia a atenção a pacientes com câncer, com benefícios para quem doa ou patrocina.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "PRONAS/PCD",
-     "explicacao": "Programa que apoia a saúde de pessoas com deficiência, com benefícios para quem doa ou patrocina.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "7a81c0f7fe5b5f396a5deaeefd64899a"
-  },
-  {
-   "id": "camara:2616937",
-   "casa": "Câmara",
-   "data": "2026-08-31",
-   "sigla": "PL",
-   "numero": 1675,
-   "ano": 2023,
-   "identificacao": "PL 1675/2023",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Dispõe sobre o exercício da atividade de psicopedagogia.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616937",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3114638",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o Projeto de Lei nº 1.675, de 2023.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovado o Projeto de Lei nº 1.675, de 2023.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovada a Emenda de Redação nº 1.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Franciane Bayer (REPUBLIC-RS).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Dispõe sobre o exercício da atividade de psicopedagogia",
-   "texto": {
-    "titulo": "Psicopedagogia ganha regras oficiais para quem exerce a profissão",
-    "abertura": "Quem atua como psicopedagogo passa a ter regras oficiais para exercer a profissão. A Câmara aprovou a medida, e ela virou lei com veto parcial do presidente.",
-    "detalhes": "A lei trata da competência e do exercício profissional da psicopedagogia. Ela também cita a assistência psicopedagógica e a avaliação do ensino. A votação na Câmara foi simbólica, sem registro do voto de cada deputado. A norma virou Lei Ordinária 15519/2026, com veto parcial, e as razões do veto foram publicadas no Diário Oficial."
-   },
-   "glossario": [
-    {
-     "termo": "veto parcial",
-     "explicacao": "O presidente barra só alguns trechos da lei e aprova o restante.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "assistência psicopedagógica",
-     "explicacao": "Apoio para ajudar pessoas com dificuldades de aprendizagem.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Lei Ordinária",
-     "explicacao": "Lei comum, que trata de um assunto específico e não exige regras especiais para ser aprovada.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "dd9c51b399ce91e0b4feedca6e2c3922"
-  },
-  {
-   "id": "camara:2632300",
-   "casa": "Câmara",
-   "data": "2026-08-31",
-   "sigla": "MPV",
-   "numero": 1366,
-   "ano": 2026,
-   "identificacao": "MPV 1366/2026",
-   "tipo": "Medida Provisória",
-   "apelido": null,
-   "ementa": "Altera a Lei nº 12.087, de 11 de novembro de 2009, que dispõe sobre a participação da União em fundos garantidores de risco de crédito para microempresas, pequenas e médias empresas e para produtores rurais e suas cooperativas; a Lei nº 13.999, de 18 de maio de 2020, que institui o Programa Nacional de Apoio às Microempresas e Empresas de Pequeno Porte - Pronampe; a Lei nº 14.947, de 2 de agosto de 2024, que dispõe sobre a criação do Fundo de Investimento em Infraestrutura Social - FIIS; a Medida Provisória nº 1.359, de 19 de maio de 2026, que autoriza a União a destinar recursos para disponibilizar linhas de financiamento reembolsável a profissionais de transporte remunerado privado individual de passageiros, taxistas e cooperativas de taxistas, para aquisição de veículos automotores novos que atendam a critérios de sustentabilidade ambiental, social e econômica, e a Lei nº 9.998, de 17 de agosto de 2000, que institui o Fundo de Universalização dos Serviços de Telecomunicações.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632300",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157741",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovada a Medida Provisória nº 1.366, de 2026, na forma do Projeto de Lei de Conversão.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião pelo não atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovada a Medida Provisória nº 1.366, de 2026, na forma do Projeto de Lei de Conversão.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovada a Redação Final, assinada pela relatora, Dep. Amanda Gentil (PP/MA).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Altera a Lei nº 12.087, de 11 de novembro de 2009, que dispõe sobre a participação da União…",
-   "texto": {
-    "titulo": "Muda financiamento para motoristas de aplicativo e taxistas comprarem carro novo",
-    "abertura": "Muda regras de crédito para quem dirige por aplicativo ou táxi e quer comprar carro novo com critérios de sustentabilidade. A Câmara aprovou a medida provisória, e ela já consta como norma jurídica.",
-    "detalhes": "A regra altera a lei dos fundos garantidores de risco de crédito, o Pronampe, o FIIS e a lei do Fust, além da medida provisória 1.359. A medida provisória 1.359 autoriza linhas de financiamento reembolsável para motoristas de aplicativo e taxistas comprarem veículos novos sustentáveis. A votação foi simbólica, sem registro de voto de cada parlamentar, e antes a comissão mista deu parecer sobre urgência e adequação orçamentária. A redação final foi assinada pela relatora, Dep. Amanda Gentil (PP/MA), e a norma já consta como transformada em norma jurídica."
-   },
-   "glossario": [
-    {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "fundos garantidores de risco de crédito",
-     "explicacao": "Fundos que servem de garantia caso quem tomou um empréstimo não consiga pagar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Comissão mista",
-     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei de conversão",
-     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Pressupostos constitucionais",
-     "explicacao": "Os dois requisitos que a Constituição exige de uma medida provisória: relevância e urgência. Sem eles, a medida nem é analisada.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "f263caef317f27f9b5c0ea48b09e15e9"
-  },
-  {
-   "id": "camara:2637279",
-   "casa": "Câmara",
-   "data": "2026-08-31",
-   "sigla": "PL",
-   "numero": 3481,
-   "ano": 2026,
-   "identificacao": "PL 3481/2026",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Altera o art. 67 da Lei n. 15.421, de 1º de Junho de 2026, que dispôs sobre as medidas relativas à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637279",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157360",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 3.481, de 2026, adotado pelo relator da Comissão de Educação.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.481, de 2026, adotado pelo relator da Comissão de Educação.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Alex Manente (CIDADANIA/SP).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Altera o art. 67 da Lei n. 15.421, de 1º de Junho de 2026, que dispôs sobre as…",
-   "texto": {
-    "titulo": "Calendário escolar pode ser adaptado à Copa do Mundo Feminina de 2027",
-    "abertura": "Regras sobre calendário e férias escolares ganham ajuste para a Copa de 2027. A Câmara aprovou o texto, que agora segue para sanção.",
-    "detalhes": "O texto muda o artigo 67 da Lei 15.421, de 1º de junho de 2026, que trata das medidas para a Copa do Mundo Feminina de 2027 no Brasil. A Câmara aprovou um substitutivo do relator da Comissão de Educação, por votação simbólica, sem registro de voto de cada parlamentar. A redação final também foi aprovada dessa forma. O Senado enviou o texto à sanção."
-   },
-   "glossario": [
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "e12b71e09b4187c3bdc821335143e533"
-  },
-  {
    "id": "camara:2516578",
    "casa": "Câmara",
    "data": "2026-11-26",
@@ -11413,65 +11077,6 @@
     }
    ],
    "hash": "baae7b18091fbf026b686a0dd977bbb9"
-  },
-  {
-   "id": "camara:2525550",
-   "casa": "Câmara",
-   "data": "2026-08-31",
-   "sigla": "PDL",
-   "numero": 331,
-   "ano": 2025,
-   "identificacao": "PDL 331/2025",
-   "tipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
-   "apelido": null,
-   "ementa": "Aprova o texto do Acordo sobre Medidas do Estado de Porto Destinadas a Prevenir, Impedir e Eliminar a Pesca Ilegal Não Declarada e Não Regulamentada, celebrado na 36ª Sessão da Conferência da FAO, em Roma, Itália, em 22 de novembro de 2009.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525550",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2935902",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o Projeto de Decreto Legislativo nº 331, de 2025.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 331, de 2025.",
-     "placar": null
-    },
-    {
-     "data": "2026-08-31",
-     "descricao": "Aprovada a Redação Final, assinada pelo relator, Dep. Alencar Santana (PT-SP).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Aprova o texto do Acordo sobre Medidas do Estado de Porto Destinadas a Prevenir, Impedir e Eliminar a…",
-   "texto": {
-    "titulo": "Câmara dá aval a acordo para barrar pesca ilegal em portos",
-    "abertura": "O acordo prevê medidas dos portos para impedir, evitar e acabar com a pesca ilegal, não declarada e não regulamentada. A Câmara aprovou o texto e ele segue para o Senado Federal.",
-    "detalhes": "O acordo foi feito na 36ª Sessão da Conferência da FAO, em Roma, Itália, em 22 de novembro de 2009. A votação foi simbólica, sem registro do voto de cada deputado. Depois, a Câmara aprovou a redação final. O próximo passo é a análise pelo Senado Federal."
-   },
-   "glossario": [
-    {
-     "termo": "FAO",
-     "explicacao": "Organização das Nações Unidas para a Alimentação e Agricultura, órgão da ONU que trata de alimentos, agricultura e pesca.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de decreto legislativo",
-     "explicacao": "Trata de assuntos que só o Congresso decide, como aprovar tratados internacionais ou sustar atos do governo. Não passa pela sanção do presidente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "0570eddba19d81c4c7a54187d90e33c0"
   },
   {
    "id": "camara:2620100",
@@ -14578,37 +14183,11 @@
     }
    ],
    "hash": "64dbcbac1a5998d598c024e67fad0484"
-  },
-  {
-   "id": "stf:165794",
-   "data": "2026-08-31",
-   "situacao": "decidido",
-   "processo": "ADI 7856",
-   "tituloOficial": "Atividades jurídicas de autarquias e fundações de SC devem ser exercidas pela procuradoria do estado, decide STF",
-   "url": "https://noticias.stf.jus.br/postsnoticias/atividades-juridicas-de-autarquias-e-fundacoes-de-sc-devem-ser-exercidas-pela-procuradoria-do-estado-decide-stf/",
-   "texto": {
-    "titulo": "Só a procuradoria do estado pode defender autarquias de Santa Catarina",
-    "abertura": "Advogados próprios de autarquias e fundações catarinenses deixam de representar esses órgãos na Justiça. O STF decidiu que essa função cabe às procuradorias do estado, e os atuais ocupantes podem seguir até as carreiras acabarem.",
-    "detalhes": "A decisão atinge trechos da Constituição de Santa Catarina e das Leis Complementares 783/2021 e 485/2010. A ação foi apresentada pela Anape, e a decisão foi unânime, em sessão virtual encerrada em 21 de agosto. Os atos já praticados por esses advogados continuam válidos, e as universidades públicas estaduais podem manter procuradorias próprias."
-   },
-   "glossario": [
-    {
-     "termo": "autarquias",
-     "explicacao": "Órgãos públicos criados por lei para cuidar de uma atividade específica do estado.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Lei complementar",
-     "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "a903eed0ae7ee86735e38a8dcb606fd8"
   }
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-11-29"
+  "fim": "2026-11-30"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
