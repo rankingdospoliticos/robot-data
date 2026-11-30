@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-30T11:55:30.979Z",
+ "geradoEm": "2026-11-30T23:30:02.690Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -236,16 +236,11 @@
    ],
    "tituloEmenta": "Cria o Protocolo de Acolhimento e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de…",
    "texto": {
-    "titulo": "Escolas terão que criar protocolo de acolhimento para vítimas de discriminação racial",
-    "abertura": "Escolas de todo o país teriam que seguir um protocolo para atender vítimas de discriminação racial e condutas parecidas. A Câmara dos Deputados aprovou a medida por 320 votos a 102, e ela ainda não virou lei.",
-    "detalhes": "A medida altera a Lei nº 13.431, de 4 de abril de 2017, e o Estatuto da Criança e do Adolescente, a Lei nº 8.069, de 13 de julho de 1990. Também prevê atividades educativas e de conscientização sobre diversidade cultural nas escolas. A votação foi nominal: 320 votos sim, 102 não e nenhuma abstenção. Depois, a redação final foi aprovada de forma simbólica, sem registro de voto de cada deputado. Ainda não há data para o texto virar lei."
+    "titulo": "Escolas passam a ter protocolo de atendimento para vítimas de discriminação racial",
+    "abertura": "Escolas de todo o país passam a ter um protocolo para acolher e atender vítimas de discriminação racial e de condutas parecidas. A Câmara dos Deputados aprovou o texto por 320 votos a 102 e ele ainda precisa de etapas finais antes de virar lei.",
+    "detalhes": "O texto cria o protocolo para escolas e faculdades do país, com regras de acolhimento e atendimento. Ele também altera a Lei nº 13.431, de 2017, e o Estatuto da Criança e do Adolescente. A votação foi nominal, com 320 votos sim, 102 não e total de 422. Depois, a redação final foi aprovada de forma simbólica e o texto segue para a próxima etapa."
    },
    "glossario": [
-    {
-     "termo": "Estatuto da Criança e do Adolescente",
-     "explicacao": "Lei que define os direitos de crianças e adolescentes no Brasil.",
-     "fonte": "ia"
-    },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
@@ -267,7 +262,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4ba30811f624e94d1a8d65635cae9215"
+   "hash": "84adcb62d6a1b75145ed4ee358272ad8"
   },
   {
    "id": "camara:2332174",
@@ -1171,14 +1166,14 @@
    ],
    "tituloEmenta": "Aprova o texto do Tratado entre a República Federativa do Brasil e a República Cooperativa da Guiana sobre…",
    "texto": {
-    "titulo": "Acordo com a Guiana sobre ajuda mútua em processos penais",
-    "abertura": "O acordo organiza a cooperação jurídica internacional entre Brasil e Guiana em casos penais. A Câmara dos Deputados aprovou o acordo, e ele segue agora para o Senado Federal.",
-    "detalhes": "A votação foi simbólica, sem registro de voto de cada deputado. Em 26 de novembro de 2026, o Plenário aprovou uma subemenda substitutiva do relator da Comissão de Constituição e Justiça e de Cidadania e, em seguida, a redação final. O texto vai ao Senado Federal."
+    "titulo": "Brasil e Guiana terão acordo para ajuda mútua em processos criminais",
+    "abertura": "A Câmara dos Deputados aprovou um acordo entre Brasil e Guiana para ajuda mútua em investigações e processos penais. O texto ainda segue para as etapas finais antes de seguir adiante.",
+    "detalhes": "O tema é o auxílio jurídico mútuo em matéria penal, tratado assinado em 6 de maio de 2022. Em 26 de novembro de 2026, o Plenário aprovou um substitutivo do relator da Comissão de Constituição e Justiça e de Cidadania. A votação foi simbólica, sem registro do voto de cada deputado. Depois, foi aprovada a redação final, que ainda precisa ser enviada para dar seguimento."
    },
    "glossario": [
     {
-     "termo": "cooperação jurídica internacional",
-     "explicacao": "Ajuda entre países em investigações e processos da Justiça.",
+     "termo": "auxílio jurídico mútuo",
+     "explicacao": "Pedido de ajuda entre dois países para colher provas e tomar medidas em processos criminais.",
      "fonte": "ia"
     },
     {
@@ -1187,9 +1182,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "subemenda substitutiva",
-     "explicacao": "Mudança feita durante a votação que troca parte de um texto por outra redação.",
-     "fonte": "ia"
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
     },
     {
      "termo": "Relator",
@@ -1212,7 +1207,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "292f65185b3cf0a1bd36452673f88fc8"
+   "hash": "4e012ec2bde99630096b0127e65e3bdf"
   }
  ],
  "stf": [
