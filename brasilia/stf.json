@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-30T11:55:36.287Z",
+ "geradoEm": "2026-12-01T19:36:48.946Z",
  "ministros": {
   "lista": [
    {
@@ -76,62 +76,20 @@
   ],
   "fonte": "Portal do STF — Composição do Plenário",
   "url": "https://portal.stf.jus.br/ostf/",
-  "lidoEm": "2026-11-30T11:55:37.461Z"
+  "lidoEm": "2026-12-01T19:36:50.170Z"
  },
  "pauta": {
-  "titulo": "Confira a pauta do STF desta quinta-feira (26)",
-  "url": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quinta-feira-26-3/",
-  "data": "2026-11-26",
+  "titulo": "Confira os destaques da pauta do Plenário do STF para dezembro",
+  "url": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/",
+  "data": "2026-12-01",
   "itens": [
    {
     "data": null,
-    "processo": "ARE 1502069",
-    "tema": "Adequação do piso nacional dos professores para docentes da rede pública de São Paulo; readequação de professora.",
-    "relator": "Dias Toffoli"
-   },
-   {
-    "data": null,
-    "processo": "RE 1326541",
-    "tema": "Uso do piso nacional como base para o vencimento inicial de professores da rede estadual paulista.",
-    "relator": "Cristiano Zanin"
-   },
-   {
-    "data": null,
-    "processo": "ADI 7717",
-    "tema": "Porte de arma para integrantes das guardas municipais, com a mesma prerrogativa de outros órgãos de segurança pública.",
-    "relator": "Nunes Marques"
-   },
-   {
-    "data": null,
-    "processo": "ADI 7493",
-    "tema": "Dispositivo da Constituição de Mato Grosso sobre percentual de emendas parlamentares de execução obrigatória.",
-    "relator": "Dias Toffoli"
-   },
-   {
-    "data": null,
-    "processo": "ADI 7643",
-    "tema": "Prazos para execução de emendas individuais impositivas na Paraíba, previstos na Lei 13.040/2024.",
-    "relator": "Alexandre de Moraes"
-   },
-   {
-    "data": null,
-    "processo": "ADI 7807",
-    "tema": "Execução obrigatória de emendas de bancada e de bloco parlamentar em Mato Grosso; referendo de liminar.",
-    "relator": "Dias Toffoli"
-   },
-   {
-    "data": null,
-    "processo": "ADI 7869",
-    "tema": "Limite das emendas parlamentares individuais da Paraíba; referendo de medida cautelar.",
-    "relator": "Alexandre de Moraes"
-   },
-   {
-    "data": null,
-    "processo": "ADI 7906",
-    "tema": "Emenda à Constituição de Rondônia sobre emendas de bancada e de comissão; referendo de liminar.",
-    "relator": "Dias Toffoli"
+    "processo": "ADI 7611",
+    "relator": "Flávio Dino",
+    "tema": "Normas do Ceará que autorizam licenciamento ambiental de atividades de baixo potencial poluidor que utilizem agrotóxicos."
    }
   ],
-  "hash": "d32cf1a8780d5e408492381d05d319bd"
+  "hash": "37bd23a2786f4ddc264f72d66b331ca2"
  }
 }
