@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-01T19:36:42.599Z",
+ "geradoEm": "2026-12-02T08:08:45.715Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-11-24",
-  "fim": "2026-12-01"
+  "inicio": "2026-11-25",
+  "fim": "2026-12-02"
  },
  "pautas": [
   {
@@ -85,93 +85,6 @@
    "hash": "3030c8d76eba86c50032fdcb55873ed6"
   },
   {
-   "id": "camara:2332174",
-   "casa": "Câmara",
-   "data": "2026-11-24",
-   "sigla": "PL",
-   "numero": 1969,
-   "ano": 2022,
-   "identificacao": "PL 1969/2022",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332174",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2197137",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 1.969, de 2022, da Comissão de Direitos Humanos, Minorias e Igualdade Racial. Sim: 292; Não: 147; Abstenção: 2; Total: 441.",
-   "destino": null,
-   "placar": {
-    "sim": 292,
-    "nao": 147,
-    "abstencao": 2
-   },
-   "etapas": [
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 1.969, de 2022, da Comissão de Direitos Humanos, Minorias e Igualdade Racial. Sim: 292; Não: 147; Abstenção: 2; Total: 441.",
-     "placar": {
-      "sim": 292,
-      "nao": 147,
-      "abstencao": 2
-     }
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Orlando Silva (PCdoB/SP).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação…",
-   "texto": {
-    "titulo": "Estado reconhece responsabilidade por desaparecimentos da Chacina de Acari e prevê pensões",
-    "abertura": "Familiares das 11 vítimas poderão receber reparação e pensão do Estado. A Câmara aprovou a medida, que agora segue para o Senado.",
-    "detalhes": "A medida reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas da Chacina de Acari, com pensão especial e pensão vitalícia para parentes de primeiro grau. Mães e mulheres das vítimas poderão ter o nome inscrito no Livro dos Heróis e Heroínas da Pátria, com homenagem póstuma. A votação foi nominal: 292 sim, 147 não e 2 abstenções. Depois, a redação final foi aprovada de forma simbólica, e o texto segue para o Senado, que ainda não analisou o tema."
-   },
-   "glossario": [
-    {
-     "termo": "desaparecimento forçado",
-     "explicacao": "Pessoa presa ou levada por agentes do Estado, sem que a família saiba onde ela está.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "pensão vitalícia",
-     "explicacao": "Pagamento mensal que dura por toda a vida da pessoa que recebe.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Livro dos Heróis e Heroínas da Pátria",
-     "explicacao": "Registro oficial que reúne nomes de pessoas homenageadas pelo país por seus feitos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "homenagem póstuma",
-     "explicacao": "Reconhecimento feito depois da morte da pessoa.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "3e49a67aa9f4ad4ecb1868f5004668bb"
-  },
-  {
    "id": "camara:2335264",
    "casa": "Câmara",
    "data": "2026-11-25",
@@ -202,34 +115,34 @@
    ],
    "tituloEmenta": "Altera dispositivos do Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal e…",
    "texto": {
-    "titulo": "Muda regra de acordos que evitam processo penal em casos de racismo",
-    "abertura": "Muda as regras sobre quando medidas que evitam processo criminal podem ser usadas, e o texto cita o crime de racismo. A Câmara aprovou a mudança em votação simbólica, sem registro de voto de cada deputado.",
-    "detalhes": "O texto altera o Código de Processo Penal e a Lei dos Juizados Especiais. Ele trata de quando os instrumentos despenalizantes podem ser aplicados, como o Acordo de Não Persecução Penal. Depois da aprovação, a Redação Final também foi aprovada, em votação simbólica. Ainda falta concluir o envio do texto final."
+    "titulo": "Muda regras de acordos que evitam processo penal em crimes de racismo",
+    "abertura": "Muda regras que permitem acordos penais em crimes de racismo, como o Acordo de Não Persecução Penal. A Câmara aprovou a mudança e o caso segue para o Senado.",
+    "detalhes": "A mudança altera o Código de Processo Penal e a Lei dos Juizados Especiais. A Câmara aprovou um substitutivo, ou seja, um texto novo no lugar do original, em votação simbólica, sem registro de voto de cada deputado. A redação final também foi aprovada. Agora o texto aguarda análise do Senado."
    },
    "glossario": [
+    {
+     "termo": "Acordo de Não Persecução Penal",
+     "explicacao": "Acordo em que o investigado cumpre condições e o caso deixa de virar processo penal.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Lei dos Juizados Especiais",
+     "explicacao": "Lei que organiza os juizados para causas simples e crimes de menor gravidade.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
     {
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
-     "termo": "instrumentos despenalizantes",
-     "explicacao": "Medidas que evitam a prisão ou a condenação criminal em certos casos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Acordo de Não Persecução Penal",
-     "explicacao": "Acordo em que o investigado cumpre condições e o processo criminal não segue adiante.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -243,7 +156,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "31c2b41930f33df3a11f4cece2f06640"
+   "hash": "07be680fccd44698934bcbb9d59312c3"
   },
   {
    "id": "camara:2647427",
@@ -522,381 +435,6 @@
    "hash": "a376143117129f85ae48ea99a991522f"
   },
   {
-   "id": "camara:2253448",
-   "casa": "Câmara",
-   "data": "2026-11-24",
-   "sigla": "PL",
-   "numero": 2819,
-   "ano": 2020,
-   "identificacao": "PL 2819/2020",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Dispõe sobre medidas de garantia da equidade na atenção integral à saúde da população negra em casos de epidemias ou pandemias, surtos provocados por doenças contagiosas ou durante a decretação de Estado de Calamidade Pública.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253448",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1896502",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 2.819, de 2020, adotado pela relatora da Comissão de Saúde.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.819, de 2020, adotado pela relatora da Comissão de Saúde.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Carol Dartora (PT/PR).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Dispõe sobre medidas de garantia da equidade na atenção integral à saúde da população negra em casos de…",
-   "texto": {
-    "titulo": "Saúde da população negra ganha regras de igualdade em epidemias e calamidades",
-    "abertura": "Regras buscam garantir atenção integral e igual à saúde da população negra em epidemias, pandemias e calamidades públicas. A Câmara dos Deputados aprovou a medida por votação simbólica, e ela segue para o Senado Federal.",
-    "detalhes": "A medida trata de garantir equidade na atenção integral à saúde da população negra em surtos de doenças contagiosas e durante Estado de Calamidade Pública. A Câmara aprovou um substitutivo, versão nova do texto apresentada pela Comissão de Saúde. A votação foi simbólica, sem registro de voto de cada parlamentar, e a redação final foi aprovada na mesma data. O próximo passo é a análise pelo Senado Federal."
-   },
-   "glossario": [
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "4eeb44037f939954b679dea4d8b55b52"
-  },
-  {
-   "id": "camara:606005",
-   "casa": "Câmara",
-   "data": "2026-11-24",
-   "sigla": "PL",
-   "numero": 7103,
-   "ano": 2014,
-   "identificacao": "PL 7103/2014",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Modifica a Lei nº 12.288,de 20 de julho de 2010 (Estatuto da Igualdade Racial), para incluir o quesito cor ou raça nos prontuários, registros e cadastramentos do Sistema de Informação em Saúde do Sistema Único de Saúde (SUS).",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=606005",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1225472",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 7.103, de 2014, da Comissão de Seguridade Social e Família.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 7.103, de 2014, da Comissão de Seguridade Social e Família.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovada a Emenda de Redação nº 1.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Talíria Petrone (PSOL/RJ).",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Modifica a Lei nº 12.288,de 20 de julho de 2010 (Estatuto da Igualdade Racial), para incluir o quesito…",
-   "texto": {
-    "titulo": "Prontuários e cadastros do SUS deverão incluir cor ou raça dos pacientes",
-    "abertura": "A mudança cria um campo de cor ou raça nos prontuários, registros e cadastros do Sistema Único de Saúde. A Câmara dos Deputados aprovou a mudança e o assunto segue agora para o Senado Federal.",
-    "detalhes": "A mudança altera a Lei 12.288, de 2010, o Estatuto da Igualdade Racial. A Câmara aprovou o texto em 24/11/2026 por votação simbólica, sem registro de voto de cada deputado. Depois, a Câmara aprovou uma emenda de redação e a redação final, assinada pela relatora, deputada Talíria Petrone (PSOL/RJ). A decisão agora aguarda análise do Senado Federal."
-   },
-   "glossario": [
-    {
-     "termo": "Estatuto da Igualdade Racial",
-     "explicacao": "É uma lei que trata de direitos ligados à igualdade racial no Brasil.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "0823b16665f62d30917db6183b642a99"
-  },
-  {
-   "id": "senado:171599",
-   "casa": "Senado",
-   "data": "2026-11-24",
-   "sigla": "PL",
-   "numero": 5809,
-   "ano": 2025,
-   "identificacao": "PL 5809/2025",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), para tipificar o crime de tráfico de animais silvestres e aumentar penas de crimes nela previstos.",
-   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171599",
-   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4cf2adbc-338d-453f-88de-1fd8f1c1c5a5",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o projeto com a Emenda nº 1, de redação.",
-   "destino": "A matéria vai à sanção.",
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-11-24",
-     "descricao": "Requerimento nº 22, de 2026, da Comissão de Meio Ambiente, que solicita urgência para a matéria: Aprovado o requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovado o projeto com a Emenda nº 1, de redação.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Parecer nº 233, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), para tipificar o…",
-   "texto": {
-    "titulo": "Tráfico de animais silvestres vira crime e penas sobem",
-    "abertura": "Quem traficar animais silvestres poderá responder por crime específico, e as penas de outros crimes ambientais também sobem. O Senado aprovou o texto, que segue para sanção.",
-    "detalhes": "O projeto altera a Lei dos Crimes Ambientais, de 1998. Ele cria o crime de tráfico de animais silvestres e aumenta penas de crimes já previstos na lei. A votação foi simbólica, sem registro de voto de cada senador. Houve a Emenda nº 1, de redação, e a redação final também foi aprovada. Depois, a matéria vai à sanção."
-   },
-   "glossario": [
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "40e2bb5b6007fb37e8caf30cc127920b"
-  },
-  {
-   "id": "senado:175741",
-   "casa": "Senado",
-   "data": "2026-11-24",
-   "sigla": "PL",
-   "numero": 4921,
-   "ano": 2026,
-   "identificacao": "PL 4921/2026",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18ª Região, sem aumento de despesas.",
-   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175741",
-   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/694b7a2d-6657-46a5-9969-7f227990f6c5",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o projeto.",
-   "destino": "A matéria vai à sanção.",
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-11-24",
-     "descricao": "Requerimento nº 41, de 2026, da Comissão de Constituição, Justiça e Cidadania, que solicita urgência para a matéria: Aprovado o requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovado o projeto.",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18ª Região…",
-   "texto": {
-    "titulo": "Tribunal do Trabalho de Goiânia pode trocar cargos vagos sem gastar mais",
-    "abertura": "Cargos vagos do tribunal podem virar outros cargos, incluindo de juiz do trabalho e desembargador, sem aumento de despesas. O Senado aprovou o texto, que segue para sanção.",
-    "detalhes": "A lei trata da transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18ª Região. Antes, o Senado aprovou por votação simbólica o pedido de urgência. Depois, aprovou o projeto também de forma simbólica, sem registro de voto de cada senador. A matéria vai à sanção."
-   },
-   "glossario": [
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "transformação de cargos",
-     "explicacao": "Mudança de um cargo vago para outro tipo de cargo, dentro do mesmo órgão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "quadro permanente",
-     "explicacao": "Lista oficial de cargos fixos de um órgão público.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "5f50ecc9c1684a0c69c3d39c2c772990"
-  },
-  {
-   "id": "senado:175950",
-   "casa": "Senado",
-   "data": "2026-11-24",
-   "sigla": "PL",
-   "numero": 5894,
-   "ano": 2025,
-   "identificacao": "PL 5894/2025",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Institui o Plano Nacional de Cultura (PNC) para o decênio 2026-2036; e altera a Lei nº 14.399, de 8 de julho de 2022.",
-   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175950",
-   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/40ff22b6-7421-49bf-aa86-d515cb40b410",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 19 a 22, de redação e com as adequações redacionais apresentadas pelo Relator em Plenário.",
-   "destino": "A matéria vai à sanção.",
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-11-24",
-     "descricao": "Requerimento nº 781, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Aprovado o projeto, com as Emendas nºs 19 a 22, de redação e com as adequações redacionais apresentadas pelo Relator em Plenário.",
-     "placar": null
-    },
-    {
-     "data": "2026-11-24",
-     "descricao": "Parecer nº 232, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Institui o Plano Nacional de Cultura (PNC) para o decênio 2026-2036",
-   "texto": {
-    "titulo": "Plano Nacional de Cultura passa a valer de 2026 a 2036 e vai à sanção",
-    "abertura": "O Plano Nacional de Cultura define metas e diretrizes para a área de 2026 a 2036. O Senado aprovou o projeto e ele segue para sanção do presidente.",
-    "detalhes": "O projeto também altera a Lei nº 14.399, de 8 de julho de 2022. A votação foi simbólica, sem registro de voto de cada parlamentar. Os senadores aprovaram o texto com emendas de redação e ajustes feitos pelo relator em Plenário. Depois, a redação final também foi aprovada. A matéria vai à sanção."
-   },
-   "glossario": [
-    {
-     "termo": "Plano Nacional de Cultura",
-     "explicacao": "Conjunto de metas e diretrizes para a área cultural do país por dez anos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "0e38875fb3cc54a45877d6a892ed13fb"
-  },
-  {
    "id": "camara:2516578",
    "casa": "Câmara",
    "data": "2026-11-26",
@@ -1039,28 +577,28 @@
    "tituloOficial": "STF mantém ressarcimento e punições definitivas por improbidade não intencional",
    "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/",
    "texto": {
-    "titulo": "Quem causa prejuízo sem intenção segue obrigado a devolver o dinheiro",
-    "abertura": "Mesmo sem intenção, quem causa prejuízo ao poder público precisa devolver o valor integral. O STF decidiu que essa obrigação continua, mesmo com a mudança na lei de improbidade.",
-    "detalhes": "A Lei 14.230/2021 mudou a Lei 8.429/1992 e passou a exigir intenção para haver improbidade administrativa. Em novembro de 2024, o STF já tinha decidido que a intenção é necessária. Agora, em recursos chamados embargos de declaração, o STF manteve as punições já definitivas até 25 de outubro de 2021 e a obrigação de devolver o dinheiro. O relator, ministro Dias Toffoli, propôs deixar de cobrar multas e ressarcimentos em aberto, mas prevaleceu o voto do ministro Alexandre de Moraes, na sessão virtual encerrada em 23/11."
+    "titulo": "Quem causa prejuízo aos cofres públicos sem intenção deve devolver tudo",
+    "abertura": "Quem já foi condenado por ato culposo continua obrigado a devolver o dinheiro aos cofres públicos. O Supremo Tribunal Federal (STF) decidiu que essa obrigação não some, mesmo após a mudança na lei de improbidade.",
+    "detalhes": "A decisão foi tomada em embargos de declaração, recursos que pedem esclarecimento sobre um julgamento já feito. Em novembro de 2024, o STF exigiu intenção para haver improbidade administrativa, e a Lei 14.230/2021 seguiu essa regra desde 25 de outubro de 2021. Condenações definitivas por ato culposo até essa data continuam sendo cumpridas integralmente. A votação foi em sessão virtual, encerrada em 23 de novembro, e prevaleceu o voto do ministro Alexandre de Moraes, para quem o ressarcimento é uma recomposição civil, não uma punição."
    },
    "glossario": [
     {
-     "termo": "improbidade administrativa",
-     "explicacao": "Ato errado de quem trabalha no poder público e causa dano aos cofres públicos.",
+     "termo": "ato culposo",
+     "explicacao": "Ato feito por descuido ou negligência, sem intenção de causar dano.",
      "fonte": "ia"
     },
     {
      "termo": "embargos de declaração",
-     "explicacao": "Recurso usado para pedir que o tribunal esclareça pontos de uma decisão.",
+     "explicacao": "Recurso usado para pedir que um tribunal esclareça pontos de uma decisão.",
      "fonte": "ia"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
+     "termo": "improbidade administrativa",
+     "explicacao": "Conduta errada de agente público que prejudica o governo ou desrespeita a lei no cargo.",
+     "fonte": "ia"
     }
    ],
-   "hash": "11daa050486d63ff0171dcc84dfb0061"
+   "hash": "fa1b9ad9102ff6328c9f902bd5b84f00"
   },
   {
    "id": "stf:168209",
@@ -1120,7 +658,7 @@
   "271a30b44fb35cda54f95e7c9f83fb70",
   "c1bfa6d9fe34eff7f799b9a3942e0989",
   "8d33298ec7f083607c032197fa84b3ee",
-  "7a95a7899b530c853b8fe6a384135324",
-  "56724f83c721967b504e665b23303182"
+  "bfd3fa16a3caaeb6bc638fabc13ba577",
+  "3c4f691fa49e0c121671f61874b4eaed"
  ]
 }

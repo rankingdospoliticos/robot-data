@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-01T19:36:48.946Z",
+ "geradoEm": "2026-12-02T08:08:49.221Z",
  "ministros": {
   "lista": [
    {
@@ -76,7 +76,7 @@
   ],
   "fonte": "Portal do STF — Composição do Plenário",
   "url": "https://portal.stf.jus.br/ostf/",
-  "lidoEm": "2026-12-01T19:36:50.170Z"
+  "lidoEm": "2026-12-02T08:08:50.528Z"
  },
  "pauta": {
   "titulo": "Confira os destaques da pauta do Plenário do STF para dezembro",
@@ -87,9 +87,9 @@
     "data": null,
     "processo": "ADI 7611",
     "relator": "Flávio Dino",
-    "tema": "Normas do Ceará que autorizam licenciamento ambiental de atividades de baixo potencial poluidor que utilizem agrotóxicos."
+    "tema": "Validade de normas do Ceará que autorizam licenciamento ambiental de atividades com agrotóxicos de baixo potencial poluidor."
    }
   ],
-  "hash": "37bd23a2786f4ddc264f72d66b331ca2"
+  "hash": "59b5b5ce36293c89390b975d9e6e68b3"
  }
 }
