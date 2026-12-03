@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-02T08:08:49.221Z",
+ "geradoEm": "2026-12-03T00:44:20.561Z",
  "ministros": {
   "lista": [
    {
@@ -79,17 +79,53 @@
   "lidoEm": "2026-12-02T08:08:50.528Z"
  },
  "pauta": {
-  "titulo": "Confira os destaques da pauta do Plenário do STF para dezembro",
-  "url": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/",
-  "data": "2026-12-01",
+  "titulo": "Confira a pauta do STF desta quarta-feira (2)",
+  "url": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-2-2/",
+  "data": "2026-12-02",
   "itens": [
    {
     "data": null,
-    "processo": "ADI 7611",
-    "relator": "Flávio Dino",
-    "tema": "Validade de normas do Ceará que autorizam licenciamento ambiental de atividades com agrotóxicos de baixo potencial poluidor."
+    "processo": "ADI 6528",
+    "relator": "Cristiano Zanin",
+    "tema": "Dispositivos da Lei de Liberdade Econômica que permitem liberar atividades econômicas mesmo com possível impacto ambiental."
+   },
+   {
+    "data": null,
+    "processo": "ADI 7867",
+    "relator": "Edson Fachin",
+    "tema": "Lei de Diretrizes Orçamentárias da Paraíba sobre emendas parlamentares impositivas. Relator suspendeu parte da norma; Plenário analisa a decisão."
+   },
+   {
+    "data": null,
+    "processo": "ADI 7493",
+    "relator": "Dias Toffoli",
+    "tema": "Constituição de Mato Grosso que eleva o percentual da receita corrente líquida para emendas parlamentares de execução obrigatória."
+   },
+   {
+    "data": null,
+    "processo": "ADI 7643",
+    "relator": "Alexandre de Moraes",
+    "tema": "Lei da Paraíba que fixa prazos para execução de emendas individuais impositivas no Plano Plurianual estadual. Plenário julgará o mérito."
+   },
+   {
+    "data": null,
+    "processo": "ADI 7807",
+    "relator": "Dias Toffoli",
+    "tema": "Constituição de Mato Grosso que prevê execução obrigatória de emendas de bancada e de bloco parlamentar. Plenário decidirá sobre a liminar."
+   },
+   {
+    "data": null,
+    "processo": "ADI 7869",
+    "relator": "Alexandre de Moraes",
+    "tema": "Cautelar que limita emendas parlamentares individuais da Paraíba à receita corrente líquida do exercício anterior. Plenário referendará a cautelar."
+   },
+   {
+    "data": null,
+    "processo": "ADI 7906",
+    "relator": "Dias Toffoli",
+    "tema": "Emenda à Constituição de Rondônia sobre execução obrigatória de emendas de bancada e de comissão. Norma suspensa por liminar, a ser referendada."
    }
   ],
-  "hash": "59b5b5ce36293c89390b975d9e6e68b3"
+  "hash": "5a9c37d29240ade864f3950d98a15843"
  }
 }

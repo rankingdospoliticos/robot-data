@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-02T08:08:45.715Z",
+ "geradoEm": "2026-12-03T00:44:15.772Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -240,6 +240,189 @@
     }
    ],
    "hash": "26185a53d86984f66eea3bd6365d0793"
+  },
+  {
+   "id": "senado:166999",
+   "casa": "Senado",
+   "data": "2026-12-02",
+   "sigla": "PEC",
+   "numero": 1,
+   "ano": 2025,
+   "identificacao": "PEC 1/2025",
+   "tipo": "Proposta de Emenda à Constituição",
+   "apelido": "PEC do Fundo Constitucional do DF",
+   "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166999",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/111c780f-39e8-4daf-8d88-079dee9689f3",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a proposta, em segundo turno.",
+   "destino": "A matéria vai à Câmara dos Deputados.",
+   "placar": {
+    "sim": 63,
+    "nao": 0,
+    "abstencao": 0
+   },
+   "etapas": [
+    {
+     "data": "2026-12-02",
+     "descricao": "Aprovada a proposta, com as Emendas nºs 1 a 5, em primeiro turno.",
+     "placar": {
+      "sim": 59,
+      "nao": 1,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-02",
+     "descricao": "Aprovada a proposta, em segundo turno.",
+     "placar": {
+      "sim": 63,
+      "nao": 0,
+      "abstencao": 0
+     }
+    }
+   ],
+   "tituloEmenta": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal…",
+   "texto": {
+    "titulo": "Repasses ao DF passam a ser corrigidos todo ano pela receita da União",
+    "abertura": "Os repasses da União ao Fundo Constitucional do Distrito Federal passariam a ser corrigidos todo ano pela variação da receita corrente líquida da União. O Senado aprovou a proposta em dois turnos e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A proposta altera a Constituição Federal. Ela garante a correção anual dos recursos transferidos ao fundo. No primeiro turno, o placar foi de 59 votos sim e 1 não, com as Emendas nºs 1 a 5. No segundo turno, foram 63 votos sim e nenhum não."
+   },
+   "glossario": [
+    {
+     "termo": "Fundo Constitucional do Distrito Federal",
+     "explicacao": "Fundo criado pela Constituição para financiar serviços públicos do Distrito Federal, pago com recursos da União.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "receita corrente líquida",
+     "explicacao": "Total de receitas do governo federal que sobra depois de descontar certas transferências obrigatórias.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "63821b2aa6baa8e54aceb8e61988e685"
+  },
+  {
+   "id": "senado:174061",
+   "casa": "Senado",
+   "data": "2026-12-02",
+   "sigla": "PL",
+   "numero": 6461,
+   "ano": 2019,
+   "identificacao": "PL 6461/2019",
+   "tipo": "Projeto de Lei",
+   "apelido": "Estatuto do Aprendiz",
+   "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174061",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ccbbf854-1a31-4206-9731-49686c86f16f",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Emenda nº 16.",
+   "destino": "A matéria vai à sanção.",
+   "placar": {
+    "sim": 35,
+    "nao": 33,
+    "abstencao": 0
+   },
+   "etapas": [
+    {
+     "data": "2026-12-02",
+     "descricao": "Requerimento nº 88, de 2026, da Comissão de Assuntos Sociais, que solicita urgência para a matéria: Aprovado o requerimento. Ficam prejudicados os Requerimentos nºs 436, 441, 442 e 455, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-02",
+     "descricao": "Aprovado o projeto, com as correções comunicadas pela Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-02",
+     "descricao": "Rejeitada a Emenda nº 16.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-02",
+     "descricao": "Aprovada a Emenda nº 16.",
+     "placar": {
+      "sim": 35,
+      "nao": 33,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-02",
+     "descricao": "Parecer nº 243, de 2026, da Comissão Diretora, com a redação final. Em discussão a redação final. Encerrada a discussão. Em votação: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Institui o Estatuto do Aprendiz",
+   "texto": {
+    "titulo": "Estatuto do Aprendiz cria novas regras para jovens e adolescentes aprendizes",
+    "abertura": "Muda as regras dos contratos de aprendizagem, que oferecem formação profissional a jovens e adolescentes. O Senado aprovou a proposta com uma mudança e a envia para sanção.",
+    "detalhes": "O texto cria o Estatuto do Aprendiz e altera a CLT, a Lei 6.019, de 1974, e a Lei 14.601, de 2023. A Emenda nº 16 foi rejeitada em votação simbólica e depois aprovada em votação nominal, por 35 votos a 33. Em seguida, a redação final foi aprovada, também em votação simbólica. A matéria segue para sanção."
+   },
+   "glossario": [
+    {
+     "termo": "contratos de aprendizagem",
+     "explicacao": "Contratos de trabalho em que o jovem trabalha e, ao mesmo tempo, recebe formação profissional.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda nº 16",
+     "explicacao": "Mudança proposta em um texto durante a votação.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Prejudicada",
+     "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "ca3170097e0183d4c7b04efb4b567a76"
   },
   {
    "id": "camara:2655570",
@@ -3291,6 +3474,80 @@
     }
    ],
    "hash": "e0e04c48fc129cb7ba90ea1112655985"
+  },
+  {
+   "id": "senado:155307",
+   "casa": "Senado",
+   "data": "2026-12-02",
+   "sigla": "PL",
+   "numero": 4606,
+   "ano": 2019,
+   "identificacao": "PL 4606/2019",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de seus capítulos e versículos, e garante a pregação do seu conteúdo em todo o território nacional.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155307",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6916629f-1f20-4747-8a7d-b90ed711e7d6",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com a Emenda nº 2, de redação.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-02",
+     "descricao": "Requerimento nº 50, de 2026, da Comissão de Constituição, Justiça e Cidadania, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-02",
+     "descricao": "Aprovado o projeto, com a Emenda nº 2, de redação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-02",
+     "descricao": "Parecer nº 241, de 2026, da Comissão Diretora, com a redação final. Em discussão a redação final. Encerrada a discussão. Em votação: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de…",
+   "texto": {
+    "titulo": "Lei federal proíbe alterar a Bíblia e garante a pregação do seu conteúdo no país",
+    "abertura": "A decisão proíbe mudar, adaptar, retirar ou acrescentar qualquer coisa nos textos da Bíblia Sagrada. O Senado aprovou o projeto, que agora segue para sanção.",
+    "detalhes": "O texto mantém a integridade dos capítulos e versículos da Bíblia. Também garante a pregação desse conteúdo em todo o território nacional. A votação foi simbólica, sem registro do voto de cada senador, e a redação final também foi aprovada dessa forma. A matéria vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "01ea30f4b19aff19d18bc05d6d23a3ea"
   },
   {
    "id": "camara:2335264",
@@ -9195,6 +9452,37 @@
  ],
  "stf": [
   {
+   "id": "stf:168397",
+   "data": "2026-12-02",
+   "situacao": "decidido",
+   "processo": "ADI 6528",
+   "tituloOficial": "STF valida regras da Lei de Liberdade Econômica para atividades de baixo risco",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-regras-da-lei-de-liberdade-economica-para-atividades-de-baixo-risco/",
+   "texto": {
+    "titulo": "Negócios de baixo risco não precisam de autorização prévia, decide STF",
+    "abertura": "Atividades de baixo risco podem funcionar sem autorização prévia, mas o licenciamento ambiental continua exigido. Por maioria, o STF declarou válidas essas regras da Lei de Liberdade Econômica.",
+    "detalhes": "O PSB questionava a dispensa de autorização prévia, a aprovação tácita de pedidos e a proibição de exigir compensações em áreas não afetadas diretamente. O relator, ministro Cristiano Zanin, afirmou que a aprovação tácita não vale para licença ambiental nem para procedimentos que dependam de povos indígenas, quilombolas ou comunidades tradicionais. Os ministros Cármen Lúcia, Flávio Dino e Edson Fachin ficaram vencidos e defendem compensação em todas as áreas direta ou indiretamente impactadas."
+   },
+   "glossario": [
+    {
+     "termo": "licenciamento ambiental",
+     "explicacao": "Autorização do órgão ambiental para obra ou atividade que pode causar impacto na natureza.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "aprovação tácita",
+     "explicacao": "Pedido considerado aprovado quando o governo não responde dentro do prazo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "80ebe7f35bad55e1f5b55f26af74d9ce"
+  },
+  {
    "id": "stf:168330",
    "data": "2026-12-01",
    "situacao": "decidido",
@@ -11510,12 +11798,13 @@
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
+  "3c4f691fa49e0c121671f61874b4eaed",
   "31599918041a5793fdc93702089e2989",
   "271a30b44fb35cda54f95e7c9f83fb70",
   "c1bfa6d9fe34eff7f799b9a3942e0989",
   "8d33298ec7f083607c032197fa84b3ee",
+  "9cd7f161be0cf2428fbf6912362cf1d4",
   "bfd3fa16a3caaeb6bc638fabc13ba577",
-  "3c4f691fa49e0c121671f61874b4eaed",
   "7a95a7899b530c853b8fe6a384135324",
   "56724f83c721967b504e665b23303182",
   "4f4cb99ca3192ad230ad132fae56d591",
