@@ -6,14 +6,18 @@
 //    falha) e `stfIgnoradas`. Cada execução busca só a janela curta e junta ao histórico por `id`; sem
 //    histórico que cubra os 90 dias (ou com buraco), faz UMA carga de 90 dias;
 //  - composicao.json: cadeiras por partido na Câmara e no Senado;
-//  - stf.json: ministros do STF (no máximo 1 leitura por dia) e a pauta do Plenário mais recente.
+//  - stf.json: ministros do STF (no máximo 1 leitura por dia) e a pauta do Plenário mais recente;
+//  - votos.json: o voto de cada deputado e senador nas votações NOMINAIS do Plenário dos últimos HISTORICO_DIAS
+//    dias (formato em src/lib/brasilia/votos.ts). A Câmara vem das mesmas chamadas de /votos que dão o placar;
+//    o Senado, de uma chamada só por execução; votação antiga da Câmara ainda sem voto é completada aos poucos.
 //
 //   node scripts/robos/brasilia.ts --saida <dir>/semana.json [--anterior <arquivo.json>] [--sem-ia] [--hoje AAAA-MM-DD]
 //
 // Node 22.18+ (lê TypeScript direto). Sem dependência: fetch, node:fs, node:crypto.
 // Fontes oficiais, sem chave:
-//  - Câmara: /api/v2/votacoes (Plenário, órgão 180), /votacoes/{id}, /votacoes/{id}/votos, /proposicoes/{id}, /deputados
-//  - Senado: /dadosabertos/plenario/resultado/{AAAAMMDD}, /dadosabertos/processo?codigoMateria=, /processo/{id}, /senador/lista/atual
+//  - Câmara: /api/v2/votacoes (Plenário, órgão 180), /votacoes/{id}, /votacoes/{id}/votos, /proposicoes/{id}, /proposicoes/{id}/votacoes, /deputados
+//  - Senado: /dadosabertos/plenario/resultado/{AAAAMMDD}, /dadosabertos/processo?codigoMateria=, /processo/{id}, /senador/lista/atual,
+//    /dadosabertos/votacao?dataInicio=&dataFim= (voto de cada senador)
 //  - STF: notícias oficiais (WordPress do noticias.stf.jus.br, tipo "postsnoticias") e a página
 //    institucional portal.stf.jus.br/ostf/ (composição do Plenário)
 // IA: Claude Haiku 5.5 pela API da Anthropic (ANTHROPIC_API_KEY). Sem chave, publica sem a camada
@@ -35,6 +39,7 @@ import {
 } from "../../src/lib/brasilia/tipos.ts";
 import { conferirItemPauta, contarPartidos, juntarPorId, ligacaoDaFicha, lerMinistrosDoPortal, precisaCarga, processoNaNoticia, type Cobertura } from "../../src/lib/brasilia/coleta.ts";
 import { ligarPautas } from "../../src/lib/brasilia/juntar.ts";
+import { juntarVotos, lerVotos, pautasSemVotos, votacaoDaCamara, votacoesDoSenado, votacoesParaLer, type ArquivoVotos, type VotacaoNova } from "../../src/lib/brasilia/votos.ts";
 import { REGRAS_EDITORIAIS } from "../../src/lib/regras.ts";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -89,6 +94,7 @@ const DIR = dirname(resolve(SAIDA));
 const ARQ_HISTORICO = resolve(DIR, "historico.json");
 const ARQ_COMPOSICAO = resolve(DIR, "composicao.json");
 const ARQ_STF = resolve(DIR, "stf.json");
+const ARQ_VOTOS = resolve(DIR, "votos.json");
 const PORTAL_STF = "https://portal.stf.jus.br/ostf/";
 
 /* ---------------- rede ---------------- */
@@ -140,6 +146,9 @@ type Bruta = Omit<Pauta, "texto" | "glossario" | "hash" | "tituloEmenta"> & { en
 
 const prop = (p: Solto): PropCamara => ({ id: Number(p?.id), siglaTipo: String(p?.siglaTipo ?? ""), numero: Number(p?.numero), ano: Number(p?.ano), ementa: String(p?.ementa ?? "") });
 
+/** Votações nominais da Câmara lidas nesta execução (o mesmo /votos que dá o placar), para o votos.json. */
+const votosDaCamaraLidos: VotacaoNova[] = [];
+
 async function camara(inicio: string): Promise<Bruta[]> {
   const brutas: Solto[] = [];
   // A API recusa intervalo maior que 3 meses: busca em trechos de 30 dias, até 20 páginas de 100 cada.
@@ -176,6 +185,8 @@ async function camara(inicio: string): Promise<Bruta[]> {
       if (votos == null) return;
       v.placar = placarDosVotos(votos);
       formas.set(v.id, v.placar ? "nominal" : "simbólica");
+      const nova = votacaoDaCamara(v, `camara:${g.proposicaoId}`, votos);
+      if (nova) votosDaCamaraLidos.push(nova);
     });
     const etapas = g.votacoes.map((v) => ({ data: v.data, descricao: v.descricao, placar: v.placar }));
     const st = ficha.statusProposicao ?? {};
@@ -621,6 +632,57 @@ async function completarLigacoes(pautas: Pauta[]): Promise<Pauta[]> {
   return pautas.map((p) => (lidas.has(p.id) ? { ...p, ligacao: lidas.get(p.id)! } : p));
 }
 
+/** Pautas da Câmara que têm os votos lidos de uma vez por execução; o resto fica para as próximas. */
+const VOTOS_POR_EXECUCAO = 20;
+
+/** Votos de cada senador no período do histórico, numa chamada só (a API devolve todas as votações nominais). */
+async function votosDoSenado(pautas: Pauta[]): Promise<VotacaoNova[] | null> {
+  const casas = new Map(pautas.filter((p) => p.id.startsWith("senado:")).map((p) => [p.id, p.casa]));
+  try {
+    const novas = votacoesDoSenado(lista(await pegar(`${SENADO}/votacao?dataInicio=${INICIO_HISTORICO}&dataFim=${FIM}`)), casas);
+    console.log(`Senado: ${novas.length} votações nominais com voto de cada senador.`);
+    return novas;
+  } catch (e) {
+    console.warn(`Senado: votos de cada senador não lidos (${(e as Error).message})`);
+    return null;
+  }
+}
+
+/**
+ * Pauta da Câmara guardada antes dos votos existirem não diz o id das votações dela: a lista oficial da
+ * proposição (1 chamada, mais 1 por etapa nominal) dá os ids, casados pela data e pelo texto da etapa.
+ * Lê as `faltam` pautas (já limitadas por VOTOS_POR_EXECUCAO) e só até a terceira falha seguida; pauta
+ * olhada sem achar voto vai para `semVotos` e não volta a custar chamada.
+ */
+async function completarVotos(faltam: Pauta[]): Promise<{ lidas: VotacaoNova[]; semVotos: string[] }> {
+  const lidas: VotacaoNova[] = [], semVotos: string[] = [];
+  let falhasSeguidas = 0;
+  await emLotes(faltam, 2, async (p) => {
+    if (falhasSeguidas >= 3) return;
+    try {
+      const daProposicao: Solto[] = [];
+      for (let url: string | undefined = `${CAMARA}/proposicoes/${p.id.slice("camara:".length)}/votacoes`, pag = 0; url && pag < 5; pag++) {
+        const r = await pegar(url);
+        daProposicao.push(...lista(r?.dados));
+        url = lista(r?.links).find((l) => l?.rel === "next")?.href;
+      }
+      const dela: VotacaoNova[] = [];
+      for (const v of votacoesParaLer(p, daProposicao)) {
+        const nova = votacaoDaCamara(v, p.id, lista((await pegar(`${CAMARA}/votacoes/${v.id}/votos`))?.dados));
+        if (nova) dela.push(nova);
+      }
+      if (dela.length) lidas.push(...dela); else semVotos.push(p.id);
+      falhasSeguidas = 0;
+    } catch (e) {
+      if (e instanceof ErroDefinitivo && e.message.startsWith("404")) { semVotos.push(p.id); return; }
+      falhasSeguidas++;
+      console.warn(`Câmara ${p.id}: votos não lidos (${(e as Error).message})`);
+    }
+  });
+  console.log(`Câmara: votos completados em ${lidas.length} votações de ${faltam.length} pautas guardadas sem eles.`);
+  return { lidas, semVotos };
+}
+
 /** Grava; sem mudança de conteúdo, mantém o geradoEm anterior (o ramo dados não ganha commit à toa). */
 function gravar(arq: string, novo: Solto, anteriorBruto: Solto) {
   const semData = (x: Solto) => JSON.stringify({ ...x, geradoEm: "" });
@@ -666,6 +728,22 @@ async function main() {
   const naJanela = (p: Pauta) => p.data >= INICIO;
   const arrastadas = new Set(ligadas.filter((g) => g.some(naJanela)).flatMap((g) => g.map((p) => p.id)));
   console.log(`Câmara e Senado: ${ligadas.length} propostas votadas nas duas Casas (viram uma pauta só no site).`);
+  // Voto de cada parlamentar: o que a Câmara leu nesta execução, o Senado do período e um lote de votações antigas.
+  // Erro aqui nunca impede a publicação das pautas: o votos.json anterior fica como está.
+  const votosBruto = lerJson(ARQ_VOTOS);
+  let votos: ArquivoVotos | null = null;
+  try {
+    const idsPautas = new Set(pautas.map((p) => p.id));
+    votos = juntarVotos(lerVotos(votosBruto), [...votosDaCamaraLidos, ...((await votosDoSenado(pautas)) ?? [])], INICIO_HISTORICO, FIM, { pautasVivas: idsPautas });
+    const faltamVotos = pautasSemVotos(pautas, votos, VOTOS_POR_EXECUCAO);
+    if (faltamVotos.length) {
+      const c = await completarVotos(faltamVotos);
+      votos = juntarVotos(votos, c.lidas, INICIO_HISTORICO, FIM, { completando: true, semVotos: c.semVotos, pautasVivas: idsPautas });
+    }
+  } catch (e) {
+    votos = null;
+    console.warn(`Votos: não atualizados nesta execução (${(e as Error).message}).`);
+  }
   const decisoes = juntarPorId(stfAntigas, st.valor?.decisoes ?? [], INICIO_HISTORICO).sort(porData);
   const ignoradas = [...new Set([...(st.valor?.ignoradas ?? []), ...ignoradasAntes])].slice(0, 5000);
 
@@ -697,10 +775,12 @@ async function main() {
   gravar(ARQ_HISTORICO, hist, historicoBruto);
   gravar(ARQ_COMPOSICAO, comp, compBruto);
   gravar(ARQ_STF, extra, stfBruto);
+  if (votos) gravar(ARQ_VOTOS, votos, votosBruto);
   const conta = (ps: Pauta[], c: Pauta["casa"][]) => ps.filter((p) => c.includes(p.casa)).length;
   for (const [nome, x] of [["semana", semana], ["histórico", hist]] as const) {
     console.log(`${nome}: ${x.pautas.length} pautas (Câmara ${conta(x.pautas, ["Câmara"])}, Senado/Congresso ${conta(x.pautas, ["Senado", "Congresso"])}; ${x.pautas.filter((p) => !p.texto).length} sem texto da IA), ${x.stf.length} decisões do STF.`);
   }
+  if (votos) console.log(`Votos: ${votos.votacoes.length} votações nominais (Câmara ${votos.votacoes.filter((v) => v.casa === "Câmara").length}, Senado/Congresso ${votos.votacoes.filter((v) => v.casa !== "Câmara").length}), ${Object.keys(votos.parlamentares).length} parlamentares; ${pautasSemVotos(pautas, votos, Infinity).length} pautas da Câmara ainda sem votos lidos.`);
   console.log(`Cobertura do histórico: ${novaCobertura ? `${novaCobertura.inicio} a ${novaCobertura.fim}` : "nenhuma"}.`);
   console.log(`Rede: ${requisicoes} requisições. Duração: ${((Date.now() - t0) / 1000).toFixed(0)} s.`);
   console.log(`IA: ${chamadas} chamadas, ${tokensEntrada} tokens de entrada, ${tokensSaida} de saída (${MODELO}, esforço ${ESFORCO}).`);

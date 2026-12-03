@@ -7,6 +7,7 @@
   "src/lib/brasilia/glossario.ts",
   "src/lib/brasilia/juntar.ts",
   "src/lib/brasilia/tipos.ts",
+  "src/lib/brasilia/votos.ts",
   "src/lib/emendas/agregar.ts",
   "src/lib/regras.ts",
   "src/lib/servidor/numeros.ts"
