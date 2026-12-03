@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-03T12:46:17.671Z",
+ "geradoEm": "2026-12-03T15:25:02.448Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -149,6 +149,10 @@
      }
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": true
+   },
    "tituloEmenta": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal…",
    "texto": {
     "titulo": "Repasses ao DF passam a ser corrigidos todo ano pela receita da União",
@@ -222,6 +226,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6461,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
     "titulo": "Estatuto do Aprendiz define regras para contratos de jovens aprendizes",
@@ -388,6 +402,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00",
    "texto": {
     "titulo": "Governo recebe R$ 360 milhões para ajudar população atingida por eventos extremos",
@@ -437,6 +455,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência…",
    "texto": {
     "titulo": "Ministérios recebem R$ 925 milhões extras para combater efeitos do El Niño",
@@ -491,6 +513,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00",
    "texto": {
     "titulo": "Governo abre R$ 6,5 bilhões para financiar exportadores e fornecedores",
@@ -910,6 +936,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4606,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de…",
    "texto": {
     "titulo": "Fica proibido mudar a Bíblia e pregação ganha garantia no país",
@@ -974,6 +1010,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3446,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre…",
    "texto": {
     "titulo": "Equoterapia poderá entrar no SUS como prática integrativa e complementar",
@@ -1003,6 +1049,293 @@
     }
    ],
    "hash": "41d1f0300f9e7447b8170a27641f21f1"
+  },
+  {
+   "id": "camara:2643429",
+   "casa": "Câmara",
+   "data": "2026-11-17",
+   "sigla": "MPV",
+   "numero": 1383,
+   "ano": 2026,
+   "identificacao": "MPV 1383/2026",
+   "tipo": "Medida Provisória",
+   "apelido": null,
+   "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643429",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171692",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Medida Provisória nº 1.383, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização, acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovada a Medida Provisória nº 1.383, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Mauro Benevides Filho (UNIÃO-CE).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00",
+   "texto": {
+    "titulo": "Ministério da Integração ganha R$ 360 milhões extras para desastres e calamidades",
+    "abertura": "O dinheiro novo vai para o Ministério da Integração e do Desenvolvimento Regional, que pode repassar recursos a estados e cidades em situação de emergência. A Câmara dos Deputados aprovou a medida, que agora segue para o Senado Federal.",
+    "detalhes": "A medida abre crédito extraordinário de R$ 360 milhões, que é gasto novo para um fim específico. Os recursos são para situações de emergência e calamidade pública causadas por desastres ambientais ou fenômenos meteorológicos adversos. A Câmara aprovou a Medida Provisória nº 1.383, de 2026, em 17 de novembro de 2026, por votação simbólica, sem registro de voto de cada deputado. A medida segue agora para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "situação de emergência",
+     "explicacao": "Reconhecimento de que uma região foi muito atingida por um problema grave e precisa de ajuda rápida.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Crédito extraordinário",
+     "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "calamidade pública",
+     "explicacao": "Situação mais grave que a emergência, em que a ajuda é necessária em larga escala.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Comissão mista",
+     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Pressupostos constitucionais",
+     "explicacao": "Os dois requisitos que a Constituição exige de uma medida provisória: relevância e urgência. Sem eles, a medida nem é analisada.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "52e4f6c7635a88f3d1e6650361f212a3"
+  },
+  {
+   "id": "camara:2643435",
+   "casa": "Câmara",
+   "data": "2026-11-17",
+   "sigla": "MPV",
+   "numero": 1384,
+   "ano": 2026,
+   "identificacao": "MPV 1384/2026",
+   "tipo": "Medida Provisória",
+   "apelido": null,
+   "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de R$ 924.985.960,00, para os fins que especifica.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643435",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171701",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Medida Provisória nº 1.384, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização, acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovada a Medida Provisória nº 1.384, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovada a Redação Final assinada pelo Dep. Aj Albuquerque (PP/CE).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência…",
+   "texto": {
+    "titulo": "Governo libera R$ 925 milhões para agricultura familiar e combate à fome",
+    "abertura": "Dois ministérios recebem R$ 925 milhões em crédito extraordinário para agricultura familiar, segurança alimentar e fenômeno meteorológico adverso. A Câmara aprovou a medida, que segue para o Senado.",
+    "detalhes": "A medida provisória 1.384, de 2026, abre crédito extraordinário de R$ 925 milhões para os Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome. Os deputados aprovaram a medida em 17 de novembro de 2026, por votação simbólica, sem registro de voto de cada parlamentar. Antes, a Comissão Mista de Planos, Orçamentos Públicos e Fiscalização aprovou o parecer sobre a urgência e a adequação financeira e orçamentária. Agora a decisão segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "Crédito extraordinário",
+     "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Comissão mista",
+     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Pressupostos constitucionais",
+     "explicacao": "Os dois requisitos que a Constituição exige de uma medida provisória: relevância e urgência. Sem eles, a medida nem é analisada.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "7ca118d830217331d0ca610af1d77b7b"
+  },
+  {
+   "id": "camara:2648606",
+   "casa": "Câmara",
+   "data": "2026-11-17",
+   "sigla": "MPV",
+   "numero": 1397,
+   "ano": 2026,
+   "identificacao": "MPV 1397/2026",
+   "tipo": "Medida Provisória",
+   "apelido": null,
+   "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00, para o fim que especifica.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648606",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185390",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Medida Provisória nº 1.397, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização, acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovada a Medida Provisória nº 1.397, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovada a Redação Final assinada pelo Dep. Mauro Benevides Filho (UNIÃO-CE).",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Rejeitada a Emenda de Comissão nº 1.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00",
+   "texto": {
+    "titulo": "Governo recebe R$ 6,5 bilhões para financiar exportações sob tarifas dos EUA",
+    "abertura": "O dinheiro financia exportação de bens e serviços, por meio do Fundo de Garantia à Exportação (FGE), no Plano Brasil Soberano. A Câmara aprovou a medida, que agora segue para o Senado.",
+    "detalhes": "A medida abre crédito extraordinário de R$ 6,5 bilhões em favor de Encargos Financeiros da União, para o fim que especifica. Os deputados aprovaram o parecer da comissão mista sobre urgência e adequação financeira, rejeitaram a Emenda de Comissão nº 1 e aprovaram a redação final, tudo por votação simbólica, sem registro de voto de cada deputado. Como se trata de medida provisória, ela segue para o Senado, que ainda não votou."
+   },
+   "glossario": [
+    {
+     "termo": "Fundo de Garantia à Exportação (FGE)",
+     "explicacao": "É um fundo do governo que garante financiamentos ligados à venda de produtos para outros países.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Crédito extraordinário",
+     "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Encargos Financeiros da União",
+     "explicacao": "É o órgão do governo federal que recebe a verba desta medida.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Comissão mista",
+     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Pressupostos constitucionais",
+     "explicacao": "Os dois requisitos que a Constituição exige de uma medida provisória: relevância e urgência. Sem eles, a medida nem é analisada.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "cc59d08a3a35ef45cd915846a31f2a55"
   },
   {
    "id": "camara:2516578",
@@ -1171,6 +1504,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Denomina “Senado Cultural – Senador Eunício Oliveira” o espaço do Senado Federal atualmente denominado Senado Cultural, situado no…",
    "texto": {
     "titulo": "Senado passa a chamar seu espaço cultural de Senado Cultural – Senador Eunício Oliveira",

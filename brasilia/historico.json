@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-03T12:46:17.671Z",
+ "geradoEm": "2026-12-03T15:25:02.448Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -119,7 +119,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "35bae180dc7b3b81922666ee9d854466"
+   "hash": "35bae180dc7b3b81922666ee9d854466",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 18,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176328",
@@ -239,7 +249,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "26185a53d86984f66eea3bd6365d0793"
+   "hash": "26185a53d86984f66eea3bd6365d0793",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 299,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "camara:2341099",
@@ -378,6 +398,10 @@
      }
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": true
+   },
    "tituloEmenta": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal…",
    "texto": {
     "titulo": "Repasses ao DF passam a ser corrigidos todo ano pela receita da União",
@@ -451,6 +475,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6461,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
     "titulo": "Estatuto do Aprendiz define regras para contratos de jovens aprendizes",
@@ -940,7 +974,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "bd88aee890fb1ca78ee121916b0ab335"
+   "hash": "bd88aee890fb1ca78ee121916b0ab335",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 221,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2636164",
@@ -1207,6 +1251,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00",
    "texto": {
     "titulo": "Governo recebe R$ 360 milhões para ajudar população atingida por eventos extremos",
@@ -1256,6 +1304,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência…",
    "texto": {
     "titulo": "Ministérios recebem R$ 925 milhões extras para combater efeitos do El Niño",
@@ -1310,6 +1362,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00",
    "texto": {
     "titulo": "Governo abre R$ 6,5 bilhões para financiar exportadores e fornecedores",
@@ -1407,7 +1463,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c1f9ace8e1c5c61ac791ab9098e634ee"
+   "hash": "c1f9ace8e1c5c61ac791ab9098e634ee",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173378",
@@ -2758,7 +2818,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "420f34d19d6d06d81be82bc1aca792eb"
+   "hash": "420f34d19d6d06d81be82bc1aca792eb",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175647",
@@ -2855,7 +2919,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "409f9aa29694036fa2dd949901077247"
+   "hash": "409f9aa29694036fa2dd949901077247",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 230,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:162645",
@@ -2924,7 +2998,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a88c5313c4016c8e5719a014edff17f8"
+   "hash": "a88c5313c4016c8e5719a014edff17f8",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5608,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173581",
@@ -3006,7 +3090,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6c38fcd745154306ea00d3f240b18072"
+   "hash": "6c38fcd745154306ea00d3f240b18072",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 109,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174944",
@@ -3080,7 +3174,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0d96c75bf0caed1633c68c5c427abbd3"
+   "hash": "0d96c75bf0caed1633c68c5c427abbd3",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174819",
@@ -3154,7 +3252,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b7e729a5664cdf4c6bff06f7f3f3b3d9"
+   "hash": "b7e729a5664cdf4c6bff06f7f3f3b3d9",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175969",
@@ -3246,7 +3348,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "21b9f43749939faac854904260194d0f"
+   "hash": "21b9f43749939faac854904260194d0f",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 186,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2635476",
@@ -3744,6 +3856,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4606,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de…",
    "texto": {
     "titulo": "Fica proibido mudar a Bíblia e pregação ganha garantia no país",
@@ -3808,6 +3930,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3446,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre…",
    "texto": {
     "titulo": "Equoterapia poderá entrar no SUS como prática integrativa e complementar",
@@ -4084,6 +4216,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 351,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui a Força Nacional do Sistema Único de Saúde (FN-SUS)",
    "texto": {
     "titulo": "Cria Força Nacional para epidemias e desastres no SUS",
@@ -4158,6 +4300,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1257,
+      "ano": 2021
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), para assegurar o…",
    "texto": {
     "titulo": "Idosos ganham acesso garantido a tecnologias de saúde mental e cognitiva",
@@ -4403,7 +4555,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "40e2bb5b6007fb37e8caf30cc127920b"
+   "hash": "40e2bb5b6007fb37e8caf30cc127920b",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5809,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175741",
@@ -4472,7 +4634,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5f50ecc9c1684a0c69c3d39c2c772990"
+   "hash": "5f50ecc9c1684a0c69c3d39c2c772990",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4921,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175950",
@@ -4566,7 +4738,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b023e592b6c058286687b23cc4f240b0"
+   "hash": "b023e592b6c058286687b23cc4f240b0",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5894,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:1194323",
@@ -4797,7 +4979,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0a04e9085ab630b512cc382fbb2f789d"
+   "hash": "0a04e9085ab630b512cc382fbb2f789d",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4186,
+      "ano": 2021
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173216",
@@ -4861,7 +5053,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "977280c80d6ec7235ba9740a06430914"
+   "hash": "977280c80d6ec7235ba9740a06430914",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6222,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175679",
@@ -4925,7 +5127,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4a4139aa90223958f5d4625eb3384469"
+   "hash": "4a4139aa90223958f5d4625eb3384469",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3481,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176199",
@@ -5009,7 +5221,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "271877cc67c5664cf9ab8c2262964403"
+   "hash": "271877cc67c5664cf9ab8c2262964403",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5756,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:176345",
@@ -5088,7 +5310,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2d90591a13a17203ea811e6318840bce"
+   "hash": "2d90591a13a17203ea811e6318840bce",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3220,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2643429",
@@ -5636,7 +5868,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4cf3781b4cbb982c153d1930c064dae7"
+   "hash": "4cf3781b4cbb982c153d1930c064dae7",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4035,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172286",
@@ -5685,7 +5927,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "5aaf00f2832b789353152ea7bfbd4488"
+   "hash": "5aaf00f2832b789353152ea7bfbd4488",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3483,
+      "ano": 2015
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2270540",
@@ -7085,7 +7337,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "fb09c8094bbc62632e1101b5a6efaae5"
+   "hash": "fb09c8094bbc62632e1101b5a6efaae5",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2234,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2475487",
@@ -7218,7 +7480,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "da9094ccbb72a65eadb4c466209b6047"
+   "hash": "da9094ccbb72a65eadb4c466209b6047",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5782,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173226",
@@ -7267,7 +7539,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "66db322c01e0b3837da3609f0d16f501"
+   "hash": "66db322c01e0b3837da3609f0d16f501",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 186,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176118",
@@ -7346,7 +7628,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e280267ebea1a1c7b1e75bd562aad040"
+   "hash": "e280267ebea1a1c7b1e75bd562aad040",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5649,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2572799",
@@ -8332,7 +8624,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0b6d2e0f2d676a0f548ce07ede63e585"
+   "hash": "0b6d2e0f2d676a0f548ce07ede63e585",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDL",
+      "numero": 344,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:171234",
@@ -8381,7 +8683,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "466f10310934044872cd98f391bf9f87"
+   "hash": "466f10310934044872cd98f391bf9f87",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDL",
+      "numero": 359,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174759",
@@ -8435,7 +8747,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "5b2fa13933066c744a6750287c3d03e4"
+   "hash": "5b2fa13933066c744a6750287c3d03e4",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDC",
+      "numero": 1290,
+      "ano": 2013
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2198408",
@@ -8582,7 +8904,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f5c519e46e130c1d35f72120298e438b"
+   "hash": "f5c519e46e130c1d35f72120298e438b",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDC",
+      "numero": 57,
+      "ano": 2011
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174513",
@@ -8621,7 +8953,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "28bb2af3d30d96b3627440bb4e232f4d"
+   "hash": "28bb2af3d30d96b3627440bb4e232f4d",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDC",
+      "numero": 51,
+      "ano": 2011
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2620905",
@@ -8731,6 +9073,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Denomina “Senado Cultural – Senador Eunício Oliveira” o espaço do Senado Federal atualmente denominado Senado Cultural, situado no…",
    "texto": {
     "titulo": "Senado passa a chamar seu espaço cultural de Senado Cultural – Senador Eunício Oliveira",
@@ -9071,7 +9417,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "836e7027318b9cea5c2eb28a2cb127ab"
+   "hash": "836e7027318b9cea5c2eb28a2cb127ab",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   }
  ],
  "stf": [
