@@ -11,13 +11,19 @@
 //    dias (formato em src/lib/brasilia/votos.ts). A Câmara vem das mesmas chamadas de /votos que dão o placar;
 //    o Senado, de uma chamada só por execução; votação antiga da Câmara ainda sem voto é completada aos poucos.
 //
-//   node scripts/robos/brasilia.ts --saida <dir>/semana.json [--anterior <arquivo.json>] [--sem-ia] [--hoje AAAA-MM-DD]
+//  - eventos.json: o que mudou nas propostas (PL, PLP, PEC, MPV, PDL) nos últimos DIAS_EVENTOS dias, nas duas Casas
+//    (formato em src/lib/brasilia/eventos.ts). Cada execução lê só o que mudou desde a leitura anterior, guardada
+//    no próprio arquivo, e grava só o evento de id novo; fonte que falha deixa o arquivo como estava.
+//
+//   node scripts/robos/brasilia.ts --saida <dir>/semana.json [--anterior <arquivo.json>] [--sem-ia] [--hoje AAAA-MM-DD] [--so-eventos]
+//   (--so-eventos lê e grava só o eventos.json: para testar, ou para uma execução curta)
 //
 // Node 22.18+ (lê TypeScript direto). Sem dependência: fetch, node:fs, node:crypto.
 // Fontes oficiais, sem chave:
-//  - Câmara: /api/v2/votacoes (Plenário, órgão 180), /votacoes/{id}, /votacoes/{id}/votos, /proposicoes/{id}, /proposicoes/{id}/votacoes, /deputados
+//  - Câmara: /api/v2/votacoes (Plenário, órgão 180), /votacoes/{id}, /votacoes/{id}/votos, /proposicoes/{id}, /proposicoes/{id}/votacoes, /deputados,
+//    e, para os eventos, /proposicoes?dataInicio&dataFim&siglaTipo, /proposicoes/{id}/tramitacoes, /eventos, /eventos/{id}/pauta
 //  - Senado: /dadosabertos/plenario/resultado/{AAAAMMDD}, /dadosabertos/processo?codigoMateria=, /processo/{id}, /senador/lista/atual,
-//    /dadosabertos/votacao?dataInicio=&dataFim= (voto de cada senador)
+//    /dadosabertos/votacao?dataInicio=&dataFim= (voto de cada senador), e, para os eventos, /dadosabertos/processo?numdias= (atualizados) e /processo/{id}
 //  - STF: notícias oficiais (WordPress do noticias.stf.jus.br, tipo "postsnoticias") e a página
 //    institucional portal.stf.jus.br/ostf/ (composição do Plenário)
 // IA: Claude Haiku 5.5 pela API da Anthropic (ANTHROPIC_API_KEY). Sem chave, publica sem a camada
@@ -41,6 +47,7 @@ import { conferirItemPauta, contarPartidos, juntarPorId, ligacaoDaFicha, lerMini
 import { ligarPautas } from "../../src/lib/brasilia/juntar.ts";
 import { juntarVotos, lerVotos, pautasSemVotos, votacaoDaCamara, votacoesDoSenado, votacoesParaLer, type ArquivoVotos, type VotacaoNova } from "../../src/lib/brasilia/votos.ts";
 import { REGRAS_EDITORIAIS } from "../../src/lib/regras.ts";
+import { DIAS_EVENTOS, VERSAO_EVENTOS, eventoDaTramitacaoCamara, eventosDaPautaCamara, eventosDoSenado, juntarEventos, lerEventos, primeiroDia, propostaDoSenado, SIGLAS_EVENTOS, type ArquivoEventos, type Evento, type Leitura } from "../../src/lib/brasilia/eventos.ts";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Solto = any;
@@ -65,6 +72,7 @@ const SAIDA = arg("--saida");
 if (!SAIDA) { console.error("uso: node scripts/robos/brasilia.ts --saida <arquivo.json> [--anterior <arquivo>] [--sem-ia]"); process.exit(2); }
 const ANTERIOR = arg("--anterior") ?? SAIDA;
 const SEM_IA = args.includes("--sem-ia");
+const SO_EVENTOS = args.includes("--so-eventos");
 
 /** Carrega a chave do .env.local (só na máquina local; no Actions ela vem do segredo). Nunca imprime. */
 function carregarEnvLocal() {
@@ -95,6 +103,7 @@ const ARQ_HISTORICO = resolve(DIR, "historico.json");
 const ARQ_COMPOSICAO = resolve(DIR, "composicao.json");
 const ARQ_STF = resolve(DIR, "stf.json");
 const ARQ_VOTOS = resolve(DIR, "votos.json");
+const ARQ_EVENTOS = resolve(DIR, "eventos.json");
 const PORTAL_STF = "https://portal.stf.jus.br/ostf/";
 
 /* ---------------- rede ---------------- */
@@ -564,6 +573,127 @@ async function composicao(antes: Composicao | null): Promise<Composicao> {
   };
 }
 
+/* ---------------- eventos das propostas ---------------- */
+
+/** Primeira leitura: quantos dias para trás (o arquivo cresce até DIAS_EVENTOS com as execuções; carga de 30 dias seriam ~27 mil chamadas à Câmara). */
+const EVENTOS_DIAS_INICIAIS = 2;
+/** Depois de robô parado, volta no máximo isto. shortcut: parada maior perde eventos da Câmara; se importar, subir (1 dia custa ~900 chamadas). */
+const EVENTOS_DIAS_MAX = 7;
+/** Pautas da Câmara: reuniões dos próximos dias. */
+const PAUTA_DIAS_A_FRENTE = 7;
+/** A execução de hora em hora só relê os eventos depois disto: cada leitura relê o dia todo da Câmara (~900 chamadas). */
+const EVENTOS_INTERVALO_H = 3;
+const diaBR = (iso: string) => new Date(Date.parse(iso) - 3 * 3600e3).toISOString().slice(0, 10);
+
+type Lido = { eventos: Evento[]; completo: boolean };
+
+/** Todas as páginas de uma lista da Câmara (`links.next`), até `max` páginas. */
+async function paginas(url: string, max: number): Promise<Solto[]> {
+  const out: Solto[] = [];
+  for (let u: string | undefined = url, pag = 0; u; pag++) {
+    if (pag >= max) throw new Error(`Câmara: mais de ${max} páginas em ${url}`);
+    const r = await pegar(u);
+    out.push(...lista(r?.dados));
+    u = lista(r?.links).find((l) => l?.rel === "next")?.href;
+  }
+  return out;
+}
+
+/** Proposições que tramitaram de `desde` a hoje e, de cada uma, as tramitações do período; mais as pautas dos próximos dias. */
+async function eventosDaCamara(desde: string, visto: string): Promise<Lido> {
+  const props = await paginas(`${CAMARA}/proposicoes?dataInicio=${desde}&dataFim=${FIM}&siglaTipo=${[...SIGLAS_EVENTOS].join(",")}&itens=100&ordenarPor=id`, 60);
+  console.log(`Eventos Câmara: ${props.length} propostas tramitaram de ${desde} a ${FIM}`);
+  const eventos: Evento[] = [];
+  let falhas = 0;
+  await emLotes(props, 2, async (p) => {
+    const id = Number(p.id);
+    try {
+      const r = await pegar(`${CAMARA}/proposicoes/${id}/tramitacoes?dataInicio=${desde}&dataFim=${FIM}`);
+      const meta = { sigla: String(p.siglaTipo), numero: Number(p.numero), ano: Number(p.ano), ementa: String(p.ementa ?? ""), idCamara: id };
+      for (const t of lista(r?.dados)) { const e = eventoDaTramitacaoCamara(meta, t, visto); if (e) eventos.push(e); }
+    } catch (e) {
+      if (e instanceof ErroDefinitivo && e.message.startsWith("404")) return;
+      falhas++;
+      console.warn(`Eventos Câmara: tramitações de ${id} não lidas (${(e as Error).message})`);
+    }
+  });
+  // Pautas: erro aqui só avisa (a leitura das tramitações vale sem elas).
+  try {
+    const reunioes = await paginas(`${CAMARA}/eventos?dataInicio=${FIM}&dataFim=${diaMenos(FIM, -PAUTA_DIAS_A_FRENTE)}&itens=100`, 10);
+    let comPauta = 0;
+    await emLotes(reunioes, 2, async (ev) => {
+      const itens = await pegar(`${CAMARA}/eventos/${ev.id}/pauta`).then((r) => lista(r?.dados)).catch(() => null);
+      if (!itens) { falhas++; return; }
+      const novos = eventosDaPautaCamara(ev, itens, visto);
+      if (novos.length) comPauta++;
+      eventos.push(...novos);
+    });
+    console.log(`Eventos Câmara: ${reunioes.length} reuniões nos próximos ${PAUTA_DIAS_A_FRENTE} dias, ${comPauta} com propostas na pauta`);
+  } catch (e) {
+    falhas++;
+    console.warn(`Eventos Câmara: pautas não lidas (${(e as Error).message})`);
+  }
+  return { eventos, completo: falhas === 0 };
+}
+
+/** Processos do Senado atualizados desde `corte` (horário de Brasília, como a fonte) e, de cada proposta acompanhada, a ficha. */
+async function eventosDoSenadoRobo(corte: string, visto: string): Promise<Lido> {
+  const desde = corte.slice(0, 10);
+  const dias = Math.round((Date.parse(`${FIM}T12:00:00Z`) - Date.parse(`${desde}T12:00:00Z`)) / 864e5) + 1;
+  const todos = lista(await pegar(`${SENADO}/processo?numdias=${dias}`));
+  const mudaram = todos.filter((x) => String(x?.dataUltimaAtualizacao ?? "") >= corte && propostaDoSenado(x));
+  console.log(`Eventos Senado: ${todos.length} processos atualizados, ${mudaram.length} propostas acompanhadas desde ${corte}`);
+  const eventos: Evento[] = [];
+  let falhas = 0;
+  await emLotes(mudaram, 2, async (item) => {
+    try {
+      eventos.push(...eventosDoSenado(item, await pegar(`${SENADO}/processo/${item.id}`), desde, visto));
+    } catch (e) {
+      if (e instanceof ErroDefinitivo && e.message.startsWith("404")) return;
+      falhas++;
+      console.warn(`Eventos Senado: ficha ${item.id} não lida (${(e as Error).message})`);
+    }
+  });
+  return { eventos, completo: falhas === 0 };
+}
+
+/** Lê o que mudou desde a leitura anterior (do próprio arquivo), junta por id e grava. Fonte que falha mantém a leitura e os eventos dela. */
+async function eventos(): Promise<void> {
+  const t0 = Date.now(), req0 = requisicoes;
+  const bruto = lerJson(ARQ_EVENTOS);
+  const antes = lerEventos(bruto);
+  const agora = new Date().toISOString();
+  const lidoCam = antes?.leitura.camara, lidoSen = antes?.leitura.senado;
+  if (!SO_EVENTOS && lidoCam && Date.now() - Date.parse(lidoCam.lidoEm) < EVENTOS_INTERVALO_H * 3600e3) {
+    console.log(`Eventos: lidos em ${lidoCam.lidoEm}; a próxima leitura fica para depois de ${EVENTOS_INTERVALO_H} h.`);
+    return;
+  }
+  const desdeCam = lidoCam ? [diaBR(lidoCam.lidoEm), diaMenos(hojeBR, EVENTOS_DIAS_MAX)].reduce((a, b) => (a > b ? a : b)) : diaMenos(hojeBR, EVENTOS_DIAS_INICIAIS);
+  // O Senado informa a hora local sem fuso; volta 1 h para não perder o que entrou durante a leitura anterior.
+  const piso = `${diaMenos(hojeBR, EVENTOS_DIAS_MAX)}T00:00:00`;
+  const aposLeitura = lidoSen ? new Date(Date.parse(lidoSen.lidoEm) - 4 * 3600e3).toISOString().slice(0, 19) : `${diaMenos(hojeBR, EVENTOS_DIAS_INICIAIS)}T00:00:00`;
+  const corteSen = lidoSen && aposLeitura < piso ? piso : aposLeitura;
+  const cam = await fonte("Eventos Câmara", () => eventosDaCamara(desdeCam, agora));
+  const sen = await fonte("Eventos Senado", () => eventosDoSenadoRobo(corteSen, agora));
+  const { eventos: todos, entraram } = juntarEventos(antes?.eventos ?? [], [...(cam.valor?.eventos ?? []), ...(sen.valor?.eventos ?? [])], hojeBR);
+  // Sem evento novo e leitura recente, mantém a leitura anterior: o ramo dados não ganha um commit por hora à toa.
+  const leitura = (ant: Leitura | null | undefined, lido: Lido | null, desde: string): Leitura | null => {
+    if (!lido?.completo) return ant ?? null;
+    if (ant && entraram === 0 && Date.now() - Date.parse(ant.lidoEm) < 6 * 3600e3) return ant;
+    return { desde: primeiroDia(ant ?? null, desde), lidoEm: agora };
+  };
+  const arquivo: ArquivoEventos = {
+    versao: VERSAO_EVENTOS, geradoEm: agora, periodo: { inicio: diaMenos(hojeBR, DIAS_EVENTOS), fim: hojeBR },
+    leitura: { camara: leitura(lidoCam, cam.valor, desdeCam), senado: leitura(lidoSen, sen.valor, corteSen.slice(0, 10)) },
+    eventos: todos,
+  };
+  gravar(ARQ_EVENTOS, arquivo, bruto);
+  console.log(`Eventos: ${entraram} novos, ${todos.length} no arquivo (Câmara ${todos.filter((e) => e.casa === "Câmara").length}, Senado/Congresso ${todos.filter((e) => e.casa !== "Câmara").length}).`);
+  console.log(`Eventos: ${requisicoes - req0} requisições em ${((Date.now() - t0) / 1000).toFixed(0)} s.`);
+  // Só na execução de teste: na completa, erro dos eventos nunca impede publicar as pautas.
+  if (SO_EVENTOS && cam.estado === "falhou" && sen.estado === "falhou") process.exitCode = 1;
+}
+
 /* ---------------- montagem ---------------- */
 
 async function didatica(b: Bruta, anterior: Map<string, Pauta>): Promise<Pauta> {
@@ -694,6 +824,7 @@ function gravar(arq: string, novo: Solto, anteriorBruto: Solto) {
 }
 
 async function main() {
+  if (SO_EVENTOS) { await eventos(); return; }
   const t0 = Date.now();
   const anteriorBruto = lerJson(ANTERIOR);
   // `false`: o arquivo guarda uma pauta por Casa; quem o lê para reescrevê-lo não pode juntar as Casas.
@@ -776,6 +907,8 @@ async function main() {
   gravar(ARQ_COMPOSICAO, comp, compBruto);
   gravar(ARQ_STF, extra, stfBruto);
   if (votos) gravar(ARQ_VOTOS, votos, votosBruto);
+  // Eventos das propostas: erro aqui nunca impede a publicação das pautas (cada fonte já cuida do seu).
+  await eventos().catch((e) => console.warn(`Eventos: não atualizados nesta execução (${(e as Error).message}).`));
   const conta = (ps: Pauta[], c: Pauta["casa"][]) => ps.filter((p) => c.includes(p.casa)).length;
   for (const [nome, x] of [["semana", semana], ["histórico", hist]] as const) {
     console.log(`${nome}: ${x.pautas.length} pautas (Câmara ${conta(x.pautas, ["Câmara"])}, Senado/Congresso ${conta(x.pautas, ["Senado", "Congresso"])}; ${x.pautas.filter((p) => !p.texto).length} sem texto da IA), ${x.stf.length} decisões do STF.`);
