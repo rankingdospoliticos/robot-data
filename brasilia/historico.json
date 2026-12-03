@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-03T20:25:00.999Z",
+ "geradoEm": "2026-12-03T23:28:23.847Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -1026,19 +1026,24 @@
    ],
    "tituloEmenta": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
    "texto": {
-    "titulo": "Ampliação de recursos do FAT pode financiar inovação e digitalização de empresas",
-    "abertura": "Empresas que investem em tecnologia e produtividade podem ter acesso a mais financiamento público. A Câmara dos Deputados aprovou a mudança por 295 votos a 114, com 1 abstenção, e ela segue ao Senado Federal.",
-    "detalhes": "A mudança altera a Lei nº 13.483, de 2017, e trata de percentual, período e critérios para usar recursos do FAT e do BNDES em inovação e digitalização de empresas. A votação foi nominal, com 295 votos sim, 114 não e 1 abstenção. Depois, a redação final foi aprovada em votação simbólica. O texto segue para o Senado Federal."
+    "titulo": "Amplia financiamento para empresas investirem em inovação e digitalização",
+    "abertura": "A Câmara aprovou mudanças na Lei 13.483, de 2017, que ampliam recursos para empresas financiarem inovação tecnológica e digitalização. Os deputados votaram por 295 sim, 114 não e 1 abstenção, e o texto segue para o Senado Federal.",
+    "detalhes": "O texto mexe em percentuais, prazos e critérios de recursos do Fundo de Amparo ao Trabalhador (FAT) e do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), com regras do Conselho Monetário Nacional (CMN). A votação foi nominal, com total de 410 deputados. Depois, a Câmara aprovou a redação final por votação simbólica. O próximo passo é o Senado Federal."
    },
    "glossario": [
     {
-     "termo": "FAT",
-     "explicacao": "Fundo de Amparo ao Trabalhador, que reúne recursos para ações de emprego e crédito.",
+     "termo": "Fundo de Amparo ao Trabalhador (FAT)",
+     "explicacao": "Fundo público que financia programas de crédito e de seguro-desemprego.",
      "fonte": "ia"
     },
     {
-     "termo": "BNDES",
-     "explicacao": "Banco Nacional de Desenvolvimento Econômico e Social, banco público que empresta dinheiro para empresas e projetos.",
+     "termo": "Banco Nacional de Desenvolvimento Econômico e Social (BNDES)",
+     "explicacao": "Banco público que empresta dinheiro para investimentos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Conselho Monetário Nacional (CMN)",
+     "explicacao": "Órgão que define regras de crédito e de juros no país.",
      "fonte": "ia"
     },
     {
@@ -1067,7 +1072,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "8d49b64cc8d121f05850b55142a23883"
+   "hash": "120a94c55f3f5f61e656dea58de1c862"
   },
   {
    "id": "camara:2394518",
@@ -3785,21 +3790,11 @@
    ],
    "tituloEmenta": "Institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade no transporte público coletivo aos participantes do Exame…",
    "texto": {
-    "titulo": "Inscritos no Enem terão transporte público gratuito nos dias da prova",
-    "abertura": "O Passe Enem dá transporte público coletivo gratuito aos inscritos no Enem nos dias das provas, pago pela União. A Câmara aprovou o texto, que agora segue para o Senado Federal.",
-    "detalhes": "A medida cria o benefício de gratuidade no transporte público coletivo para quem faz o Exame Nacional do Ensino Médio, nos dias de aplicação das provas. A União fica responsável pelo custeio. A Câmara aprovou um substitutivo da Comissão de Viação e Transportes e, depois, a redação final. As duas votações foram simbólicas, sem registro do voto de cada deputado, e o próximo passo é o Senado Federal."
+    "titulo": "Passam a ter transporte público gratuito nos dias de prova do Enem",
+    "abertura": "Quem faz o Enem poderá usar o transporte público coletivo de graça nos dias das provas. A Câmara dos Deputados aprovou o texto, e o custo do benefício ficaria com a União.",
+    "detalhes": "O benefício se chama Passe Enem e vale só nos dias de aplicação das provas do Exame Nacional do Ensino Médio. A votação foi simbólica, sem registro de voto de cada deputado. Houve um substitutivo, que é um texto novo que troca o original, e depois uma redação final."
    },
    "glossario": [
-    {
-     "termo": "transporte público coletivo",
-     "explicacao": "Serviço de ônibus, metrô, trem e barco que qualquer pessoa pode usar mediante pagamento de tarifa.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "custeio",
-     "explicacao": "Pagamento das despesas de um serviço ou de um benefício.",
-     "fonte": "ia"
-    },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
@@ -3821,7 +3816,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0cef3a80952b4e2e64a6bd220faffeda"
+   "hash": "6b04d61d421b439b1ee698a1a82f65bc"
   },
   {
    "id": "senado:155307",
@@ -11680,13 +11675,15 @@
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
+  "3da80eccf75dfad3c44a1655232ba811",
   "9cd7f161be0cf2428fbf6912362cf1d4",
   "3c4f691fa49e0c121671f61874b4eaed",
   "31599918041a5793fdc93702089e2989",
   "271a30b44fb35cda54f95e7c9f83fb70",
   "c1bfa6d9fe34eff7f799b9a3942e0989",
   "8d33298ec7f083607c032197fa84b3ee",
-  "3da80eccf75dfad3c44a1655232ba811",
+  "1bd2eb4f5ee6c8a485f93d4050b84326",
+  "dd517434659a2a50300ea65c5fb333e1",
   "bfd3fa16a3caaeb6bc638fabc13ba577",
   "7a95a7899b530c853b8fe6a384135324",
   "56724f83c721967b504e665b23303182",

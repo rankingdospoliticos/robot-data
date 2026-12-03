@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-03T20:25:03.086Z",
+ "geradoEm": "2026-12-03T23:28:25.361Z",
  "ministros": {
   "lista": [
    {
@@ -86,38 +86,38 @@
    {
     "data": null,
     "processo": "ADI 7867",
-    "relator": "Edson Fachin",
-    "tema": "Regras da Lei de Diretrizes Orçamentárias da Paraíba sobre emendas parlamentares impositivas."
+    "tema": "Regras da Lei de Diretrizes Orçamentárias da Paraíba sobre emendas parlamentares impositivas.",
+    "relator": "Edson Fachin"
    },
    {
     "data": null,
     "processo": "ADI 7493",
-    "relator": "Dias Toffoli",
-    "tema": "Percentual da receita corrente líquida para emendas de execução obrigatória em Mato Grosso."
+    "tema": "Percentual da receita corrente líquida para emendas de execução obrigatória em Mato Grosso.",
+    "relator": "Dias Toffoli"
    },
    {
     "data": null,
     "processo": "ADI 7643",
-    "relator": "Alexandre de Moraes",
-    "tema": "Prazos para execução de emendas individuais impositivas na Paraíba."
+    "tema": "Prazos para execução de emendas individuais impositivas na Paraíba.",
+    "relator": "Alexandre de Moraes"
    },
    {
     "data": null,
     "processo": "ADI 7807",
-    "relator": "Dias Toffoli",
-    "tema": "Execução obrigatória de emendas de bancada e de bloco parlamentar em Mato Grosso."
+    "tema": "Execução obrigatória de emendas de bancada e de bloco parlamentar em Mato Grosso.",
+    "relator": "Dias Toffoli"
    },
    {
     "data": null,
     "processo": "ADI 7869",
-    "relator": "Alexandre de Moraes",
-    "tema": "Limite das emendas parlamentares individuais da Paraíba na receita corrente líquida."
+    "tema": "Limite das emendas parlamentares individuais da Paraíba na receita corrente líquida.",
+    "relator": "Alexandre de Moraes"
    },
    {
     "data": null,
     "processo": "ADI 7906",
-    "relator": "Dias Toffoli",
-    "tema": "Execução obrigatória de emendas de bancada e de comissão em Rondônia."
+    "tema": "Execução obrigatória de emendas de bancada e de comissão em Rondônia.",
+    "relator": "Dias Toffoli"
    }
   ],
   "hash": "457907e484142b7145381a9665924366"
