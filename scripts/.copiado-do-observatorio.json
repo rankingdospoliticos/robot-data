@@ -5,6 +5,7 @@
   "src/lib/brasilia/coleta.ts",
   "src/lib/brasilia/editorial.ts",
   "src/lib/brasilia/glossario.ts",
+  "src/lib/brasilia/juntar.ts",
   "src/lib/brasilia/tipos.ts",
   "src/lib/emendas/agregar.ts",
   "src/lib/regras.ts",

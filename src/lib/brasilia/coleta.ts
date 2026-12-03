@@ -5,7 +5,7 @@
  * Módulo puro, sem import de rede ou de Node: o robô importa direto (Node lê o .ts) e o Vitest testa.
  */
 
-import type { MinistroSTF } from "./tipos.ts";
+import type { Ligacao, MinistroSTF, NumeroNaCasa } from "./tipos.ts";
 
 /* ---------------- histórico ---------------- */
 
@@ -28,6 +28,38 @@ export function juntarPorId<T extends { id: string; data: string }>(antigos: T[]
   for (const x of antigos) porId.set(x.id, x);
   for (const x of novos) porId.set(x.id, x);
   return [...porId.values()].filter((x) => x.data >= desde);
+}
+
+/* ---------------- ligação entre Câmara e Senado ---------------- */
+
+/** "PDC 51/2011" (ou "PL 3220/2019 (Substitutivo-CD)") em sigla, número e ano. */
+function numeroDaIdentificacao(s: unknown): NumeroNaCasa | null {
+  const m = typeof s === "string" ? s.trim().match(/^([A-Za-zÀ-ú]{1,12})\s+(\d{1,7})\/(\d{4})\b/) : null;
+  return m ? { sigla: m[1]!.toUpperCase(), numero: Number(m[2]), ano: Number(m[3]) } : null;
+}
+
+/**
+ * Lê a ficha oficial do Senado (`/processo/{id}`) e devolve como a Câmara numera a mesma proposta: as
+ * entradas de `outrosNumeros` que são da Câmara (`casaIdentificadora` "CD") e, se a proposta nasceu na
+ * Câmara, a identificação dela lá (`identificacaoProcessoInicial`). É a única ligação explícita entre
+ * as Casas: a ficha da Câmara não diz o número do Senado. Sem ficha, devolve null (ainda não lida).
+ */
+export function ligacaoDaFicha(ficha: unknown): Ligacao | null {
+  if (!ficha || typeof ficha !== "object") return null;
+  const f = ficha as Record<string, unknown>;
+  const achados: NumeroNaCasa[] = [];
+  const outros = Array.isArray(f["outrosNumeros"]) ? f["outrosNumeros"] : [];
+  for (const o of outros as Record<string, unknown>[]) {
+    if (o?.["casaIdentificadora"] !== "CD") continue;
+    const numero = Number(o["numero"]), ano = Number(o["ano"]);
+    if (typeof o["sigla"] === "string" && o["sigla"].trim() && Number.isInteger(numero) && numero > 0 && Number.isInteger(ano) && ano > 0) {
+      achados.push({ sigla: o["sigla"].trim().toUpperCase(), numero, ano });
+    }
+  }
+  const origem = f["siglaCasaIniciadora"] === "CD" ? numeroDaIdentificacao(f["identificacaoProcessoInicial"]) : null;
+  if (origem) achados.push(origem);
+  const naCamara = achados.filter((n, i) => achados.findIndex((x) => x.sigla === n.sigla && x.numero === n.numero && x.ano === n.ano) === i);
+  return { naCamara, senadoIniciou: f["objetivo"] === "Iniciadora" };
 }
 
 /* ---------------- processo do STF ---------------- */
@@ -131,7 +163,7 @@ export function conferirItemPauta(item: { data?: unknown; processo?: unknown; te
   const m = typeof item.data === "string" ? item.data.match(/^(\d{4})-(\d{2})-(\d{2})$/) : null;
   if (m) {
     const dia = Number(m[3]), mes = Number(m[2]);
-    const re = new RegExp(`(?<!\d)0?${dia}(?:/0?${mes}(?!\d)|º? de ${MESES[mes - 1]})`, "i");
+    const re = new RegExp(`(?<!\\d)0?${dia}(?:/0?${mes}(?!\\d)|º? de ${MESES[mes - 1]})`, "i");
     if (mes >= 1 && mes <= 12 && re.test(plano)) data = `${m[1]}-${m[2]}-${m[3]}`;
   }
   return { data, processo, relator };

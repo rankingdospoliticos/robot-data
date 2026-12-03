@@ -6,11 +6,12 @@
  * com a camada didática escrita pela IA e conferida (números, regras editoriais), mais as decisões do
  * Plenário do STF lidas das notícias oficiais do Supremo.
  *
- * Módulo puro, sem import: roda no navegador, no servidor e no robô (Node lê o .ts direto).
+ * Módulo puro, sem import de rede: roda no navegador, no servidor e no robô (Node lê o .ts direto).
  * Regra do leitor: nada é confiado sem checar. Pauta malformada sai da lista; texto da IA malformado
  * vira `null` (a tela usa o título tirado da ementa); só o arquivo sem `geradoEm` ou sem `pautas`
  * vira `null`. Nenhum valor de reserva é inventado aqui.
  */
+import { juntarCasas } from "./juntar.ts";
 
 export const VERSAO_SEMANA = 1;
 
@@ -29,8 +30,38 @@ export type TextoDidatico = {
   detalhes: string;
 };
 
-/** Uma votação (ou etapa) dentro da pauta, com o texto oficial da Casa. */
-export type Etapa = { data: string; descricao: string; placar: Placar | null };
+/**
+ * Uma votação (ou etapa) dentro da pauta, com o texto oficial da Casa. `casa` só vem na pauta que
+ * juntou as duas Casas (ver `juntar.ts`): diz onde cada votação aconteceu.
+ */
+export type Etapa = { data: string; descricao: string; placar: Placar | null; casa?: Casa };
+
+/** Como a Câmara numera uma proposta ("PL 3483/2015"), quando a ficha do Senado informa. */
+export type NumeroNaCasa = { sigla: string; numero: number; ano: number };
+
+/**
+ * Ligação de uma pauta do Senado com a mesma proposta na Câmara, lida da ficha oficial do Senado
+ * (`outrosNumeros` e a proposição de origem). Sem este campo a ligação ainda não foi lida; com
+ * `naCamara` vazio, foi lida e a Câmara não tem a proposta. Só a ficha do Senado liga as Casas: a
+ * Câmara não informa o número que o Senado deu.
+ */
+export type Ligacao = {
+  naCamara: NumeroNaCasa[];
+  /** O Senado foi a Casa que iniciou a proposta (desempata votações no mesmo dia). */
+  senadoIniciou: boolean;
+};
+
+/** A outra Casa por onde a proposta já passou, numa pauta que juntou as duas. */
+export type OutraCasa = {
+  casa: Casa;
+  data: string;
+  /** Como aquela Casa numera a proposta (pode diferir da pauta). */
+  identificacao: string;
+  url: string;
+  resultado: Resultado;
+  resultadoTexto: string;
+  destino: string | null;
+};
 
 export type Pauta = {
   /** "camara:<id da proposição>" ou "senado:<código da matéria>". */
@@ -65,6 +96,13 @@ export type Pauta = {
   glossario: TermoGlossario[];
   /** Impressão digital da entrada da IA; o robô reaproveita o texto se ela não mudou. */
   hash: string;
+  /** Só em pauta do Senado: a ligação com a Câmara, lida da ficha oficial (usada por `juntar.ts`). */
+  ligacao?: Ligacao;
+  /**
+   * Só na pauta que juntou as duas Casas: por onde a proposta passou antes da votação mais recente
+   * (a que dá `casa`, `data`, `resultado` e o texto da pauta), da mais antiga para a mais nova.
+   */
+  outrasCasas?: OutraCasa[];
 };
 
 export type DecisaoSTF = {
@@ -136,6 +174,23 @@ export function lerGlossario(v: unknown): TermoGlossario[] {
 const CASAS: Casa[] = ["Câmara", "Senado", "Congresso"];
 const RESULTADOS: Resultado[] = ["aprovado", "rejeitado", "outro"];
 
+export function lerLigacao(v: Solto): Ligacao | null {
+  if (!Array.isArray(v?.naCamara)) return null;
+  const naCamara: NumeroNaCasa[] = [];
+  for (const n of lista(v.naCamara).slice(0, 10)) {
+    const sigla = texto(n?.sigla, 12), numero = inteiroOk(n?.numero), ano = inteiroOk(n?.ano);
+    if (sigla && numero != null && ano != null) naCamara.push({ sigla, numero, ano });
+  }
+  return { naCamara, senadoIniciou: v.senadoIniciou === true };
+}
+
+function lerOutraCasa(v: Solto): OutraCasa | null {
+  const casa = CASAS.find((c) => c === v?.casa), d = data(v?.data), identificacao = texto(v?.identificacao, 40);
+  const link = url(v?.url), resultadoTexto = texto(v?.resultadoTexto, 1200);
+  if (!casa || !d || !identificacao || !link || !resultadoTexto) return null;
+  return { casa, data: d, identificacao, url: link, resultado: RESULTADOS.find((r) => r === v?.resultado) ?? "outro", resultadoTexto, destino: texto(v?.destino, 300) };
+}
+
 export function lerPauta(p: Solto): Pauta | null {
   const id = texto(p?.id, 80), casa = CASAS.find((c) => c === p?.casa), d = data(p?.data);
   const sigla = texto(p?.sigla, 12), numero = inteiroOk(p?.numero), ano = inteiroOk(p?.ano);
@@ -144,9 +199,11 @@ export function lerPauta(p: Solto): Pauta | null {
   if (!id || !casa || !d || !sigla || numero == null || ano == null || !ementa || !link || !resultadoTexto || !tituloEmenta) return null;
   const etapas: Etapa[] = [];
   for (const e of lista(p?.etapas)) {
-    const de = data(e?.data), desc = texto(e?.descricao, 1200);
-    if (de && desc) etapas.push({ data: de, descricao: desc, placar: lerPlacar(e?.placar) });
+    const de = data(e?.data), desc = texto(e?.descricao, 1200), casaDaEtapa = CASAS.find((c) => c === e?.casa);
+    if (de && desc) etapas.push({ data: de, descricao: desc, placar: lerPlacar(e?.placar), ...(casaDaEtapa ? { casa: casaDaEtapa } : {}) });
   }
+  const ligacao = lerLigacao(p?.ligacao);
+  const outrasCasas = lista(p?.outrasCasas).map(lerOutraCasa).filter((o): o is OutraCasa => o !== null);
   return {
     id, casa, data: d, sigla, numero, ano,
     identificacao: texto(p?.identificacao, 40) ?? `${sigla} ${numero}/${ano}`,
@@ -155,6 +212,7 @@ export function lerPauta(p: Solto): Pauta | null {
     resultado: RESULTADOS.find((r) => r === p?.resultado) ?? "outro",
     resultadoTexto, destino: texto(p?.destino, 300), placar: lerPlacar(p?.placar), etapas,
     tituloEmenta, texto: lerTexto(p?.texto), glossario: lerGlossario(p?.glossario), hash: texto(p?.hash, 128) ?? "",
+    ...(ligacao ? { ligacao } : {}), ...(outrasCasas.length ? { outrasCasas } : {}),
   };
 }
 
@@ -171,13 +229,17 @@ const estado = (v: unknown): EstadoFonte => (v === "ok" ? "ok" : "falhou");
  * Valida o arquivo inteiro; null se não tem `geradoEm` ou `pautas`. Serve para `semana.json` (últimos
  * 7 dias) e para `historico.json` (mesma forma, últimos 90 dias; os campos a mais do robô, como
  * `cobertura` e `stfIgnoradas`, são ignorados aqui).
+ *
+ * Pautas da mesma proposta nas duas Casas viram uma só (`juntarCasas`). O arquivo guarda uma pauta por
+ * Casa; quem o relê para reescrevê-lo (o robô) precisa passar `juntar = false`.
  */
-export function lerSemana(bruto: Solto): Semana | null {
+export function lerSemana(bruto: Solto, juntar = true): Semana | null {
   const geradoEm = texto(bruto?.geradoEm, 40);
   if (!geradoEm || Number.isNaN(Date.parse(geradoEm)) || !Array.isArray(bruto?.pautas)) return null;
   const inicio = data(bruto?.periodo?.inicio), fim = data(bruto?.periodo?.fim);
   if (!inicio || !fim) return null;
-  const pautas = lista(bruto.pautas).map(lerPauta).filter((p): p is Pauta => p !== null);
+  const lidas = lista(bruto.pautas).map(lerPauta).filter((p): p is Pauta => p !== null);
+  const pautas = juntar ? juntarCasas(lidas) : lidas;
   const stf = lista(bruto.stf).map(lerDecisao).filter((s): s is DecisaoSTF => s !== null);
   return {
     versao: inteiroOk(bruto.versao) ?? 0,

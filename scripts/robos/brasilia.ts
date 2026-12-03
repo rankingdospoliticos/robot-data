@@ -1,5 +1,7 @@
 // Robô "O que Brasília decidiu": gera, no diretório do --saida (brasilia/ no ramo `dados`):
 //  - semana.json: votações e decisões dos últimos JANELA_DIAS dias (o contrato de /resumo e do Pergunte);
+//    proposta votada nas duas Casas leva também a pauta da outra Casa, de qualquer data (o site junta as
+//    duas num cartão só, `lerSemana`; a ligação vem da ficha do Senado, sem chamada extra para pautas novas);
 //  - historico.json: mesma forma, últimos HISTORICO_DIAS dias, mais `cobertura` (período já lido sem
 //    falha) e `stfIgnoradas`. Cada execução busca só a janela curta e junta ao histórico por `id`; sem
 //    histórico que cubra os 90 dias (ou com buraco), faz UMA carga de 90 dias;
@@ -29,9 +31,10 @@ import { conferirTexto, explicacaoConfere, tituloDaEmenta } from "../../src/lib/
 import { escolherGlossario, textosDaPauta } from "../../src/lib/brasilia/glossario.ts";
 import {
   lerComposicao, lerSemana, lerSTFExtra, VERSAO_COMPOSICAO, VERSAO_SEMANA, VERSAO_STF,
-  type Bancada, type Composicao, type DecisaoSTF, type EstadoFonte, type ItemPautaSTF, type Pauta, type PautaSTF, type Semana, type STFExtra, type TextoDidatico,
+  type Bancada, type Composicao, type DecisaoSTF, type EstadoFonte, type ItemPautaSTF, type Ligacao, type Pauta, type PautaSTF, type Semana, type STFExtra, type TextoDidatico,
 } from "../../src/lib/brasilia/tipos.ts";
-import { conferirItemPauta, contarPartidos, juntarPorId, lerMinistrosDoPortal, precisaCarga, processoNaNoticia, type Cobertura } from "../../src/lib/brasilia/coleta.ts";
+import { conferirItemPauta, contarPartidos, juntarPorId, ligacaoDaFicha, lerMinistrosDoPortal, precisaCarga, processoNaNoticia, type Cobertura } from "../../src/lib/brasilia/coleta.ts";
+import { ligarPautas } from "../../src/lib/brasilia/juntar.ts";
 import { REGRAS_EDITORIAIS } from "../../src/lib/regras.ts";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -231,6 +234,7 @@ async function senado(inicio: string): Promise<Bruta[]> {
     const resumo = await pegar(`${SENADO}/processo?codigoMateria=${g.codigoMateria}`).then((r) => lista(r)[0] ?? null).catch(() => null);
     const ficha = resumo?.id ? await pegar(`${SENADO}/processo/${resumo.id}`).catch(() => null) : null;
     const it = g.item;
+    const ligacao = ligacaoDaFicha(ficha);
     const ementaOficial = String(ficha?.conteudo?.ementa ?? resumo?.ementa ?? it.ementa).trim();
     const ementa = ementaOficial.charAt(0).toLocaleUpperCase("pt-BR") + ementaOficial.slice(1);
     const deliberacao = ficha?.deliberacao?.tipoDeliberacao as string | undefined;
@@ -244,6 +248,7 @@ async function senado(inicio: string): Promise<Bruta[]> {
       urlInteiroTeor: typeof resumo?.urlDocumento === "string" ? resumo.urlDocumento.replace(/^http:/, "https:") : null,
       resultado: g.temResultadoMateria || !deliberacao ? g.resultado : /aprovad/i.test(deliberacao) ? "aprovado" as const : /rejeitad/i.test(deliberacao) ? "rejeitado" as const : g.resultado,
       resultadoTexto, destino: g.destino ?? destinoFicha, placar: g.placar, etapas: g.etapas,
+      ...(ligacao ? { ligacao } : {}),
     };
     out.push({
       ...base,
@@ -567,7 +572,9 @@ async function didatica(b: Bruta, anterior: Map<string, Pauta>): Promise<Pauta> 
   }
   // A tela percorre nesta ordem (e marca o "?" na primeira vez que o termo aparece).
   const textos = textosDaPauta(texto, base);
-  return { ...base, tituloEmenta, texto, glossario: escolherGlossario(daIA, textos), hash: h };
+  // A ficha do Senado pode falhar numa execução: a ligação já lida com a Câmara não se perde.
+  const ligacao = base.ligacao ?? velha?.ligacao;
+  return { ...base, ...(ligacao ? { ligacao } : {}), tituloEmenta, texto, glossario: escolherGlossario(daIA, textos), hash: h };
 }
 
 async function fonte<T>(nome: string, f: () => Promise<T>): Promise<{ estado: EstadoFonte; valor: T | null }> {
@@ -582,6 +589,38 @@ const DATA_ISO = /^\d{4}-\d{2}-\d{2}$/;
 const lerCobertura = (v: Solto): Cobertura | null => (DATA_ISO.test(v?.inicio) && DATA_ISO.test(v?.fim) ? { inicio: v.inicio, fim: v.fim } : null);
 const porData = (a: { data: string; id: string }, b: { data: string; id: string }) => b.data.localeCompare(a.data) || a.id.localeCompare(b.id);
 
+/** Pautas do Senado cuja ligação com a Câmara é lida de uma vez; o resto fica para as próximas execuções. */
+const LIGACOES_POR_EXECUCAO = 40;
+const SEM_LIGACAO: Ligacao = { naCamara: [], senadoIniciou: false };
+
+/**
+ * Pauta do Senado guardada antes da ligação existir (ou cuja ficha falhou) ainda não diz como a Câmara
+ * numera a proposta, e sem isso o cartão da Câmara não se junta ao dela. Lê a ficha oficial dessas pautas,
+ * da mais recente para a mais antiga: 2 chamadas por pauta, no máximo LIGACOES_POR_EXECUCAO por execução,
+ * e só até a terceira falha seguida. Depois de lida (mesmo vazia), nunca mais custa chamada.
+ */
+async function completarLigacoes(pautas: Pauta[]): Promise<Pauta[]> {
+  const faltam = pautas.filter((p) => p.casa === "Senado" && p.id.startsWith("senado:") && !p.ligacao).sort(porData).slice(0, LIGACOES_POR_EXECUCAO);
+  if (!faltam.length) return pautas;
+  const lidas = new Map<string, Ligacao>();
+  let falhasSeguidas = 0;
+  await emLotes(faltam, 2, async (p) => {
+    if (falhasSeguidas >= 3) return;
+    try {
+      const resumo = await pegar(`${SENADO}/processo?codigoMateria=${p.id.slice("senado:".length)}`).then((r) => lista(r)[0] ?? null);
+      const ficha = resumo?.id ? await pegar(`${SENADO}/processo/${resumo.id}`) : null;
+      lidas.set(p.id, ligacaoDaFicha(ficha) ?? SEM_LIGACAO);
+      falhasSeguidas = 0;
+    } catch (e) {
+      if (e instanceof ErroDefinitivo && e.message.startsWith("404")) { lidas.set(p.id, SEM_LIGACAO); return; }
+      falhasSeguidas++;
+      console.warn(`Senado ${p.id}: ligação com a Câmara não lida (${(e as Error).message})`);
+    }
+  });
+  console.log(`Senado: ligação com a Câmara lida em ${lidas.size} de ${faltam.length} pautas guardadas sem ela.`);
+  return pautas.map((p) => (lidas.has(p.id) ? { ...p, ligacao: lidas.get(p.id)! } : p));
+}
+
 /** Grava; sem mudança de conteúdo, mantém o geradoEm anterior (o ramo dados não ganha commit à toa). */
 function gravar(arq: string, novo: Solto, anteriorBruto: Solto) {
   const semData = (x: Solto) => JSON.stringify({ ...x, geradoEm: "" });
@@ -595,9 +634,10 @@ function gravar(arq: string, novo: Solto, anteriorBruto: Solto) {
 async function main() {
   const t0 = Date.now();
   const anteriorBruto = lerJson(ANTERIOR);
-  const anterior = lerSemana(anteriorBruto);
+  // `false`: o arquivo guarda uma pauta por Casa; quem o lê para reescrevê-lo não pode juntar as Casas.
+  const anterior = lerSemana(anteriorBruto, false);
   const historicoBruto = lerJson(ARQ_HISTORICO);
-  const historico = lerSemana(historicoBruto);
+  const historico = lerSemana(historicoBruto, false);
   const cobertura = historico ? lerCobertura(historicoBruto?.cobertura) : null;
   // No máximo uma tentativa de carga longa por dia: se uma fonte seguir falhando (bloqueio, dia do
   // Senado com erro), as outras execuções do dia buscam só a janela curta, sem martelar as APIs.
@@ -618,7 +658,14 @@ async function main() {
 
   // Junta ao que já havia: fonte que falhou não apaga nada dela; o dado novo vence pelo id.
   const novas = await emLotes([...(cam.valor ?? []), ...(sen.valor ?? [])], IA_PARALELO, (b) => didatica(b, pautasAntes));
-  const pautas = ordenarPautas(juntarPorId(pautasAntigas, novas, INICIO_HISTORICO));
+  const juntas = juntarPorId(pautasAntigas, novas, INICIO_HISTORICO);
+  const pautas = ordenarPautas(sen.estado === "ok" ? await completarLigacoes(juntas) : juntas);
+  // Proposta votada nas duas Casas: o site mostra uma pauta só (`lerSemana`), então a semana leva junto a
+  // pauta da outra Casa, mesmo mais velha que os 7 dias, para o cartão sair completo.
+  const ligadas = ligarPautas(pautas);
+  const naJanela = (p: Pauta) => p.data >= INICIO;
+  const arrastadas = new Set(ligadas.filter((g) => g.some(naJanela)).flatMap((g) => g.map((p) => p.id)));
+  console.log(`Câmara e Senado: ${ligadas.length} propostas votadas nas duas Casas (viram uma pauta só no site).`);
   const decisoes = juntarPorId(stfAntigas, st.valor?.decisoes ?? [], INICIO_HISTORICO).sort(porData);
   const ignoradas = [...new Set([...(st.valor?.ignoradas ?? []), ...ignoradasAntes])].slice(0, 5000);
 
@@ -632,7 +679,7 @@ async function main() {
   };
   const semana: Semana & { stfIgnoradas: string[] } = {
     ...base, periodo: { inicio: INICIO, fim: FIM },
-    pautas: pautas.filter((p) => p.data >= INICIO), stf: decisoes.filter((d) => d.data >= INICIO),
+    pautas: pautas.filter((p) => naJanela(p) || arrastadas.has(p.id)), stf: decisoes.filter((d) => d.data >= INICIO),
     stfIgnoradas: st.valor?.ignoradas ?? [...ignoradasAntes],
   };
 
