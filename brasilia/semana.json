@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-03T15:25:02.448Z",
+ "geradoEm": "2026-12-03T20:25:00.999Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -150,7 +150,13 @@
     }
    ],
    "ligacao": {
-    "naCamara": [],
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 1,
+      "ano": 2025
+     }
+    ],
     "senadoIniciou": true
    },
    "tituloEmenta": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal…",
@@ -238,25 +244,20 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz define regras para contratos de jovens aprendizes",
-    "abertura": "Jovens, adolescentes e pessoas com deficiência que trabalham como aprendizes passam a ter regras reunidas em um só estatuto. O Senado aprovou o texto, com as correções feitas pela Câmara dos Deputados.",
-    "detalhes": "Ele altera a CLT, a Lei 6.019, de 1974, e a Lei 14.601, de 2023. Trata de prazo, jornada, férias e multas do contrato de aprendizagem, além de conta vinculada ligada ao FAT. A maior parte da votação foi simbólica; a Emenda nº 16 teve placar de 35 sim e 33 não. Depois, o texto foi aprovado com as correções da Câmara e a redação final também foi aprovada."
+    "titulo": "Estatuto do Aprendiz cria regras para contratar jovens e pessoas com deficiência",
+    "abertura": "Empresas passam a ter regras próprias para contratar aprendizes, jovens e pessoas com deficiência. O Senado aprovou o texto com as correções feitas pela Câmara dos Deputados.",
+    "detalhes": "A lei altera a Consolidação das Leis do Trabalho (CLT), a Lei nº 6.019, de 1974, sobre trabalho temporário, e a Lei nº 14.601, de 2023. Houve votações simbólicas e uma nominal. Na nominal, a emenda nº 16 foi aprovada por 35 votos a 33, sem abstenções. Depois, a redação final também foi aprovada."
    },
    "glossario": [
     {
-     "termo": "contrato de aprendizagem",
-     "explicacao": "Contrato de trabalho com jovens que combina emprego com curso de formação profissional.",
+     "termo": "Consolidação das Leis do Trabalho (CLT)",
+     "explicacao": "É o conjunto das leis que regem o trabalho com carteira assinada no Brasil.",
      "fonte": "ia"
     },
     {
-     "termo": "conta vinculada",
-     "explicacao": "Conta ligada a uma finalidade certa, neste caso a formação do aprendiz.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "FAT",
-     "explicacao": "Fundo de Amparo ao Trabalhador, usado para ações de emprego e renda.",
-     "fonte": "ia"
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
@@ -294,7 +295,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5a6b18b696a5950faa14875b019de4ad"
+   "hash": "46872022944554a6512892a7100569d1"
   },
   {
    "id": "camara:2636164",
@@ -1650,6 +1651,7 @@
   "31599918041a5793fdc93702089e2989",
   "271a30b44fb35cda54f95e7c9f83fb70",
   "c1bfa6d9fe34eff7f799b9a3942e0989",
-  "8d33298ec7f083607c032197fa84b3ee"
+  "8d33298ec7f083607c032197fa84b3ee",
+  "3da80eccf75dfad3c44a1655232ba811"
  ]
 }

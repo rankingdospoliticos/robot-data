@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-03T15:25:06.222Z",
+ "geradoEm": "2026-12-03T20:25:03.086Z",
  "ministros": {
   "lista": [
    {
@@ -87,39 +87,39 @@
     "data": null,
     "processo": "ADI 7867",
     "relator": "Edson Fachin",
-    "tema": "Dispositivos da Lei de Diretrizes Orçamentárias da Paraíba sobre emendas parlamentares impositivas."
+    "tema": "Regras da Lei de Diretrizes Orçamentárias da Paraíba sobre emendas parlamentares impositivas."
    },
    {
     "data": null,
     "processo": "ADI 7493",
     "relator": "Dias Toffoli",
-    "tema": "Dispositivo da Constituição de Mato Grosso que eleva o percentual da receita destinado às emendas de execução obrigatória."
+    "tema": "Percentual da receita corrente líquida para emendas de execução obrigatória em Mato Grosso."
    },
    {
     "data": null,
     "processo": "ADI 7643",
     "relator": "Alexandre de Moraes",
-    "tema": "Dispositivos da Lei paraibana 13.040/2024 sobre prazos para execução de emendas individuais impositivas."
+    "tema": "Prazos para execução de emendas individuais impositivas na Paraíba."
    },
    {
     "data": null,
     "processo": "ADI 7807",
     "relator": "Dias Toffoli",
-    "tema": "Norma da Constituição de Mato Grosso que prevê execução obrigatória de emendas de bancada e de bloco parlamentar."
+    "tema": "Execução obrigatória de emendas de bancada e de bloco parlamentar em Mato Grosso."
    },
    {
     "data": null,
     "processo": "ADI 7869",
     "relator": "Alexandre de Moraes",
-    "tema": "Cautela que limitou as emendas parlamentares individuais da Paraíba à receita corrente líquida do exercício anterior."
+    "tema": "Limite das emendas parlamentares individuais da Paraíba na receita corrente líquida."
    },
    {
     "data": null,
     "processo": "ADI 7906",
     "relator": "Dias Toffoli",
-    "tema": "Emenda à Constituição de Rondônia sobre execução obrigatória de emendas de bancada e de comissão."
+    "tema": "Execução obrigatória de emendas de bancada e de comissão em Rondônia."
    }
   ],
-  "hash": "7ec7c3367aed2ccda1dc18d4074766ed"
+  "hash": "457907e484142b7145381a9665924366"
  }
 }
