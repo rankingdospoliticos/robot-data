@@ -94,111 +94,111 @@
  "arquivos": {
   "AC": {
    "municipios": 22,
-   "bytes": 52458
+   "bytes": 56074
   },
   "AL": {
    "municipios": 102,
-   "bytes": 152800
+   "bytes": 156747
   },
   "AM": {
    "municipios": 62,
-   "bytes": 104355
+   "bytes": 108846
   },
   "AP": {
    "municipios": 16,
-   "bytes": 33661
+   "bytes": 35723
   },
   "BA": {
    "municipios": 417,
-   "bytes": 653847
+   "bytes": 664081
   },
   "CE": {
    "municipios": 184,
-   "bytes": 285628
+   "bytes": 294478
   },
   "DF": {
    "municipios": 1,
-   "bytes": 4069
+   "bytes": 4901
   },
   "ES": {
    "municipios": 78,
-   "bytes": 141563
+   "bytes": 151840
   },
   "GO": {
    "municipios": 246,
-   "bytes": 393097
+   "bytes": 405286
   },
   "MA": {
    "municipios": 216,
-   "bytes": 281915
+   "bytes": 286483
   },
   "MG": {
    "municipios": 853,
-   "bytes": 1265698
+   "bytes": 1299760
   },
   "MS": {
    "municipios": 79,
-   "bytes": 131126
+   "bytes": 136000
   },
   "MT": {
    "municipios": 142,
-   "bytes": 196899
+   "bytes": 197891
   },
   "PA": {
    "municipios": 144,
-   "bytes": 217337
+   "bytes": 225206
   },
   "PB": {
    "municipios": 223,
-   "bytes": 348044
+   "bytes": 355826
   },
   "PE": {
    "municipios": 184,
-   "bytes": 296657
+   "bytes": 308888
   },
   "PI": {
    "municipios": 224,
-   "bytes": 322857
+   "bytes": 334495
   },
   "PR": {
    "municipios": 399,
-   "bytes": 679305
+   "bytes": 702717
   },
   "RJ": {
    "municipios": 92,
-   "bytes": 164944
+   "bytes": 181017
   },
   "RN": {
    "municipios": 167,
-   "bytes": 274298
+   "bytes": 279604
   },
   "RO": {
    "municipios": 52,
-   "bytes": 107673
+   "bytes": 114767
   },
   "RR": {
    "municipios": 15,
-   "bytes": 35021
+   "bytes": 37036
   },
   "RS": {
    "municipios": 497,
-   "bytes": 852715
+   "bytes": 895248
   },
   "SC": {
    "municipios": 295,
-   "bytes": 496440
+   "bytes": 508791
   },
   "SE": {
    "municipios": 75,
-   "bytes": 129407
+   "bytes": 133539
   },
   "SP": {
    "municipios": 645,
-   "bytes": 989522
+   "bytes": 1037652
   },
   "TO": {
    "municipios": 139,
-   "bytes": 235299
+   "bytes": 242725
   }
  }
 }
