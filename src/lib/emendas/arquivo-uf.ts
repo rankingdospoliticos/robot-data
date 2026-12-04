@@ -1,0 +1,62 @@
+/**
+ * Monta o arquivo `emendas/<UF>.json` a partir do resultado da agregação. Função pura: o robô
+ * `scripts/robos/emendas.mjs` a chama e os testes a exercitam com amostras pequenas. O formato
+ * lido de volta está em `formato.ts` (`lerArquivoUF`).
+ *
+ * Roda no Node 22.18+ sem compilar (só tipos apagáveis, imports relativos com .ts).
+ */
+import { GRUPOS_LOCAIS, TIPOS_DE_EMENDA, maiores, mesesDaCelula, type Municipio, type Resultado } from "./agregar.ts";
+
+const MAX_AUTORES = 5;
+const MAX_AREAS = 6;
+
+const reais = (v: number) => Math.round(v);
+
+/**
+ * `autores` e `areas` são as listas do arquivo (o robô passa vazias e elas enchem aqui).
+ * `anosComMes` são os anos que levam `m`, os 12 meses em reais (índice 0 = janeiro): só os dois mais recentes,
+ * para o maior arquivo (MG) não crescer além do aceitável. Ano fora da lista, ou que não fecha com o total, fica sem `m`.
+ */
+export function montarArquivoUF(
+  uf: string,
+  municipios: readonly Municipio[],
+  resultado: Resultado,
+  autores: string[],
+  areas: string[],
+  atualizadoEm: string | null,
+  anosComMes: readonly number[] = [],
+) {
+  const idsAutor = new Map<string, number>();
+  const idsArea = new Map<string, number>();
+  const posicao = (mapa: Map<string, number>, lista: string[], nome: string) => {
+    let i = mapa.get(nome);
+    if (i === undefined) {
+      i = lista.length;
+      lista.push(nome);
+      mapa.set(nome, i);
+    }
+    return i;
+  };
+  const saida: Record<string, { nome: string; anos: Record<string, unknown> }> = {};
+  for (const m of municipios) {
+    const porAno = resultado.celulas.get(m.id);
+    if (!porAno) continue;
+    const anos: Record<string, unknown> = {};
+    for (const ano of [...porAno.keys()].sort((a, b) => a - b)) {
+      const c = porAno.get(ano)!;
+      if (!(c.total > 0)) continue;
+      const meses = anosComMes.includes(ano) ? mesesDaCelula(c) : null;
+      anos[ano] = {
+        t: reais(c.total),
+        p: TIPOS_DE_EMENDA.map((t) => reais(c.porTipo[t] ?? 0)),
+        q: GRUPOS_LOCAIS.map((g) => reais(c.porGrupo[g] ?? 0)),
+        g: reais(Math.max(0, c.porGrupo.gov ?? 0)),
+        a: maiores(c.autores, MAX_AUTORES).map(([nome, v]) => [posicao(idsAutor, autores, nome), reais(v)]),
+        f: maiores(c.areas, MAX_AREAS).map(([nome, v]) => [posicao(idsArea, areas, nome), reais(v)]),
+        ...(meses ? { m: meses } : {}),
+      };
+    }
+    if (Object.keys(anos).length) saida[m.id] = { nome: m.nome, anos };
+  }
+  return { v: 1, uf, fonteAtualizadaEm: atualizadoEm, autores, areas, municipios: saida };
+}

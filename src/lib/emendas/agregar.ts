@@ -187,6 +187,10 @@ export type Celula = {
   porGrupo: Partial<Record<Grupo, number>>;
   autores: Map<string, number>;
   areas: Map<string, number>;
+  /** O mesmo critério de `total` (só `GRUPOS_DO_TOTAL`), mês a mês: índice 0 = janeiro. Em reais, sem arredondar. */
+  porMes: number[];
+  /** Parte de `total` cujo "Ano/Mês" não é um mês válido (AAAAMM com mês de 01 a 12). Deveria ser zero. */
+  valorSemMes: number;
 };
 
 export type Qualidade = {
@@ -260,17 +264,53 @@ export function somarPagamento(res: Resultado, mapa: MapaDeMunicipios, p: Pagame
   let porAno = res.celulas.get(municipio.id);
   if (!porAno) res.celulas.set(municipio.id, (porAno = new Map()));
   let c = porAno.get(ano);
-  if (!c) porAno.set(ano, (c = { total: 0, porTipo: {}, porGrupo: {}, autores: new Map(), areas: new Map() }));
+  if (!c) porAno.set(ano, (c = { total: 0, porTipo: {}, porGrupo: {}, autores: new Map(), areas: new Map(), porMes: Array.from({ length: 12 }, () => 0), valorSemMes: 0 }));
   c.porGrupo[grupo] = (c.porGrupo[grupo] ?? 0) + p.valor;
   if (!GRUPOS_DO_TOTAL.includes(grupo)) return;
   const tipo = tipoDaEmenda(p.tipoEmenda);
   if (!tipo) q.linhasSemTipoDeEmenda++;
   c.total += p.valor;
+  const mes = mesDoPagamento(p.anoMes);
+  if (mes) c.porMes[mes - 1] = (c.porMes[mes - 1] ?? 0) + p.valor;
+  else c.valorSemMes += p.valor;
   if (tipo) c.porTipo[tipo] = (c.porTipo[tipo] ?? 0) + p.valor;
   const autor = p.autor.trim();
   if (autor) soma(c.autores, autor, p.valor);
   const area = areaDaEmenda(p.emenda);
   if (area) soma(c.areas, area, p.valor);
+}
+
+/** O mês (1 a 12) de um "AAAAMM"; `null` quando o texto não é um ano e mês válidos. */
+export function mesDoPagamento(anoMes: string): number | null {
+  const m = /^(\d{4})(0[1-9]|1[0-2])$/.exec(anoMes.trim());
+  return m ? Number(m[2]) : null;
+}
+
+/**
+ * Os 12 meses de um ano em reais inteiros (índice 0 = janeiro), no mesmo critério do total. O arredondamento
+ * é pelo acumulado, então a soma dos 12 é exatamente o total arredondado (`Math.round(c.total)`), sem sobrar nem faltar real.
+ * `null` quando não dá para fechar a conta: pagamento com mês inválido ou mês negativo (estorno maior que o pago no mês).
+ * Nesse caso o arquivo fica sem os meses desse ano, em vez de trazer um valor que não bate com o total.
+ */
+export function mesesDaCelula(c: Celula): number[] | null {
+  if (Math.abs(c.valorSemMes) >= 0.005) return null;
+  const saida: number[] = [];
+  let acumulado = 0;
+  let anterior = 0;
+  c.porMes.forEach((v, i) => {
+    acumulado += v;
+    const arredondado = Math.round(i === 11 ? c.total : acumulado);
+    saida.push(arredondado - anterior);
+    anterior = arredondado;
+  });
+  return saida.every((v) => Number.isFinite(v) && v >= 0) ? saida : null;
+}
+
+/** Os dois anos mais recentes com pagamento no total, do mais novo ao mais antigo: só eles levam os meses no arquivo. */
+export function anosComMeses(res: Resultado, quantos = 2): number[] {
+  const anos = new Set<number>();
+  for (const porAno of res.celulas.values()) for (const [ano, c] of porAno) if (c.total > 0) anos.add(ano);
+  return [...anos].sort((a, b) => b - a).slice(0, quantos);
 }
 
 /** Maiores itens de um mapa, do maior para o menor, só valores positivos. */

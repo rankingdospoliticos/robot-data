@@ -27,24 +27,21 @@ import { createInterface } from "node:readline";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import {
-  GRUPOS_LOCAIS,
-  TIPOS_DE_EMENDA,
+  anosComMeses,
   areaPorEmenda,
   dividirLinhaCsv,
-  maiores,
   montarMapa,
   novoResultado,
   numeroBR,
   somarPagamento,
 } from "../../src/lib/emendas/agregar.ts";
+import { montarArquivoUF } from "../../src/lib/emendas/arquivo-uf.ts";
 
 const URL_FONTE = "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO";
 const URL_IBGE = "https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado";
 const ARQ_FAVORECIDO = "EmendasParlamentares_PorFavorecido.csv";
 const ARQ_EMENDAS = "EmendasParlamentares.csv";
 const UA = { "user-agent": "ObservatorioRanking/1.0 (dados publicos; robo de emendas)" };
-const MAX_AUTORES = 5;
-const MAX_AREAS = 6;
 
 function args() {
   const a = process.argv.slice(2);
@@ -130,40 +127,6 @@ function exigir(indice, nome, colunas) {
 
 const reais = (v) => Math.round(v);
 
-function montarArquivoUF(uf, municipios, resultado, autores, areas, atualizadoEm) {
-  const idsAutor = new Map();
-  const idsArea = new Map();
-  const posicao = (mapa, lista, nome) => {
-    let i = mapa.get(nome);
-    if (i === undefined) {
-      i = lista.length;
-      lista.push(nome);
-      mapa.set(nome, i);
-    }
-    return i;
-  };
-  const saida = {};
-  for (const m of municipios) {
-    const porAno = resultado.celulas.get(m.id);
-    if (!porAno) continue;
-    const anos = {};
-    for (const ano of [...porAno.keys()].sort((a, b) => a - b)) {
-      const c = porAno.get(ano);
-      if (!(c.total > 0)) continue;
-      anos[ano] = {
-        t: reais(c.total),
-        p: TIPOS_DE_EMENDA.map((t) => reais(c.porTipo[t] ?? 0)),
-        q: GRUPOS_LOCAIS.map((g) => reais(c.porGrupo[g] ?? 0)),
-        g: reais(Math.max(0, c.porGrupo.gov ?? 0)),
-        a: maiores(c.autores, MAX_AUTORES).map(([nome, v]) => [posicao(idsAutor, autores, nome), reais(v)]),
-        f: maiores(c.areas, MAX_AREAS).map(([nome, v]) => [posicao(idsArea, areas, nome), reais(v)]),
-      };
-    }
-    if (Object.keys(anos).length) saida[m.id] = { nome: m.nome, anos };
-  }
-  return { v: 1, uf, fonteAtualizadaEm: atualizadoEm, autores, areas, municipios: saida };
-}
-
 async function main() {
   const { saida, zip: zipLocal } = args();
   const lista = await listaDoIbge();
@@ -230,9 +193,11 @@ async function main() {
     await mkdir(pastaSaida, { recursive: true });
     const anosComPagamento = new Set();
     const arquivos = {};
+    // Os meses (`m`) vão só nos dois anos mais recentes: é o que a tela e o aviso de Minha conta usam, e o arquivo de MG não cresce demais.
+    const anosComMes = anosComMeses(res);
     for (const [uf, municipios] of [...porUF.entries()].sort()) {
       municipios.sort((a, b) => a.id.localeCompare(b.id));
-      const doc = montarArquivoUF(uf, municipios, res, [], [], atualizadoEm);
+      const doc = montarArquivoUF(uf, municipios, res, [], [], atualizadoEm, anosComMes);
       for (const m of Object.values(doc.municipios)) for (const a of Object.keys(m.anos)) anosComPagamento.add(Number(a));
       const json = JSON.stringify(doc);
       await writeFile(join(pastaSaida, `${uf}.json`), json);
@@ -247,6 +212,7 @@ async function main() {
       fonteAtualizadaEm: atualizadoEm,
       ultimoMes: anoMesMax ? `${anoMesMax.slice(0, 4)}-${anoMesMax.slice(4)}` : null,
       anos: [...anosComPagamento].sort((a, b) => b - a),
+      anosComMeses: anosComMes,
       ufs: [...porUF.keys()].sort(),
       fonte: { nome: "Portal da Transparência (CGU): emendas parlamentares, por favorecido", url: "https://portaldatransparencia.gov.br/emendas" },
       criterio:
