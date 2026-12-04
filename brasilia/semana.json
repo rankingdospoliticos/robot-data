@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T11:37:03.583Z",
+ "geradoEm": "2026-12-04T15:30:53.603Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -1318,19 +1318,19 @@
    ],
    "tituloEmenta": "Institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade no transporte público coletivo aos participantes do Exame…",
    "texto": {
-    "titulo": "Passam a ter transporte público gratuito nos dias de prova do Enem",
-    "abertura": "Quem faz o Enem poderá usar o transporte público coletivo de graça nos dias das provas. A Câmara dos Deputados aprovou o texto, e o custo do benefício ficaria com a União.",
-    "detalhes": "O benefício se chama Passe Enem e vale só nos dias de aplicação das provas do Exame Nacional do Ensino Médio. A votação foi simbólica, sem registro de voto de cada deputado. Houve um substitutivo, que é um texto novo que troca o original, e depois uma redação final."
+    "titulo": "Passe Enem dá transporte gratuito a estudantes nos dias da prova",
+    "abertura": "Quem faz o Enem não paga transporte público coletivo nos dias das provas. A Câmara dos Deputados aprovou a medida, que agora segue para o Senado Federal.",
+    "detalhes": "A medida cria o Passe Enem, um benefício tarifário que garante gratuidade no transporte público coletivo nos dias de aplicação das provas. A União fica responsável pelo custeio. A votação foi simbólica, sem registro do voto de cada deputado. Depois, o texto segue ao Senado Federal."
    },
    "glossario": [
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
+     "termo": "benefício tarifário",
+     "explicacao": "Regra que reduz ou zera o valor da passagem para um grupo de pessoas.",
+     "fonte": "ia"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1342,9 +1342,14 @@
      "termo": "Relator",
      "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "6b04d61d421b439b1ee698a1a82f65bc"
+   "hash": "0860a69724d838fdb83d9aadcd440fb5"
   },
   {
    "id": "senado:155307",
