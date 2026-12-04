@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T15:28:02.757Z",
+ "geradoEm": "2026-12-04T15:58:01.179Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -645,7 +645,7 @@
    "presidente": {
     "chave": "camara:204540",
     "nome": "Maria Rosas",
-    "partido": "REPUBLIC",
+    "partido": "REPUBLICANOS",
     "uf": "SP"
    },
    "titulares": [
@@ -768,7 +768,7 @@
    "presidente": {
     "chave": "camara:220697",
     "nome": "Jadyel Alencar",
-    "partido": "REPUBLIC",
+    "partido": "REPUBLICANOS",
     "uf": "PI"
    },
    "titulares": [
@@ -6317,6 +6317,28 @@
    },
    "reuniao": "2026-12-08"
   },
+  "PL 10108/2018 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220563",
+    "nome": "Icaro de Valmir",
+    "partido": "REPUBLICANOS",
+    "uf": "SE"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 1035/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220540",
+    "nome": "Duda Ramos",
+    "partido": "PODE",
+    "uf": "RR"
+   },
+   "reuniao": "2026-12-09"
+  },
   "PL 1091/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CPD",
@@ -6327,6 +6349,17 @@
     "uf": "PA"
    },
    "reuniao": "2026-12-08"
+  },
+  "PL 1202/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:220538",
+    "nome": "Albuquerque",
+    "partido": "REPUBLICANOS",
+    "uf": "RR"
+   },
+   "reuniao": "2026-12-09"
   },
   "PL 1242/2024 Câmara": {
    "casa": "Câmara",
@@ -6339,6 +6372,39 @@
    },
    "reuniao": "2026-12-08"
   },
+  "PL 1354/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:204567",
+    "nome": "Raimundo Costa",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 1422/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:204453",
+    "nome": "Natália Bonavides",
+    "partido": "PT",
+    "uf": "RN"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 1649/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:178964",
+    "nome": "Heitor Schuch",
+    "partido": "PSD",
+    "uf": "RS"
+   },
+   "reuniao": "2026-12-09"
+  },
   "PL 1740/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CPD",
@@ -6349,6 +6415,17 @@
     "uf": "DF"
    },
    "reuniao": "2026-12-08"
+  },
+  "PL 2193/2023 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220563",
+    "nome": "Icaro de Valmir",
+    "partido": "REPUBLICANOS",
+    "uf": "SE"
+   },
+   "reuniao": "2026-12-09"
   },
   "PL 2427/2026 Câmara": {
    "casa": "Câmara",
@@ -6372,6 +6449,17 @@
    },
    "reuniao": "2026-12-08"
   },
+  "PL 2474/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220563",
+    "nome": "Icaro de Valmir",
+    "partido": "REPUBLICANOS",
+    "uf": "SE"
+   },
+   "reuniao": "2026-12-09"
+  },
   "PL 2582/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CPD",
@@ -6382,6 +6470,17 @@
     "uf": "MS"
    },
    "reuniao": "2026-12-08"
+  },
+  "PL 2626/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220563",
+    "nome": "Icaro de Valmir",
+    "partido": "REPUBLICANOS",
+    "uf": "SE"
+   },
+   "reuniao": "2026-12-09"
   },
   "PL 2849/2026 Câmara": {
    "casa": "Câmara",
@@ -6427,6 +6526,39 @@
    },
    "reuniao": "2026-12-08"
   },
+  "PL 31/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220563",
+    "nome": "Icaro de Valmir",
+    "partido": "REPUBLICANOS",
+    "uf": "SE"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 3207/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:204351",
+    "nome": "Dr. Luiz Ovando",
+    "partido": "PP",
+    "uf": "MS"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 3286/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220540",
+    "nome": "Duda Ramos",
+    "partido": "PODE",
+    "uf": "RR"
+   },
+   "reuniao": "2026-12-09"
+  },
   "PL 3340/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CPD",
@@ -6459,6 +6591,17 @@
     "uf": "DF"
    },
    "reuniao": "2026-12-08"
+  },
+  "PL 3503/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220563",
+    "nome": "Icaro de Valmir",
+    "partido": "REPUBLICANOS",
+    "uf": "SE"
+   },
+   "reuniao": "2026-12-09"
   },
   "PL 37/2026 Câmara": {
    "casa": "Câmara",
@@ -6548,6 +6691,17 @@
    },
    "reuniao": "2026-12-08"
   },
+  "PL 7139/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CDU",
+   "relator": {
+    "chave": "camara:220540",
+    "nome": "Duda Ramos",
+    "partido": "PODE",
+    "uf": "RR"
+   },
+   "reuniao": "2026-12-09"
+  },
   "PL 7687/2017 Câmara": {
    "casa": "Câmara",
    "orgao": "PLEN",
@@ -6555,9 +6709,31 @@
     "chave": "camara:220606",
     "nome": "Reimont",
     "partido": "PT",
-    "uf": ""
+    "uf": "RJ"
    },
    "reuniao": "2026-12-04"
+  },
+  "PL 783/2023 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:178954",
+    "nome": "Lucio Mosquini",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 806/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:204567",
+    "nome": "Raimundo Costa",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "reuniao": "2026-12-09"
   },
   "PL 8085/2014 Câmara": {
    "casa": "Câmara",
@@ -6567,6 +6743,17 @@
     "nome": "Aureo Ribeiro",
     "partido": "SOLIDARIEDADE",
     "uf": "RJ"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 821/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:220538",
+    "nome": "Albuquerque",
+    "partido": "REPUBLICANOS",
+    "uf": "RR"
    },
    "reuniao": "2026-12-09"
   },
@@ -6591,6 +6778,17 @@
     "uf": "DF"
    },
    "reuniao": "2026-12-08"
+  },
+  "PL 950/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CAPADR",
+   "relator": {
+    "chave": "camara:73768",
+    "nome": "Dilceu Sperafico",
+    "partido": "PP",
+    "uf": "PR"
+   },
+   "reuniao": "2026-12-09"
   }
  },
  "leitura": {
@@ -6599,7 +6797,7 @@
    "senado": "2026-12-04T15:28:02.757Z"
   },
   "comissoes": {
-   "camara": "2026-12-04T15:28:02.757Z",
+   "camara": "2026-12-04T15:58:01.179Z",
    "senado": "2026-12-04T15:28:02.757Z"
   },
   "frentes": {
@@ -6607,7 +6805,7 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-04T15:28:02.757Z",
+   "camara": "2026-12-04T15:58:01.179Z",
    "senado": "2026-12-04T15:28:02.757Z"
   }
  }
