@@ -8,6 +8,12 @@
 import { GRUPOS_LOCAIS, TIPOS_DE_EMENDA, maiores, mesesDaCelula, type Municipio, type Resultado } from "./agregar.ts";
 
 const MAX_AUTORES = 5;
+/**
+ * Nos anos de `anosComMes` (os dois mais recentes) o arquivo guarda até 20 autores, para a planilha da cidade trazer quem
+ * a tela não mostra (ela mostra os 5 maiores, `AUTORES_NA_TELA`). Medido em 04/12/2026: 59% das cidades-ano tinham mais de 5
+ * autores e 1,2% passam de 20; os arquivos cresceram 3,5% (MG 2,6%). Pôr 20 em todos os anos cresceria bem mais.
+ */
+const MAX_AUTORES_RECENTES = 20;
 const MAX_AREAS = 6;
 
 const reais = (v: number) => Math.round(v);
@@ -45,13 +51,14 @@ export function montarArquivoUF(
     for (const ano of [...porAno.keys()].sort((a, b) => a - b)) {
       const c = porAno.get(ano)!;
       if (!(c.total > 0)) continue;
-      const meses = anosComMes.includes(ano) ? mesesDaCelula(c) : null;
+      const recente = anosComMes.includes(ano);
+      const meses = recente ? mesesDaCelula(c) : null;
       anos[ano] = {
         t: reais(c.total),
         p: TIPOS_DE_EMENDA.map((t) => reais(c.porTipo[t] ?? 0)),
         q: GRUPOS_LOCAIS.map((g) => reais(c.porGrupo[g] ?? 0)),
         g: reais(Math.max(0, c.porGrupo.gov ?? 0)),
-        a: maiores(c.autores, MAX_AUTORES).map(([nome, v]) => [posicao(idsAutor, autores, nome), reais(v)]),
+        a: maiores(c.autores, recente ? MAX_AUTORES_RECENTES : MAX_AUTORES).map(([nome, v]) => [posicao(idsAutor, autores, nome), reais(v)]),
         f: maiores(c.areas, MAX_AREAS).map(([nome, v]) => [posicao(idsArea, areas, nome), reais(v)]),
         ...(meses ? { m: meses } : {}),
       };
