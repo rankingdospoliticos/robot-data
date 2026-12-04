@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T19:17:30.954Z",
+ "geradoEm": "2026-12-04T20:21:08.850Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -244,44 +244,29 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz cria regras para contratar adolescentes e jovens aprendizes",
-    "abertura": "Empresas passam a ter regras próprias para contratar aprendizes, com garantias para adolescentes, jovens e pessoas com deficiência. O Senado aprovou o texto com as correções feitas pela Câmara dos Deputados.",
-    "detalhes": "A lei altera a Consolidação das Leis do Trabalho (CLT) e as Leis nºs 6.019 e 14.601. Também cria uma conta vinculada para a aprendizagem, ligada ao Fundo de Amparo ao Trabalhador (FAT). Na votação, a Emenda nº 16 foi aprovada por 35 votos a 33, em votação nominal. Depois, o texto final foi aprovado em votação simbólica, sem registro de voto de cada senador. Um destaque ficou de fora dessa votação."
+    "titulo": "Estatuto do Aprendiz fixa regras de jornada e férias para jovens aprendizes",
+    "abertura": "O texto cria regras próprias para o contrato de aprendizagem de adolescentes, jovens e pessoas com deficiência. O Senado aprovou o texto e o enviou à Câmara dos Deputados.",
+    "detalhes": "O texto altera a Consolidação das Leis do Trabalho (CLT) e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023. Ele também cria uma conta vinculada à aprendizagem, ligada ao Fundo de Amparo ao Trabalhador (FAT). Na votação, o Senado aprovou o texto com as correções feitas pela Câmara, ressalvado um destaque. A Emenda nº 16 foi votada de forma nominal, com 35 votos sim e 33 não. Agora o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "Consolidação das Leis do Trabalho (CLT)",
-     "explicacao": "É o conjunto de leis que reúne as regras do trabalho com carteira assinada no Brasil.",
-     "fonte": "ia"
-    },
-    {
      "termo": "conta vinculada",
-     "explicacao": "É uma conta bancária com dinheiro guardado para uma finalidade específica, que não pode ser usada para outros fins.",
+     "explicacao": "Conta bancária ligada a uma finalidade específica. O dinheiro nela fica reservado para esse uso.",
      "fonte": "ia"
     },
     {
      "termo": "Fundo de Amparo ao Trabalhador (FAT)",
-     "explicacao": "É um fundo público que financia programas de emprego e pagamento do seguro-desemprego.",
+     "explicacao": "Fundo federal ligado ao trabalho. Ele financia programas para trabalhadores.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
     },
     {
      "termo": "Destaque",
      "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -310,7 +295,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "106071ad49483dfd8b4366003673bd99"
+   "hash": "16ed1a46a3e636a5babc77f3776aaee0"
   },
   {
    "id": "camara:2562481",
@@ -988,24 +973,14 @@
    ],
    "tituloEmenta": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995",
    "texto": {
-    "titulo": "Jogadoras da Seleção Feminina de 1995 passam a ter direito a prêmio",
-    "abertura": "As jogadoras da Seleção Brasileira que disputou a Copa do Mundo Feminina de 1995 passam a receber um prêmio. A Câmara dos Deputados aprovou a medida, que agora vai à sanção.",
-    "detalhes": "A medida trata da concessão de prêmio às jogadoras da Seleção Brasileira de Futebol Feminino na Copa do Mundo Feminina FIFA de 1995. Não há valor nem regras de pagamento descritos. Antes da votação final, três requerimentos foram rejeitados. Depois, o texto foi aprovado em votação simbólica, sem registro do voto de cada parlamentar. Em seguida, o texto segue para sanção."
+    "titulo": "Jogadoras da Seleção de 1995 podem receber prêmio por participação na Copa",
+    "abertura": "A Câmara dos Deputados aprovou a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA de 1995. A decisão ainda não é lei e segue para publicação.",
+    "detalhes": "O prêmio vale para as jogadoras que integraram a Seleção Brasileira nessa Copa. A votação foi simbólica, ou seja, não há registro do voto de cada deputado. Antes da aprovação, três requerimentos foram rejeitados no mesmo dia."
    },
    "glossario": [
     {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -1014,7 +989,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c725242b6f29d8dab296521b62eba04d"
+   "hash": "6074bcc41843ac351adb14857ae189ab"
   },
   {
    "id": "camara:2336566",
