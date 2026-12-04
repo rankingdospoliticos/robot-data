@@ -76,13 +76,24 @@ const RITO =
  * a antiga errava e errou 2 que ela acertava.
  */
 export function temasDoDiscurso(resumo: string, palavrasChave: string): Tema[] {
-  const chaves = palavrasChave
-    .split(/[,;.\n]/)
-    .map((p) => p.trim())
-    .filter((p) => p && !RITO.test(p));
+  const chaves = palavrasDoAssunto(palavrasChave);
   const t = temaPorPontos(chaves.length ? `${resumo}. ${chaves.join(", ")}` : resumo);
   return t === "geral" ? [] : [t];
 }
+
+/** As palavras-chave oficiais que dizem o assunto: separadas por vírgula, ponto e vírgula, ponto ou linha, sem as de rito. */
+export const palavrasDoAssunto = (palavrasChave: string): string[] =>
+  palavrasChave
+    .split(/[,;.\n]/)
+    .map((p) => p.trim())
+    .filter((p) => p && !RITO.test(p));
+
+/**
+ * O que o robô manda ao Jev para achar o assunto (`assunto-jev.ts`): o resumo oficial INTEIRO (o arquivo guarda só o começo)
+ * e as palavras-chave oficiais com as quebras de linha viradas em vírgula. Nada disso vai para o arquivo.
+ */
+export type TextoDoDiscurso = { resumo: string; palavrasChave: string };
+const palavrasChaveComLinhas = (v: unknown): string => limpo(typeof v === "string" ? v.replace(/\s*[\r\n]+\s*/g, ", ") : "");
 
 /* ---------------- Câmara ---------------- */
 
@@ -93,12 +104,13 @@ const FASE_OUTROS = /^outros?$/i;
  * link do texto e do vídeo, o discurso fica de fora. Dois discursos no mesmo minuto levam `:2`, `:3`... no id, na ordem do
  * texto do resumo, para o id não mudar de uma leitura para outra.
  */
-export function discursosDoDeputado(deputado: Pessoa, linhas: unknown): { discursos: Discurso[]; semResumo: number; semLink: number } {
+export function discursosDoDeputado(deputado: Pessoa, linhas: unknown): { discursos: Discurso[]; textos: Map<string, TextoDoDiscurso>; semResumo: number; semLink: number } {
   const id = codigo(deputado.chave.split(":")[1]);
   const out: Discurso[] = [];
+  const textos = new Map<string, TextoDoDiscurso>();
   let semResumo = 0, semLink = 0;
-  if (!id || !deputado.chave.startsWith("camara:")) return { discursos: out, semResumo, semLink };
-  const prontos: { quando: string; ordem: string; data: string; hora: string | null; tipo: string; resumo: string; temas: Tema[]; url: string }[] = [];
+  if (!id || !deputado.chave.startsWith("camara:")) return { discursos: out, textos, semResumo, semLink };
+  const prontos: { quando: string; ordem: string; data: string; hora: string | null; tipo: string; resumo: string; temas: Tema[]; url: string; chaves: string }[] = [];
   for (const x of lista(linhas)) {
     const quando = typeof x?.dataHoraInicio === "string" ? x.dataHoraInicio.trim() : "";
     const data = dia(quando);
@@ -110,7 +122,7 @@ export function discursosDoDeputado(deputado: Pessoa, linhas: unknown): { discur
     const hora = /^\d{4}-\d{2}-\d{2}T(\d{2}:\d{2})/.exec(quando)?.[1] ?? null;
     const tipoBruto = limpo(x?.tipoDiscurso);
     const tipo = tipoPorExtenso(tipoBruto && !FASE_OUTROS.test(tipoBruto) ? tipoBruto : limpo(x?.faseEvento?.titulo));
-    prontos.push({ quando: hora ? `${data}T${hora}` : data, ordem: sumario, data, hora, tipo, resumo: cortarResumo(sumario), temas: temasDoDiscurso(sumario, limpo(x?.keywords)), url });
+    prontos.push({ quando: hora ? `${data}T${hora}` : data, ordem: sumario, data, hora, tipo, resumo: cortarResumo(sumario), temas: temasDoDiscurso(sumario, limpo(x?.keywords)), url, chaves: palavrasChaveComLinhas(x?.keywords) });
   }
   prontos.sort((a, b) => (a.quando < b.quando ? -1 : a.quando > b.quando ? 1 : a.ordem < b.ordem ? -1 : a.ordem > b.ordem ? 1 : 0));
   const repetidos = new Map<string, number>();
@@ -118,9 +130,11 @@ export function discursosDoDeputado(deputado: Pessoa, linhas: unknown): { discur
     const base = `camara:${id}:${p.quando}`;
     const n = (repetidos.get(base) ?? 0) + 1;
     repetidos.set(base, n);
-    out.push(montarDiscurso(n === 1 ? base : `${base}:${n}`, "Câmara", p.data, p.hora, deputado, p.tipo, p.resumo, p.temas, p.url));
+    const idDoDiscurso = n === 1 ? base : `${base}:${n}`;
+    out.push(montarDiscurso(idDoDiscurso, "Câmara", p.data, p.hora, deputado, p.tipo, p.resumo, p.temas, p.url));
+    textos.set(idDoDiscurso, { resumo: p.ordem, palavrasChave: p.chaves });
   }
-  return { discursos: out, semResumo, semLink };
+  return { discursos: out, textos, semResumo, semLink };
 }
 
 /** A Câmara conta como falha quando MAIS da metade das chamadas (uma por deputado) falhou: melhor manter a leitura anterior que publicar meia lista. */
@@ -144,8 +158,9 @@ const ePronunciamentoDeSenador = (x: Solto) => /^senador/i.test(limpo(x?.TipoAut
  * Os discursos de senadores na resposta de `/plenario/lista/discursos`: `Sessoes` é null quando não houve sessão, `Sessao` e
  * `Pronunciamento` vêm como objeto quando há um só. Autor externo, pronunciamento sem resumo, sem data ou sem link ficam de fora.
  */
-export function discursosDoSenado(json: unknown): { discursos: Discurso[]; semResumo: number; deExterno: number; semLink: number } {
+export function discursosDoSenado(json: unknown): { discursos: Discurso[]; textos: Map<string, TextoDoDiscurso>; semResumo: number; deExterno: number; semLink: number } {
   const out: Discurso[] = [];
+  const textos = new Map<string, TextoDoDiscurso>();
   let semResumo = 0, deExterno = 0, semLink = 0;
   const vistos = new Set<string>();
   // Uma resposta ou várias (o período vai em pedaços de um mês); `vistos` evita repetir o mesmo pronunciamento.
@@ -163,9 +178,10 @@ export function discursosDoSenado(json: unknown): { discursos: Discurso[]; semRe
       vistos.add(cod);
       const tipo = tipoPorExtenso(x?.TipoUsoPalavra?.Descricao === "Não classificado" ? "" : x?.TipoUsoPalavra?.Descricao, "Pronunciamento");
       out.push(montarDiscurso(`senado:${cod}`, "Senado", data, null, montarPessoa(`senado:${autor}`, nome.slice(0, 80), limpo(x?.Partido).slice(0, 30), limpo(x?.UF).slice(0, 2)), tipo, cortarResumo(resumo), temasDoDiscurso(resumo, limpo(x?.Indexacao)), url));
+      textos.set(`senado:${cod}`, { resumo, palavrasChave: palavrasChaveComLinhas(x?.Indexacao) });
     }
   }
-  return { discursos: ordenarDiscursos(out), semResumo, deExterno, semLink };
+  return { discursos: ordenarDiscursos(out), textos, semResumo, deExterno, semLink };
 }
 
 /* ---------------- junção com a leitura anterior ---------------- */

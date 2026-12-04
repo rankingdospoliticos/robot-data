@@ -4,16 +4,23 @@ name: Dados de discursos no Plenário
 #  - os discursos dos últimos 21 dias que já têm o resumo oficial (o resumo da Câmara chega alguns dias depois do
 #    discurso: o robô relê a janela inteira a cada execução e o discurso entra quando o resumo sai);
 #  - de cada um: parlamentar, tipo, assunto e o link oficial do texto. Não guarda transcrição.
+# O assunto de cada discurso novo vem do Jev (TypeSafe) quando o segredo TYPESAFE_API_KEY existe; sem ele, da regra por
+# palavras. Discurso que já estava no arquivo mantém o assunto. "Refazer o assunto de todos" (ao rodar à mão) refaz tudo,
+# para quando o segredo entra ou as perguntas mudam.
 # Câmara: uma chamada por deputado em exercício (a lista vem de brasilia/composicao.json, que o workflow de
 # Brasília publica no mesmo ramo); Senado: uma chamada para o período.
 # Roda uma vez por dia, às 7h10 de Brasília.
-# Sem chave, sem IA e sem dado de usuário. Casa que falha mantém a anterior; se nada mudou, o arquivo sai igual e
-# o ramo não ganha commit.
+# Sem dado de usuário. Casa que falha mantém a anterior; se nada mudou, o arquivo sai igual e o ramo não ganha commit.
 
 on:
   schedule:
     - cron: "10 10 * * *" # 7h10 de Brasília
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      reclassificar:
+        description: "Refazer o assunto de todos os discursos"
+        type: boolean
+        default: false
   push:
     branches: [main]
     # Sem src/**: um push que mexe em src/** já dispara os outros robôs no mesmo grupo de concorrência, e o GitHub
@@ -55,7 +62,10 @@ jobs:
           fi
 
       - name: Coleta e escreve
-        run: node scripts/robos/discursos.ts --saida ../dados/brasilia/discursos.json --composicao ../dados/brasilia/composicao.json
+        env:
+          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }} # vazio sem o segredo: o assunto fica com a regra
+          RECLASSIFICAR: ${{ inputs.reclassificar && '--reclassificar' || '' }}
+        run: node scripts/robos/discursos.ts --saida ../dados/brasilia/discursos.json --composicao ../dados/brasilia/composicao.json $RECLASSIFICAR
 
       - name: Publica no ramo dados
         run: |

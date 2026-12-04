@@ -7,7 +7,7 @@
  * Cada discurso leva a mesma chave de parlamentar de `votos.json` e `composicao.json` ("camara:<id>", "senado:<código>").
  *
  * Fontes oficiais, sem chave (a coleta fica em `scripts/robos/discursos.ts`): Câmara `/deputados/{id}/discursos`
- * e Senado `/plenario/lista/discursos/{início}/{fim}`. Sem IA e sem dado de usuário: é tudo público.
+ * e Senado `/plenario/lista/discursos/{início}/{fim}`. O assunto vem do Jev no robô (`assunto-jev.ts`) ou da regra; sem dado de usuário: é tudo público.
  *
  * Módulo puro, sem rede e sem o apelido "@/": o robô importa direto (Node lê o .ts) e o Vitest testa.
  * Mantenha a ordem dos campos em `montarDiscurso` igual à de `lerDiscursos`: o arquivo relido tem que sair igual,
@@ -42,7 +42,7 @@ export type Discurso = {
   tipo: string;
   /** O resumo oficial, cortado em MAX_RESUMO caracteres. */
   resumo: string;
-  /** O assunto, pelas regras de `temaDoTexto`; vazio quando nenhuma regra acerta ("geral"). */
+  /** O assunto, pelo Jev (`assunto-jev.ts`) ou, sem ele, pela regra (`temasDoDiscurso`); vazio quando é "Outros assuntos". */
   temas: Tema[];
   /** Link oficial do texto (ou, sem ele, do vídeo). */
   url: string;

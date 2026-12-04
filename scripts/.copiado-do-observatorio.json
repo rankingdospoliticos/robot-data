@@ -4,6 +4,7 @@
   "scripts/robos/emendas.mjs",
   "scripts/robos/quem-decide.ts",
   "src/lib/brasilia/agrupar.ts",
+  "src/lib/brasilia/assunto-jev.ts",
   "src/lib/brasilia/coleta-discursos.ts",
   "src/lib/brasilia/coleta-quem-decide.ts",
   "src/lib/brasilia/coleta.ts",
