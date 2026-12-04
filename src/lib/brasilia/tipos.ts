@@ -256,6 +256,9 @@ export function lerSemana(bruto: Solto, juntar = true): Semana | null {
 
 export const VERSAO_COMPOSICAO = 1;
 
+/** Quem está em exercício: `id` é "camara:<id>" ou "senado:<código>" (a mesma chave de `votos.json`). */
+export type Membro = { id: string; nome: string; partido: string; uf: string };
+
 /** Cadeiras por partido numa Casa, contadas da lista oficial de parlamentares em exercício. */
 export type Bancada = {
   total: number;
@@ -263,12 +266,29 @@ export type Bancada = {
   partidos: { sigla: string; n: number }[];
   fonte: string;
   url: string;
-  /** Leitura (ISO) que trouxe esta contagem; o robô relê a cada execução e só troca quando a contagem muda. */
+  /** Leitura (ISO) que trouxe esta contagem; o robô relê a cada execução e só troca quando a contagem ou os membros mudam. */
   lidoEm: string;
+  /** Quem está em exercício, em ordem de nome; vazio em arquivo antigo (que só tinha a contagem). */
+  membros: Membro[];
 };
 
 /** Casa que nunca respondeu fica null; se falhar depois, o robô mantém o valor anterior dela. */
 export type Composicao = { versao: number; geradoEm: string; camara: Bancada | null; senado: Bancada | null };
+
+const ID_DE_MEMBRO = /^(camara|senado):\d{1,9}$/;
+
+/** Um membro válido (id de parlamentar e nome); partido e UF ausentes viram "Sem partido" e "". Null se inválido. */
+export function lerMembro(v: Solto): Membro | null {
+  const id = typeof v?.id === "string" && ID_DE_MEMBRO.test(v.id) ? v.id : null, nome = texto(v?.nome, 80);
+  return id && nome ? { id, nome, partido: texto(v?.partido, 30) ?? "Sem partido", uf: texto(v?.uf, 2) ?? "" } : null;
+}
+
+/** Em ordem de nome (pt-BR), sem repetir id; a mesma ordem em que o robô grava, para o arquivo relido sair igual. */
+export function ordenarMembros(membros: Membro[]): Membro[] {
+  const porId = new Map<string, Membro>();
+  for (const m of membros) if (!porId.has(m.id)) porId.set(m.id, m);
+  return [...porId.values()].sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR") || a.id.localeCompare(b.id));
+}
 
 export function lerBancada(v: Solto): Bancada | null {
   const total = inteiroOk(v?.total), fonteB = texto(v?.fonte, 120), link = url(v?.url), lidoEm = texto(v?.lidoEm, 40);
@@ -279,7 +299,9 @@ export function lerBancada(v: Solto): Bancada | null {
     if (sigla && n) partidos.push({ sigla, n });
   }
   if (!partidos.length || partidos.reduce((s, p) => s + p.n, 0) !== total) return null;
-  return { total, partidos: partidos.sort((a, b) => b.n - a.n), fonte: fonteB, url: link, lidoEm };
+  // Membro inválido sai; a bancada nunca é rejeitada por causa dos membros (arquivo antigo não os tem).
+  const membros = ordenarMembros(lista(v?.membros).map(lerMembro).filter((m): m is Membro => m !== null));
+  return { total, partidos: partidos.sort((a, b) => b.n - a.n), fonte: fonteB, url: link, lidoEm, membros };
 }
 
 /** null se não tem `geradoEm`; Casa malformada vira null. */

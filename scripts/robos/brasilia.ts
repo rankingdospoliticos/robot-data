@@ -5,7 +5,7 @@
 //  - historico.json: mesma forma, últimos HISTORICO_DIAS dias, mais `cobertura` (período já lido sem
 //    falha) e `stfIgnoradas`. Cada execução busca só a janela curta e junta ao histórico por `id`; sem
 //    histórico que cubra os 90 dias (ou com buraco), faz UMA carga de 90 dias;
-//  - composicao.json: cadeiras por partido na Câmara e no Senado;
+//  - composicao.json: cadeiras por partido e quem está em exercício na Câmara e no Senado;
 //  - stf.json: ministros do STF (no máximo 1 leitura por dia) e a pauta do Plenário mais recente;
 //  - votos.json: o voto de cada deputado e senador nas votações NOMINAIS do Plenário dos últimos HISTORICO_DIAS
 //    dias (formato em src/lib/brasilia/votos.ts). A Câmara vem das mesmas chamadas de /votos que dão o placar;
@@ -45,6 +45,7 @@ import {
 } from "../../src/lib/brasilia/tipos.ts";
 import { conferirItemPauta, contarPartidos, juntarPorId, ligacaoDaFicha, lerMinistrosDoPortal, precisaCarga, processoNaNoticia, type Cobertura } from "../../src/lib/brasilia/coleta.ts";
 import { ligarPautas } from "../../src/lib/brasilia/juntar.ts";
+import { membrosDaCamara, membrosDoSenado, mesmaBancada } from "../../src/lib/brasilia/membros.ts";
 import { juntarVotos, lerVotos, pautasSemVotos, votacaoDaCamara, votacoesDoSenado, votacoesParaLer, type ArquivoVotos, type VotacaoNova } from "../../src/lib/brasilia/votos.ts";
 import { REGRAS_EDITORIAIS } from "../../src/lib/regras.ts";
 import { DIAS_EVENTOS, VERSAO_EVENTOS, eventoDaTramitacaoCamara, eventosDaPautaCamara, eventosDoSenado, juntarEventos, lerEventos, primeiroDia, propostaDoSenado, SIGLAS_EVENTOS, type ArquivoEventos, type Evento, type Leitura } from "../../src/lib/brasilia/eventos.ts";
@@ -538,15 +539,16 @@ async function pautaSTF(antes: PautaSTF | null): Promise<PautaSTF | null> {
 /* ---------------- composição por partido ---------------- */
 
 async function bancadaCamara(): Promise<Bancada> {
-  const siglas: unknown[] = [];
+  const linhas: Solto[] = [];
   let url: string | undefined = `${CAMARA}/deputados?itens=100`;
   for (let pag = 0; url && pag < 20; pag++) {
     const r = await pegar(url);
-    for (const d of lista(r?.dados)) siglas.push(d?.siglaPartido);
+    linhas.push(...lista(r?.dados));
     url = lista(r?.links).find((l) => l?.rel === "next")?.href;
   }
+  const siglas = linhas.map((d) => d?.siglaPartido);
   if (siglas.length < 400) throw new Error(`Câmara: só ${siglas.length} deputados na lista`);
-  return { total: siglas.length, partidos: contarPartidos(siglas), fonte: "Câmara dos Deputados — Dados Abertos", url: `${CAMARA}/deputados`, lidoEm: new Date().toISOString() };
+  return { total: siglas.length, partidos: contarPartidos(siglas), fonte: "Câmara dos Deputados — Dados Abertos", url: `${CAMARA}/deputados`, lidoEm: new Date().toISOString(), membros: membrosDaCamara(linhas) };
 }
 
 async function bancadaSenado(): Promise<Bancada> {
@@ -554,16 +556,16 @@ async function bancadaSenado(): Promise<Bancada> {
   const r = await pegar(url);
   const siglas = lista(r?.ListaParlamentarEmExercicio?.Parlamentares?.Parlamentar).map((p) => p?.IdentificacaoParlamentar?.SiglaPartidoParlamentar);
   if (siglas.length < 70) throw new Error(`Senado: só ${siglas.length} senadores na lista`);
-  return { total: siglas.length, partidos: contarPartidos(siglas), fonte: "Senado Federal — Dados Abertos", url, lidoEm: new Date().toISOString() };
+  return { total: siglas.length, partidos: contarPartidos(siglas), fonte: "Senado Federal — Dados Abertos", url, lidoEm: new Date().toISOString(), membros: membrosDoSenado(r) };
 }
 
-/** Casa que falhou mantém a anterior; contagem igual à anterior mantém a anterior (com o `lidoEm` dela). */
+/** Casa que falhou mantém a anterior; contagem e membros iguais aos anteriores mantêm a anterior (com o `lidoEm` dela). Troca de suplente mantém a contagem e muda os membros, então grava. */
 async function composicao(antes: Composicao | null): Promise<Composicao> {
   const ler = async (nome: string, f: () => Promise<Bancada>, velha: Bancada | null) => {
     try {
       const nova = await f();
-      console.log(`${nome}: ${nova.total} cadeiras, ${nova.partidos.length} partidos`);
-      return velha && velha.total === nova.total && JSON.stringify(velha.partidos) === JSON.stringify(nova.partidos) ? velha : nova;
+      console.log(`${nome}: ${nova.total} cadeiras, ${nova.partidos.length} partidos, ${nova.membros.length} nomes`);
+      return velha && mesmaBancada(velha, nova) ? velha : nova;
     } catch (e) { console.warn(`Composição ${nome} falhou: ${(e as Error).message}`); return velha; }
   };
   return {
