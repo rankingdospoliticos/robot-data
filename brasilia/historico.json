@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-03T23:28:23.847Z",
+ "geradoEm": "2026-12-04T03:22:39.372Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-04",
-  "fim": "2026-12-03"
+  "inicio": "2026-09-05",
+  "fim": "2026-12-04"
  },
  "pautas": [
   {
@@ -986,6 +986,158 @@
     ],
     "senadoIniciou": false
    }
+  },
+  {
+   "id": "camara:2562481",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "sigla": "PL",
+   "numero": 4675,
+   "ano": 2025,
+   "identificacao": "PL 4675/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562481",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003060",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473.",
+   "destino": null,
+   "placar": {
+    "sim": 311,
+    "nao": 160,
+    "abstencao": 2
+   },
+   "etapas": [
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473.",
+     "placar": {
+      "sim": 311,
+      "nao": 160,
+      "abstencao": 2
+     }
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitada a Emenda de Plenário nº 21.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitada a Emenda de Plenário nº 26.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitada a Emenda de Plenário nº 29.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitada a Emenda de Plenário nº 12.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitada a Emenda de Plenário nº 24.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Mantido o texto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de…",
+   "texto": {
+    "titulo": "Empresas digitais com relevância sistêmica poderão ter regras especiais de concorrência",
+    "abertura": "Empresas digitais poderão receber obrigações especiais de concorrência, definidas pelo Cade. A Câmara dos Deputados aprovou a medida, que ainda precisa de outras etapas.",
+    "detalhes": "A medida altera a Lei nº 12.529, de 2011, a Lei de Defesa da Concorrência, para tratar de empresas digitais com relevância sistêmica. Ela também cria a Superintendência de Mercados Digitais, dentro do Cade. A subemenda substitutiva foi aprovada por votação nominal, com 311 votos a favor, 160 contra e 2 abstenções. Cinco emendas de plenário foram rejeitadas, o texto foi mantido e a redação final foi aprovada por votação simbólica."
+   },
+   "glossario": [
+    {
+     "termo": "Cade",
+     "explicacao": "Conselho Administrativo de Defesa Econômica, órgão que cuida da concorrência entre empresas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "relevância sistêmica",
+     "explicacao": "Importância tão grande de uma empresa que o seu funcionamento afeta o mercado como um todo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "emenda de plenário",
+     "explicacao": "Mudança proposta por um deputado durante a votação no plenário da Câmara.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "67f69fcf93f04b9b07fd07b1cc8414ff"
   },
   {
    "id": "camara:2636164",
@@ -3474,6 +3626,302 @@
    "hash": "87d7d2e2201f7c3d87c00584e9c618fe"
   },
   {
+   "id": "camara:110593",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "sigla": "PL",
+   "numero": 724,
+   "ano": 2003,
+   "identificacao": "PL 724/2003",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=110593",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=124587",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.841, de 2017,  adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.841, de 2017,  adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovada a Redação Final assinada pela relator, Dep. Tião Medeiros (PP-PR).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\"…",
+   "texto": {
+    "titulo": "Câmara arquiva ideia que proíbe tratores em rodovias federais à noite",
+    "abertura": "A regra proibia tratores nas rodovias federais depois das 18 horas e dava pena de reclusão a quem dirigisse sob efeito de álcool. A Câmara arquivou essa ideia e separou-a do PL 8.841/2017, que teve uma subemenda aprovada em Plenário.",
+    "detalhes": "O PL 724/2003 tinha três pontos: proibir tratores nas rodovias federais depois das 18 horas; trocar a pena de quem dirige sob influência de álcool para pena de reclusão; e aumentar a pena se houver homicídio ou lesão corporal. As duas votações foram simbólicas, sem registro de voto de cada deputado. Em 3 de dezembro de 2026, o Plenário aprovou a subemenda ao PL 8.841/2017 e a redação final, assinada pelo deputado Tião Medeiros (PP-PR). Depois disso, o PL 724/2003 foi arquivado."
+   },
+   "glossario": [
+    {
+     "termo": "pena de reclusão",
+     "explicacao": "Tipo de pena de prisão, mais grave que a detenção.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "lesão corporal",
+     "explicacao": "Ferimento ou dano ao corpo de uma pessoa causado por outra.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "subemenda substitutiva",
+     "explicacao": "Mudança que troca o texto de outra proposta por um texto novo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "653ba09b2ceb79018fafd19e20d6151a"
+  },
+  {
+   "id": "camara:2448532",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "sigla": "PL",
+   "numero": 2826,
+   "ano": 2024,
+   "identificacao": "PL 2826/2024",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448532",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2453342",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 2.826, de 2024, da Comissão de Constituição e Justiça e de Cidadania.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.826, de 2024, da Comissão de Constituição e Justiça e de Cidadania.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro…",
+   "texto": {
+    "titulo": "Usar barco ou avião em ato violento pode virar crime",
+    "abertura": "Dirigir aeronave sem licença passaria a ser crime, e usar barco ou avião em ato violento também. A Câmara aprovou um substitutivo por votação simbólica; agora aguarda a designação de relator na comissão.",
+    "detalhes": "O texto altera o artigo 261 do Código Penal e cria o artigo 261-A. Também revoga os artigos 33 e 35 da Lei das Contravenções Penais. A votação foi simbólica, sem registro do voto de cada deputado e sem placar. A proposta segue para a Comissão de Constituição e Justiça e de Cidadania, que ainda não tem relator designado."
+   },
+   "glossario": [
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "7b5de5a403d2dc162e0eafd3e73d1a43"
+  },
+  {
+   "id": "camara:2462635",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "sigla": "PL",
+   "numero": 3965,
+   "ano": 2024,
+   "identificacao": "PL 3965/2024",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462635",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2485562",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+   "texto": {
+    "titulo": "Escolas teriam feriado em outubro para homenagear professores",
+    "abertura": "Escolas deixariam de ter aula no dia de homenagem aos professores e profissionais de educação. A Câmara dos Deputados aprovou a mudança, e o texto vai ao Senado Federal.",
+    "detalhes": "A proposta cria o feriado escolar e o Dia Nacional dos Professores, Professoras e Profissionais de Educação, em outubro. Quatro requerimentos foram rejeitados antes da votação do substitutivo da Comissão de Educação, aprovado por votação simbólica, sem placar registrado. A redação final, assinada pela relatora Dep. Dandara (PT-MG), também foi aprovada de forma simbólica. Agora, a matéria segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "feriado escolar",
+     "explicacao": "Dia em que as escolas não têm aula, mas a data não é feriado para todo o país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "58162fc7fe0424d6b179ef5e3d1d8697"
+  },
+  {
+   "id": "camara:2629121",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "sigla": "PL",
+   "numero": 2653,
+   "ano": 2026,
+   "identificacao": "PL 2653/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629121",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3139571",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Projeto de Lei nº 2.653, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-03",
+     "descricao": "Aprovado o Projeto de Lei nº 2.653, de 2026.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995",
+   "texto": {
+    "titulo": "Jogadoras da Seleção Feminina de 1995 passam a ter direito a prêmio",
+    "abertura": "As jogadoras da Seleção Brasileira que disputou a Copa do Mundo Feminina de 1995 passam a receber um prêmio. A Câmara dos Deputados aprovou a medida, que agora vai à sanção.",
+    "detalhes": "A medida trata da concessão de prêmio às jogadoras da Seleção Brasileira de Futebol Feminino na Copa do Mundo Feminina FIFA de 1995. Não há valor nem regras de pagamento descritos. Antes da votação final, três requerimentos foram rejeitados. Depois, o texto foi aprovado em votação simbólica, sem registro do voto de cada parlamentar. Em seguida, o texto segue para sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "c725242b6f29d8dab296521b62eba04d"
+  },
+  {
    "id": "camara:2336566",
    "casa": "Câmara",
    "data": "2026-12-02",
@@ -4212,16 +4660,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 351,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui a Força Nacional do Sistema Único de Saúde (FN-SUS)",
    "texto": {
     "titulo": "Cria Força Nacional para epidemias e desastres no SUS",
@@ -4265,7 +4703,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e00bc87506859a9ef280eec778025cbf"
+   "hash": "e00bc87506859a9ef280eec778025cbf",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 351,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172474",
@@ -4296,16 +4744,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1257,
-      "ano": 2021
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), para assegurar o…",
    "texto": {
     "titulo": "Idosos ganham acesso garantido a tecnologias de saúde mental e cognitiva",
@@ -4334,7 +4772,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a376143117129f85ae48ea99a991522f"
+   "hash": "a376143117129f85ae48ea99a991522f",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1257,
+      "ano": 2021
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2253448",
@@ -11671,10 +12119,12 @@
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-03"
+  "fim": "2026-12-04"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
+  "dd517434659a2a50300ea65c5fb333e1",
+  "1bd2eb4f5ee6c8a485f93d4050b84326",
   "3da80eccf75dfad3c44a1655232ba811",
   "9cd7f161be0cf2428fbf6912362cf1d4",
   "3c4f691fa49e0c121671f61874b4eaed",
@@ -11682,8 +12132,6 @@
   "271a30b44fb35cda54f95e7c9f83fb70",
   "c1bfa6d9fe34eff7f799b9a3942e0989",
   "8d33298ec7f083607c032197fa84b3ee",
-  "1bd2eb4f5ee6c8a485f93d4050b84326",
-  "dd517434659a2a50300ea65c5fb333e1",
   "bfd3fa16a3caaeb6bc638fabc13ba577",
   "7a95a7899b530c853b8fe6a384135324",
   "56724f83c721967b504e665b23303182",
