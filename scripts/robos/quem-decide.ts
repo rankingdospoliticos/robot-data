@@ -17,7 +17,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import {
-  comissaoDaCamara, comissaoDoSenado, comissoesPermanentesDoSenado, frenteDaCamara, juntarQuemDecide, lideresDaCamara, lideresDoSenado,
+  comDadosDosMembros, dadosDosMembros, comissaoDaCamara, comissaoDoSenado, comissoesPermanentesDoSenado, frenteDaCamara, juntarQuemDecide, lideresDaCamara, lideresDoSenado,
   orgaoDaReuniao, partidosDosMembros, propostasNaPauta, relatoriaDoSenado, relatoriaNaPautaDaCamara, type Lidas,
 } from "../../src/lib/brasilia/coleta-quem-decide.ts";
 import { lerEventos } from "../../src/lib/brasilia/eventos.ts";
@@ -239,7 +239,8 @@ async function main() {
 
   const partes = [...Object.values(lidas)].flatMap((p) => Object.values(p ?? {}));
   const lidasComSucesso = partes.filter((x) => x != null).length;
-  const novo = juntarQuemDecide(antes, lidas, agora);
+  // Partido e UF de cada pessoa = os da lista de quem está em exercício (a mesma das outras telas do site).
+  const novo = juntarQuemDecide(antes, comDadosDosMembros(lidas, dadosDosMembros(lerComposicao(lerJson(ARQ_COMPOSICAO)))), agora);
 
   mkdirSync(dirname(ARQ_SAIDA), { recursive: true });
   const corpo = serializarQuemDecide(novo);

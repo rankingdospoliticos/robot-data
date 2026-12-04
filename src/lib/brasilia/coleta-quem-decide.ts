@@ -288,6 +288,29 @@ export function partidosDosMembros(composicao: { camara?: { membros?: readonly {
   return m;
 }
 
+/** Partido e UF de quem está em exercício nas duas Casas (`membros` de `composicao.json`), pela chave ("camara:<id>", "senado:<código>"). */
+export function dadosDosMembros(
+  composicao: Partial<Record<"camara" | "senado", { membros?: readonly { id: string; partido: string; uf: string }[] } | null>> | null | undefined,
+): Map<string, { partido: string; uf: string }> {
+  const m = new Map<string, { partido: string; uf: string }>();
+  for (const casa of [composicao?.camara, composicao?.senado])
+    for (const x of casa?.membros ?? []) if (x.partido && x.partido !== "Sem partido") m.set(x.id, { partido: x.partido, uf: x.uf });
+  return m;
+}
+
+/**
+ * Troca partido e UF de cada pessoa lida (`{ chave, nome, partido, uf }`, em qualquer nível) pelos da lista de quem está em
+ * exercício, a mesma que o resto do site usa: a lista de membros das comissões da Câmara corta "REPUBLICANOS" em "REPUBLIC",
+ * e o Senado às vezes não informa partido nem UF do presidente. Quem não está na lista fica como veio. A ordem dos campos não muda.
+ */
+export function comDadosDosMembros<T>(x: T, membros: ReadonlyMap<string, { partido: string; uf: string }>): T {
+  if (Array.isArray(x)) return x.map((y) => comDadosDosMembros(y, membros)) as T;
+  if (!x || typeof x !== "object") return x;
+  const o = Object.fromEntries(Object.entries(x).map(([k, v]) => [k, comDadosDosMembros(v, membros)]));
+  const m = typeof o["chave"] === "string" && "partido" in o ? membros.get(o["chave"]) : undefined;
+  return (m ? { ...o, partido: m.partido, uf: m.uf || o["uf"] } : o) as T;
+}
+
 /** O código da reunião no id do evento de pauta da Câmara (`camara:<proposição>:pauta:<reunião>`), ou null. */
 export const reuniaoDoEvento = (id: string): string | null => /^camara:[1-9]\d*:pauta:([1-9]\d*)$/.exec(id)?.[1] ?? null;
 
