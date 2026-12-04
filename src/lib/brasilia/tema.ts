@@ -160,6 +160,27 @@ export function temaDoTexto(texto: string): Tema {
   return acerta(ASSUNTOS, semAcento(texto)) ?? "geral";
 }
 
+/** Até onde vai o começo de um texto longo, que conta em dobro em `temaPorPontos`. */
+const COMECO = 140;
+
+/**
+ * Tema de um texto longo que cita vários assuntos (resumo de discurso): cada palavra das regras de ASSUNTOS conta um ponto,
+ * em dobro se estiver no começo, que costuma dizer o assunto principal; vence o tema com mais pontos e, no empate, o que vem
+ * antes na ordem das regras. Em `temaDoTexto` a primeira regra que acerta decide, o que serve a ementa curta, mas num resumo
+ * um "Supremo Tribunal Federal" de passagem levava ao tema de justiça um discurso sobre a escala 6x1. `geral` sem nenhum ponto.
+ */
+export function temaPorPontos(texto: string): Tema {
+  const t = semAcento(texto);
+  const pontos = new Map<Tema, number>();
+  for (const r of ASSUNTOS)
+    for (const m of t.matchAll(new RegExp(r.palavras.source, "g")))
+      pontos.set(r.tema, (pontos.get(r.tema) ?? 0) + ((m.index ?? 0) < COMECO ? 2 : 1));
+  let melhor: Tema = "geral";
+  let max = 0;
+  for (const [tema, n] of pontos) if (n > max) [melhor, max] = [tema, n];
+  return melhor;
+}
+
 /** Tema de uma decisão do Plenário do STF: título simples e título oficial da notícia. */
 export const temaDaDecisao = (d: Pick<DecisaoSTF, "texto" | "tituloOficial">): Tema =>
   temaDoTexto(`${d.texto?.titulo ?? ""} ${d.tituloOficial}`);

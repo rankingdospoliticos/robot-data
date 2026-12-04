@@ -1,10 +1,13 @@
 [
   "scripts/robos/brasilia.ts",
+  "scripts/robos/discursos.ts",
   "scripts/robos/emendas.mjs",
   "scripts/robos/quem-decide.ts",
   "src/lib/brasilia/agrupar.ts",
+  "src/lib/brasilia/coleta-discursos.ts",
   "src/lib/brasilia/coleta-quem-decide.ts",
   "src/lib/brasilia/coleta.ts",
+  "src/lib/brasilia/discursos.ts",
   "src/lib/brasilia/editorial.ts",
   "src/lib/brasilia/eventos.ts",
   "src/lib/brasilia/glossario.ts",

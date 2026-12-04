@@ -1,0 +1,77 @@
+name: Dados de discursos no Plenário
+
+# Lê as listas oficiais de discursos da Câmara e do Senado e publica brasilia/discursos.json no ramo "dados":
+#  - os discursos dos últimos 21 dias que já têm o resumo oficial (o resumo da Câmara chega alguns dias depois do
+#    discurso: o robô relê a janela inteira a cada execução e o discurso entra quando o resumo sai);
+#  - de cada um: parlamentar, tipo, assunto e o link oficial do texto. Não guarda transcrição.
+# Câmara: uma chamada por deputado em exercício (a lista vem de brasilia/composicao.json, que o workflow de
+# Brasília publica no mesmo ramo); Senado: uma chamada para o período.
+# Roda uma vez por dia, às 7h10 de Brasília.
+# Sem chave, sem IA e sem dado de usuário. Casa que falha mantém a anterior; se nada mudou, o arquivo sai igual e
+# o ramo não ganha commit.
+
+on:
+  schedule:
+    - cron: "10 10 * * *" # 7h10 de Brasília
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    # Sem src/**: um push que mexe em src/** já dispara os outros robôs no mesmo grupo de concorrência, e o GitHub
+    # cancela a execução que fica esperando. O código que este robô importa de src/ muda junto com o script.
+    paths:
+      - scripts/robos/discursos.ts
+      - .github/workflows/dados-discursos.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-dados # o mesmo dos outros robôs: um de cada vez no ramo dados
+  cancel-in-progress: false
+
+jobs:
+  discursos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20 # uma execução leva cerca de 2 minutos (uma chamada por deputado, 4 ao mesmo tempo)
+    steps:
+      # Ações fixadas pelo commit (não pela etiqueta, que pode ser movida): este job escreve no repositório.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22.x" # 22.18+ lê o .ts direto
+
+      - name: Prepara o ramo de dados
+        run: |
+          git config user.name "robot-data-bot"
+          git config user.email "robot-data-bot@users.noreply.github.com"
+          if git fetch origin dados:dados 2>/dev/null; then
+            git worktree add ../dados dados
+          else
+            git worktree add --detach ../dados
+            cd ../dados
+            git checkout --orphan dados
+            git rm -rf --quiet . || true
+          fi
+
+      - name: Coleta e escreve
+        run: node scripts/robos/discursos.ts --saida ../dados/brasilia/discursos.json --composicao ../dados/brasilia/composicao.json
+
+      - name: Publica no ramo dados
+        run: |
+          cd ../dados
+          git add brasilia/discursos.json
+          if git diff --cached --quiet; then
+            echo "Sem mudanças."
+            exit 0
+          fi
+          git commit -m "dados: discursos $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # Outros robôs também publicam neste ramo (emendas/, brasilia/): rebase sobre a versão mais nova antes do push.
+          for i in 1 2 3; do
+            if git ls-remote --exit-code --heads origin dados >/dev/null; then
+              git pull --rebase origin dados
+            fi
+            git push origin dados && exit 0
+            sleep 5
+          done
+          exit 1
