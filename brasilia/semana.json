@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T15:30:53.603Z",
+ "geradoEm": "2026-12-04T17:07:29.313Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -1116,14 +1116,19 @@
    ],
    "tituloEmenta": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças…",
    "texto": {
-    "titulo": "Famílias com crianças ou câncer podem ganhar prioridade em moradia",
-    "abertura": "Famílias com crianças, adolescentes ou pessoas com câncer podem ter prioridade no Minha Casa, Minha Vida. A Câmara dos Deputados aprovou a mudança, e o texto segue agora para o Senado Federal.",
-    "detalhes": "Os deputados aprovaram um substitutivo, que é um texto novo para trocar o original. A votação foi simbólica, sem registro do voto de cada deputado. Depois, aprovaram a redação final. A mudança segue para o Senado Federal."
+    "titulo": "Famílias com crianças ou câncer têm prioridade no Minha Casa, Minha Vida",
+    "abertura": "Famílias com crianças, adolescentes ou pessoas com câncer teriam prioridade para conseguir casa no Minha Casa, Minha Vida. A Câmara aprovou o texto e ele segue para o Senado.",
+    "detalhes": "O texto altera uma lei federal. A Câmara aprovou um substitutivo, que é um texto novo para trocar o original, em votação simbólica, sem registro de voto de cada parlamentar. A redação final também foi aprovada, em 2 de dezembro de 2026. Agora o texto segue para o Senado."
    },
    "glossario": [
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -1142,7 +1147,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "bf63e8dc27da619241ad7ac31830f272"
+   "hash": "d80cc3ed0c0b31e2e3ed09e924a04a18"
   },
   {
    "id": "camara:2628054",
@@ -1175,9 +1180,9 @@
    ],
    "tituloEmenta": "Institui a Política Nacional Integrada de Autonomia Econômica, Empreendedorismo e Inserção Produtiva de Mulheres, denominada “Mulheres em Movimento”",
    "texto": {
-    "titulo": "Política nacional quer ampliar renda e negócios de mulheres",
-    "abertura": "Ela busca autonomia financeira, emprego e empreendedorismo para mulheres, inclusive rurais, e prevê percentual mínimo de mão de obra feminina em editais de licitação. A Câmara dos Deputados aprovou a proposta por votação simbólica, e ela segue ao Senado Federal.",
-    "detalhes": "O texto altera a Lei Orgânica da Assistência Social, a Lei 13.999 de 2020, a Lei 14.133 de 2021 (Lei de Licitações), a Lei 14.995 de 2024 e a Lei 8.029 de 1990. Também trata de auxílio financeiro, do Programa Nacional de Apoio às Microempresas e Empresas de Pequeno Porte (Pronampe) e do Benefício de Prestação Continuada (BPC). A votação foi simbólica, sem registro de voto de cada deputado, em 2 de dezembro de 2026, com a aprovação de um substitutivo da Comissão de Defesa dos Direitos da Mulher e da redação final. Agora, a proposta vai ao Senado Federal."
+    "titulo": "Mulheres em Movimento: programa busca autonomia financeira e negócios para mulheres",
+    "abertura": "A nova política prevê formação profissional, apoio ao empreendedorismo rural e percentual mínimo de mão de obra feminina em licitações públicas. A Câmara aprovou o texto por votação simbólica, e ele segue para o Senado.",
+    "detalhes": "O texto altera as Leis nº 8.742 de 1993, 13.999 de 2020, 14.133 de 2021, 14.995 de 2024 e 8.029 de 1990. Ele trata da continuidade do pagamento do Benefício de Prestação Continuada (BPC) e de auxílio financeiro ligado ao Pronampe, ao Programa Acredita no Primeiro Passo e ao Sebrae. A votação foi simbólica, sem registro do voto de cada deputado, e a redação final também foi aprovada dessa forma. A situação atual é de espera pela apreciação do Senado Federal."
    },
    "glossario": [
     {
@@ -1187,17 +1192,22 @@
     },
     {
      "termo": "Benefício de Prestação Continuada (BPC)",
-     "explicacao": "Benefício mensal pago pelo governo a idosos e pessoas com deficiência de baixa renda.",
+     "explicacao": "Ajuda mensal do governo para pessoas idosas ou com deficiência que têm baixa renda.",
      "fonte": "ia"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
+     "termo": "Pronampe",
+     "explicacao": "Programa federal que oferece apoio financeiro a micro e pequenas empresas.",
+     "fonte": "ia"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1211,7 +1221,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "74a994600cbe850a41da90e68f507236"
+   "hash": "354e3b6b5754fd5dcf6cf9a128ff3760"
   },
   {
    "id": "camara:2642095",
@@ -1397,9 +1407,9 @@
    },
    "tituloEmenta": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de…",
    "texto": {
-    "titulo": "Fica proibido mudar a Bíblia e pregação ganha garantia no país",
-    "abertura": "Ninguém poderá mudar, tirar ou acrescentar palavras nos capítulos e versículos da Bíblia. O Senado aprovou a medida, e ela segue para sanção.",
-    "detalhes": "O projeto também garante a pregação do conteúdo da Bíblia em todo o território nacional. Em 2 de dezembro de 2026, o Senado aprovou pedido de urgência e depois o projeto, com a Emenda nº 2, de redação. A votação foi simbólica, então não há registro de voto de cada senador. A redação final também foi aprovada, e a matéria vai à sanção."
+    "titulo": "Bíblia não poderá ser alterada e pregação fica garantida no país",
+    "abertura": "Se virar lei, nenhuma palavra da Bíblia poderá ser mudada, retirada ou acrescentada, e a pregação do seu conteúdo fica garantida em todo o país. O Senado aprovou a medida, que agora vai à sanção.",
+    "detalhes": "O PL 4606/2019 proíbe qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de seus capítulos e versículos. A urgência foi aprovada de forma simbólica, e o projeto também passou por votação simbólica, com a Emenda nº 2, de redação. A redação final foi aprovada no mesmo dia, e a matéria vai à sanção."
    },
    "glossario": [
     {
@@ -1408,8 +1418,18 @@
      "fonte": "curado"
     },
     {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -1433,7 +1453,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5abae75d233aaec3f862947482b9f2ec"
+   "hash": "ae6c5596141b829853cae609a52826c3"
   },
   {
    "id": "senado:163448",
