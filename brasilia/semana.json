@@ -1,9 +1,9 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T03:22:39.372Z",
+ "geradoEm": "2026-12-04T10:46:39.330Z",
  "fontes": {
   "camara": "ok",
-  "senado": "ok",
+  "senado": "falhou",
   "stf": "ok"
  },
  "modelo": "claude-haiku-5-5",
@@ -149,16 +149,6 @@
      }
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PEC",
-      "numero": 1,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal…",
    "texto": {
     "titulo": "Repasses ao DF passam a ser corrigidos todo ano pela receita da União",
@@ -182,7 +172,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "63821b2aa6baa8e54aceb8e61988e685"
+   "hash": "63821b2aa6baa8e54aceb8e61988e685",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 1,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:174061",
@@ -232,16 +232,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6461,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
     "titulo": "Estatuto do Aprendiz cria regras para contratar jovens e pessoas com deficiência",
@@ -295,7 +285,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "46872022944554a6512892a7100569d1"
+   "hash": "46872022944554a6512892a7100569d1",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6461,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2562481",
@@ -560,10 +560,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00",
    "texto": {
     "titulo": "Governo recebe R$ 360 milhões para ajudar população atingida por eventos extremos",
@@ -587,7 +583,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "71d24277b382cfd9f3c951d8b78e8966"
+   "hash": "71d24277b382cfd9f3c951d8b78e8966",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175455",
@@ -613,10 +613,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência…",
    "texto": {
     "titulo": "Ministérios recebem R$ 925 milhões extras para combater efeitos do El Niño",
@@ -645,7 +641,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "065681133963bc1ebbd3b4f75d38037a"
+   "hash": "065681133963bc1ebbd3b4f75d38037a",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176004",
@@ -671,10 +671,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00",
    "texto": {
     "titulo": "Governo abre R$ 6,5 bilhões para financiar exportadores e fornecedores",
@@ -703,7 +699,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f7a325cc64b8928a3f9d40bf8a454f71"
+   "hash": "f7a325cc64b8928a3f9d40bf8a454f71",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:110593",
@@ -1380,16 +1380,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4606,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de…",
    "texto": {
     "titulo": "Fica proibido mudar a Bíblia e pregação ganha garantia no país",
@@ -1428,7 +1418,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5abae75d233aaec3f862947482b9f2ec"
+   "hash": "5abae75d233aaec3f862947482b9f2ec",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4606,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:163448",
@@ -1454,16 +1454,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3446,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre…",
    "texto": {
     "titulo": "Equoterapia poderá entrar no SUS como prática integrativa e complementar",
@@ -1492,7 +1482,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "41d1f0300f9e7447b8170a27641f21f1"
+   "hash": "41d1f0300f9e7447b8170a27641f21f1",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3446,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2643429",
@@ -1815,10 +1815,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Denomina “Senado Cultural – Senador Eunício Oliveira” o espaço do Senado Federal atualmente denominado Senado Cultural, situado no…",
    "texto": {
     "titulo": "Senado passa a chamar seu espaço cultural de Senado Cultural – Senador Eunício Oliveira",
@@ -1857,7 +1853,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b77aaae0501b75c0b6324d67deabade8"
+   "hash": "b77aaae0501b75c0b6324d67deabade8",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   }
  ],
  "stf": [
