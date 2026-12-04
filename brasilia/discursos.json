@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T17:09:16.984Z",
+ "geradoEm": "2026-12-04T17:22:09.502Z",
  "periodo": {
   "inicio": "2026-10-06",
   "fim": "2026-12-04"
@@ -20,7 +20,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada repudiou a aprovação extrapauta, pelo Senado Federal, de Projeto de Lei nº 2.896, de 2022, que altera a Lei nº 13.303, de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com…",
    "temas": [
-    "contas"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -236,7 +236,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado agradeceu as homenagens recebidas dos colegas de bancada e relembrou sua trajetória pessoal e política, desde o trabalho como jornaleiro e a eleição como Vereador aos 18 anos até a chegada ao Senado Federal. Celebrou o crescimento do Partido NOVO, que contará com dez Deputados Federais e…",
    "temas": [
-    "trabalho"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -828,7 +828,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada criticou o Projeto de Lei nº 4.887, de 2023, que cria protocolo escolar antirracista, argumentando que o analfabetismo funcional é o que realmente vitima os negros. Também anunciou projeto que cria um plano nacional de combate ao analfabetismo funcional, ressaltando que o problema não…",
    "temas": [
-    "educacao"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1134,7 +1134,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu o Projeto de Lei nº 4.887, de 2023, que cria o Protocolo de Acolhimento e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do País. Em seguida, criticou o projeto por considerar que a proposta apresentava exageros e possíveis…",
    "temas": [
-    "educacao"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1224,7 +1224,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado parabenizou a Deputada Iza Arruda, Relatora do Projeto de Lei nº 5.542, de 2026, sobre monitoração eletrônica de agressores como medida protetiva de urgência, com previsão de alertas sonoros e luminosos e proteção às vítimas de violência doméstica. Ademais, agradeceu à Parlamentar por ter…",
    "temas": [
-    "seguranca"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1242,7 +1242,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado manifestou apoio ao Projeto de Lei nº 5.542, de 2026, sobre a monitoração eletrônica de agressores como medida protetiva de urgência, com previsão de alertas sonoros e luminosos e proteção às vítimas de violência doméstica. Em seguida, parabenizou o autor e a Relatora da proposta. Além…",
    "temas": [
-    "seguranca"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1296,7 +1296,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu favoravelmente o Projeto de Lei nº 5.542, de 2026, que estabelece requisitos mínimos para a monitoração eletrônica como medida protetiva de urgência prevista na Lei Maria da Penha. Questionou, contudo, a eficácia da referida lei diante do expressivo aumento dos casos de…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1332,7 +1332,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou os Parlamentares que invocam a imunidade parlamentar para justificar manifestações irresponsáveis e defendeu a responsabilização dos agentes políticos por suas declarações. Além disso, reprovou a postura de uma Deputada eleita por São Paulo que negou a existência do feminicídio…",
    "temas": [
-    "direitos"
+    "trabalho"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1458,7 +1458,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado saudou a presença, no Congresso Nacional, de Bira Nobre, Presidente da União Nacional dos Transportadores Autônomos de Cargas — UNITAC no Estado do Espírito Santo. Parabenizou o dirigente pela dedicação à categoria e ressaltou a importância dos caminhoneiros para o País.",
    "temas": [
-    "economia"
+    "cidades"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1494,7 +1494,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado manifestou solidariedade ao Deputado Marcel van Hattem em face do processo em tramitação no Supremo Tribunal Federal — STF. Defendeu a prerrogativa da imunidade parlamentar, prevista no art. 53 da Constituição Federal, e sustentou que a restrição à liberdade de manifestação dos…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1710,7 +1710,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado defendeu a aprovação da Proposta de Emenda à Constituição (PEC) nº 44, de 2023, a chamada PEC das Tragédias, para destinar parte dos recursos das emendas individuais e de bancadas estaduais e do orçamento da União a ações de prevenção, mitigação, preparação, resposta e recuperação de…",
    "temas": [
-    "estado"
+    "ambiente"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1944,7 +1944,7 @@
    "tipo": "Discurso encaminhado",
    "resumo": "O Deputado destacou a importância da aprovação do Projeto de Lei nº 2.475, de 2025, de autoria do Deputado Célio Studart, na forma do substitutivo do Deputado Delegado Matheus Laiola, que enquadra como crime hediondo os maus-tratos dolosos contra cães e gatos que resultem na morte do animal, nas…",
    "temas": [
-    "seguranca"
+    "ambiente"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2140,7 +2140,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado manifestou apoio à vitória do Presidente Lula no ajuste fiscal, ressaltando que divergências internas do Partido dos Trabalhadores (PT) são naturais em um partido com três milhões de filiados. Em seguida, reconhecendo ser prerrogativa exclusiva do Presidente da República a indicação de…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2230,7 +2230,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado celebrou os dois anos da Política Nacional de Cuidados do Governo Lula e defendeu a responsabilidade do Estado na assistência à população. Na oportunidade, destacou a criação de vagas em creches, o Programa Mulheres Mil + Cuidados, o fortalecimento do atendimento domiciliar integrado do…",
    "temas": [
-    "saude"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2752,7 +2752,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu o Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ), manifestando discordância em relação ao projeto, segundo dois argumentos principais: a ausência de trânsito em julgado da decisão sobre o…",
    "temas": [
-    "direitos"
+    "cidades"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2860,7 +2860,7 @@
    "tipo": "Parecer",
    "resumo": "A Deputada apresentou parecer favorável ao Projeto de Lei nº 7.103, de 2014, que propõe a alteração do Estatuto da Igualdade Racial (Lei 12.288/2010) para tornar obrigatória a inclusão do quesito cor ou raça em todos os prontuários, registros e cadastramentos individuais do Sistema de Informação em…",
    "temas": [
-    "saude"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3002,7 +3002,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado abordou a inadimplência no crédito rural e os resultados financeiros do Banco do Brasil no terceiro trimestre de 2026. Ainda sobre o assunto, citou a carteira de agronegócio de R$ 413 bilhões, com queda de 4,3% em relação ao trimestre anterior, e a taxa de inadimplência superior a 90…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3056,7 +3056,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado questionou a ordem de chamada dos inscritos para discursar e pediu à Câmara que verificasse o sistema de registro. Em seguida, criticou a aprovação de recursos para o Governo Federal e afirmou que o déficit das contas públicas chegaria a R$ 150 bilhões, em contraste com o saldo positivo…",
    "temas": [
-    "saude"
+    "trabalho"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3074,7 +3074,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado agradeceu ao Governador da Bahia, Jerônimo Rodrigues, e às equipes do Governo Estadual pelo apoio à realização da micareta de Feira de Santana (BA), promovida pela primeira vez no mês de novembro. Celebrou o êxito do evento e ressaltou sua importância cultural, econômica e social para o…",
    "temas": [
-    "economia"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3128,7 +3128,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada celebrou a aprovação, pela Comissão de Constituição e Justiça e de Cidadania — CCJC, do Projeto de Lei nº 1.995, de 2020, de sua coautoria, que estabelece as atividades religiosas como essenciais em períodos de crise e calamidade pública. Destacou a importância da manutenção do…",
    "temas": [
-    "seguranca"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3344,7 +3344,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada agradeceu ao eleitorado baiano por sua reeleição como Deputada Federal mais votada do Estado. Reafirmou seu compromisso com o combate à violência contra a mulher e com a reindustrialização do País. Celebrou a reeleição do Governador Jerônimo Rodrigues e do Presidente Lula. Ademais…",
    "temas": [
-    "direitos"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3450,7 +3450,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado manifestou respeito pela Deputada Clarícia Tércio, mas contestou suas críticas ao culto em ação de graças pela vitória do Presidente Lula. Afirmou que evangélicos que votaram em Lula também têm o direito de agradecer a Deus por sua eleição, assim como os eleitores de Jair Bolsonaro…",
    "temas": [
-    "estado"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3486,7 +3486,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada criticou a realização de um culto em Pernambuco em comemoração à vitória do Presidente Lula. Questionou a iniciativa diante dos cortes orçamentários que atingiram R$ 10 bilhões na saúde e afetaram também a educação. Acusou integrantes do PT de adotarem, durante a campanha, discursos sobre…",
    "temas": [
-    "saude"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3522,7 +3522,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada defendeu a aprovação do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico, o qual pode melhorar as…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3792,7 +3792,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado agradeceu à Câmara dos Deputados, ao Presidente Hugo Motta, ao Líder Pedro Lucas Fernandes e aos consultores da Casa pelo apoio na relatoria de Projeto de Lei Complementa nº 299, de 2026, de grande relevância para o povo brasileiro, o Governo Federal, Estados e Municípios. Afirmou ter…",
    "temas": [
-    "trabalho"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3882,7 +3882,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada favoravelmente ao artigo 6º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3918,7 +3918,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado parabenizou a condução dos trabalhos pelo Presidente da sessão e destacou a aprovação do Projeto de Lei Complementar nº 299, de 2026, que representa um ajuste fiscal de quase 50 bilhões de reais, qualificando-a como o primeiro passo na pauta fiscal do Brasil. Elogiou o trabalho do…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3972,7 +3972,7 @@
    "tipo": "Encaminhamento de votação",
    "resumo": "O Deputado encaminhou a votação do artigo 6º, que trata da compensação previdenciária de Estados e Municípios, do Projeto de Lei Complementar nº 299, de 2026, referente ao ajuste fiscal, afirmando que o teto de repasse de R$ 3 bilhões anuais, de 2027 a 2030, provocará prejuízo bilionário aos…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4098,7 +4098,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado manifestou preocupação com as perdas que Municípios mineradores, especialmente no Pará, terão em razão da postergação dos repasses da Compensação Financeira pela Exploração de Recursos Minerais - CFEM, da qual 65% destinam-se aos Municípios e 15% aos Estados. Citou Parauapebas e Canaã dos…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4116,7 +4116,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do art. 2º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico. Além…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4152,7 +4152,7 @@
    "tipo": "Encaminhamento de votação",
    "resumo": "O Deputado encaminhou a votação do art. 2º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico. Além disso…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4332,7 +4332,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do art. 6º-F que consta no art. 1º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4350,7 +4350,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do art. 6º-F que consta no art. 1º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4386,7 +4386,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do art. 6º-F que consta no art. 1º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4458,7 +4458,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4476,7 +4476,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4494,7 +4494,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4512,7 +4512,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4530,7 +4530,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4548,7 +4548,7 @@
    "tipo": "Encaminhamento de votação",
    "resumo": "O Deputado encaminhou a Emenda de Plenário nº 38 apresentada Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4566,7 +4566,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4584,7 +4584,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4602,7 +4602,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação da Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4620,7 +4620,7 @@
    "tipo": "Encaminhamento de votação",
    "resumo": "O Deputado encaminhou a Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar (PLP) nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4638,7 +4638,7 @@
    "tipo": "Encaminhamento de votação",
    "resumo": "O Deputado encaminhou a Emenda de Plenário nº 38 apresentada ao Projeto de Lei Complementar (PLP) nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4656,7 +4656,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado esclareceu a Emenda de Plenário nº 23 ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico. Além…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4710,7 +4710,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Emenda de Plenário nº 23 apresentada ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4854,7 +4854,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Art. 1º do Projeto de Lei Complementar nº 299, de 2026, cujo objetivo é conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4890,7 +4890,7 @@
    "tipo": "Encaminhamento de votação",
    "resumo": "A Deputada encaminhou a votação do Art. 1º do Projeto de Lei Complementar nº 299, de 2026, cujo objetivo é conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4926,7 +4926,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação das Emendas de Plenário ao Projeto de Lei Complementar nº 299, de 2026, cujo objetivo é conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4944,7 +4944,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação das Emendas de Plenário ao Projeto de Lei Complementar nº 299, de 2026, cujo objetivo é conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4980,7 +4980,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação das Emendas de Plenário ao Projeto de Lei Complementar nº 299, de 2026, cujo objetivo é conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5106,7 +5106,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação da proposição sobre o ajuste fiscal, o Projeto de Lei Complementar nº 299, de 2026, que altera legislação para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5555,9 +5555,7 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5589,9 +5587,7 @@
    },
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5626,7 +5622,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5643,9 +5639,7 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5661,9 +5655,7 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5679,9 +5671,7 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5697,9 +5687,7 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5878,7 +5866,7 @@
    "tipo": "Questão de ordem",
    "resumo": "O Deputado, na condição de Líder da Oposição, apresentou questão de ordem com base no Regimento Interno da Câmara dos Deputados e no artigo 53 da Constituição Federal, para cobrar providências em defesa do Deputado Marcel van Hattem. Nesse sentido, mencionou a denúncia apresentada pela…",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5896,7 +5884,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado pediu apoio da Presidência da Câmara para reverter cortes previstos no Projeto de Lei Complementar nº 299, de 2026, que afetariam Estados e Municípios. Nesse contexto, apontou a redução de R$ 4 bilhões em recursos da Lei Kandir, destinados à compensação de perdas na arrecadação estadual…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5914,7 +5902,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou o voto da Oposição contrário ao requerimento de urgência para tramitação do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas…",
    "temas": [
-    "estado"
+    "saude"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6076,7 +6064,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou favoravelmente a bancada do Partido Democrático Trabalhista — PDT na votação do requerimento de urgência ao Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6328,7 +6316,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado repudiou a atuação do Supremo Tribunal Federal — STF por acolher ações judiciais contra Parlamentares por manifestações protegidas pela imunidade parlamentar prevista na Constituição Federal. Denunciou a perseguição a Deputados eleitos Senadores, citando a possibilidade de criminalização…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6364,7 +6352,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado antecipou a posição do Partido Socialismo e Liberdade — PSOL no debate sobre o Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo instrumentos de gestão fiscal e orçamentária (ajuste fiscal). Criticou a primazia do superávit primário em detrimento dos gastos…",
    "temas": [
-    "contas"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6382,7 +6370,7 @@
    "tipo": "Discurso encaminhado",
    "resumo": "O Deputado manifestou-se em defesa do Deputado Marcel van Hattem, que responde a processo por discurso proferido na tribuna da Câmara em que acusou o delegado da Polícia Federal Fábio Shor de produzir relatórios fraudulentos para manter preso Filipe Martins. Argumentou que o art. 53 da Constituição…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6490,7 +6478,7 @@
    "tipo": "Fala do presidente ou no exercício da presidência",
    "resumo": "A Presidente da sessão solene do Congresso Nacional em homenagem aos 60 anos da Empresa Brasileira de Promoção Internacional do Turismo - Embratur criticou a concentração de recursos de emendas parlamentares em eventos de entretenimento, em detrimento de projetos estruturantes do turismo. Ademais…",
    "temas": [
-    "economia"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6508,7 +6496,7 @@
    "tipo": "Homenagem",
    "resumo": "O Deputado celebrou, em sessão solene do Congresso Nacional, os 60 anos da Agência Brasileira de Promoção Internacional do Turismo — Embratur. Destacou a parceria da instituição com o Ministério do Esporte na implementação da estratégia do Presidente Lula de inserir o Brasil no calendário esportivo…",
    "temas": [
-    "saude"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6562,7 +6550,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado esclareceu o Projeto de Lei Complementar nº 299, de 2026. que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico, afirmando que não está sendo…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7048,7 +7036,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado relatou o risco de perda de 1.300 empregos na fazenda Jayoro, em Presidente Figueiredo (AM), ante a possível descontinuidade da compra de açúcar pela Recofarma. Em solidariedade aos trabalhadores, anunciou que solicitará ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços a…",
    "temas": [
-    "trabalho"
+    "economia"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7210,7 +7198,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado lamentou a morte do cantor Claudionor Germano, aos 94 anos, no Recife (PE), e destacou sua contribuição para a música e a cultura de Pernambuco. Além disso, ressaltou a trajetória de quase oito décadas do artista na divulgação do frevo e na construção da identidade musical pernambucana…",
    "temas": [
-    "contas"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7696,7 +7684,7 @@
    "tipo": "Como líder",
    "resumo": "O Deputado criticou o Congresso Nacional, afirmando que a Câmara age de forma rasa e irresponsável, aprovando projetos sem discussão, e atribuiu ao Congresso a responsabilidade pela crise do País e pela recondução do Presidente da República. Defendeu a anistia aos presos que considera não serem…",
    "temas": [
-    "direitos"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7822,7 +7810,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação da Medida Provisória nº 1.383, de 2026, que abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica, para socorro às vítimas, assistência humanitária e…",
    "temas": [
-    "ambiente"
+    "economia"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7840,7 +7828,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do requerimento de urgência do Projeto de Lei nº 294, de 2015, que dispõe sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
    "temas": [
-    "trabalho"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7894,7 +7882,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada abordou dois temas: a violência pós-eleitoral e o ajuste fiscal. Atribuiu à extrema direita e ao bolsonarismo dezoito mortes de apoiadores do Presidente Lula após as eleições, incluindo uma em Santa Catarina, e criticou o fato de Flávio Bolsonaro estar nos Estados Unidos recebendo salário…",
    "temas": [
-    "contas"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7912,7 +7900,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada convocou mobilização em defesa da Lei do Piso Salarial Nacional do Magistério, alertando que o Tema 1218, que trata da repercussão dessa lei na carreira docente, estava pautado para julgamento no Supremo Tribunal Federal (STF) no dia seguinte. Além disso, criticou o fato de um terço dos…",
    "temas": [
-    "trabalho"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7966,7 +7954,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado afirmou que a sua bancada discutiu projeto que a extrema direita tenta desqualificar ao alegar retirada de recursos da educação e da saúde, e sustentou que o debate central deve ser o ataque às desonerações, a tributação das grandes fortunas e a redução da taxa de juros. Além disso…",
    "temas": [
-    "contas"
+    "economia"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8146,7 +8134,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado alertou para o risco de retorno das apostas on-line (bets), caso não fosse votada e perdesse a validade a Medida Provisória nº 1.394, de 2026, que proíbe a exploração, a oferta, a intermediação e a publicidade de loterias de apostas de quota fixa no território nacional. Destacou os…",
    "temas": [
-    "saude"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8164,7 +8152,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado homenageou o ex-Deputado Federal Neucimar Fraga, presente na Câmara dos Deputados, e destacou a trajetória política do ex-Parlamentar, que exerceu mandatos como Vereador, Prefeito de Vila Velha (ES) e Deputado Federal por três legislaturas. Por fim, elogiou a atuação de Neucimar Fraga em…",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8272,7 +8260,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado alertou para a grave situação econômica do País e criticou a política do Governo Federal, que, segundo ele, não demonstra compromisso com a verdade nem com a economia e atribui ao mercado a responsabilidade pelo desequilíbrio fiscal. Apontou o Congresso Nacional, especialmente a próxima…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8342,7 +8330,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou o calote de 50 bilhões de reais de parte do agronegócio no Banco do Brasil, defendendo a execução do patrimônio desses devedores para realizar o ajuste fiscal. Repudiou a alegação de que o Governo pretenda taxar o Pix, atribuindo articulações contra a ferramenta a aliados de…",
    "temas": [
-    "contas"
+    "agro"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8378,7 +8366,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado anunciou encontros regionais do MST na Bahia, entre 18 de novembro e 18 de dezembro, para avaliar e planejar ações voltadas à reforma agrária, aos assentamentos, ao crédito, à produção e à infraestrutura. Além disso, criticou informações sobre possível taxação do Pix, classificando-as…",
    "temas": [
-    "economia"
+    "ambiente"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8552,7 +8540,7 @@
    "tipo": "Discurso",
    "resumo": "Sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal. Destaque para a importância técnica e institucional do órgão na condução das sessões e sua atuação na garantia da continuidade dos trabalhos legislativos durante a pandemia de covid-19.",
    "temas": [
-    "economia"
+    "saude"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524882"
   },
@@ -8935,7 +8923,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PL, sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do…",
    "temas": [
-    "estado"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524938"
   },
@@ -8952,7 +8940,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PSD, sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos…",
    "temas": [
-    "estado"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524939"
   },
@@ -8969,7 +8957,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido MDB, sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos…",
    "temas": [
-    "estado"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524940"
   },
@@ -8986,7 +8974,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PT, sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do…",
    "temas": [
-    "estado"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524941"
   },
@@ -9003,7 +8991,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PP, sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do…",
    "temas": [
-    "estado"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524942"
   },
@@ -9020,7 +9008,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido REPUBLICANOS, sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos…",
    "temas": [
-    "estado"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524943"
   },
@@ -9037,7 +9025,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PODE, sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos…",
    "temas": [
-    "estado"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524944"
   },
@@ -9190,7 +9178,7 @@
    "tipo": "Discurso",
    "resumo": "Discurso sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524965"
   },
@@ -9371,7 +9359,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Manifestação de apoio à vitória democrata nas eleições americanas, com críticas à política migratória e às medidas econômicas de Donald Trump.",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524636"
   },
@@ -9439,7 +9427,7 @@
    "tipo": "Pela liderança",
    "resumo": "Agradecimento à Presidência do Senado Federal pela designação de S. Exa. como Relator-Geral do Orçamento da União para 2027, com apresentação do cronograma de votação até 17 de dezembro.",
    "temas": [
-    "contas"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524644"
   },
@@ -9641,7 +9629,7 @@
    "tipo": "Pela liderança",
    "resumo": "Críticas à suposta tentativa de antecipação do término do Governo Lula e à instrumentalização do debate sobre a redução da maioridade penal. Defesa da legitimidade do resultado eleitoral, do diálogo e da conciliação no Congresso Nacional. Apelo à valorização do Parlamento como instituição…",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524658"
   },
@@ -9675,7 +9663,7 @@
    "tipo": "Pela liderança",
    "resumo": "Esclarecimentos acerca de pronunciamento proferido por S. Exa. durante a sessão, com críticas ao alegado descumprimento de acordos políticos e de promessa eleitoral relativa à redução da maioridade penal, além de questionamentos à postura da base governista quanto aos compromissos assumidos.",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524660"
   },
@@ -9777,7 +9765,7 @@
    "tipo": "Discurso",
    "resumo": "Defesa da democracia, do diálogo e da construção de consensos, com reconhecimento da legitimidade dos resultados eleitorais e da necessidade de respeito às diferenças políticas.",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524684"
   },
@@ -9845,7 +9833,7 @@
    "tipo": "Discurso",
    "resumo": "Apelo ao enfrentamento dos problemas nacionais após o encerramento do processo eleitoral, com superação de divergências ideológicas e partidárias em favor do interesse público.",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524688"
   },
@@ -9930,7 +9918,7 @@
    "tipo": "Como relator - para proferir parecer",
    "resumo": "Como Relator - Para proferir parecer sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524697"
   },
@@ -9947,7 +9935,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524698"
   },
@@ -9964,7 +9952,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524700"
   },
@@ -9981,7 +9969,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524702"
   },
@@ -9998,7 +9986,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524703"
   },
@@ -10015,7 +10003,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Presidência sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524704"
   },
@@ -10032,7 +10020,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524705"
   },
@@ -10049,7 +10037,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524707"
   },
@@ -10066,7 +10054,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524709"
   },
@@ -10083,7 +10071,7 @@
    "tipo": "Explicação pessoal",
    "resumo": "Explicação pessoal sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524710"
   },
@@ -10100,7 +10088,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524711"
   },
@@ -10117,7 +10105,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524712"
   },
@@ -10134,7 +10122,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art. 76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524713"
   },
@@ -10151,7 +10139,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524715"
   },
@@ -10168,7 +10156,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524716"
   },
@@ -10185,7 +10173,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524717"
   },
@@ -10202,7 +10190,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524718"
   },
@@ -10219,7 +10207,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524719"
   },
@@ -10253,7 +10241,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Presidência sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524723"
   },
@@ -10270,7 +10258,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PL, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524726"
   },
@@ -10287,7 +10275,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido MDB, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524727"
   },
@@ -10304,7 +10292,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PT, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524728"
   },
@@ -10321,7 +10309,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PP, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524729"
   },
@@ -10338,7 +10326,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PSB, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524730"
   },
@@ -10355,7 +10343,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido REPUBLICANOS, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524731"
   },
@@ -10372,7 +10360,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº 84-PLEN da PEC 18/2025.) à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524732"
   },
@@ -10389,7 +10377,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PSDB, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524734"
   },
@@ -10406,7 +10394,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido PODE, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524735"
   },
@@ -10423,7 +10411,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pelo Partido UNIÃO, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524736"
   },
@@ -10440,7 +10428,7 @@
    "tipo": "Orientação à bancada",
    "resumo": "Orientação à bancada, pela Liderança do Governo, sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524737"
   },
@@ -10457,7 +10445,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº 84-PLEN da PEC 18/2025.) à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524738"
   },
@@ -10474,7 +10462,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o destaque para constituição de proposição autônoma constante do Requerimento nº 741, de 2026, (Requer, nos termos dos arts. 133, IV, e 312, I, do Regimento Interno do Senado Federal, destaque, para tramitação como proposição autônoma, da Emenda nº 84-PLEN da PEC 18/2025.) à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524740"
   },
@@ -10491,7 +10479,7 @@
    "tipo": "Como relator - para proferir parecer",
    "resumo": "Como Relator - Para proferir parecer sobre o destaque para votação em separado constante do Requerimento nº 740, de 2026, (Requer, pela Liderança do União Brasil, destaque para votação em separado da Emenda nº 90 da Proposta de Emenda à Constituição nº 18/2025.) à Proposta de Emenda à Constituição…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524741"
   },
@@ -10508,7 +10496,7 @@
    "tipo": "Pela liderança",
    "resumo": "Pela Liderança sobre o destaque para votação em separado constante do Requerimento nº 711, de 2026, (Requer, pela Liderança do Partido Liberal, destaque para votação em separado da Emenda nº 85 ao Projeto de Emenda à Constituição nº 18/2025.) à Proposta de Emenda à Constituição (PEC) n° 18, de 2025…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524743"
   },
@@ -10525,7 +10513,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524745"
   },
@@ -10542,7 +10530,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Presidência sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524746"
   },
@@ -10559,7 +10547,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524747"
   },
@@ -10576,7 +10564,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524749"
   },
@@ -10593,7 +10581,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524750"
   },
@@ -10610,7 +10598,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524751"
   },
@@ -10627,7 +10615,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o destaque para votação em separado constante do Requerimento nº 711, de 2026, (Requer, pela Liderança do Partido Liberal, destaque para votação em separado da Emenda nº 85 ao Projeto de Emenda à Constituição nº 18/2025.) à Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524753"
   },
@@ -10644,7 +10632,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o destaque para votação em separado constante do Requerimento nº 711, de 2026, (Requer, pela Liderança do Partido Liberal, destaque para votação em separado da Emenda nº 85 ao Projeto de Emenda à Constituição nº 18/2025.) à Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524755"
   },
@@ -10678,7 +10666,7 @@
    "tipo": "Discurso",
    "resumo": "Celebração da vitória eleitoral do Presidente Lula. Agradecimento às lideranças políticas e aos movimentos sociais que contribuíram para o resultado das urnas, com homenagem especial aos idosos, jovens, mulheres e demais segmentos da sociedade que participaram decisivamente do processo eleitoral.",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524568"
   },
@@ -10695,7 +10683,7 @@
    "tipo": "Pela liderança",
    "resumo": "Regozijo com a reeleição do Presidente Lula para o quarto mandato, com destaque para sua trajetória política, suas realizações sociais e a participação popular no processo eleitoral. Reconhecimento à contribuição dos eleitores do Estado de Pernambuco e da Região Nordeste para o resultado das urnas…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524570"
   },
@@ -10712,7 +10700,7 @@
    "tipo": "Pela ordem",
    "resumo": "Críticas a manifestação do Senador Flávio Bolsonaro, divulgada na imprensa americana, em que ele se apresentaria como o verdadeiro Presidente eleito do Brasil e vítima de perseguição judicial.",
    "temas": [
-    "direitos"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524571"
   },
@@ -10780,7 +10768,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos a linhas de financiamento reembolsável para a renovação de frota; altera as Leis nºs…",
    "temas": [
-    "agro"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524578"
   },
@@ -10814,7 +10802,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos a linhas de financiamento reembolsável para a renovação de frota; altera as Leis nºs…",
    "temas": [
-    "agro"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524580"
   },
@@ -10831,7 +10819,7 @@
    "tipo": "Pela liderança",
    "resumo": "Pela Liderança sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "agro"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524582"
   },
@@ -10848,7 +10836,7 @@
    "tipo": "Encaminhamento",
    "resumo": "Encaminhamento sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "agro"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524584"
   },
@@ -10865,7 +10853,7 @@
    "tipo": "Como relator",
    "resumo": "Como Relator sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "agro"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524585"
   },
@@ -10882,7 +10870,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Considerações sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "agro"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524586"
   },
@@ -11316,7 +11304,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Sessão Solene destinada destinada à promulgação das Emendas Constitucionais nº 140/2026 e nº 141/2026. Reafirmação do compromisso assumido pela Presidência do Congresso de pautar, articular e promulgar as duas matérias logo após o primeiro turno das eleições, dividindo o mérito da conquista com os…",
    "temas": [
-    "estado"
+    "trabalho"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524549"
   },
@@ -11384,7 +11372,7 @@
    "tipo": "Discurso",
    "resumo": "Homenagem aos professores, com reconhecimento da relevância do magistério na formação da cidadania.",
    "temas": [
-    "educacao"
+    "trabalho"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524478"
   },
@@ -11401,7 +11389,7 @@
    "tipo": "Discurso",
    "resumo": "Cobrança de transparência sobre atos do Governo do Estado de Alagoas no fim da gestão, como os 3811 atos publicados em dez dias e a Lei Estadual nº 10.066/2026, que fixa o prazo de cinco anos para o mandato do diretor-presidente e dos diretores que compõem a Diretoria Colegiada da Agência Reguladora…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524479"
   },
@@ -11537,7 +11525,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Projeto de Lei Complementar (PLP) n° 186, de 2026, que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número de empregados do Microempreendedor Individual (MEI), conceder remissão de créditos de titularidade da…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524492"
   },
@@ -11707,7 +11695,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524505"
   },
@@ -11758,7 +11746,7 @@
    "tipo": "Explicação pessoal",
    "resumo": "Explicação pessoal sobre o Projeto de Lei Complementar (PLP) n° 186, de 2026, que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número de empregados do Microempreendedor Individual (MEI), conceder remissão de créditos de titularidade…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524512"
   },
@@ -11877,7 +11865,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 18, de 2025, PEC da Segurança Pública, que \"Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524521"
   },
@@ -12011,7 +11999,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Medida Provisória (MPV) n° 1370, de 2026, Instituição do Exame Nacional de Avaliação da Formação Médica - Enamed, que \"Altera a Lei nº 12.871, de 22 de outubro de 2013, a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 6.932, de 7 de julho de 1981, a Lei nº 13.959, de 18 de…",
    "temas": [
-    "saude"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524534"
   },
@@ -12283,7 +12271,7 @@
    "tipo": "Discurso",
    "resumo": "Satisfação em anunciar conquistas legislativas no exercício do mandato de S. Exa., com destaque para a Lei nº 15526/2026, que institui o novo Seguro Rural brasileiro e para a Lei nº 15510/2026, que cria a Semana Nacional da Empresa Júnior.",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524381"
   },
@@ -12300,7 +12288,7 @@
    "tipo": "Discurso",
    "resumo": "Celebração dos 80 anos do Hospital Universitário Santa Terezinha, de Joaçaba-SC.",
    "temas": [
-    "saude"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524383"
   },
@@ -13201,7 +13189,7 @@
    "tipo": "Discurso",
    "resumo": "Críticas à divulgação de notícias sobre a possível extinção de programas sociais e supostas ameaças ao voto feminino, no caso da eleição do Senador Flávio Bolsonaro como Presidente da República.",
    "temas": [
-    "estado"
+    "trabalho"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524318"
   },
@@ -13252,7 +13240,7 @@
    "tipo": "Discurso",
    "resumo": "Agradecimento à população amazonense pela reeleição de S. Exa. para o Senado Federal. Exaltação às conquistas realizadas na atual legislatura, com ênfase na mudança da Lei de Licenciamento Ambiental, a reforma tributária e o marco regulatório do setor elétrico. Leitura de declaração de apoio de…",
    "temas": [
-    "contas"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524326"
   },
@@ -13269,7 +13257,7 @@
    "tipo": "Pela ordem",
    "resumo": "Registro da declaração de apoio, por parte do candidato à presidência da república, Senador Flávio Bolsonaro, à Proposta de Emenda à Constituição (PEC) n° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2…",
    "temas": [
-    "estado"
+    "trabalho"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524327"
   },
@@ -13994,13 +13982,13 @@
    "tipo": "Pela ordem",
    "resumo": "Discurso sobre a saída do orador do Senado para assunção de cargo no governo do Estado do Paraná. Agradecimento aos colegas e aos eleitores do Paraná, e afirmação de que levará para o governo estadual o compromisso de promover desenvolvimento, liberdade, justiça e oportunidades.",
    "temas": [
-    "trabalho"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524276"
   }
  ],
  "leitura": {
-  "camara": "2026-12-04T17:09:16.984Z",
-  "senado": "2026-12-04T17:09:16.984Z"
+  "camara": "2026-12-04T17:22:09.502Z",
+  "senado": "2026-12-04T17:22:09.502Z"
  }
 }
