@@ -1,0 +1,6614 @@
+{
+ "versao": 1,
+ "geradoEm": "2026-12-04T15:28:02.757Z",
+ "lideres": [
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do Governo",
+   "parlamentar": {
+    "chave": "camara:74400",
+    "nome": "Paulo Pimenta",
+    "partido": "PT",
+    "uf": "RS"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder da Maioria",
+   "parlamentar": {
+    "chave": "camara:204425",
+    "nome": "Silvio Costa Filho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder da Minoria",
+   "parlamentar": {
+    "chave": "camara:220568",
+    "nome": "Gustavo Gayer",
+    "partido": "PL",
+    "uf": "GO"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder da Oposição",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do AVANTE",
+   "parlamentar": {
+    "chave": "camara:91228",
+    "nome": "Waldemar Oliveira",
+    "partido": "AVANTE",
+    "uf": "PE"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do MDB",
+   "parlamentar": {
+    "chave": "camara:204436",
+    "nome": "Isnaldo Bulhões Jr.",
+    "partido": "MDB",
+    "uf": "AL"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do PDT",
+   "parlamentar": {
+    "chave": "camara:133439",
+    "nome": "André Figueiredo",
+    "partido": "PDT",
+    "uf": "CE"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do PL",
+   "parlamentar": {
+    "chave": "camara:178947",
+    "nome": "Sóstenes Cavalcante",
+    "partido": "PL",
+    "uf": "RJ"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do PODE",
+   "parlamentar": {
+    "chave": "camara:220641",
+    "nome": "Rodrigo Gambale",
+    "partido": "PODE",
+    "uf": "SP"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do PP",
+   "parlamentar": {
+    "chave": "camara:204450",
+    "nome": "Doutor Luizinho",
+    "partido": "PP",
+    "uf": "RJ"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do PRD",
+   "parlamentar": {
+    "chave": "camara:204494",
+    "nome": "Fred Costa",
+    "partido": "PRD",
+    "uf": "MG"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do PSB",
+   "parlamentar": {
+    "chave": "camara:160548",
+    "nome": "Jonas Donizette",
+    "partido": "PSB",
+    "uf": "SP"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do PSD",
+   "parlamentar": {
+    "chave": "camara:160553",
+    "nome": "Antonio Brito",
+    "partido": "PSD",
+    "uf": "BA"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do REPUBLICANOS",
+   "parlamentar": {
+    "chave": "camara:160665",
+    "nome": "Augusto Coutinho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do SOLIDARIEDADE",
+   "parlamentar": {
+    "chave": "camara:160512",
+    "nome": "Aureo Ribeiro",
+    "partido": "SOLIDARIEDADE",
+    "uf": "RJ"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do UNIÃO",
+   "parlamentar": {
+    "chave": "camara:122974",
+    "nome": "Pedro Lucas Fernandes",
+    "partido": "UNIÃO",
+    "uf": "MA"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder da Federação Brasil da Esperança - Fe Brasil",
+   "parlamentar": {
+    "chave": "camara:160604",
+    "nome": "Pedro Uczai",
+    "partido": "PT",
+    "uf": "SC"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder da Federação PSDB CIDADANIA",
+   "parlamentar": {
+    "chave": "camara:204560",
+    "nome": "Adolfo Viana",
+    "partido": "PSDB",
+    "uf": "BA"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder da Federação PSOL REDE",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   }
+  },
+  {
+   "casa": "Câmara",
+   "cargo": "Líder do Bloco UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE",
+   "parlamentar": {
+    "chave": "camara:220641",
+    "nome": "Rodrigo Gambale",
+    "partido": "PODE",
+    "uf": "SP"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do Governo",
+   "parlamentar": {
+    "chave": "senado:6338",
+    "nome": "Teresa Leitão",
+    "partido": "PT",
+    "uf": "PE"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder da Maioria",
+   "parlamentar": {
+    "chave": "senado:5748",
+    "nome": "Veneziano Vital do Rêgo",
+    "partido": "MDB",
+    "uf": "PB"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder da Minoria",
+   "parlamentar": {
+    "chave": "senado:739",
+    "nome": "Ciro Nogueira",
+    "partido": "PP",
+    "uf": "PI"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder da Oposição",
+   "parlamentar": {
+    "chave": "senado:4694",
+    "nome": "Rogerio Marinho",
+    "partido": "PL",
+    "uf": "RN"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder da Bancada Feminina",
+   "parlamentar": {
+    "chave": "senado:5386",
+    "nome": "Professora Dorinha Seabra",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do AVANTE",
+   "parlamentar": {
+    "chave": "senado:5942",
+    "nome": "Marcos do Val",
+    "partido": "AVANTE",
+    "uf": "ES"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do MDB",
+   "parlamentar": {
+    "chave": "senado:4994",
+    "nome": "Eduardo Braga",
+    "partido": "MDB",
+    "uf": "AM"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PDT",
+   "parlamentar": {
+    "chave": "senado:5411",
+    "nome": "Weverton",
+    "partido": "PDT",
+    "uf": "MA"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PL",
+   "parlamentar": {
+    "chave": "senado:5936",
+    "nome": "Carlos Portinho",
+    "partido": "PL",
+    "uf": "RJ"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PODE",
+   "parlamentar": {
+    "chave": "senado:6008",
+    "nome": "Giordano",
+    "partido": "PODE",
+    "uf": "SP"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PP",
+   "parlamentar": {
+    "chave": "senado:5736",
+    "nome": "Tereza Cristina",
+    "partido": "PP",
+    "uf": "MS"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PSB",
+   "parlamentar": {
+    "chave": "senado:5973",
+    "nome": "Cid Gomes",
+    "partido": "PSB",
+    "uf": "CE"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PSD",
+   "parlamentar": {
+    "chave": "senado:5525",
+    "nome": "Omar Aziz",
+    "partido": "PSD",
+    "uf": "AM"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PSDB",
+   "parlamentar": {
+    "chave": "senado:5502",
+    "nome": "Plínio Valério",
+    "partido": "PSDB",
+    "uf": "AM"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do PT",
+   "parlamentar": {
+    "chave": "senado:6336",
+    "nome": "Camilo Santana",
+    "partido": "PT",
+    "uf": "CE"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do REPUBLICANOS",
+   "parlamentar": {
+    "chave": "senado:5672",
+    "nome": "Alan Rick",
+    "partido": "REPUBLICANOS",
+    "uf": "AC"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do UNIÃO",
+   "parlamentar": {
+    "chave": "senado:5386",
+    "nome": "Professora Dorinha Seabra",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do Bloco Parlamentar Aliança",
+   "parlamentar": {
+    "chave": "senado:5793",
+    "nome": "Dr. Hiran",
+    "partido": "PP",
+    "uf": "RR"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do Bloco Parlamentar Democracia",
+   "parlamentar": {
+    "chave": "senado:5386",
+    "nome": "Professora Dorinha Seabra",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do Bloco Parlamentar Pelo Brasil",
+   "parlamentar": {
+    "chave": "senado:5411",
+    "nome": "Weverton",
+    "partido": "PDT",
+    "uf": "MA"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do Bloco Parlamentar Vanguarda",
+   "parlamentar": {
+    "chave": "senado:1173",
+    "nome": "Wellington Fagundes",
+    "partido": "PL",
+    "uf": "MT"
+   }
+  },
+  {
+   "casa": "Senado",
+   "cargo": "Líder do Bloco Parlamentar da Resistência Democrática",
+   "parlamentar": {
+    "chave": "senado:5718",
+    "nome": "Eliziane Gama",
+    "partido": "PSD",
+    "uf": "MA"
+   }
+  },
+  {
+   "casa": "Congresso",
+   "cargo": "Líder do Governo",
+   "parlamentar": {
+    "chave": "senado:5012",
+    "nome": "Randolfe Rodrigues",
+    "partido": "PT",
+    "uf": "AP"
+   }
+  },
+  {
+   "casa": "Congresso",
+   "cargo": "Líder da Maioria",
+   "parlamentar": {
+    "chave": "camara:160527",
+    "nome": "Aguinaldo Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
+   }
+  },
+  {
+   "casa": "Congresso",
+   "cargo": "Líder da Minoria",
+   "parlamentar": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   }
+  },
+  {
+   "casa": "Congresso",
+   "cargo": "Líder da Oposição",
+   "parlamentar": {
+    "chave": "senado:4770",
+    "nome": "Izalci Lucas",
+    "partido": "PL",
+    "uf": "DF"
+   }
+  }
+ ],
+ "comissoes": [
+  {
+   "casa": "Câmara",
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "temas": [
+    "agro"
+   ],
+   "presidente": {
+    "chave": "camara:162332",
+    "nome": "Luiz Nishimori",
+    "partido": "PSD",
+    "uf": "PR"
+   },
+   "titulares": [
+    "camara:107970",
+    "camara:133810",
+    "camara:136811",
+    "camara:137070",
+    "camara:160535",
+    "camara:160610",
+    "camara:160632",
+    "camara:161440",
+    "camara:161550",
+    "camara:162332",
+    "camara:178831",
+    "camara:178832",
+    "camara:178871",
+    "camara:178931",
+    "camara:178954",
+    "camara:178964",
+    "camara:178970",
+    "camara:204364",
+    "camara:204369",
+    "camara:204395",
+    "camara:204524",
+    "camara:204557",
+    "camara:204567",
+    "camara:220530",
+    "camara:220538",
+    "camara:220542",
+    "camara:220571",
+    "camara:220572",
+    "camara:220574",
+    "camara:220581",
+    "camara:220592",
+    "camara:220595",
+    "camara:220608",
+    "camara:220631",
+    "camara:220633",
+    "camara:220671",
+    "camara:220672",
+    "camara:220685",
+    "camara:220687",
+    "camara:220693",
+    "camara:221328",
+    "camara:224333",
+    "camara:227991",
+    "camara:230767",
+    "camara:73768"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CASP",
+   "nome": "Comissão de Administração e Serviço Público",
+   "temas": [
+    "estado",
+    "trabalho"
+   ],
+   "presidente": {
+    "chave": "camara:220703",
+    "nome": "Neto Carletto",
+    "partido": "AVANTE",
+    "uf": "BA"
+   },
+   "titulares": [
+    "camara:160510",
+    "camara:204535",
+    "camara:204553",
+    "camara:210989",
+    "camara:220554",
+    "camara:220625",
+    "camara:220656",
+    "camara:220658",
+    "camara:220703",
+    "camara:221338",
+    "camara:233592",
+    "camara:74057"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CCJC",
+   "nome": "Comissão de Constituição e Justiça e de Cidadania",
+   "temas": [
+    "estado",
+    "seguranca"
+   ],
+   "presidente": {
+    "chave": "camara:92102",
+    "nome": "Leur Lomanto Júnior",
+    "partido": "UNIÃO",
+    "uf": "BA"
+   },
+   "titulares": [
+    "camara:139285",
+    "camara:141488",
+    "camara:141531",
+    "camara:143632",
+    "camara:153423",
+    "camara:157130",
+    "camara:160527",
+    "camara:160600",
+    "camara:160601",
+    "camara:160666",
+    "camara:160758",
+    "camara:178835",
+    "camara:178860",
+    "camara:178873",
+    "camara:178881",
+    "camara:178887",
+    "camara:178905",
+    "camara:178908",
+    "camara:178934",
+    "camara:178943",
+    "camara:178963",
+    "camara:178972",
+    "camara:178987",
+    "camara:204355",
+    "camara:204374",
+    "camara:204379",
+    "camara:204398",
+    "camara:204404",
+    "camara:204460",
+    "camara:204472",
+    "camara:204474",
+    "camara:204501",
+    "camara:204535",
+    "camara:204566",
+    "camara:204572",
+    "camara:209787",
+    "camara:220539",
+    "camara:220543",
+    "camara:220546",
+    "camara:220547",
+    "camara:220555",
+    "camara:220558",
+    "camara:220576",
+    "camara:220585",
+    "camara:220588",
+    "camara:220590",
+    "camara:220594",
+    "camara:220599",
+    "camara:220637",
+    "camara:220648",
+    "camara:220667",
+    "camara:220684",
+    "camara:66385",
+    "camara:66828",
+    "camara:72442",
+    "camara:73801",
+    "camara:74041",
+    "camara:74075",
+    "camara:74160",
+    "camara:74398",
+    "camara:74554",
+    "camara:74574",
+    "camara:91228",
+    "camara:92102"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CCOM",
+   "nome": "Comissão de Comunicação",
+   "temas": [
+    "cidades"
+   ],
+   "presidente": {
+    "chave": "camara:204540",
+    "nome": "Maria Rosas",
+    "partido": "REPUBLIC",
+    "uf": "SP"
+   },
+   "titulares": [
+    "camara:133439",
+    "camara:141408",
+    "camara:141456",
+    "camara:175765",
+    "camara:178886",
+    "camara:191923",
+    "camara:204356",
+    "camara:204372",
+    "camara:204501",
+    "camara:204504",
+    "camara:204540",
+    "camara:204572",
+    "camara:220529",
+    "camara:220549",
+    "camara:220551",
+    "camara:220554",
+    "camara:220602",
+    "camara:220603",
+    "camara:220604",
+    "camara:220651",
+    "camara:220653",
+    "camara:220654",
+    "camara:220662"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CCTI",
+   "nome": "Comissão de Ciência, Tecnologia e Inovação",
+   "temas": [],
+   "presidente": {
+    "chave": "camara:123086",
+    "nome": "Átila Lira",
+    "partido": "PP",
+    "uf": "PI"
+   },
+   "titulares": [
+    "camara:123086",
+    "camara:171623",
+    "camara:178992",
+    "camara:204372",
+    "camara:204388",
+    "camara:204410",
+    "camara:204511",
+    "camara:220567",
+    "camara:220651",
+    "camara:220662",
+    "camara:73604",
+    "camara:73788",
+    "camara:74273"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CCULT",
+   "nome": "Comissão de Cultura",
+   "temas": [
+    "homenagens"
+   ],
+   "presidente": {
+    "chave": "camara:220704",
+    "nome": "Carol Dartora",
+    "partido": "PT",
+    "uf": "PR"
+   },
+   "titulares": [
+    "camara:160976",
+    "camara:178866",
+    "camara:178929",
+    "camara:206018",
+    "camara:220539",
+    "camara:220553",
+    "camara:220571",
+    "camara:220598",
+    "camara:220615",
+    "camara:220654",
+    "camara:220704",
+    "camara:221148",
+    "camara:226075",
+    "camara:72442",
+    "camara:73701",
+    "camara:74084",
+    "camara:74848"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CDC",
+   "nome": "Comissão de Defesa do Consumidor",
+   "temas": [
+    "economia"
+   ],
+   "presidente": {
+    "chave": "camara:88256",
+    "nome": "Clodoaldo Magalhães",
+    "partido": "PV",
+    "uf": "PE"
+   },
+   "titulares": [
+    "camara:141555",
+    "camara:143084",
+    "camara:171617",
+    "camara:204365",
+    "camara:205550",
+    "camara:73441",
+    "camara:74060",
+    "camara:88256"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CDE",
+   "nome": "Comissão de Desenvolvimento Econômico",
+   "temas": [
+    "economia"
+   ],
+   "presidente": {
+    "chave": "camara:220697",
+    "nome": "Jadyel Alencar",
+    "partido": "REPUBLIC",
+    "uf": "PI"
+   },
+   "titulares": [
+    "camara:123756",
+    "camara:141391",
+    "camara:141485",
+    "camara:178992",
+    "camara:204498",
+    "camara:204559",
+    "camara:220658",
+    "camara:220697",
+    "camara:230767",
+    "camara:230768",
+    "camara:72442",
+    "camara:74253",
+    "camara:74376",
+    "camara:74428",
+    "camara:98057"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CDHMIR",
+   "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+   "temas": [
+    "direitos"
+   ],
+   "presidente": {
+    "chave": "camara:74057",
+    "nome": "Alice Portugal",
+    "partido": "PCdoB",
+    "uf": "BA"
+   },
+   "titulares": [
+    "camara:160575",
+    "camara:160601",
+    "camara:160642",
+    "camara:180214",
+    "camara:204419",
+    "camara:204444",
+    "camara:204464",
+    "camara:206018",
+    "camara:220530",
+    "camara:220606",
+    "camara:220615",
+    "camara:220645",
+    "camara:220665",
+    "camara:220682",
+    "camara:74041",
+    "camara:74057"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CDU",
+   "nome": "Comissão de Desenvolvimento Urbano",
+   "temas": [
+    "cidades"
+   ],
+   "presidente": {
+    "chave": "camara:220677",
+    "nome": "Keniston Braga",
+    "partido": "MDB",
+    "uf": "PA"
+   },
+   "titulares": [
+    "camara:121948",
+    "camara:179000",
+    "camara:204453",
+    "camara:209189",
+    "camara:220563",
+    "camara:220675",
+    "camara:220677",
+    "camara:226837",
+    "camara:230957",
+    "camara:74295",
+    "camara:74784"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CE",
+   "nome": "Comissão de Educação",
+   "temas": [
+    "educacao"
+   ],
+   "presidente": {
+    "chave": "camara:109429",
+    "nome": "Benes Leocádio",
+    "partido": "UNIÃO",
+    "uf": "RN"
+   },
+   "titulares": [
+    "camara:104552",
+    "camara:109429",
+    "camara:123756",
+    "camara:141411",
+    "camara:160569",
+    "camara:160592",
+    "camara:178929",
+    "camara:178946",
+    "camara:178997",
+    "camara:204390",
+    "camara:204407",
+    "camara:204441",
+    "camara:204445",
+    "camara:204481",
+    "camara:204533",
+    "camara:204534",
+    "camara:204540",
+    "camara:204570",
+    "camara:220533",
+    "camara:220540",
+    "camara:220551",
+    "camara:220582",
+    "camara:220586",
+    "camara:220598",
+    "camara:220609",
+    "camara:220629",
+    "camara:220654",
+    "camara:220704",
+    "camara:221338",
+    "camara:233592",
+    "camara:74044",
+    "camara:74057",
+    "camara:74467",
+    "camara:98615"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CESPO",
+   "nome": "Comissão do Esporte",
+   "temas": [
+    "homenagens"
+   ],
+   "presidente": {
+    "chave": "camara:226837",
+    "nome": "Saulo Pedroso",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   "titulares": [
+    "camara:133439",
+    "camara:141450",
+    "camara:160545",
+    "camara:160552",
+    "camara:178829",
+    "camara:178882",
+    "camara:204351",
+    "camara:204372",
+    "camara:204409",
+    "camara:204455",
+    "camara:220605",
+    "camara:220616",
+    "camara:220622",
+    "camara:220661",
+    "camara:220693",
+    "camara:226837",
+    "camara:73801",
+    "camara:74478",
+    "camara:74856",
+    "camara:92102"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CFFC",
+   "nome": "Comissão de Fiscalização Financeira e Controle",
+   "temas": [
+    "contas"
+   ],
+   "presidente": {
+    "chave": "camara:220554",
+    "nome": "Alexandre Lindenmeyer",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "titulares": [
+    "camara:141456",
+    "camara:160510",
+    "camara:204408",
+    "camara:204409",
+    "camara:204520",
+    "camara:220554",
+    "camara:220602",
+    "camara:220614",
+    "camara:220638",
+    "camara:220682",
+    "camara:74043",
+    "camara:74400",
+    "camara:81055",
+    "camara:98057"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CFT",
+   "nome": "Comissão de Finanças e Tributação",
+   "temas": [
+    "contas",
+    "orcamento"
+   ],
+   "presidente": {
+    "chave": "camara:188097",
+    "nome": "Merlong Solano",
+    "partido": "PT",
+    "uf": "PI"
+   },
+   "titulares": [
+    "camara:122158",
+    "camara:141464",
+    "camara:178858",
+    "camara:178884",
+    "camara:178983",
+    "camara:188097",
+    "camara:198783",
+    "camara:204396",
+    "camara:204416",
+    "camara:204480",
+    "camara:204486",
+    "camara:204492",
+    "camara:204536",
+    "camara:204559",
+    "camara:220548",
+    "camara:220584",
+    "camara:220603",
+    "camara:220653",
+    "camara:220700",
+    "camara:220712",
+    "camara:220714",
+    "camara:73778",
+    "camara:74090",
+    "camara:74317",
+    "camara:92699"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CICS",
+   "nome": "Comissão de Indústria, Comércio e Serviços",
+   "temas": [
+    "economia"
+   ],
+   "presidente": {
+    "chave": "camara:160161",
+    "nome": "Marcelo Queiroz",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "titulares": [
+    "camara:160161",
+    "camara:160665",
+    "camara:178927",
+    "camara:204541",
+    "camara:214694",
+    "camara:220549",
+    "camara:220578",
+    "camara:220641",
+    "camara:220683",
+    "camara:220696",
+    "camara:220699"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CIDOSO",
+   "nome": "Comissão de Defesa dos Direitos da Pessoa Idosa",
+   "temas": [
+    "direitos"
+   ],
+   "presidente": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "titulares": [
+    "camara:160512",
+    "camara:160518",
+    "camara:178829",
+    "camara:178832",
+    "camara:178966",
+    "camara:178985",
+    "camara:204459",
+    "camara:220540",
+    "camara:220554",
+    "camara:220571",
+    "camara:220604",
+    "camara:220606",
+    "camara:220663",
+    "camara:220699",
+    "camara:74041",
+    "camara:74374"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CINDRE",
+   "nome": "Comissão de Integração Nacional e Desenvolvimento Regional",
+   "temas": [
+    "cidades"
+   ],
+   "presidente": {
+    "chave": "camara:178997",
+    "nome": "Moses Rodrigues",
+    "partido": "UNIÃO",
+    "uf": "CE"
+   },
+   "titulares": [
+    "camara:109429",
+    "camara:141459",
+    "camara:160512",
+    "camara:160610",
+    "camara:178993",
+    "camara:178997",
+    "camara:204489",
+    "camara:204492",
+    "camara:220527",
+    "camara:220529",
+    "camara:220557",
+    "camara:220592",
+    "camara:220617",
+    "camara:220631",
+    "camara:220667",
+    "camara:220699",
+    "camara:220715",
+    "camara:73808"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CLP",
+   "nome": "Comissão de Legislação Participativa",
+   "temas": [
+    "estado"
+   ],
+   "presidente": {
+    "chave": "camara:204518",
+    "nome": "Dr. Frederico",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "titulares": [
+    "camara:152605",
+    "camara:160161",
+    "camara:160604",
+    "camara:178970",
+    "camara:204407",
+    "camara:204494",
+    "camara:204518",
+    "camara:204535",
+    "camara:220632",
+    "camara:220642",
+    "camara:74156",
+    "camara:74784"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CMADS",
+   "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
+   "temas": [
+    "ambiente"
+   ],
+   "presidente": {
+    "chave": "camara:98148",
+    "nome": "Cobalchini",
+    "partido": "MDB",
+    "uf": "SC"
+   },
+   "titulares": [
+    "camara:104552",
+    "camara:160632",
+    "camara:161440",
+    "camara:178962",
+    "camara:178986",
+    "camara:204488",
+    "camara:204494",
+    "camara:204517",
+    "camara:204534",
+    "camara:204535",
+    "camara:220540",
+    "camara:220623",
+    "camara:220635",
+    "camara:220637",
+    "camara:220671",
+    "camara:220684",
+    "camara:220701",
+    "camara:98148"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CME",
+   "nome": "Comissão de Minas e Energia",
+   "temas": [
+    "cidades",
+    "economia"
+   ],
+   "presidente": {
+    "chave": "camara:178910",
+    "nome": "Joaquim Passarinho",
+    "partido": "PL",
+    "uf": "PA"
+   },
+   "titulares": [
+    "camara:141391",
+    "camara:141431",
+    "camara:141450",
+    "camara:141458",
+    "camara:141516",
+    "camara:150418",
+    "camara:160512",
+    "camara:160559",
+    "camara:178910",
+    "camara:198197",
+    "camara:204358",
+    "camara:204362",
+    "camara:204378",
+    "camara:204495",
+    "camara:204497",
+    "camara:204550",
+    "camara:220529",
+    "camara:220605",
+    "camara:220611",
+    "camara:220658",
+    "camara:220691",
+    "camara:221329",
+    "camara:224117",
+    "camara:62881",
+    "camara:74253",
+    "camara:74270",
+    "camara:74428"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CMULHER",
+   "nome": "Comissão de Defesa dos Direitos da Mulher",
+   "temas": [
+    "direitos"
+   ],
+   "presidente": {
+    "chave": "camara:220645",
+    "nome": "Erika Hilton",
+    "partido": "PSOL",
+    "uf": "SP"
+   },
+   "titulares": [
+    "camara:104552",
+    "camara:178908",
+    "camara:204407",
+    "camara:204462",
+    "camara:204535",
+    "camara:206018",
+    "camara:213762",
+    "camara:220559",
+    "camara:220565",
+    "camara:220569",
+    "camara:220622",
+    "camara:220645",
+    "camara:220665",
+    "camara:220671",
+    "camara:220695",
+    "camara:220707",
+    "camara:221338",
+    "camara:226075",
+    "camara:230765",
+    "camara:74856"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CPASF",
+   "nome": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
+   "temas": [
+    "trabalho",
+    "direitos"
+   ],
+   "presidente": {
+    "chave": "camara:220635",
+    "nome": "Bruno Ganem",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "titulares": [
+    "camara:160561",
+    "camara:180214",
+    "camara:204462",
+    "camara:204553",
+    "camara:215043",
+    "camara:220545",
+    "camara:220591",
+    "camara:220622",
+    "camara:220635",
+    "camara:220665",
+    "camara:220676",
+    "camara:220689",
+    "camara:220695",
+    "camara:220707",
+    "camara:73701",
+    "camara:74856"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CPD",
+   "nome": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
+   "temas": [
+    "direitos"
+   ],
+   "presidente": {
+    "chave": "camara:141533",
+    "nome": "Rodrigo Rollemberg",
+    "partido": "PSB",
+    "uf": "DF"
+   },
+   "titulares": [
+    "camara:141533",
+    "camara:160512",
+    "camara:160518",
+    "camara:178946",
+    "camara:204360",
+    "camara:220536",
+    "camara:220557",
+    "camara:220584",
+    "camara:220607",
+    "camara:220646",
+    "camara:220650",
+    "camara:220676",
+    "camara:220687",
+    "camara:220688",
+    "camara:74374",
+    "camara:81055"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CPOVOS",
+   "nome": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
+   "temas": [
+    "ambiente",
+    "direitos"
+   ],
+   "presidente": {
+    "chave": "camara:220640",
+    "nome": "Juliana Cardoso",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "titulares": [
+    "camara:204378",
+    "camara:204495",
+    "camara:206018",
+    "camara:220573",
+    "camara:220629",
+    "camara:220640",
+    "camara:220643",
+    "camara:220671",
+    "camara:221148",
+    "camara:74171"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CREDN",
+   "nome": "Comissão de Relações Exteriores e de Defesa Nacional",
+   "temas": [
+    "mundo"
+   ],
+   "presidente": {
+    "chave": "camara:204526",
+    "nome": "Luiz Philippe de Orleans e Bragança",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "titulares": [
+    "camara:141398",
+    "camara:141555",
+    "camara:150418",
+    "camara:156190",
+    "camara:160548",
+    "camara:160600",
+    "camara:160640",
+    "camara:160642",
+    "camara:165470",
+    "camara:178871",
+    "camara:178876",
+    "camara:178975",
+    "camara:191923",
+    "camara:204394",
+    "camara:204411",
+    "camara:204473",
+    "camara:204526",
+    "camara:220564",
+    "camara:220566",
+    "camara:220599",
+    "camara:220637",
+    "camara:220642",
+    "camara:220655",
+    "camara:73433",
+    "camara:73441",
+    "camara:73768",
+    "camara:74090",
+    "camara:74273",
+    "camara:74537",
+    "camara:74554",
+    "camara:74646",
+    "camara:92776"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CSAUDE",
+   "nome": "Comissão de Saúde",
+   "temas": [
+    "saude"
+   ],
+   "presidente": {
+    "chave": "camara:160673",
+    "nome": "Giovani Cherini",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "titulares": [
+    "camara:141421",
+    "camara:160517",
+    "camara:160556",
+    "camara:160591",
+    "camara:160598",
+    "camara:160673",
+    "camara:175765",
+    "camara:178857",
+    "camara:178876",
+    "camara:178993",
+    "camara:204351",
+    "camara:204360",
+    "camara:204391",
+    "camara:204406",
+    "camara:204412",
+    "camara:204423",
+    "camara:204473",
+    "camara:204489",
+    "camara:204508",
+    "camara:204518",
+    "camara:204528",
+    "camara:204539",
+    "camara:210989",
+    "camara:213762",
+    "camara:220544",
+    "camara:220556",
+    "camara:220560",
+    "camara:220570",
+    "camara:220573",
+    "camara:220589",
+    "camara:220610",
+    "camara:220613",
+    "camara:220616",
+    "camara:220617",
+    "camara:220620",
+    "camara:220626",
+    "camara:220630",
+    "camara:220632",
+    "camara:220640",
+    "camara:220670",
+    "camara:220674",
+    "camara:220688",
+    "camara:220698",
+    "camara:226075",
+    "camara:230765",
+    "camara:73692",
+    "camara:74374",
+    "camara:74848",
+    "camara:80815"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CSPCCO",
+   "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "temas": [
+    "seguranca"
+   ],
+   "presidente": {
+    "chave": "camara:220666",
+    "nome": "Coronel Meira",
+    "partido": "PL",
+    "uf": "PE"
+   },
+   "titulares": [
+    "camara:122158",
+    "camara:122974",
+    "camara:123756",
+    "camara:141450",
+    "camara:160599",
+    "camara:178829",
+    "camara:178881",
+    "camara:191923",
+    "camara:204387",
+    "camara:204416",
+    "camara:204501",
+    "camara:204512",
+    "camara:204531",
+    "camara:220530",
+    "camara:220554",
+    "camara:220565",
+    "camara:220568",
+    "camara:220583",
+    "camara:220590",
+    "camara:220613",
+    "camara:220615",
+    "camara:220618",
+    "camara:220621",
+    "camara:220625",
+    "camara:220630",
+    "camara:220649",
+    "camara:220654",
+    "camara:220663",
+    "camara:220666",
+    "camara:220673",
+    "camara:220690",
+    "camara:220694",
+    "camara:220699",
+    "camara:220701",
+    "camara:73579",
+    "camara:74161",
+    "camara:74262"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CTRAB",
+   "nome": "Comissão de Trabalho",
+   "temas": [
+    "trabalho"
+   ],
+   "presidente": {
+    "chave": "camara:220604",
+    "nome": "Marcos Tavares",
+    "partido": "PDT",
+    "uf": "RJ"
+   },
+   "titulares": [
+    "camara:133439",
+    "camara:160538",
+    "camara:160641",
+    "camara:165470",
+    "camara:178829",
+    "camara:178966",
+    "camara:204425",
+    "camara:204485",
+    "camara:204515",
+    "camara:220604",
+    "camara:220606",
+    "camara:220607",
+    "camara:220690",
+    "camara:221148",
+    "camara:230768",
+    "camara:74156"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CTUR",
+   "nome": "Comissão de Turismo",
+   "temas": [],
+   "presidente": {
+    "chave": "camara:220557",
+    "nome": "Daniela Reinehr",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   "titulares": [
+    "camara:107970",
+    "camara:141464",
+    "camara:166402",
+    "camara:178993",
+    "camara:179000",
+    "camara:204388",
+    "camara:204408",
+    "camara:204492",
+    "camara:204541",
+    "camara:213762",
+    "camara:214694",
+    "camara:220557",
+    "camara:220585",
+    "camara:220624",
+    "camara:220713",
+    "camara:221329",
+    "camara:69871",
+    "camara:73486",
+    "camara:74084",
+    "camara:74467"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "CVT",
+   "nome": "Comissão de Viação e Transportes",
+   "temas": [
+    "cidades"
+   ],
+   "presidente": {
+    "chave": "camara:74537",
+    "nome": "Claudio Cajado",
+    "partido": "PP",
+    "uf": "BA"
+   },
+   "titulares": [
+    "camara:141485",
+    "camara:141487",
+    "camara:154178",
+    "camara:160548",
+    "camara:160552",
+    "camara:160588",
+    "camara:162067",
+    "camara:191923",
+    "camara:204456",
+    "camara:204457",
+    "camara:204479",
+    "camara:204491",
+    "camara:204517",
+    "camara:204525",
+    "camara:204549",
+    "camara:220537",
+    "camara:220553",
+    "camara:220612",
+    "camara:220647",
+    "camara:220650",
+    "camara:220664",
+    "camara:220702",
+    "camara:220703",
+    "camara:233594",
+    "camara:74371",
+    "camara:74537"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CAE",
+   "nome": "Comissão de Assuntos Econômicos",
+   "temas": [
+    "contas",
+    "economia"
+   ],
+   "presidente": {
+    "chave": "senado:70",
+    "nome": "Renan Calheiros",
+    "partido": "MDB",
+    "uf": "AL"
+   },
+   "titulares": [
+    "senado:1173",
+    "senado:4560",
+    "senado:4694",
+    "senado:4770",
+    "senado:4811",
+    "senado:4994",
+    "senado:5012",
+    "senado:5070",
+    "senado:5207",
+    "senado:5352",
+    "senado:5385",
+    "senado:5386",
+    "senado:5502",
+    "senado:5672",
+    "senado:5895",
+    "senado:5899",
+    "senado:5926",
+    "senado:5967",
+    "senado:5977",
+    "senado:5982",
+    "senado:5990",
+    "senado:6336",
+    "senado:6341",
+    "senado:6342",
+    "senado:70",
+    "senado:739"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CAS",
+   "nome": "Comissão de Assuntos Sociais",
+   "temas": [
+    "saude",
+    "trabalho"
+   ],
+   "presidente": {
+    "chave": "senado:742",
+    "nome": "Marcelo Castro",
+    "partido": "MDB",
+    "uf": "PI"
+   },
+   "titulares": [
+    "senado:345",
+    "senado:4531",
+    "senado:4560",
+    "senado:4642",
+    "senado:4994",
+    "senado:5008",
+    "senado:5070",
+    "senado:5322",
+    "senado:5376",
+    "senado:5386",
+    "senado:5502",
+    "senado:5783",
+    "senado:5793",
+    "senado:5906",
+    "senado:5953",
+    "senado:5976",
+    "senado:5998",
+    "senado:6025",
+    "senado:6358",
+    "senado:6369",
+    "senado:742"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CCDD",
+   "nome": "Comissão de Comunicação e Direito Digital",
+   "temas": [
+    "cidades"
+   ],
+   "presidente": null,
+   "titulares": [
+    "senado:22",
+    "senado:3777",
+    "senado:4560",
+    "senado:5352",
+    "senado:5386",
+    "senado:5502",
+    "senado:5899",
+    "senado:5906",
+    "senado:5942",
+    "senado:5953",
+    "senado:5973",
+    "senado:5982",
+    "senado:5998",
+    "senado:6009",
+    "senado:6341"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CCJ",
+   "nome": "Comissão de Constituição, Justiça e Cidadania",
+   "temas": [
+    "estado",
+    "seguranca"
+   ],
+   "presidente": {
+    "chave": "senado:5523",
+    "nome": "Otto Alencar",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "titulares": [
+    "senado:1173",
+    "senado:35",
+    "senado:4531",
+    "senado:4694",
+    "senado:4811",
+    "senado:4994",
+    "senado:5352",
+    "senado:5386",
+    "senado:5411",
+    "senado:5422",
+    "senado:5523",
+    "senado:5525",
+    "senado:5718",
+    "senado:5736",
+    "senado:5748",
+    "senado:5899",
+    "senado:5917",
+    "senado:5924",
+    "senado:5936",
+    "senado:5953",
+    "senado:5959",
+    "senado:5977",
+    "senado:5988",
+    "senado:631",
+    "senado:6336",
+    "senado:6341",
+    "senado:70"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CCT",
+   "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
+   "temas": [],
+   "presidente": {
+    "chave": "senado:345",
+    "nome": "Flávio Arns",
+    "partido": "PSB",
+    "uf": "PR"
+   },
+   "titulares": [
+    "senado:345",
+    "senado:4639",
+    "senado:4642",
+    "senado:470",
+    "senado:475",
+    "senado:4770",
+    "senado:5352",
+    "senado:5793",
+    "senado:5899",
+    "senado:5906",
+    "senado:5924",
+    "senado:5942",
+    "senado:5998",
+    "senado:6009",
+    "senado:6010",
+    "senado:6338",
+    "senado:6341"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CDD",
+   "nome": "Comissão de Defesa da Democracia",
+   "temas": [
+    "estado",
+    "direitos"
+   ],
+   "presidente": null,
+   "titulares": [
+    "senado:1173",
+    "senado:1186",
+    "senado:5008",
+    "senado:5718",
+    "senado:5732",
+    "senado:5942",
+    "senado:5953",
+    "senado:70"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "temas": [
+    "direitos"
+   ],
+   "presidente": {
+    "chave": "senado:6335",
+    "nome": "Damares Alves",
+    "partido": "REPUBLICANOS",
+    "uf": "DF"
+   },
+   "titulares": [
+    "senado:4994",
+    "senado:5008",
+    "senado:5352",
+    "senado:5376",
+    "senado:5422",
+    "senado:5502",
+    "senado:5793",
+    "senado:5942",
+    "senado:5953",
+    "senado:5973",
+    "senado:6008",
+    "senado:6009",
+    "senado:6010",
+    "senado:631",
+    "senado:6331",
+    "senado:6335",
+    "senado:6340",
+    "senado:6358",
+    "senado:6369"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CDR",
+   "nome": "Comissão de Desenvolvimento Regional e Turismo",
+   "temas": [
+    "cidades"
+   ],
+   "presidente": {
+    "chave": "senado:5386",
+    "nome": "Professora Dorinha Seabra",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   },
+   "titulares": [
+    "senado:3777",
+    "senado:4639",
+    "senado:4642",
+    "senado:470",
+    "senado:4811",
+    "senado:5386",
+    "senado:5502",
+    "senado:5718",
+    "senado:5894",
+    "senado:5967",
+    "senado:5988",
+    "senado:6010",
+    "senado:6336",
+    "senado:6342",
+    "senado:6358",
+    "senado:742"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CE",
+   "nome": "Comissão de Educação e Cultura",
+   "temas": [
+    "educacao",
+    "homenagens"
+   ],
+   "presidente": {
+    "chave": "senado:6336",
+    "nome": "Camilo Santana",
+    "partido": "PT",
+    "uf": "CE"
+   },
+   "titulares": [
+    "senado:1173",
+    "senado:345",
+    "senado:475",
+    "senado:4770",
+    "senado:4811",
+    "senado:5386",
+    "senado:5502",
+    "senado:5672",
+    "senado:5748",
+    "senado:5783",
+    "senado:5899",
+    "senado:5973",
+    "senado:5982",
+    "senado:6009",
+    "senado:631",
+    "senado:6335",
+    "senado:6336",
+    "senado:6338",
+    "senado:6369",
+    "senado:825"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CEsp",
+   "nome": "Comissão de Esporte",
+   "temas": [
+    "homenagens"
+   ],
+   "presidente": {
+    "chave": "senado:5979",
+    "nome": "Leila Barros",
+    "partido": "",
+    "uf": ""
+   },
+   "titulares": [
+    "senado:4560",
+    "senado:4642",
+    "senado:470",
+    "senado:475",
+    "senado:5322",
+    "senado:5376",
+    "senado:5502",
+    "senado:5976",
+    "senado:5979",
+    "senado:6025",
+    "senado:6338"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CI",
+   "nome": "Comissão de Serviços de Infraestrutura",
+   "temas": [
+    "cidades"
+   ],
+   "presidente": {
+    "chave": "senado:5422",
+    "nome": "Marcos Rogério",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "titulares": [
+    "senado:1173",
+    "senado:22",
+    "senado:4531",
+    "senado:4639",
+    "senado:4811",
+    "senado:4994",
+    "senado:5070",
+    "senado:5352",
+    "senado:5385",
+    "senado:5386",
+    "senado:5411",
+    "senado:5422",
+    "senado:5502",
+    "senado:5523",
+    "senado:5748",
+    "senado:5895",
+    "senado:5973",
+    "senado:5988",
+    "senado:5990",
+    "senado:6337",
+    "senado:6340",
+    "senado:742"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CMA",
+   "nome": "Comissão de Meio Ambiente",
+   "temas": [
+    "ambiente"
+   ],
+   "presidente": {
+    "chave": "senado:5953",
+    "nome": "Fabiano Contarato",
+    "partido": "PT",
+    "uf": "ES"
+   },
+   "titulares": [
+    "senado:1173",
+    "senado:3806",
+    "senado:4531",
+    "senado:4639",
+    "senado:475",
+    "senado:5422",
+    "senado:5502",
+    "senado:5523",
+    "senado:5718",
+    "senado:5736",
+    "senado:5953",
+    "senado:5973",
+    "senado:5977",
+    "senado:5979",
+    "senado:6008",
+    "senado:6025",
+    "senado:6340"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CRA",
+   "nome": "Comissão de Agricultura e Reforma Agrária",
+   "temas": [
+    "agro"
+   ],
+   "presidente": {
+    "chave": "senado:3806",
+    "nome": "Zequinha Marinho",
+    "partido": "PODE",
+    "uf": "PA"
+   },
+   "titulares": [
+    "senado:1173",
+    "senado:1186",
+    "senado:345",
+    "senado:35",
+    "senado:3806",
+    "senado:4531",
+    "senado:4560",
+    "senado:4639",
+    "senado:475",
+    "senado:5411",
+    "senado:5422",
+    "senado:5672",
+    "senado:5899",
+    "senado:6295",
+    "senado:6340"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CRE",
+   "nome": "Comissão de Relações Exteriores e Defesa Nacional",
+   "temas": [
+    "mundo"
+   ],
+   "presidente": {
+    "chave": "senado:5985",
+    "nome": "Nelsinho Trad",
+    "partido": "PSD",
+    "uf": "MS"
+   },
+   "titulares": [
+    "senado:1173",
+    "senado:22",
+    "senado:4642",
+    "senado:470",
+    "senado:5008",
+    "senado:5012",
+    "senado:5376",
+    "senado:5736",
+    "senado:5917",
+    "senado:5953",
+    "senado:5977",
+    "senado:5985",
+    "senado:6009",
+    "senado:6331",
+    "senado:6340",
+    "senado:6341",
+    "senado:6342",
+    "senado:70"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CSP",
+   "nome": "Comissão de Segurança Pública",
+   "temas": [
+    "seguranca"
+   ],
+   "presidente": {
+    "chave": "senado:5894",
+    "nome": "Flávio Bolsonaro",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "titulares": [
+    "senado:22",
+    "senado:285",
+    "senado:4694",
+    "senado:5894",
+    "senado:5895",
+    "senado:5899",
+    "senado:5942",
+    "senado:5953",
+    "senado:5959",
+    "senado:5967",
+    "senado:5982",
+    "senado:5990",
+    "senado:5998",
+    "senado:6010",
+    "senado:631",
+    "senado:6331",
+    "senado:6341",
+    "senado:6342",
+    "senado:6358"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "CTFC",
+   "nome": "Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor",
+   "temas": [
+    "estado",
+    "economia"
+   ],
+   "presidente": {
+    "chave": "senado:5793",
+    "nome": "Dr. Hiran",
+    "partido": "PP",
+    "uf": "RR"
+   },
+   "titulares": [
+    "senado:4639",
+    "senado:5352",
+    "senado:5523",
+    "senado:5525",
+    "senado:5793",
+    "senado:5894",
+    "senado:5899",
+    "senado:5959",
+    "senado:5973",
+    "senado:5976",
+    "senado:5982",
+    "senado:5990",
+    "senado:6331",
+    "senado:6337",
+    "senado:6342",
+    "senado:6358",
+    "senado:70"
+   ]
+  }
+ ],
+ "frentes": [
+  {
+   "id": 54283,
+   "titulo": "Frente Parlamentar Mista em Defesa do Turismo - Frentur",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54284,
+   "titulo": "Frente Parlamentar Mista do Empreendedorismo - FPE",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:178910",
+    "nome": "Joaquim Passarinho",
+    "partido": "PL",
+    "uf": "PA"
+   },
+   "membros": 226
+  },
+  {
+   "id": 54288,
+   "titulo": "Frente Parlamentar Mista da Primeira Infância",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204412",
+    "nome": "Dr. Zacharias Calil",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54289,
+   "titulo": "Frente Parlamentar Mista das Micro e Pequenas Empresas",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:214694",
+    "nome": "Jorge Goetten",
+    "partido": "REPUBLICANOS",
+    "uf": "SC"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54290,
+   "titulo": "Frente Parlamentar Mista em Defesa da Saúde das Mulheres",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:153423",
+    "nome": "Renilce Nicodemos",
+    "partido": "MDB",
+    "uf": "PA"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54291,
+   "titulo": "Frente Parlamentar Mista em Defesa do Saneamento Básico",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:220648",
+    "nome": "Marangoni",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 195
+  },
+  {
+   "id": 54292,
+   "titulo": "Frente Parlamentar Mista em Apoio à Regularização Fundiária, Desenvolvimento Habitacional e Desenvolvimento Urbano Sustentável - FPDUS",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220648",
+    "nome": "Marangoni",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 195
+  },
+  {
+   "id": 54293,
+   "titulo": "Frente Parlamentar Mista dos Portos Nacionais",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:204525",
+    "nome": "Rosana Valle",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54294,
+   "titulo": "Frente Parlamentar Mista de Portos e Aeroportos",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220650",
+    "nome": "Paulo Alexandre Barbosa",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   "membros": 217
+  },
+  {
+   "id": 54295,
+   "titulo": "Frente Parlamentar Mista da Inovação e Tecnologias em Saúde para Doenças Raras",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220644",
+    "nome": "Rosangela Moro",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 183
+  },
+  {
+   "id": 54296,
+   "titulo": "Frente Parlamentar em Defesa do Comércio e Serviços - FCS",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:160758",
+    "nome": "Domingos Sávio",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 189
+  },
+  {
+   "id": 54297,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Aposentados e Pensionistas",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:141408",
+    "nome": "Cleber Verde",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "membros": 184
+  },
+  {
+   "id": 54298,
+   "titulo": "Frente Parlamentar em Defesa da Saúde Mental e Emocional",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220567",
+    "nome": "Jeferson Rodrigues",
+    "partido": "PSDB",
+    "uf": "GO"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54299,
+   "titulo": "Frente Parlamentar em Defesa dos Direitos dos Idosos",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:204372",
+    "nome": "Julio Cesar Ribeiro",
+    "partido": "REPUBLICANOS",
+    "uf": "DF"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54301,
+   "titulo": "Frente Parlamentar em Defesa dos Direitos das Pessoas com Deficiência",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:220596",
+    "nome": "Amália Barros",
+    "partido": "PL",
+    "uf": "MT"
+   },
+   "membros": 205
+  },
+  {
+   "id": 54302,
+   "titulo": "Frente Parlamentar da Juventude",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204372",
+    "nome": "Julio Cesar Ribeiro",
+    "partido": "REPUBLICANOS",
+    "uf": "DF"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54303,
+   "titulo": "Frente Parlamentar Mista de Apoio à Habitação de Interesse Social, Regularização Fundiária, Urbanização e Saneamento para Favelas e Assentamentos Precários",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220607",
+    "nome": "Max Lemos",
+    "partido": "UNIÃO",
+    "uf": "RJ"
+   },
+   "membros": 197
+  },
+  {
+   "id": 54304,
+   "titulo": "Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160161",
+    "nome": "Marcelo Queiroz",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "membros": 224
+  },
+  {
+   "id": 54305,
+   "titulo": "Frente Parlamentar em Defesa das Cirurgias Eletivas",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:161550",
+    "nome": "Emidinho Madeira",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54306,
+   "titulo": "Frente Parlamentar do Café",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:161550",
+    "nome": "Emidinho Madeira",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 211
+  },
+  {
+   "id": 54307,
+   "titulo": "Frente Parlamentar Mista do Transporte Público",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:160588",
+    "nome": "Diego Andrade",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54308,
+   "titulo": "Frente Parlamentar Brasil-China",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:66828",
+    "nome": "Fausto Pinato",
+    "partido": "UNIÃO",
+    "uf": "SP"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54309,
+   "titulo": "Frente Parlamentar para o Desenvolvimento Sustentável do Petróleo e Energias Renováveis (FREPER)",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:204398",
+    "nome": "Felipe Francischini",
+    "partido": "PODE",
+    "uf": "PR"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54310,
+   "titulo": "Frente Parlamentar do Congresso Nacional BRICS",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:66828",
+    "nome": "Fausto Pinato",
+    "partido": "UNIÃO",
+    "uf": "SP"
+   },
+   "membros": 215
+  },
+  {
+   "id": 54311,
+   "titulo": "Frente Parlamentar Mista em Defesa do Serviço Público",
+   "temas": [
+    "estado"
+   ],
+   "coordenador": {
+    "chave": "camara:133439",
+    "nome": "André Figueiredo",
+    "partido": "PDT",
+    "uf": "CE"
+   },
+   "membros": 191
+  },
+  {
+   "id": 54312,
+   "titulo": "Frente Parlamentar Mista em Defesa do Gerenciamento e Gestão Integrada de Resíduos Sólidos",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:220648",
+    "nome": "Marangoni",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54313,
+   "titulo": "Frente Parlamentar em Defesa do Esporte",
+   "temas": [
+    "homenagens"
+   ],
+   "coordenador": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54314,
+   "titulo": "Frente Parlamentar Mista em Defesa da Advocacia",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54315,
+   "titulo": "Frente Parlamentar Mista em Defesa do Consumidor",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:73441",
+    "nome": "Celso Russomanno",
+    "partido": "REPUBLICANOS",
+    "uf": "SP"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54316,
+   "titulo": "Frente Parlamentar de Combate ao Câncer Infantil",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204388",
+    "nome": "Bibo Nunes",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "membros": 217
+  },
+  {
+   "id": 54317,
+   "titulo": "Frente Parlamentar da Segurança Pública",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:73579",
+    "nome": "Alberto Fraga",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "membros": 269
+  },
+  {
+   "id": 54318,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:206018",
+    "nome": "Célia Xakriabá",
+    "partido": "PSOL",
+    "uf": "MG"
+   },
+   "membros": 195
+  },
+  {
+   "id": 54320,
+   "titulo": "Frente Parlamentar Mista de Combate à Corrupção",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220666",
+    "nome": "Coronel Meira",
+    "partido": "PL",
+    "uf": "PE"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54321,
+   "titulo": "Frente Parlamentar Mista da Ligação Seca Santos-Guarujá",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220650",
+    "nome": "Paulo Alexandre Barbosa",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54322,
+   "titulo": "Frente Parlamentar Mista em Defesa da Mulher Vítima de Violência Doméstica",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:220569",
+    "nome": "Silvye Alves",
+    "partido": "UNIÃO",
+    "uf": "GO"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54323,
+   "titulo": "Frente Parlamentar da Agropecuária - FPA",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:204395",
+    "nome": "Pedro Lupion",
+    "partido": "REPUBLICANOS",
+    "uf": "PR"
+   },
+   "membros": 342
+  },
+  {
+   "id": 54324,
+   "titulo": "Frente Parlamentar pelos Pequenos e Médios Municípios",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74158",
+    "nome": "Mário Heringer",
+    "partido": "PDT",
+    "uf": "MG"
+   },
+   "membros": 210
+  },
+  {
+   "id": 54325,
+   "titulo": "Frente Parlamentar Mista do Setor de Serviços - FPS",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74253",
+    "nome": "Julio Lopes",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "membros": 213
+  },
+  {
+   "id": 54326,
+   "titulo": "Frente Parlamentar Católica Apostólica Romana",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220658",
+    "nome": "Luiz Gastão",
+    "partido": "PSD",
+    "uf": "CE"
+   },
+   "membros": 222
+  },
+  {
+   "id": 54327,
+   "titulo": "Frente Parlamentar dos Portos Nacionais e Transportes Aquaviários",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:204361",
+    "nome": "Carlos Chiodini",
+    "partido": "MDB",
+    "uf": "SC"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54328,
+   "titulo": "Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:160666",
+    "nome": "Félix Mendonça Júnior",
+    "partido": "PDT",
+    "uf": "BA"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54329,
+   "titulo": "Frente Parlamentar de Prevenção de Doenças Pulmonares Graves",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204406",
+    "nome": "Pedro Westphalen",
+    "partido": "PP",
+    "uf": "RS"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54330,
+   "titulo": "Frente Parlamentar em Defesa da Polícia Federal",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:73441",
+    "nome": "Celso Russomanno",
+    "partido": "REPUBLICANOS",
+    "uf": "SP"
+   },
+   "membros": 205
+  },
+  {
+   "id": 54332,
+   "titulo": "Frente Parlamentar do Programa Nacional de Imunizações",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204406",
+    "nome": "Pedro Westphalen",
+    "partido": "PP",
+    "uf": "RS"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54333,
+   "titulo": "Frente Parlamentar Mista contra o Aborto e em Defesa da Vida",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204462",
+    "nome": "Chris Tonietto",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "membros": 190
+  },
+  {
+   "id": 54334,
+   "titulo": "Frente Parlamentar Mista em Prol da Saúde 4.0 e do Acesso e Uso Racional de Equipamentos e Dispositivos Médicos - FPMedTEC",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204360",
+    "nome": "Silvia Cristina",
+    "partido": "PP",
+    "uf": "RO"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54335,
+   "titulo": "Frente Parlamentar Mista para a Prevenção, Diagnóstico e Tratamento de Diabetes",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160598",
+    "nome": "Flávia Morais",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54336,
+   "titulo": "Frente Parlamentar Mista em Prol do Combate às Doenças Cardiovasculares",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204360",
+    "nome": "Silvia Cristina",
+    "partido": "PP",
+    "uf": "RO"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54337,
+   "titulo": "Frente Parlamentar Mista em Prol da Luta Contra o Câncer",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204360",
+    "nome": "Silvia Cristina",
+    "partido": "PP",
+    "uf": "RO"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54338,
+   "titulo": "Frente Parlamentar dos Recicladores do Brasil",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141555",
+    "nome": "Vinicius Carvalho",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 210
+  },
+  {
+   "id": 54339,
+   "titulo": "Frente Parlamentar Mista pela Competitividade da Cadeia Produtiva do Setor Químico, Petroquímico e de Plástico e da Química Fina",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178835",
+    "nome": "Afonso Motta",
+    "partido": "PDT",
+    "uf": "RS"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54340,
+   "titulo": "Frente Parlamentar Mista do Biodiesel - FPBio",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160559",
+    "nome": "Alceu Moreira",
+    "partido": "MDB",
+    "uf": "RS"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54341,
+   "titulo": "Frente Parlamentar Mista pelo Livre Mercado - FPLM",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "membros": 194
+  },
+  {
+   "id": 54342,
+   "titulo": "Frente Parlamentar para o Fortalecimento da Mulher",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:220564",
+    "nome": "Yandra Moura",
+    "partido": "UNIÃO",
+    "uf": "SE"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54343,
+   "titulo": "Frente Parlamentar Parlamentar Mista da Agricultura Familiar e Desenvolvimento Rural Sustentável (FPAF)",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:178964",
+    "nome": "Heitor Schuch",
+    "partido": "PSD",
+    "uf": "RS"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54344,
+   "titulo": "Frente Parlamentar Mista de Apoio e Fortalecimento das Defensorias Públicas dos Estados e da União",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:123756",
+    "nome": "Antônia Lúcia",
+    "partido": "MDB",
+    "uf": "AC"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54345,
+   "titulo": "Frente Parlamentar para a Modernização do Futebol Brasileiro",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220605",
+    "nome": "Bandeira de Mello",
+    "partido": "PV",
+    "uf": "RJ"
+   },
+   "membros": 186
+  },
+  {
+   "id": 54347,
+   "titulo": "Frente Parlamentar Mista de Defesa da Pesca Artesanal",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:204566",
+    "nome": "Marreca Filho",
+    "partido": "PODE",
+    "uf": "MA"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54348,
+   "titulo": "Frente Parlamentar Mista da Agricultura Familiar",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:204566",
+    "nome": "Marreca Filho",
+    "partido": "PODE",
+    "uf": "MA"
+   },
+   "membros": 209
+  },
+  {
+   "id": 54349,
+   "titulo": "Frente Parlamentar em Defesa da Vacina - FPDV",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220573",
+    "nome": "Dorinaldo Malafaia",
+    "partido": "PDT",
+    "uf": "AP"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54352,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Cuidados Paliativos",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204410",
+    "nome": "Luisa Canziani",
+    "partido": "UNIÃO",
+    "uf": "PR"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54353,
+   "titulo": "Frente Parlamentar em Apoio ao Produtor de Leite",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:107970",
+    "nome": "Ana Paula Leão",
+    "partido": "PP",
+    "uf": "MG"
+   },
+   "membros": 210
+  },
+  {
+   "id": 54354,
+   "titulo": "Frente Parlamentar de Apoio às Santas Casas, Hospitais e Entidades Filantrópicas",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:160553",
+    "nome": "Antonio Brito",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "membros": 213
+  },
+  {
+   "id": 54356,
+   "titulo": "Frente Parlamentar em Defesa do Nordeste",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220667",
+    "nome": "Pedro Campos",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54357,
+   "titulo": "Frente Parlamentar de Proteção às Pessoas com Transtorno do Espectro Autista",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220646",
+    "nome": "Felipe Becari",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 220
+  },
+  {
+   "id": 54358,
+   "titulo": "Frente Parlamentar em Defesa da Cadeia Produtiva da Reciclagem no Brasil",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:178962",
+    "nome": "Carlos Gomes",
+    "partido": "REPUBLICANOS",
+    "uf": "RS"
+   },
+   "membros": 212
+  },
+  {
+   "id": 54359,
+   "titulo": "Frente Parlamentar Contra o Abuso e Exploração Sexual de Crianças e Adolescentes",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:220707",
+    "nome": "Amanda Gentil",
+    "partido": "PP",
+    "uf": "MA"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54360,
+   "titulo": "Frente Parlamentar Mista da Saúde Digital",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54361,
+   "titulo": "Frente Parlamentar Mista da Mineração Sustentável",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160632",
+    "nome": "Zé Silva",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "membros": 195
+  },
+  {
+   "id": 54362,
+   "titulo": "Frente Parlamentar em Defesa dos Animais",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:204488",
+    "nome": "Célio Studart",
+    "partido": "PSD",
+    "uf": "CE"
+   },
+   "membros": 222
+  },
+  {
+   "id": 54363,
+   "titulo": "Frente Parlamentar Mista pela Mulher Empreendedora",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:220549",
+    "nome": "Any Ortiz",
+    "partido": "PP",
+    "uf": "RS"
+   },
+   "membros": 188
+  },
+  {
+   "id": 54364,
+   "titulo": "Frente Parlamentar Mista da Indústria",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:74554",
+    "nome": "José Rocha",
+    "partido": "UNIÃO",
+    "uf": "BA"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54365,
+   "titulo": "Frente Parlamentar Mista em Apoio ao Programa Antártico Brasileiro",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74554",
+    "nome": "José Rocha",
+    "partido": "UNIÃO",
+    "uf": "BA"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54366,
+   "titulo": "Frente Parlamentar em Defesa do Esporte Escolar e Universitário",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:160161",
+    "nome": "Marcelo Queiroz",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "membros": 230
+  },
+  {
+   "id": 54367,
+   "titulo": "Frente Parlamentar em Defesa das Comunidades Terapêuticas",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:98615",
+    "nome": "Ismael",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54368,
+   "titulo": "Frente Parlamentar de Gestão de Riscos e Desastres",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:220529",
+    "nome": "Gilson Daniel",
+    "partido": "PODE",
+    "uf": "ES"
+   },
+   "membros": 211
+  },
+  {
+   "id": 54369,
+   "titulo": "Frente Parlamentar para o Fomento da Qualificação, Inclusão e Subsistência das Mulheres na Construção Civil",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:220695",
+    "nome": "Rogéria Santos",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54370,
+   "titulo": "Frente Parlamentar Mista da Tecnologia e Atividades Nucleares (FPN)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74253",
+    "nome": "Julio Lopes",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54371,
+   "titulo": "Frente Parlamentar Brasil Singapura",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54372,
+   "titulo": "Frente Parlamentar em Defesa da Empreendedora e Microempreendedora no Mercado Formal, Informal e E-commerce",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:220695",
+    "nome": "Rogéria Santos",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54373,
+   "titulo": "Frente Parlamentar em Defesa dos Usuários do Sistema Único de Saúde",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:178876",
+    "nome": "Célio Silveira",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54375,
+   "titulo": "Frente Parlamentar Mista em Defesa da Produção Cultural e Entretenimento",
+   "temas": [
+    "homenagens"
+   ],
+   "coordenador": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "membros": 210
+  },
+  {
+   "id": 54376,
+   "titulo": "Frente Parlamentar Mista em Defesa do Comércio Internacional e do Investimento - Frencomex",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:204355",
+    "nome": "Da Vitoria",
+    "partido": "PP",
+    "uf": "ES"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54377,
+   "titulo": "Frente Parlamentar Mista da Educação",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:204534",
+    "nome": "Tabata Amaral",
+    "partido": "PSB",
+    "uf": "SP"
+   },
+   "membros": 218
+  },
+  {
+   "id": 54378,
+   "titulo": "Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:178993",
+    "nome": "Carlos Henrique Gaguim",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   },
+   "membros": 205
+  },
+  {
+   "id": 54379,
+   "titulo": "Frente Parlamentar Mista em prol da Luta pela Prevenção de Cegueira - FPPC",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220589",
+    "nome": "Eduardo Velloso",
+    "partido": "SOLIDARIEDADE",
+    "uf": "AC"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54380,
+   "titulo": "Frente Parlamentar da Ciência, Tecnologia, Pesquisa e Inovação",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178993",
+    "nome": "Carlos Henrique Gaguim",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54381,
+   "titulo": "Frente Parlamentar em Defesa do Fomento ao Empreendedorismo da Juventude",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:220695",
+    "nome": "Rogéria Santos",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54384,
+   "titulo": "Frente Parlamentar para o Fortalecimento da COP-30 no Brasil",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74075",
+    "nome": "Elcione Barbalho",
+    "partido": "MDB",
+    "uf": "PA"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54385,
+   "titulo": "Frente Parlamentar Mista em Defesa do Ensino Técnico e Profissionalizante - Frente do Ensino Técnico",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:160673",
+    "nome": "Giovani Cherini",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54386,
+   "titulo": "Frente Parlamentar Mista dos Lojistas e Lojistas de Shoppings Centers",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:73441",
+    "nome": "Celso Russomanno",
+    "partido": "REPUBLICANOS",
+    "uf": "SP"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54388,
+   "titulo": "Frente Parlamentar Mista em Defesa da Indústria e Comércio de Moto Peças",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:73441",
+    "nome": "Celso Russomanno",
+    "partido": "REPUBLICANOS",
+    "uf": "SP"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54391,
+   "titulo": "Frente Parlamentar de Infraestrutura Logística",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141458",
+    "nome": "João Carlos Bacelar",
+    "partido": "PL",
+    "uf": "BA"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54393,
+   "titulo": "Frente Parlamentar Mista em Defesa das APAES",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204355",
+    "nome": "Da Vitoria",
+    "partido": "PP",
+    "uf": "ES"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54396,
+   "titulo": "Frente Parlamentar Mista do Rodeio, da Vaquejada e das Provas Equestres",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178829",
+    "nome": "Capitão Augusto",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54397,
+   "titulo": "Frente Parlamentar Brasil-EUA",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141421",
+    "nome": "Eduardo da Fonte",
+    "partido": "PP",
+    "uf": "PE"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54398,
+   "titulo": "Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 223
+  },
+  {
+   "id": 54401,
+   "titulo": "Frente Parlamentar em Defesa da Radiodifusão",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204504",
+    "nome": "Cezinha de Madureira",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 231
+  },
+  {
+   "id": 54402,
+   "titulo": "Frente Parlamentar Mista Cristã e em Defesa da Religião",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204504",
+    "nome": "Cezinha de Madureira",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54406,
+   "titulo": "Frente Parlamentar Mista Ambientalista",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:178986",
+    "nome": "Nilto Tatto",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "membros": 187
+  },
+  {
+   "id": 54408,
+   "titulo": "Frente Parlamentar em Defesa do Sistema Único de Assistência Social - SUAS",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220687",
+    "nome": "Márcio Honaiser",
+    "partido": "SOLIDARIEDADE",
+    "uf": "MA"
+   },
+   "membros": 213
+  },
+  {
+   "id": 54409,
+   "titulo": "Frente Parlamentar em Defesa da Regularização Fundiária Rural no Brasil",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:178954",
+    "nome": "Lucio Mosquini",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54410,
+   "titulo": "Frente Parlamentar Mista de Promoção e Defesa dos Direitos da Criança e Adolescente",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:74398",
+    "nome": "Maria do Rosário",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "membros": 216
+  },
+  {
+   "id": 54412,
+   "titulo": "Frente Parlamentar em Defesa da Cirurgia Reparadora de Pessoas com Fissura Labiopalatina",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220577",
+    "nome": "Augusto Puppio",
+    "partido": "MDB",
+    "uf": "AP"
+   },
+   "membros": 208
+  },
+  {
+   "id": 54415,
+   "titulo": "Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:81055",
+    "nome": "Márcio Jerry",
+    "partido": "PCdoB",
+    "uf": "MA"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54416,
+   "titulo": "Frente Parlamentar em Defesa do Comércio de Material de Construção",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:178829",
+    "nome": "Capitão Augusto",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54417,
+   "titulo": "Frente Parlamentar em Defesa da Duplicação da BR-423 em Pernambuco",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:204427",
+    "nome": "Fernando Rodolfo",
+    "partido": "PRD",
+    "uf": "PE"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54418,
+   "titulo": "Frente Parlamentar contra os Juros Abusivos",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74858",
+    "nome": "Lindbergh Farias",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "membros": 212
+  },
+  {
+   "id": 54421,
+   "titulo": "Frente Parlamentar Mista em Defesa da Transição Climática Justa",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:104552",
+    "nome": "Socorro Neri",
+    "partido": "PP",
+    "uf": "AC"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54422,
+   "titulo": "Frente Parlamentar em Defesa da Polícia Judiciária (Civil)",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:73441",
+    "nome": "Celso Russomanno",
+    "partido": "REPUBLICANOS",
+    "uf": "SP"
+   },
+   "membros": 205
+  },
+  {
+   "id": 54423,
+   "titulo": "Frente Parlamentar Mista de Logística e Infraestrutura – Frenlogi",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160588",
+    "nome": "Diego Andrade",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "membros": 262
+  },
+  {
+   "id": 54424,
+   "titulo": "Frente Parlamentar em Defesa dos Oficiais de Justiça",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:220666",
+    "nome": "Coronel Meira",
+    "partido": "PL",
+    "uf": "PE"
+   },
+   "membros": 209
+  },
+  {
+   "id": 54425,
+   "titulo": "Frente Parlamentar em Defesa da Gestão e Revitalização do Rio São Francisco",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204492",
+    "nome": "Paulo Guedes",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 205
+  },
+  {
+   "id": 54426,
+   "titulo": "Frente Parlamentar Mista do Novo Pacto Federativo em Defesa dos Municípios Brasileiros",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204425",
+    "nome": "Silvio Costa Filho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "membros": 195
+  },
+  {
+   "id": 54427,
+   "titulo": "Frente Parlamentar em Defesa da BR-364",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220590",
+    "nome": "Coronel Ulysses",
+    "partido": "UNIÃO",
+    "uf": "AC"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54428,
+   "titulo": "Frente Parlamentar Mista pela Duplicação da BR-304 ligando Natal, no Rio Grande do Norte, a Russas, no Ceará",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:204473",
+    "nome": "General Girão",
+    "partido": "PL",
+    "uf": "RN"
+   },
+   "membros": 210
+  },
+  {
+   "id": 54429,
+   "titulo": "Frente Parlamentar Mista do Sistema Penitenciário",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:204572",
+    "nome": "Capitão Alberto Neto",
+    "partido": "PL",
+    "uf": "AM"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54431,
+   "titulo": "Frente Parlamentar em Defesa do Pantanal",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220548",
+    "nome": "Camila Jara",
+    "partido": "PT",
+    "uf": "MS"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54432,
+   "titulo": "Frente Parlamentar Mista em Defesa da Advocacia Pública - FPAP",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54440,
+   "titulo": "Frente Parlamentar Mista em Defesa das Práticas Integrativas e Complementares em Saúde e da Felicidade – Frente Holística",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:160673",
+    "nome": "Giovani Cherini",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54442,
+   "titulo": "Frente Parlamentar de Prevenção de Desastres e Apoio Humanitário",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:220630",
+    "nome": "Pedro Aihara",
+    "partido": "PP",
+    "uf": "MG"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54443,
+   "titulo": "Frente Parlamentar Mista pela Inclusão e Qualidade na Educação Particular - FPeduQ",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:204541",
+    "nome": "Eduardo Bismarck",
+    "partido": "PV",
+    "uf": "CE"
+   },
+   "membros": 187
+  },
+  {
+   "id": 54444,
+   "titulo": "Frente Parlamentar Mista Municipalista",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:109429",
+    "nome": "Benes Leocádio",
+    "partido": "UNIÃO",
+    "uf": "RN"
+   },
+   "membros": 221
+  },
+  {
+   "id": 54445,
+   "titulo": "Frente Parlamentar da Conectividade Rural",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:220617",
+    "nome": "Murillo Gouvea",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "membros": 219
+  },
+  {
+   "id": 54447,
+   "titulo": "Frente Parlamentar Mista da Aquicultura e Pesca",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:162332",
+    "nome": "Luiz Nishimori",
+    "partido": "PSD",
+    "uf": "PR"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54448,
+   "titulo": "Frente Parlamentar em Defesa da BR-319, ligando Manaus, no Amazonas, a Porto Velho, em Rondônia",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220608",
+    "nome": "Cristiane Lopes",
+    "partido": "PODE",
+    "uf": "RO"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54449,
+   "titulo": "Frente Parlamentar Mista da Saúde",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204412",
+    "nome": "Dr. Zacharias Calil",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "membros": 190
+  },
+  {
+   "id": 54450,
+   "titulo": "Frente Parlamentar da Vacina - FPV",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220614",
+    "nome": "Dr. Daniel Soranz",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "membros": 194
+  },
+  {
+   "id": 54451,
+   "titulo": "Frente Parlamentar de Apoio aos Conselhos Profissionais",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204480",
+    "nome": "Rogério Correia",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54452,
+   "titulo": "Frente Parlamentar em Defesa do Secretário Parlamentar e Cargos de Natureza Especiais",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:89536",
+    "nome": "Prof. Paulo Fernando",
+    "partido": "REPUBLICANOS",
+    "uf": "DF"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54453,
+   "titulo": "Frente Parlamentar em Defesa da Segurança nas Escolas",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:220702",
+    "nome": "Geraldo Mendes",
+    "partido": "UNIÃO",
+    "uf": "PR"
+   },
+   "membros": 229
+  },
+  {
+   "id": 54454,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Serviços de Saúde",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204406",
+    "nome": "Pedro Westphalen",
+    "partido": "PP",
+    "uf": "RS"
+   },
+   "membros": 214
+  },
+  {
+   "id": 54456,
+   "titulo": "Frente Parlamentar Mista em Prol do Semiárido",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204473",
+    "nome": "General Girão",
+    "partido": "PL",
+    "uf": "RN"
+   },
+   "membros": 209
+  },
+  {
+   "id": 54457,
+   "titulo": "Frente Parlamentar Mista em Defesa do profissional Nutricionista",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54458,
+   "titulo": "Frente Parlamentar Mista para Promoção da Saúde Mental",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220667",
+    "nome": "Pedro Campos",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54459,
+   "titulo": "Frente Parlamentar do Serviço Notarial e Registral",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204559",
+    "nome": "Zé Neto",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   "membros": 214
+  },
+  {
+   "id": 54460,
+   "titulo": "Frente Parlamentar Mista José Alencar para o Desenvolvimento da Indústria Têxtil e de Confecção do Brasil",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:160665",
+    "nome": "Augusto Coutinho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "membros": 186
+  },
+  {
+   "id": 54461,
+   "titulo": "Frente Parlamentar de Valorização do Clínico e Resgate da Identidade Médica",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204351",
+    "nome": "Dr. Luiz Ovando",
+    "partido": "PP",
+    "uf": "MS"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54462,
+   "titulo": "Frente Parlamentar Mista Brasil Competitivo",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74253",
+    "nome": "Julio Lopes",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "membros": 195
+  },
+  {
+   "id": 54463,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias.",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204494",
+    "nome": "Fred Costa",
+    "partido": "PRD",
+    "uf": "MG"
+   },
+   "membros": 197
+  },
+  {
+   "id": 54464,
+   "titulo": "Frente Parlamentar Mista de Proteção aos Colecionadores, Atiradores Desportivos, Caçadores e Clubes de Tiro",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220610",
+    "nome": "Dr. Fernando Máximo",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54465,
+   "titulo": "Frente Parlamentar Mista para o Fortalecimento da Gestão Pública",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220686",
+    "nome": "Duarte Jr.",
+    "partido": "AVANTE",
+    "uf": "MA"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54466,
+   "titulo": "Frente Parlamentar Mista pela Reestatização da Eletrobras",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204501",
+    "nome": "Alencar Santana",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "membros": 190
+  },
+  {
+   "id": 54467,
+   "titulo": "Frente Parlamentar Mista em Defesa e Valorização dos Servidores da Segurança Pública Civil",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:204479",
+    "nome": "Nicoletti",
+    "partido": "PL",
+    "uf": "RR"
+   },
+   "membros": 209
+  },
+  {
+   "id": 54468,
+   "titulo": "Frente Parlamentar em Defesa dos Caminhoneiros Autônomos",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220558",
+    "nome": "Zé Trovão",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54469,
+   "titulo": "Frente Parlamentar de Cuidado das Mães de Crianças e Adolescentes com Deficiência, Autismo e Doenças Raras",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220608",
+    "nome": "Cristiane Lopes",
+    "partido": "PODE",
+    "uf": "RO"
+   },
+   "membros": 221
+  },
+  {
+   "id": 54470,
+   "titulo": "Frente Parlamentar em Defesa das Estradas e Rodovias",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:204491",
+    "nome": "Gilberto Abramo",
+    "partido": "REPUBLICANOS",
+    "uf": "MG"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54471,
+   "titulo": "Frente Parlamentar Mista em Defesa do Trânsito Seguro",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:141450",
+    "nome": "Hugo Leal",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54472,
+   "titulo": "Frente Parlamentar Mista de Soberania e Segurança Alimentar e Nutricional e de Combate à Fome no Brasil",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160556",
+    "nome": "Padre João",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 194
+  },
+  {
+   "id": 54473,
+   "titulo": "Frente Parlamentar para o Fortalecimento do Nordeste",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204423",
+    "nome": "André Ferreira",
+    "partido": "PL",
+    "uf": "PE"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54474,
+   "titulo": "Frente Parlamentar em Defesa da Aviação Civil",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54475,
+   "titulo": "Frente Parlamentar em Defesa e Proteção das Crianças e Adolescentes durante as Festas Populares e Grandes Eventos",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:220695",
+    "nome": "Rogéria Santos",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54476,
+   "titulo": "Frente Parlamentar da Odontologia",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178993",
+    "nome": "Carlos Henrique Gaguim",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54477,
+   "titulo": "Frente Parlamentar Evangélica do Congresso Nacional",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74270",
+    "nome": "Gilberto Nascimento",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 232
+  },
+  {
+   "id": 54478,
+   "titulo": "Frente Parlamentar das Defensorias Públicas",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220539",
+    "nome": "Defensor Stélio Dener",
+    "partido": "UNIÃO",
+    "uf": "RR"
+   },
+   "membros": 182
+  },
+  {
+   "id": 54479,
+   "titulo": "Frente Parlamentar Mista para Garantia do Direito à Identidade",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160598",
+    "nome": "Flávia Morais",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54480,
+   "titulo": "Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:178927",
+    "nome": "Aliel Machado",
+    "partido": "PV",
+    "uf": "PR"
+   },
+   "membros": 189
+  },
+  {
+   "id": 54481,
+   "titulo": "Frente Parlamentar pela Administração",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178993",
+    "nome": "Carlos Henrique Gaguim",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54482,
+   "titulo": "Frente Parlamentar Mista para o Desenvolvimento da Indústria Elétrica e Eletrônica",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:178992",
+    "nome": "Vitor Lippi",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   "membros": 213
+  },
+  {
+   "id": 54483,
+   "titulo": "Frente Parlamentar de Luta contra a Tuberculose",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160553",
+    "nome": "Antonio Brito",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "membros": 214
+  },
+  {
+   "id": 54484,
+   "titulo": "Frente Parlamentar em Defesa da Indústria Naval Brasileira",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:220554",
+    "nome": "Alexandre Lindenmeyer",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54485,
+   "titulo": "Frente Parlamentar em Defesa da Previdência Social Pública",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:133439",
+    "nome": "André Figueiredo",
+    "partido": "PDT",
+    "uf": "CE"
+   },
+   "membros": 186
+  },
+  {
+   "id": 54486,
+   "titulo": "Frente Parlamentar da Mineração e Construção Civil",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220660",
+    "nome": "Yury Bruno",
+    "partido": "MDB",
+    "uf": "CE"
+   },
+   "membros": 211
+  },
+  {
+   "id": 54487,
+   "titulo": "Frente Parlamentar em Defesa do Samba e Valorização do Carnaval Brasileiro",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220601",
+    "nome": "Washington Quaquá",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54488,
+   "titulo": "Frente Parlamentar Mista em Apoio aos Consórcios Públicos",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220648",
+    "nome": "Marangoni",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54489,
+   "titulo": "Frente Parlamentar Mista em Defesa da Escola Pública",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:220580",
+    "nome": "Professora Goreth",
+    "partido": "PDT",
+    "uf": "AP"
+   },
+   "membros": 208
+  },
+  {
+   "id": 54490,
+   "titulo": "Frente Parlamentar Brasil - Coréia do Sul",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74537",
+    "nome": "Claudio Cajado",
+    "partido": "PP",
+    "uf": "BA"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54491,
+   "titulo": "Frente Parlamentar Mista da Contabilidade Brasileira (FCB)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74317",
+    "nome": "Júlio Cesar",
+    "partido": "PSD",
+    "uf": "PI"
+   },
+   "membros": 232
+  },
+  {
+   "id": 54492,
+   "titulo": "Frente Parlamentar Brasil - Líbano",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178910",
+    "nome": "Joaquim Passarinho",
+    "partido": "PL",
+    "uf": "PA"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54493,
+   "titulo": "Frente Parlamentar de Enfrentamento à Pedofilia",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220625",
+    "nome": "Delegada Ione",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54494,
+   "titulo": "Frente Parlamentar para a Defesa do SUSP (Sistema Único de Segurança Pública) e Desburocratização na Alocação e Execução dos Recursos em prol dos Estados, do Fundo Nacional de Segurança Pública",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:220590",
+    "nome": "Coronel Ulysses",
+    "partido": "UNIÃO",
+    "uf": "AC"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54495,
+   "titulo": "Frente Parlamentar em Defesa dos Motoristas de Aplicativos - FPMA",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220571",
+    "nome": "Daniel Agrobom",
+    "partido": "PSD",
+    "uf": "GO"
+   },
+   "membros": 216
+  },
+  {
+   "id": 54496,
+   "titulo": "Frente Parlamentar Mista de Enfrentamento as IST/HIV/AIDS e Hepatites Virais",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54497,
+   "titulo": "Frente Parlamentar Mista em Apoio ao Bambu - Frente do Bambu",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160673",
+    "nome": "Giovani Cherini",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54498,
+   "titulo": "Frente Parlamentar do Empreendedorismo Paulista",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:220647",
+    "nome": "Mauricio Neves",
+    "partido": "PP",
+    "uf": "SP"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54499,
+   "titulo": "Frente Parlamentar em Defesa dos Lotéricos",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "membros": 202
+  },
+  {
+   "id": 54500,
+   "titulo": "Frente Parlamentar em Defesa do Sistema de Modelagem da Informação da Construção (FPBIM)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74253",
+    "nome": "Julio Lopes",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54501,
+   "titulo": "Frente Parlamentar do Cooperativismo (Frencoop)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141391",
+    "nome": "Arnaldo Jardim",
+    "partido": "CIDADANIA",
+    "uf": "SP"
+   },
+   "membros": 289
+  },
+  {
+   "id": 54502,
+   "titulo": "Frente Parlamentar Mista em Defesa da Tradição e Cultura Gaúcha",
+   "temas": [
+    "homenagens"
+   ],
+   "coordenador": {
+    "chave": "camara:204404",
+    "nome": "Lucas Redecker",
+    "partido": "PSD",
+    "uf": "RS"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54503,
+   "titulo": "Frente Parlamentar Mista em Defesa do Setor Coureiro - Calçadista",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204404",
+    "nome": "Lucas Redecker",
+    "partido": "PSD",
+    "uf": "RS"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54504,
+   "titulo": "Frente Parlamentar Mista das Profissões do Sistema Confea/Crea e Mútua",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220572",
+    "nome": "Marussa Boldrin",
+    "partido": "REPUBLICANOS",
+    "uf": "GO"
+   },
+   "membros": 219
+  },
+  {
+   "id": 54505,
+   "titulo": "Frente Parlamentar em Defesa das Favelas e Respeito à Cidadania dos seus Moradores",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220601",
+    "nome": "Washington Quaquá",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54507,
+   "titulo": "Frente Parlamentar da Endometriose",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220659",
+    "nome": "Dayany Bittencourt",
+    "partido": "UNIÃO",
+    "uf": "CE"
+   },
+   "membros": 207
+  },
+  {
+   "id": 54508,
+   "titulo": "Frente Parlamentar em Defesa da Duplicação da BR - 235",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220563",
+    "nome": "Icaro de Valmir",
+    "partido": "REPUBLICANOS",
+    "uf": "SE"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54511,
+   "titulo": "Frente Parlamentar Mista em Apoio às Rádios Comunitárias",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220697",
+    "nome": "Jadyel Alencar",
+    "partido": "REPUBLICANOS",
+    "uf": "PI"
+   },
+   "membros": 208
+  },
+  {
+   "id": 54512,
+   "titulo": "Frente Parlamentar da Nefrologia (FPN)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141555",
+    "nome": "Vinicius Carvalho",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 225
+  },
+  {
+   "id": 54513,
+   "titulo": "Frente Parlamentar pelo Fortalecimento do SAMU - Serviço de Atendimento Móvel de Urgência.",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220610",
+    "nome": "Dr. Fernando Máximo",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "membros": 209
+  },
+  {
+   "id": 54514,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Direitos da População em Situação de Rua",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220606",
+    "nome": "Reimont",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "membros": 196
+  },
+  {
+   "id": 54515,
+   "titulo": "Frente Parlamentar Mista em Defesa da Reforma Psiquiátrica e da Luta Antimanicomial",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "membros": 189
+  },
+  {
+   "id": 54516,
+   "titulo": "Frente Parlamentar em Defesa das Guardas Municipais",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74585",
+    "nome": "Lincoln Portela",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 216
+  },
+  {
+   "id": 54517,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Saberes Tradicionais e das Práticas Integrativas e Complementares em Saúde no SUS",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220556",
+    "nome": "Ana Paula Lima",
+    "partido": "PT",
+    "uf": "SC"
+   },
+   "membros": 192
+  },
+  {
+   "id": 54519,
+   "titulo": "Frente Parlamentar Mista pela Transparência Pública",
+   "temas": [
+    "estado"
+   ],
+   "coordenador": {
+    "chave": "camara:204379",
+    "nome": "Acácio Favacho",
+    "partido": "MDB",
+    "uf": "AP"
+   },
+   "membros": 230
+  },
+  {
+   "id": 54520,
+   "titulo": "Frente Parlamentar em Defesa das Zonas de Processamento de Exportação - ZPE com vista ao seu Desenvolvimento e Aprimoramento no Marco Legal",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:220700",
+    "nome": "Florentino Neto",
+    "partido": "PT",
+    "uf": "PI"
+   },
+   "membros": 206
+  },
+  {
+   "id": 54521,
+   "titulo": "Frente Parlamentar Mista em Defesa da Amazônia",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220580",
+    "nome": "Professora Goreth",
+    "partido": "PDT",
+    "uf": "AP"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54522,
+   "titulo": "Frente Parlamentar Mista Brasil - Itália",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141487",
+    "nome": "Luiz Fernando Faria",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "membros": 230
+  },
+  {
+   "id": 54523,
+   "titulo": "Frente Parlamentar Mista da Optometria",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:150418",
+    "nome": "Márcio Marinho",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   "membros": 221
+  },
+  {
+   "id": 54525,
+   "titulo": "Frente Parlamentar das Cooperativas de Transportes Rodoviário de Cargas - FreCoopTRC",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:220558",
+    "nome": "Zé Trovão",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   "membros": 180
+  },
+  {
+   "id": 54526,
+   "titulo": "Frente Parlamentar Mista em Defesa do Movimento Hip Hop",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220615",
+    "nome": "Pastor Henrique Vieira",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54527,
+   "titulo": "Frente Parlamentar Mista de Combate ao Trabalho Infantil e de Estímulo à Aprendizagem",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:157130",
+    "nome": "Túlio Gadêlha",
+    "partido": "PSD",
+    "uf": "PE"
+   },
+   "membros": 197
+  },
+  {
+   "id": 54528,
+   "titulo": "Frente Parlamentar do Norte",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220540",
+    "nome": "Duda Ramos",
+    "partido": "PODE",
+    "uf": "RR"
+   },
+   "membros": 221
+  },
+  {
+   "id": 54529,
+   "titulo": "Frente Parlamentar em Defesa do Ciclista",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204457",
+    "nome": "Juninho do Pneu",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "membros": 209
+  },
+  {
+   "id": 54531,
+   "titulo": "Frente Parlamentar Mista PROSUL",
+   "temas": [],
+   "coordenador": null,
+   "membros": 200
+  },
+  {
+   "id": 54532,
+   "titulo": "Frente Parlamentar em Defesa da Carnaúba",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74299",
+    "nome": "Leônidas Cristino",
+    "partido": "PDT",
+    "uf": "CE"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54533,
+   "titulo": "Frente Parlamentar Mista Brasil-África com participação Popular de Enfrentamento ao Racismo",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:73701",
+    "nome": "Benedita da Silva",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "membros": 196
+  },
+  {
+   "id": 54534,
+   "titulo": "Frente Parlamentar Mista dos Técnicos Agrícolas",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:178954",
+    "nome": "Lucio Mosquini",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "membros": 220
+  },
+  {
+   "id": 54535,
+   "titulo": "Frente Parlamentar em Defesa dos Trabalhadores por Aplicativo",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54536,
+   "titulo": "Frente Parlamentar em Defesa da Extensão da BR-448",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:204404",
+    "nome": "Lucas Redecker",
+    "partido": "PSD",
+    "uf": "RS"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54537,
+   "titulo": "Frente Parlamentar Mista de Combate às Drogas",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:73692",
+    "nome": "Osmar Terra",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54538,
+   "titulo": "Frente Parlamentar em Defesa da Vida e da Família",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:178929",
+    "nome": "Diego Garcia",
+    "partido": "UNIÃO",
+    "uf": "PR"
+   },
+   "membros": 191
+  },
+  {
+   "id": 54539,
+   "titulo": "Frente Parlamentar do Táxi",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:122158",
+    "nome": "Pedro Paulo",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "membros": 182
+  },
+  {
+   "id": 54540,
+   "titulo": "Frente Parlamentar Mista para o Desenvolvimento da Navegação Interior",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204497",
+    "nome": "Júnior Ferrari",
+    "partido": "PSD",
+    "uf": "PA"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54542,
+   "titulo": "Frente Parlamentar pelo Desenvolvimento da Agroecologia e Produção Orgânica",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:74156",
+    "nome": "Leonardo Monteiro",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 200
+  },
+  {
+   "id": 54543,
+   "titulo": "Frente Parlamentar Mista pela Educação no Campo - FPMEDOC",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:74156",
+    "nome": "Leonardo Monteiro",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 204
+  },
+  {
+   "id": 54544,
+   "titulo": "Frente Parlamentar Mista do Artesão e Apoio do Artesanato Brasileiro",
+   "temas": [
+    "homenagens"
+   ],
+   "coordenador": {
+    "chave": "camara:74156",
+    "nome": "Leonardo Monteiro",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54545,
+   "titulo": "Frente Parlamentar Mista da Economia Verde",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141391",
+    "nome": "Arnaldo Jardim",
+    "partido": "CIDADANIA",
+    "uf": "SP"
+   },
+   "membros": 208
+  },
+  {
+   "id": 54546,
+   "titulo": "Frente Parlamentar Mista em Defesa do Saneamento Público",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:209189",
+    "nome": "Joseildo Ramos",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   "membros": 196
+  },
+  {
+   "id": 54547,
+   "titulo": "Frente Parlamentar em Defesa das Cooperativas e Pequenos Laticínios do Brasil com Leite Nacional e da Pecuária Leiteira Brasileira (FPDCPLB)",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:220568",
+    "nome": "Gustavo Gayer",
+    "partido": "PL",
+    "uf": "GO"
+   },
+   "membros": 214
+  },
+  {
+   "id": 54548,
+   "titulo": "Frente Parlamentar da Engenharia, Infraestrutura e Desenvolvimento Nacional",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74299",
+    "nome": "Leônidas Cristino",
+    "partido": "PDT",
+    "uf": "CE"
+   },
+   "membros": 197
+  },
+  {
+   "id": 54549,
+   "titulo": "Frente Parlamentar da Telemedicina",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220589",
+    "nome": "Eduardo Velloso",
+    "partido": "SOLIDARIEDADE",
+    "uf": "AC"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54550,
+   "titulo": "Frente Parlamentar Mista Brasil - Portugal",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160553",
+    "nome": "Antonio Brito",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "membros": 209
+  },
+  {
+   "id": 54551,
+   "titulo": "Frente Parlamentar em Defesa da Tarifa Zero - Transporte Público, Gratuito e de Qualidade",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:141456",
+    "nome": "Jilmar Tatto",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54552,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Fretadores - FrenFret",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:69871",
+    "nome": "Bacelar",
+    "partido": "PV",
+    "uf": "BA"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54553,
+   "titulo": "Frente Parlamentar Mista em Defesa do Patrimônio Histórico e Cultural Brasileiro",
+   "temas": [
+    "homenagens"
+   ],
+   "coordenador": {
+    "chave": "camara:139285",
+    "nome": "Lídice da Mata",
+    "partido": "PSB",
+    "uf": "BA"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54554,
+   "titulo": "Frente Parlamentar Mista da Economia Criativa - FECriativa",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:139285",
+    "nome": "Lídice da Mata",
+    "partido": "PSB",
+    "uf": "BA"
+   },
+   "membros": 185
+  },
+  {
+   "id": 54555,
+   "titulo": "Frente Parlamentar do MERCOSUL",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74376",
+    "nome": "Vander Loubet",
+    "partido": "PT",
+    "uf": "MS"
+   },
+   "membros": 198
+  },
+  {
+   "id": 54556,
+   "titulo": "Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "membros": 211
+  },
+  {
+   "id": 54557,
+   "titulo": "Frente Parlamentar em Defesa da Educação Sem Doutrinação Ideológica - FPDE",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:220568",
+    "nome": "Gustavo Gayer",
+    "partido": "PL",
+    "uf": "GO"
+   },
+   "membros": 185
+  },
+  {
+   "id": 54558,
+   "titulo": "Frente Parlamentar Mista em Apoio aos Objetivos de Desenvolvimento Sustentável da ONU - ODS",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "membros": 195
+  },
+  {
+   "id": 54559,
+   "titulo": "Frente Parlamentar Mista em Defesa da Desoneração da Folha de Pagamento",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204512",
+    "nome": "Delegado Marcelo Freitas",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "membros": 201
+  },
+  {
+   "id": 54560,
+   "titulo": "Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:123756",
+    "nome": "Antônia Lúcia",
+    "partido": "MDB",
+    "uf": "AC"
+   },
+   "membros": 199
+  },
+  {
+   "id": 54561,
+   "titulo": "Frente Parlamentar Mista em Defesa do Serviço Público",
+   "temas": [
+    "estado"
+   ],
+   "coordenador": {
+    "chave": "camara:74057",
+    "nome": "Alice Portugal",
+    "partido": "PCdoB",
+    "uf": "BA"
+   },
+   "membros": 197
+  },
+  {
+   "id": 54562,
+   "titulo": "Frente Parlamentar em Defesa dos Municípios da Amazônia Legal",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220591",
+    "nome": "Meire Serafim",
+    "partido": "UNIÃO",
+    "uf": "AC"
+   },
+   "membros": 203
+  },
+  {
+   "id": 54563,
+   "titulo": "Frente Parlamentar em Apoio ao Petróleo, Gás e Energia - FREPPEGEN",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220611",
+    "nome": "General Pazuello",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "membros": 300
+  },
+  {
+   "id": 54564,
+   "titulo": "Frente Parlamentar pela Defesa e Valorização dos Profissionais de Segurança Pública e da Segurança Privada",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:222142",
+    "nome": "Coronel Telhada",
+    "partido": "PP",
+    "uf": "SP"
+   },
+   "membros": 205
+  },
+  {
+   "id": 54565,
+   "titulo": "Frente Parlamentar do Etanol",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204517",
+    "nome": "Zé Vitor",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 193
+  },
+  {
+   "id": 54566,
+   "titulo": "Frente Parlamentar Mista do Desenvolvimento Tecnológico e Cultural do Brasil e Coreia do Sul",
+   "temas": [
+    "homenagens"
+   ],
+   "coordenador": {
+    "chave": "camara:204511",
+    "nome": "David Soares",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55566,
+   "titulo": "Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:74057",
+    "nome": "Alice Portugal",
+    "partido": "PCdoB",
+    "uf": "BA"
+   },
+   "membros": 204
+  },
+  {
+   "id": 55567,
+   "titulo": "Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:178992",
+    "nome": "Vitor Lippi",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   "membros": 206
+  },
+  {
+   "id": 55568,
+   "titulo": "Frente Parlamentar Mista da Medicina",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:204518",
+    "nome": "Dr. Frederico",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 196
+  },
+  {
+   "id": 55569,
+   "titulo": "Frente Parlamentar da Economia Popular e Solidária",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204445",
+    "nome": "Fernando Mineiro",
+    "partido": "PT",
+    "uf": "RN"
+   },
+   "membros": 214
+  },
+  {
+   "id": 55570,
+   "titulo": "Frente Parlamentar do Desporto Escolar",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:165470",
+    "nome": "Rodrigo Valadares",
+    "partido": "PL",
+    "uf": "SE"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55571,
+   "titulo": "Frente Parlamentar Mista de Apoio à Emancipação de Distritos no Brasil",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160598",
+    "nome": "Flávia Morais",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "membros": 199
+  },
+  {
+   "id": 55572,
+   "titulo": "Frente Parlamentar Mista da Mulher Catadora",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:160598",
+    "nome": "Flávia Morais",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55573,
+   "titulo": "Frente Parlamentar em Defesa da Arte e Cultura Periférica",
+   "temas": [
+    "homenagens"
+   ],
+   "coordenador": {
+    "chave": "camara:221148",
+    "nome": "Alfredinho",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "membros": 190
+  },
+  {
+   "id": 55575,
+   "titulo": "Frente Parlamentar Mista de Apoio ao Sistema Nacional de Fomento para o Financiamento do Desenvolvimento",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:204410",
+    "nome": "Luisa Canziani",
+    "partido": "UNIÃO",
+    "uf": "PR"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55576,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Institutos Federais de Educação, Ciência e Tecnologia",
+   "temas": [
+    "educacao"
+   ],
+   "coordenador": {
+    "chave": "camara:74161",
+    "nome": "Reginaldo Lopes",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 196
+  },
+  {
+   "id": 55580,
+   "titulo": "Frente Parlamentar Mista pelo Combate às Desigualdades",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220615",
+    "nome": "Pastor Henrique Vieira",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "membros": 188
+  },
+  {
+   "id": 55581,
+   "titulo": "Frente Parlamentar Mista pelo Fortalecimento das Relações Comerciais Brasil-Texas",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "membros": 193
+  },
+  {
+   "id": 55582,
+   "titulo": "Frente Parlamentar Mista em Defesa do Sistema Nacional de Auditoria do SUS",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:178857",
+    "nome": "Jorge Solla",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55583,
+   "titulo": "Frente Parlamentar Mista dos Estados da Amazônia Legal",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220540",
+    "nome": "Duda Ramos",
+    "partido": "PODE",
+    "uf": "RR"
+   },
+   "membros": 194
+  },
+  {
+   "id": 55584,
+   "titulo": "Frente Parlamentar Mista da Hotelaria Brasileira",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220529",
+    "nome": "Gilson Daniel",
+    "partido": "PODE",
+    "uf": "ES"
+   },
+   "membros": 221
+  },
+  {
+   "id": 55586,
+   "titulo": "Frente Parlamentar em Defesa dos Conselheiros Tutelares",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:150418",
+    "nome": "Márcio Marinho",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   "membros": 202
+  },
+  {
+   "id": 55587,
+   "titulo": "Frente Parlamentar Mista em Defesa da Exploração de Petróleo na Margem Equatorial do Brasil",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:122974",
+    "nome": "Pedro Lucas Fernandes",
+    "partido": "UNIÃO",
+    "uf": "MA"
+   },
+   "membros": 191
+  },
+  {
+   "id": 55588,
+   "titulo": "Frente Parlamentar em Defesa da Soberania Nacional",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74160",
+    "nome": "Patrus Ananias",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55589,
+   "titulo": "Frente Parlamentar sobre o Limite dos Juros e a Auditoria Integral da Dívida Pública com a Participação Popular",
+   "temas": [
+    "contas"
+   ],
+   "coordenador": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55590,
+   "titulo": "Frente Parlamentar Mista por Cidadania e Direitos LGBTI+",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220645",
+    "nome": "Erika Hilton",
+    "partido": "PSOL",
+    "uf": "SP"
+   },
+   "membros": 180
+  },
+  {
+   "id": 55594,
+   "titulo": "Frente Parlamentar Mista de Fiscalização, Integridade e Transparência - FIT",
+   "temas": [
+    "estado"
+   ],
+   "coordenador": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55595,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Correios",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74156",
+    "nome": "Leonardo Monteiro",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "membros": 184
+  },
+  {
+   "id": 55597,
+   "titulo": "Frente Parlamentar da Longevidade",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74270",
+    "nome": "Gilberto Nascimento",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 206
+  },
+  {
+   "id": 55598,
+   "titulo": "Frente Parlamentar em prol dos Jogos Eletrônicos e Games",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204378",
+    "nome": "Coronel Chrisóstomo",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55599,
+   "titulo": "Frente Parlamentar por Doenças Crônicas de Pele",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220536",
+    "nome": "Zé Haroldo Cathedral",
+    "partido": "UNIÃO",
+    "uf": "RR"
+   },
+   "membros": 204
+  },
+  {
+   "id": 55601,
+   "titulo": "Frente Parlamentar Mista em Defesa da Propriedade Intelectual e Combate à Pirataria",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:74253",
+    "nome": "Julio Lopes",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "membros": 187
+  },
+  {
+   "id": 55603,
+   "titulo": "Frente Parlamentar em Defesa dos Profissionais da Dança",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141398",
+    "nome": "Carlos Zarattini",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "membros": 211
+  },
+  {
+   "id": 55604,
+   "titulo": "Frente Parlamentar Mista em Apoio ao Acolhimento Humanitário de Migrantes Transnacionais e Refugiados",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220611",
+    "nome": "General Pazuello",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "membros": 197
+  },
+  {
+   "id": 55605,
+   "titulo": "Frente Parlamentar Mista da Energia Limpa",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 207
+  },
+  {
+   "id": 55606,
+   "titulo": "Frente Parlamentar em Defesa da Polícia Penal",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:74585",
+    "nome": "Lincoln Portela",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55607,
+   "titulo": "Frente Parlamentar da Neurodiversidade",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178934",
+    "nome": "Toninho Wandscheer",
+    "partido": "PP",
+    "uf": "PR"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55614,
+   "titulo": "Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204559",
+    "nome": "Zé Neto",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   "membros": 205
+  },
+  {
+   "id": 55618,
+   "titulo": "Frente Parlamentar por Melhorias da Rodovia Federal BR-153",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:220542",
+    "nome": "Alexandre Guimarães",
+    "partido": "MDB",
+    "uf": "TO"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55619,
+   "titulo": "Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55621,
+   "titulo": "Frente Parlamentar Mista em Defesa do Empreendedorismo Rural",
+   "temas": [
+    "agro"
+   ],
+   "coordenador": {
+    "chave": "camara:66828",
+    "nome": "Fausto Pinato",
+    "partido": "UNIÃO",
+    "uf": "SP"
+   },
+   "membros": 212
+  },
+  {
+   "id": 55622,
+   "titulo": "Frente Parlamentar em Defesa do Benefício de Prestação Continuada (BPC)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220543",
+    "nome": "Ricardo Ayres",
+    "partido": "REPUBLICANOS",
+    "uf": "TO"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55625,
+   "titulo": "Frente Parlamentar em Defesa das Pessoas com Doenças Reumáticas",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220656",
+    "nome": "Fernanda Pessoa",
+    "partido": "PSD",
+    "uf": "CE"
+   },
+   "membros": 198
+  },
+  {
+   "id": 55627,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Municípios Sedes de Usinas Hidroelétricas e Alagados",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160758",
+    "nome": "Domingos Sávio",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55628,
+   "titulo": "Frente Parlamentar em Defesa das Vítimas de Acidentes de Trânsito",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:178934",
+    "nome": "Toninho Wandscheer",
+    "partido": "PP",
+    "uf": "PR"
+   },
+   "membros": 208
+  },
+  {
+   "id": 55629,
+   "titulo": "Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204416",
+    "nome": "Sanderson",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55634,
+   "titulo": "Frente Parlamentar em Defesa das Universidades Públicas",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220682",
+    "nome": "Tadeu Veneri",
+    "partido": "PT",
+    "uf": "PR"
+   },
+   "membros": 204
+  },
+  {
+   "id": 55636,
+   "titulo": "Frente Parlamentar Mista para a Defesa e Valorização das Polícias Institucionais",
+   "temas": [
+    "seguranca"
+   ],
+   "coordenador": {
+    "chave": "camara:220620",
+    "nome": "Rosângela Reis",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55637,
+   "titulo": "Frente Parlamentar da Influência Digital (FRENID)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:122158",
+    "nome": "Pedro Paulo",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "membros": 190
+  },
+  {
+   "id": 55638,
+   "titulo": "Frente Parlamentar Mista da Causa QESA",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:74376",
+    "nome": "Vander Loubet",
+    "partido": "PT",
+    "uf": "MS"
+   },
+   "membros": 209
+  },
+  {
+   "id": 55639,
+   "titulo": "Frente Parlamentar em Defesa da Liberdade de Expressão - FPDLE",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:179000",
+    "nome": "Marcelo Álvaro Antônio",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 198
+  },
+  {
+   "id": 55640,
+   "titulo": "Frente Parlamentar Mista do Cooperativismo de Seguros e do Mutualismo de Proteção Patrimonial - FREPAM",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204372",
+    "nome": "Julio Cesar Ribeiro",
+    "partido": "REPUBLICANOS",
+    "uf": "DF"
+   },
+   "membros": 203
+  },
+  {
+   "id": 55641,
+   "titulo": "Frente Parlamentar Conservadora em Defesa da Liberdade",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204507",
+    "nome": "Carla Zambelli",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 192
+  },
+  {
+   "id": 55644,
+   "titulo": "Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:160604",
+    "nome": "Pedro Uczai",
+    "partido": "PT",
+    "uf": "SC"
+   },
+   "membros": 203
+  },
+  {
+   "id": 55645,
+   "titulo": "Frente Parlamentar em Defesa das Trabalhadoras e dos Trabalhadores da Economia Informal",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:74283",
+    "nome": "Vicentinho",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55647,
+   "titulo": "Frente Parlamentar Brasil-América Latina, Caribe e África.",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160592",
+    "nome": "Zeca Dirceu",
+    "partido": "PT",
+    "uf": "PR"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55649,
+   "titulo": "Frente Parlamentar Mista pela Valorização do Serviço Social",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204533",
+    "nome": "Idilvan Alencar",
+    "partido": "PSB",
+    "uf": "CE"
+   },
+   "membros": 199
+  },
+  {
+   "id": 55650,
+   "titulo": "Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160538",
+    "nome": "Bohn Gass",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "membros": 203
+  },
+  {
+   "id": 55651,
+   "titulo": "Frente Parlamentar ESG na prática do Congresso Nacional (FPESG)",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:191923",
+    "nome": "Flávio Nogueira",
+    "partido": "PT",
+    "uf": "PI"
+   },
+   "membros": 193
+  },
+  {
+   "id": 55652,
+   "titulo": "Frente Parlamentar Mista em Defesa das Organizações da Sociedade Civil",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220606",
+    "nome": "Reimont",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "membros": 206
+  },
+  {
+   "id": 55653,
+   "titulo": "Frente Parlamentar Mista dos Correspondentes Bancários",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:141487",
+    "nome": "Luiz Fernando Faria",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "membros": 203
+  },
+  {
+   "id": 55655,
+   "titulo": "Frente Parlamentar Brasil - ASEAN",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:91228",
+    "nome": "Waldemar Oliveira",
+    "partido": "AVANTE",
+    "uf": "PE"
+   },
+   "membros": 202
+  },
+  {
+   "id": 55656,
+   "titulo": "Frente Parlamentar em Defesa da Enfermagem",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:210989",
+    "nome": "Bruno Farias",
+    "partido": "REPUBLICANOS",
+    "uf": "MG"
+   },
+   "membros": 214
+  },
+  {
+   "id": 55660,
+   "titulo": "Frente Parlamentar de Combate à Ludopatia e de Proteção de Crianças e Adolescentes contra os Riscos das Apostas e Jogos de Azar.",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:204444",
+    "nome": "Helio Lopes",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55662,
+   "titulo": "Frente Parlamentar Mista em Defesa da Pessoa com Epilepsia",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220640",
+    "nome": "Juliana Cardoso",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55667,
+   "titulo": "Frente Parlamentar de Representação dos Importadores e Comércio Internacional",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:141487",
+    "nome": "Luiz Fernando Faria",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55669,
+   "titulo": "Frente Parlamentar Mista do Jogo Responsável",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204450",
+    "nome": "Doutor Luizinho",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55670,
+   "titulo": "Frente Parlamentar Mista pela Democratização do Crédito e Serviços Financeiros",
+   "temas": [
+    "economia"
+   ],
+   "coordenador": {
+    "chave": "camara:204572",
+    "nome": "Capitão Alberto Neto",
+    "partido": "PL",
+    "uf": "AM"
+   },
+   "membros": 196
+  },
+  {
+   "id": 55671,
+   "titulo": "Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa",
+   "temas": [
+    "direitos"
+   ],
+   "coordenador": {
+    "chave": "camara:220615",
+    "nome": "Pastor Henrique Vieira",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "membros": 203
+  },
+  {
+   "id": 55672,
+   "titulo": "Frente Parlamentar da Baixada Fluminense do Rio de Janeiro",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:204457",
+    "nome": "Juninho do Pneu",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "membros": 198
+  },
+  {
+   "id": 55680,
+   "titulo": "Frente Parlamentar Mista da Valorização e Defesa dos Direitos das Pessoas com Nanismo",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220617",
+    "nome": "Murillo Gouvea",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "membros": 196
+  },
+  {
+   "id": 55681,
+   "titulo": "Frente Parlamentar em Defesa do Futebol Feminino",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220555",
+    "nome": "Daiana Santos",
+    "partido": "PCdoB",
+    "uf": "RS"
+   },
+   "membros": 206
+  },
+  {
+   "id": 55685,
+   "titulo": "Frente Parlamentar Mista em prol da Saúde do Sono - FPMSSono.",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:220635",
+    "nome": "Bruno Ganem",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "membros": 205
+  },
+  {
+   "id": 55686,
+   "titulo": "Frente Parlamentar Mista em Defesa da União Nacional dos Legisladores e Legislativos Estaduais",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220616",
+    "nome": "Luciano Vieira",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "membros": 199
+  },
+  {
+   "id": 55687,
+   "titulo": "Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC)",
+   "temas": [
+    "trabalho"
+   ],
+   "coordenador": {
+    "chave": "camara:220682",
+    "nome": "Tadeu Veneri",
+    "partido": "PT",
+    "uf": "PR"
+   },
+   "membros": 198
+  },
+  {
+   "id": 55688,
+   "titulo": "Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:133439",
+    "nome": "André Figueiredo",
+    "partido": "PDT",
+    "uf": "CE"
+   },
+   "membros": 201
+  },
+  {
+   "id": 55692,
+   "titulo": "Frente Parlamentar em Defesa da Oftalmologia - FPOF",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220589",
+    "nome": "Eduardo Velloso",
+    "partido": "SOLIDARIEDADE",
+    "uf": "AC"
+   },
+   "membros": 195
+  },
+  {
+   "id": 55695,
+   "titulo": "Frente Parlamentar pela Duplicação da BR-290",
+   "temas": [
+    "cidades"
+   ],
+   "coordenador": {
+    "chave": "camara:73486",
+    "nome": "Pompeo de Mattos",
+    "partido": "PDT",
+    "uf": "RS"
+   },
+   "membros": 200
+  },
+  {
+   "id": 55697,
+   "titulo": "Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:205476",
+    "nome": "Charles Fernandes",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "membros": 204
+  },
+  {
+   "id": 55699,
+   "titulo": "Frente Parlamentar de Acolhimento e Desenvolvimento Integrado",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:160561",
+    "nome": "Missionário José Olimpio",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   "membros": 203
+  },
+  {
+   "id": 55700,
+   "titulo": "Frente Parlamentar Mista pela Integração Sul-Americana",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:104552",
+    "nome": "Socorro Neri",
+    "partido": "PP",
+    "uf": "AC"
+   },
+   "membros": 193
+  },
+  {
+   "id": 55701,
+   "titulo": "Frente Parlamentar Brasil - Israel",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:213762",
+    "nome": "Carla Dickson",
+    "partido": "PL",
+    "uf": "RN"
+   },
+   "membros": 192
+  },
+  {
+   "id": 55702,
+   "titulo": "Frente Parlamentar de Combate à Violência em Ambiente Digital contra Crianças e Adolescentes",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:226837",
+    "nome": "Saulo Pedroso",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   "membros": 198
+  },
+  {
+   "id": 55703,
+   "titulo": "Frente Parlamentar Mista do Serviço Exterior Brasileiro",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:220686",
+    "nome": "Duarte Jr.",
+    "partido": "AVANTE",
+    "uf": "MA"
+   },
+   "membros": 197
+  },
+  {
+   "id": 55704,
+   "titulo": "Frente Parlamentar Mista de Telecomunicações e Soluções Digitais.",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:178886",
+    "nome": "Juscelino Filho",
+    "partido": "PSDB",
+    "uf": "MA"
+   },
+   "membros": 202
+  },
+  {
+   "id": 55705,
+   "titulo": "Frente Parlamentar em Defesa da Ética na Saúde Suplementar",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:165470",
+    "nome": "Rodrigo Valadares",
+    "partido": "PL",
+    "uf": "SE"
+   },
+   "membros": 206
+  },
+  {
+   "id": 55708,
+   "titulo": "Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial",
+   "temas": [
+    "saude"
+   ],
+   "coordenador": {
+    "chave": "camara:69871",
+    "nome": "Bacelar",
+    "partido": "PV",
+    "uf": "BA"
+   },
+   "membros": 196
+  },
+  {
+   "id": 55710,
+   "titulo": "Frente Parlamentar Mista Brasil - Espanha",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "membros": 193
+  },
+  {
+   "id": 55711,
+   "titulo": "Frente Parlamentar Mista do Ambiente de Negócios (FPN)",
+   "temas": [
+    "ambiente"
+   ],
+   "coordenador": {
+    "chave": "camara:74428",
+    "nome": "Mendonça Filho",
+    "partido": "PL",
+    "uf": "PE"
+   },
+   "membros": 204
+  },
+  {
+   "id": 55712,
+   "titulo": "Frente Parlamentar em Defesa do Mutualismo",
+   "temas": [],
+   "coordenador": {
+    "chave": "camara:91228",
+    "nome": "Waldemar Oliveira",
+    "partido": "AVANTE",
+    "uf": "PE"
+   },
+   "membros": 202
+  }
+ ],
+ "relatores": {
+  "PEC 32/2015 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PEC03215",
+   "relator": {
+    "chave": "camara:74428",
+    "nome": "Mendonça Filho",
+    "partido": "PL",
+    "uf": "PE"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 1091/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220676",
+    "nome": "Andreia Siqueira",
+    "partido": "PSB",
+    "uf": "PA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 1242/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220676",
+    "nome": "Andreia Siqueira",
+    "partido": "PSB",
+    "uf": "PA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 1740/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:141533",
+    "nome": "Rodrigo Rollemberg",
+    "partido": "PSB",
+    "uf": "DF"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 2427/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:62881",
+    "nome": "Danilo Forte",
+    "partido": "PP",
+    "uf": "CE"
+   },
+   "reuniao": "2026-12-04"
+  },
+  "PL 2453/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220674",
+    "nome": "Dra. Alessandra Haber",
+    "partido": "PODE",
+    "uf": "PA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 2582/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:74374",
+    "nome": "Geraldo Resende",
+    "partido": "UNIÃO",
+    "uf": "MS"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 2849/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220687",
+    "nome": "Márcio Honaiser",
+    "partido": "SOLIDARIEDADE",
+    "uf": "MA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 2893/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:81055",
+    "nome": "Márcio Jerry",
+    "partido": "PCdoB",
+    "uf": "MA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 294/2015 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:73701",
+    "nome": "Benedita da Silva",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "reuniao": "2026-12-04"
+  },
+  "PL 3080/2020 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PL308020",
+   "relator": {
+    "chave": "camara:220648",
+    "nome": "Marangoni",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 3340/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:141533",
+    "nome": "Rodrigo Rollemberg",
+    "partido": "PSB",
+    "uf": "DF"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 3433/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220674",
+    "nome": "Dra. Alessandra Haber",
+    "partido": "PODE",
+    "uf": "PA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 3501/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:141533",
+    "nome": "Rodrigo Rollemberg",
+    "partido": "PSB",
+    "uf": "DF"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 37/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:74374",
+    "nome": "Geraldo Resende",
+    "partido": "UNIÃO",
+    "uf": "MS"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 3716/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:62881",
+    "nome": "Danilo Forte",
+    "partido": "PP",
+    "uf": "CE"
+   },
+   "reuniao": "2026-12-04"
+  },
+  "PL 3731/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:74374",
+    "nome": "Geraldo Resende",
+    "partido": "UNIÃO",
+    "uf": "MS"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 452/2023 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220687",
+    "nome": "Márcio Honaiser",
+    "partido": "SOLIDARIEDADE",
+    "uf": "MA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 4754/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:73441",
+    "nome": "Celso Russomanno",
+    "partido": "REPUBLICANOS",
+    "uf": "SP"
+   },
+   "reuniao": "2026-12-04"
+  },
+  "PL 490/2023 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220650",
+    "nome": "Paulo Alexandre Barbosa",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 5742/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "reuniao": "2026-12-04"
+  },
+  "PL 6666/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:81055",
+    "nome": "Márcio Jerry",
+    "partido": "PCdoB",
+    "uf": "MA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 7687/2017 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:220606",
+    "nome": "Reimont",
+    "partido": "PT",
+    "uf": ""
+   },
+   "reuniao": "2026-12-04"
+  },
+  "PL 8085/2014 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PL808514",
+   "relator": {
+    "chave": "camara:160512",
+    "nome": "Aureo Ribeiro",
+    "partido": "SOLIDARIEDADE",
+    "uf": "RJ"
+   },
+   "reuniao": "2026-12-09"
+  },
+  "PL 934/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:220708",
+    "nome": "Gabriel Nunes",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "reuniao": "2026-12-08"
+  },
+  "PL 936/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPD",
+   "relator": {
+    "chave": "camara:141533",
+    "nome": "Rodrigo Rollemberg",
+    "partido": "PSB",
+    "uf": "DF"
+   },
+   "reuniao": "2026-12-08"
+  }
+ },
+ "leitura": {
+  "lideres": {
+   "camara": "2026-12-04T15:28:02.757Z",
+   "senado": "2026-12-04T15:28:02.757Z"
+  },
+  "comissoes": {
+   "camara": "2026-12-04T15:28:02.757Z",
+   "senado": "2026-12-04T15:28:02.757Z"
+  },
+  "frentes": {
+   "camara": "2026-12-04T15:28:02.757Z",
+   "senado": null
+  },
+  "relatores": {
+   "camara": "2026-12-04T15:28:02.757Z",
+   "senado": "2026-12-04T15:28:02.757Z"
+  }
+ }
+}
