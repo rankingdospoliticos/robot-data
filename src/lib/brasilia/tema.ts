@@ -18,7 +18,7 @@
  *
  * Módulo puro, sem import de rede: roda no navegador, no servidor e no robô (Node lê o .ts direto).
  */
-import type { Pauta } from "./tipos.ts";
+import type { DecisaoSTF, ItemPautaSTF, Pauta } from "./tipos.ts";
 
 export type Tema =
   | "contas"
@@ -76,7 +76,7 @@ const ASSUNTOS: Regra[] = [
   {
     tema: "saude",
     palavras:
-      /\b(saude|sus|medic\w*|hospital\w*|remedio\w*|farmac\w*|doenc\w*|cancer|epilepsia|epidemi\w*|pandemi\w*|gestante\w*|gravidez|ginecolog\w*|pediatr\w*|vacina\w*|paciente\w*|cirurg\w*|implante\w*|equoterapia|tumor\w*|enfermag\w*|anvisa|ultrassonografia|prontuario\w*|desobstruir)\b/,
+      /\b(saude|sus|medic\w*|hospita(?:l|is)\w*|remedio\w*|farmac\w*|doenc\w*|cancer|epilepsia|epidemi\w*|pandemi\w*|gestante\w*|gravidez|ginecolog\w*|pediatr\w*|vacina\w*|paciente\w*|cirurg\w*|implante\w*|equoterapia|tumor\w*|enfermag\w*|anvisa|ultrassonografia|prontuario\w*|desobstruir)\b/,
   },
   {
     tema: "educacao",
@@ -151,3 +151,18 @@ export function temaDaPauta(
     (/^pr[cs]$/i.test(p.sigla) ? "estado" : "geral")
   );
 }
+
+/**
+ * Tema de um texto solto (título de decisão do STF, assunto de item de pauta), pelas mesmas regras de
+ * ASSUNTOS da pauta, sem as FORMAS (que olham o tipo do ato legislativo). `geral` quando nada acerta.
+ */
+export function temaDoTexto(texto: string): Tema {
+  return acerta(ASSUNTOS, semAcento(texto)) ?? "geral";
+}
+
+/** Tema de uma decisão do Plenário do STF: título simples e título oficial da notícia. */
+export const temaDaDecisao = (d: Pick<DecisaoSTF, "texto" | "tituloOficial">): Tema =>
+  temaDoTexto(`${d.texto?.titulo ?? ""} ${d.tituloOficial}`);
+
+/** Tema de um item da pauta do Plenário do STF, pelo assunto escrito na pauta; sem assunto, `geral`. */
+export const temaDoItemDaPauta = (i: Pick<ItemPautaSTF, "tema">): Tema => temaDoTexto(i.tema ?? "");
