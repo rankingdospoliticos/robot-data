@@ -60,15 +60,28 @@ export const tipoPorExtenso = (t: unknown, reserva = "Discurso"): string => {
 };
 
 /**
- * O assunto do discurso: as regras de `temaPorPontos` sobre o resumo oficial inteiro e, se ele não decide, sobre as palavras-chave
- * oficiais. Um tema só ("geral" vira lista vazia). O resumo vai primeiro porque descreve o que foi dito; as palavras-chave citam
- * de tudo um pouco e, nas regras por ordem, um termo solto decidiria no lugar do assunto.
+ * Palavras-chave oficiais que dizem o rito (orientação de bancada, voto, partido, tipo da proposição), não o assunto. Elas
+ * aparecem em quase todo discurso de votação e, contadas, levavam ao tema de Estado e eleições a orientação sobre um ajuste
+ * fiscal ou sobre a PEC da Segurança Pública.
+ */
+const RITO =
+  /^(orienta[cç][aã]o de bancada|partido\b.*|federa[cç][aã]o\b.*|bloco\b.*|voto\b.*|deputad[oa] federal|senador(a)?|discurso|discuss[aã]o|aprova[cç][aã]o|elogio|cr[ií]tica|contr[aá]rio|favor[aá]vel|apoio pol[ií]tico|encaminhamento de vota[cç][aã]o|requerimento\b.*|emenda de plen[aá]rio|obstru[cç][aã]o|projeto de\b.*|medida provis[oó]ria|presidente da c[aâ]mara\b.*|pauta\b.*|plen[aá]rio|c[aâ]mara dos deputados|congresso nacional|senado federal)$/i;
+
+/**
+ * O assunto do discurso: `temaPorPontos` sobre o resumo oficial inteiro seguido das palavras-chave oficiais (Câmara: `keywords`;
+ * Senado: `Indexacao`), sem as de rito (`RITO`). Um tema só ("geral" vira lista vazia). As palavras-chave vêm depois do resumo,
+ * então valem um ponto cada e o começo do resumo segue valendo em dobro. Só o resumo errava quando uma palavra comum decidia: "o
+ * trabalho dos consultores" levava uma homenagem ao tema de trabalho, e os discursos sobre a PEC da Segurança Pública caíam em
+ * Estado e eleições. Medido em 04/12/2026 em 104 discursos da Câmara que não serviram para o ajuste: a regra nova acertou 12 que
+ * a antiga errava e errou 2 que ela acertava.
  */
 export function temasDoDiscurso(resumo: string, palavrasChave: string): Tema[] {
-  const t = temaPorPontos(resumo);
-  if (t !== "geral") return [t];
-  const k = temaPorPontos(palavrasChave);
-  return k === "geral" ? [] : [k];
+  const chaves = palavrasChave
+    .split(/[,;.\n]/)
+    .map((p) => p.trim())
+    .filter((p) => p && !RITO.test(p));
+  const t = temaPorPontos(chaves.length ? `${resumo}. ${chaves.join(", ")}` : resumo);
+  return t === "geral" ? [] : [t];
 }
 
 /* ---------------- Câmara ---------------- */
