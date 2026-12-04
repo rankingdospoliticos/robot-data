@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T17:07:29.313Z",
+ "geradoEm": "2026-12-04T19:17:30.954Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -244,20 +244,25 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz cria regras para contratar jovens e pessoas com deficiência",
-    "abertura": "Empresas passam a ter regras próprias para contratar aprendizes, jovens e pessoas com deficiência. O Senado aprovou o texto com as correções feitas pela Câmara dos Deputados.",
-    "detalhes": "A lei altera a Consolidação das Leis do Trabalho (CLT), a Lei nº 6.019, de 1974, sobre trabalho temporário, e a Lei nº 14.601, de 2023. Houve votações simbólicas e uma nominal. Na nominal, a emenda nº 16 foi aprovada por 35 votos a 33, sem abstenções. Depois, a redação final também foi aprovada."
+    "titulo": "Estatuto do Aprendiz cria regras para contratar adolescentes e jovens aprendizes",
+    "abertura": "Empresas passam a ter regras próprias para contratar aprendizes, com garantias para adolescentes, jovens e pessoas com deficiência. O Senado aprovou o texto com as correções feitas pela Câmara dos Deputados.",
+    "detalhes": "A lei altera a Consolidação das Leis do Trabalho (CLT) e as Leis nºs 6.019 e 14.601. Também cria uma conta vinculada para a aprendizagem, ligada ao Fundo de Amparo ao Trabalhador (FAT). Na votação, a Emenda nº 16 foi aprovada por 35 votos a 33, em votação nominal. Depois, o texto final foi aprovado em votação simbólica, sem registro de voto de cada senador. Um destaque ficou de fora dessa votação."
    },
    "glossario": [
     {
      "termo": "Consolidação das Leis do Trabalho (CLT)",
-     "explicacao": "É o conjunto das leis que regem o trabalho com carteira assinada no Brasil.",
+     "explicacao": "É o conjunto de leis que reúne as regras do trabalho com carteira assinada no Brasil.",
      "fonte": "ia"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
+     "termo": "conta vinculada",
+     "explicacao": "É uma conta bancária com dinheiro guardado para uma finalidade específica, que não pode ser usada para outros fins.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Fundo de Amparo ao Trabalhador (FAT)",
+     "explicacao": "É um fundo público que financia programas de emprego e pagamento do seguro-desemprego.",
+     "fonte": "ia"
     },
     {
      "termo": "Emenda",
@@ -265,8 +270,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -293,9 +303,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "46872022944554a6512892a7100569d1"
+   "hash": "106071ad49483dfd8b4366003673bd99"
   },
   {
    "id": "camara:2562481",
@@ -1846,9 +1861,9 @@
    },
    "tituloEmenta": "Denomina “Senado Cultural – Senador Eunício Oliveira” o espaço do Senado Federal atualmente denominado Senado Cultural, situado no…",
    "texto": {
-    "titulo": "Senado passa a chamar seu espaço cultural de Senado Cultural – Senador Eunício Oliveira",
-    "abertura": "O espaço cultural do Senado, em Brasília, ganha novo nome em homenagem ao senador Eunício Oliveira. O Senado aprovou a mudança, e a matéria segue para promulgação.",
-    "detalhes": "A decisão só troca o nome do espaço, que hoje se chama apenas Senado Cultural. O espaço fica no Setor de Clubes Esportivos Norte, em Brasília, Distrito Federal. A votação foi simbólica, sem registro de voto de cada senador. Antes, o Senado aprovou pedido de urgência, e depois aprovou a redação final. A matéria vai à promulgação."
+    "titulo": "Espaço Senado Cultural passa a se chamar Senador Eunício Oliveira",
+    "abertura": "O espaço Senado Cultural, em Brasília, passa a ter o nome do ex-senador Eunício Oliveira. O Senado aprovou a mudança e a decisão segue agora para a promulgação.",
+    "detalhes": "A mudança vale para o espaço do Senado Federal no Setor de Clubes Esportivos Norte, em Brasília. Ele passa a se chamar Senado Cultural – Senador Eunício Oliveira. Os senadores aprovaram urgência, aprovaram a resolução e aprovaram a redação final, todos por votação simbólica, sem placar nominal. Como a votação foi simbólica, não há registro do voto de cada senador. A matéria vai agora à promulgação."
    },
    "glossario": [
     {
@@ -1867,6 +1882,11 @@
      "fonte": "curado"
     },
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Projeto de resolução",
      "explicacao": "Regula assuntos internos da própria Casa, como regras de funcionamento, cargos e homenagens. Não passa pela sanção do presidente.",
      "fonte": "curado"
@@ -1882,7 +1902,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b77aaae0501b75c0b6324d67deabade8"
+   "hash": "d743ed320720f7848954ee7be9a0989b"
   }
  ],
  "stf": [
