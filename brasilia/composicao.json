@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T10:46:39.330Z",
+ "geradoEm": "2026-12-04T11:37:03.585Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -3231,7 +3231,494 @@
   ],
   "fonte": "Senado Federal — Dados Abertos",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "lidoEm": "2026-11-26T11:08:51.687Z",
-  "membros": []
+  "lidoEm": "2026-12-04T11:37:05.504Z",
+  "membros": [
+   {
+    "id": "senado:5672",
+    "nome": "Alan Rick",
+    "partido": "REPUBLICANOS",
+    "uf": "AC"
+   },
+   {
+    "id": "senado:5982",
+    "nome": "Alessandro Vieira",
+    "partido": "MDB",
+    "uf": "SE"
+   },
+   {
+    "id": "senado:6358",
+    "nome": "Ana Paula Lobato",
+    "partido": "PSB",
+    "uf": "MA"
+   },
+   {
+    "id": "senado:5967",
+    "nome": "Angelo Coronel",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   {
+    "id": "senado:6009",
+    "nome": "Astronauta Marcos Pontes",
+    "partido": "PL",
+    "uf": "SP"
+   },
+   {
+    "id": "senado:4639",
+    "nome": "Beto Faro",
+    "partido": "PT",
+    "uf": "PA"
+   },
+   {
+    "id": "senado:6336",
+    "nome": "Camilo Santana",
+    "partido": "PT",
+    "uf": "CE"
+   },
+   {
+    "id": "senado:6295",
+    "nome": "Carlos Fávaro",
+    "partido": "PSD",
+    "uf": "MT"
+   },
+   {
+    "id": "senado:5936",
+    "nome": "Carlos Portinho",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   {
+    "id": "senado:5990",
+    "nome": "Carlos Viana",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   {
+    "id": "senado:470",
+    "nome": "Chico Rodrigues",
+    "partido": "PSB",
+    "uf": "RR"
+   },
+   {
+    "id": "senado:5973",
+    "nome": "Cid Gomes",
+    "partido": "PSB",
+    "uf": "CE"
+   },
+   {
+    "id": "senado:739",
+    "nome": "Ciro Nogueira",
+    "partido": "PP",
+    "uf": "PI"
+   },
+   {
+    "id": "senado:6337",
+    "nome": "Cleitinho",
+    "partido": "REPUBLICANOS",
+    "uf": "MG"
+   },
+   {
+    "id": "senado:475",
+    "nome": "Confúcio Moura",
+    "partido": "MDB",
+    "uf": "RO"
+   },
+   {
+    "id": "senado:6335",
+    "nome": "Damares Alves",
+    "partido": "REPUBLICANOS",
+    "uf": "DF"
+   },
+   {
+    "id": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
+   },
+   {
+    "id": "senado:3830",
+    "nome": "Davi Alcolumbre",
+    "partido": "UNIÃO",
+    "uf": "AP"
+   },
+   {
+    "id": "senado:5793",
+    "nome": "Dr. Hiran",
+    "partido": "PP",
+    "uf": "RR"
+   },
+   {
+    "id": "senado:5906",
+    "nome": "Dra. Eudócia",
+    "partido": "PSDB",
+    "uf": "AL"
+   },
+   {
+    "id": "senado:4994",
+    "nome": "Eduardo Braga",
+    "partido": "MDB",
+    "uf": "AM"
+   },
+   {
+    "id": "senado:3777",
+    "nome": "Eduardo Gomes",
+    "partido": "PL",
+    "uf": "TO"
+   },
+   {
+    "id": "senado:4642",
+    "nome": "Efraim Filho",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   {
+    "id": "senado:5718",
+    "nome": "Eliziane Gama",
+    "partido": "PSD",
+    "uf": "MA"
+   },
+   {
+    "id": "senado:22",
+    "nome": "Esperidião Amin",
+    "partido": "PP",
+    "uf": "SC"
+   },
+   {
+    "id": "senado:5953",
+    "nome": "Fabiano Contarato",
+    "partido": "PT",
+    "uf": "ES"
+   },
+   {
+    "id": "senado:5917",
+    "nome": "Fernando Dueire",
+    "partido": "PSD",
+    "uf": "PE"
+   },
+   {
+    "id": "senado:345",
+    "nome": "Flávio Arns",
+    "partido": "PSB",
+    "uf": "PR"
+   },
+   {
+    "id": "senado:5894",
+    "nome": "Flávio Bolsonaro",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   {
+    "id": "senado:6008",
+    "nome": "Giordano",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   {
+    "id": "senado:6341",
+    "nome": "Hamilton Mourão",
+    "partido": "REPUBLICANOS",
+    "uf": "RS"
+   },
+   {
+    "id": "senado:5008",
+    "nome": "Humberto Costa",
+    "partido": "PT",
+    "uf": "PE"
+   },
+   {
+    "id": "senado:5385",
+    "nome": "Irajá",
+    "partido": "PSD",
+    "uf": "TO"
+   },
+   {
+    "id": "senado:6010",
+    "nome": "Ivete da Silveira",
+    "partido": "MDB",
+    "uf": "SC"
+   },
+   {
+    "id": "senado:4770",
+    "nome": "Izalci Lucas",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   {
+    "id": "senado:35",
+    "nome": "Jader Barbalho",
+    "partido": "MDB",
+    "uf": "PA"
+   },
+   {
+    "id": "senado:6340",
+    "nome": "Jaime Bagattoli",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   {
+    "id": "senado:581",
+    "nome": "Jaques Wagner",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   {
+    "id": "senado:4531",
+    "nome": "Jayme Campos",
+    "partido": "UNIÃO",
+    "uf": "MT"
+   },
+   {
+    "id": "senado:5895",
+    "nome": "Jorge Kajuru",
+    "partido": "PSB",
+    "uf": "GO"
+   },
+   {
+    "id": "senado:6342",
+    "nome": "Jorge Seif",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   {
+    "id": "senado:6369",
+    "nome": "Jussara Lima",
+    "partido": "PSD",
+    "uf": "PI"
+   },
+   {
+    "id": "senado:4811",
+    "nome": "Laércio Oliveira",
+    "partido": "PP",
+    "uf": "SE"
+   },
+   {
+    "id": "senado:5977",
+    "nome": "Leany Lemos",
+    "partido": "PSB",
+    "uf": "DF"
+   },
+   {
+    "id": "senado:5926",
+    "nome": "Lucas Barreto",
+    "partido": "PSD",
+    "uf": "AP"
+   },
+   {
+    "id": "senado:1186",
+    "nome": "Luis Carlos Heinze",
+    "partido": "PP",
+    "uf": "RS"
+   },
+   {
+    "id": "senado:631",
+    "nome": "Magno Malta",
+    "partido": "PL",
+    "uf": "ES"
+   },
+   {
+    "id": "senado:5376",
+    "nome": "Mara Gabrilli",
+    "partido": "PSD",
+    "uf": "SP"
+   },
+   {
+    "id": "senado:742",
+    "nome": "Marcelo Castro",
+    "partido": "MDB",
+    "uf": "PI"
+   },
+   {
+    "id": "senado:285",
+    "nome": "Marcio Bittar",
+    "partido": "PL",
+    "uf": "AC"
+   },
+   {
+    "id": "senado:5942",
+    "nome": "Marcos do Val",
+    "partido": "AVANTE",
+    "uf": "ES"
+   },
+   {
+    "id": "senado:5422",
+    "nome": "Marcos Rogério",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   {
+    "id": "senado:5985",
+    "nome": "Nelsinho Trad",
+    "partido": "PSD",
+    "uf": "MS"
+   },
+   {
+    "id": "senado:5525",
+    "nome": "Omar Aziz",
+    "partido": "PSD",
+    "uf": "AM"
+   },
+   {
+    "id": "senado:5924",
+    "nome": "Oriovisto Guimarães",
+    "partido": "PSDB",
+    "uf": "PR"
+   },
+   {
+    "id": "senado:5523",
+    "nome": "Otto Alencar",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   {
+    "id": "senado:825",
+    "nome": "Paulo Paim",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   {
+    "id": "senado:5502",
+    "nome": "Plínio Valério",
+    "partido": "PSDB",
+    "uf": "AM"
+   },
+   {
+    "id": "senado:5386",
+    "nome": "Professora Dorinha Seabra",
+    "partido": "UNIÃO",
+    "uf": "TO"
+   },
+   {
+    "id": "senado:5012",
+    "nome": "Randolfe Rodrigues",
+    "partido": "PT",
+    "uf": "AP"
+   },
+   {
+    "id": "senado:70",
+    "nome": "Renan Calheiros",
+    "partido": "MDB",
+    "uf": "AL"
+   },
+   {
+    "id": "senado:5207",
+    "nome": "Renan Filho",
+    "partido": "MDB",
+    "uf": "AL"
+   },
+   {
+    "id": "senado:5257",
+    "nome": "Renzo Braz",
+    "partido": "PP",
+    "uf": "MG"
+   },
+   {
+    "id": "senado:6025",
+    "nome": "Roberta Acioly",
+    "partido": "REPUBLICANOS",
+    "uf": "RR"
+   },
+   {
+    "id": "senado:5352",
+    "nome": "Rogério Carvalho",
+    "partido": "PT",
+    "uf": "SE"
+   },
+   {
+    "id": "senado:4694",
+    "nome": "Rogerio Marinho",
+    "partido": "PL",
+    "uf": "RN"
+   },
+   {
+    "id": "senado:5322",
+    "nome": "Romário",
+    "partido": "S/Partido",
+    "uf": "RJ"
+   },
+   {
+    "id": "senado:5974",
+    "nome": "Sargento Reginauro",
+    "partido": "PSDB",
+    "uf": "CE"
+   },
+   {
+    "id": "senado:6331",
+    "nome": "Sergio Moro",
+    "partido": "PL",
+    "uf": "PR"
+   },
+   {
+    "id": "senado:4560",
+    "nome": "Sérgio Petecão",
+    "partido": "PSD",
+    "uf": "AC"
+   },
+   {
+    "id": "senado:5988",
+    "nome": "Soraya Thronicke",
+    "partido": "PSB",
+    "uf": "MS"
+   },
+   {
+    "id": "senado:5959",
+    "nome": "Styvenson Valentim",
+    "partido": "PODE",
+    "uf": "RN"
+   },
+   {
+    "id": "senado:6338",
+    "nome": "Teresa Leitão",
+    "partido": "PT",
+    "uf": "PE"
+   },
+   {
+    "id": "senado:5736",
+    "nome": "Tereza Cristina",
+    "partido": "PP",
+    "uf": "MS"
+   },
+   {
+    "id": "senado:5899",
+    "nome": "Vanderlan Cardoso",
+    "partido": "PSD",
+    "uf": "GO"
+   },
+   {
+    "id": "senado:5748",
+    "nome": "Veneziano Vital do Rêgo",
+    "partido": "MDB",
+    "uf": "PB"
+   },
+   {
+    "id": "senado:1173",
+    "nome": "Wellington Fagundes",
+    "partido": "PL",
+    "uf": "MT"
+   },
+   {
+    "id": "senado:5411",
+    "nome": "Weverton",
+    "partido": "PDT",
+    "uf": "MA"
+   },
+   {
+    "id": "senado:5070",
+    "nome": "Wilder Morais",
+    "partido": "PL",
+    "uf": "GO"
+   },
+   {
+    "id": "senado:5783",
+    "nome": "Zenaide Maia",
+    "partido": "PSD",
+    "uf": "RN"
+   },
+   {
+    "id": "senado:3806",
+    "nome": "Zequinha Marinho",
+    "partido": "PODE",
+    "uf": "PA"
+   }
+  ]
  }
 }
