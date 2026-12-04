@@ -23,7 +23,8 @@
 //  - Câmara: /api/v2/votacoes (Plenário, órgão 180), /votacoes/{id}, /votacoes/{id}/votos, /proposicoes/{id}, /proposicoes/{id}/votacoes, /deputados,
 //    e, para os eventos, /proposicoes?dataInicio&dataFim&siglaTipo, /proposicoes/{id}/tramitacoes, /eventos, /eventos/{id}/pauta
 //  - Senado: /dadosabertos/plenario/resultado/{AAAAMMDD}, /dadosabertos/processo?codigoMateria=, /processo/{id}, /senador/lista/atual,
-//    /dadosabertos/votacao?dataInicio=&dataFim= (voto de cada senador), e, para os eventos, /dadosabertos/processo?numdias= (atualizados) e /processo/{id}
+//    /dadosabertos/votacao?dataInicio=&dataFim= (voto de cada senador), e, para os eventos, /dadosabertos/processo?numdias= (atualizados) e /processo/{id},
+//    mais a pauta pelo dia da reunião: /comissao/agenda/{ini}/{fim}, /plenario/agenda/mes/{dia}, /plenario/encontro/{sessão}/pauta e /plenario/agenda/cn/{ini}/{fim}
 //  - STF: notícias oficiais (WordPress do noticias.stf.jus.br, tipo "postsnoticias") e a página
 //    institucional portal.stf.jus.br/ostf/ (composição do Plenário)
 // IA: Claude Haiku 5.5 pela API da Anthropic (ANTHROPIC_API_KEY). Sem chave, publica sem a camada
@@ -48,7 +49,10 @@ import { ligarPautas } from "../../src/lib/brasilia/juntar.ts";
 import { membrosDaCamara, membrosDoSenado, mesmaBancada } from "../../src/lib/brasilia/membros.ts";
 import { juntarVotos, lerVotos, pautasSemVotos, votacaoDaCamara, votacoesDoSenado, votacoesParaLer, type ArquivoVotos, type VotacaoNova } from "../../src/lib/brasilia/votos.ts";
 import { REGRAS_EDITORIAIS } from "../../src/lib/regras.ts";
-import { DIAS_EVENTOS, VERSAO_EVENTOS, eventoDaTramitacaoCamara, eventosDaPautaCamara, eventosDoSenado, juntarEventos, lerEventos, primeiroDia, propostaDoSenado, SIGLAS_EVENTOS, type ArquivoEventos, type Evento, type Leitura } from "../../src/lib/brasilia/eventos.ts";
+import {
+  DIAS_EVENTOS, VERSAO_EVENTOS, eventoDaTramitacaoCamara, eventosDaPautaCamara, eventosDaPautaComissoesSenado, eventosDaPautaCongresso, eventosDaPautaPlenarioSenado, eventosDoSenado,
+  juntarEventos, lerEventos, primeiroDia, propostaDoSenado, reunioesDaAgendaDeComissoes, sessoesDeliberativasDoPlenario, SIGLAS_EVENTOS, type ArquivoEventos, type Evento, type Leitura,
+} from "../../src/lib/brasilia/eventos.ts";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Solto = any;
@@ -581,7 +585,7 @@ async function composicao(antes: Composicao | null): Promise<Composicao> {
 const EVENTOS_DIAS_INICIAIS = 2;
 /** Depois de robô parado, volta no máximo isto. shortcut: parada maior perde eventos da Câmara; se importar, subir (1 dia custa ~900 chamadas). */
 const EVENTOS_DIAS_MAX = 7;
-/** Pautas da Câmara: reuniões dos próximos dias. */
+/** Pautas da Câmara e do Senado: reuniões dos próximos dias. */
 const PAUTA_DIAS_A_FRENTE = 7;
 /** A execução de hora em hora só relê os eventos depois disto: cada leitura relê o dia todo da Câmara (~900 chamadas). */
 const EVENTOS_INTERVALO_H = 3;
@@ -638,7 +642,48 @@ async function eventosDaCamara(desde: string, visto: string): Promise<Lido> {
   return { eventos, completo: falhas === 0 };
 }
 
-/** Processos do Senado atualizados desde `corte` (horário de Brasília, como a fonte) e, de cada proposta acompanhada, a ficha. */
+const semTracos = (iso: string) => iso.replaceAll("-", "");
+
+/**
+ * Pauta do Senado pelo dia da reunião, de hoje a hoje + PAUTA_DIAS_A_FRENTE: comissões (uma chamada), Plenário do Senado (a agenda
+ * do mês, uma ou duas chamadas, e a pauta de cada sessão deliberativa) e sessões do Congresso (uma chamada, já com as matérias).
+ * Cada parte que falha avisa e conta uma falha, mas nunca impede as outras; a pauta de sessão ainda não publicada vem com corpo vazio.
+ */
+async function pautaDoSenadoRobo(visto: string): Promise<{ eventos: Evento[]; falhas: number }> {
+  const ate = diaMenos(FIM, -PAUTA_DIAS_A_FRENTE);
+  const eventos: Evento[] = [];
+  let falhas = 0, reunioes = 0;
+  const tentar = async (nome: string, f: () => Promise<void>) => {
+    try { await f(); } catch (e) { falhas++; console.warn(`Eventos Senado: pauta de ${nome} não lida (${(e as Error).message})`); }
+  };
+  await tentar("comissões", async () => {
+    const r = await pegar(`${SENADO}/comissao/agenda/${semTracos(FIM)}/${semTracos(ate)}`);
+    reunioes += reunioesDaAgendaDeComissoes(r).length;
+    eventos.push(...eventosDaPautaComissoesSenado(r, visto));
+  });
+  await tentar("Plenário do Senado", async () => {
+    // A agenda do mês vai do dia informado ao fim do mês: a janela que vira o mês precisa da do mês seguinte.
+    const dias = ate.slice(0, 7) === FIM.slice(0, 7) ? [FIM] : [FIM, `${ate.slice(0, 7)}-01`];
+    for (const dia of dias) {
+      for (const sessao of sessoesDeliberativasDoPlenario(await pegar(`${SENADO}/plenario/agenda/mes/${semTracos(dia)}`), FIM, ate)) {
+        reunioes++;
+        // `pegar(..., "texto")` não pede JSON; o sufixo .json faz a fonte responder JSON em vez de XML.
+        const txt: string = await pegar(`${SENADO}/plenario/encontro/${sessao.CodigoSessao}/pauta.json`, "texto");
+        eventos.push(...eventosDaPautaPlenarioSenado(sessao, txt.trim() ? JSON.parse(txt) : null, visto));
+      }
+    }
+  });
+  await tentar("Congresso", async () => {
+    const r = await pegar(`${SENADO}/plenario/agenda/cn/${semTracos(FIM)}/${semTracos(ate)}`);
+    reunioes += lista(r?.AgendaPlenarioCN?.Sessoes?.Sessao).length;
+    eventos.push(...eventosDaPautaCongresso(r, FIM, ate, visto));
+  });
+  const comPauta = new Set(eventos.map((e) => e.id.split(":pauta:")[1])).size;
+  console.log(`Eventos Senado: ${reunioes} reuniões e sessões nos próximos ${PAUTA_DIAS_A_FRENTE} dias, ${comPauta} com propostas na pauta`);
+  return { eventos, falhas };
+}
+
+/** Processos do Senado atualizados desde `corte` (horário de Brasília, como a fonte), de cada proposta acompanhada a ficha, e a pauta dos próximos dias. */
 async function eventosDoSenadoRobo(corte: string, visto: string): Promise<Lido> {
   const desde = corte.slice(0, 10);
   const dias = Math.round((Date.parse(`${FIM}T12:00:00Z`) - Date.parse(`${desde}T12:00:00Z`)) / 864e5) + 1;
@@ -656,7 +701,9 @@ async function eventosDoSenadoRobo(corte: string, visto: string): Promise<Lido> 
       console.warn(`Eventos Senado: ficha ${item.id} não lida (${(e as Error).message})`);
     }
   });
-  return { eventos, completo: falhas === 0 };
+  // Pauta: erro aqui só avisa (a leitura das fichas vale sem ela).
+  const pauta = await pautaDoSenadoRobo(visto);
+  return { eventos: [...eventos, ...pauta.eventos], completo: falhas + pauta.falhas === 0 };
 }
 
 /** Lê o que mudou desde a leitura anterior (do próprio arquivo), junta por id e grava. Fonte que falha mantém a leitura e os eventos dela. */

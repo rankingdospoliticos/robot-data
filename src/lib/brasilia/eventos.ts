@@ -7,12 +7,14 @@
  *  - Câmara: `/proposicoes?dataInicio&dataFim&siglaTipo` (quem tramitou), `/proposicoes/{id}/tramitacoes`
  *    (cada passo vira um evento, se for dos que importam) e `/eventos` + `/eventos/{id}/pauta` (pautas);
  *  - Senado: `/processo?numdias=` (processos atualizados, com `dataUltimaAtualizacao`) e `/processo/{id}`
- *    (as `situacoes` da autuação: cada mudança de situação com o colegiado e o dia).
+ *    (as `situacoes` da autuação: cada mudança de situação com o colegiado e o dia); e, para a pauta pelo dia
+ *    da reunião, `/comissao/agenda/{ini}/{fim}` (comissões), `/plenario/agenda/mes/{dia}` + `/plenario/encontro/{sessão}/pauta`
+ *    (Plenário do Senado) e `/plenario/agenda/cn/{ini}/{fim}` (sessões do Congresso, já com as matérias).
  *
  * Só entra o que muda a vida da proposta: apresentação, despacho, pauta, parecer, votação, urgência, envio
  * à outra Casa, sanção, veto, arquivamento e afins. Recebimento, publicação, prazo e apensação ficam de
  * fora. Texto sempre tirado do texto oficial, sem IA. Cada evento tem id estável (`camara:<proposição>:t<sequência>`,
- * `senado:<matéria>:s<tipo>:<dia>:<colegiado>`, ...), então reler o mesmo período nunca duplica.
+ * `senado:<matéria>:s<tipo>:<dia>:<colegiado>`, `senado:<matéria>:pauta:<reunião>`, ...), então reler o mesmo período nunca duplica.
  *
  * Módulo puro, sem import de rede: o robô importa direto (Node lê o .ts) e o Vitest testa.
  */
@@ -254,6 +256,148 @@ export function eventosDoSenado(item: Solto, ficha: Solto, desde: string, visto:
     }
   }
   return out;
+}
+
+/* ---------------- pauta do Senado, pelo dia da reunião ---------------- */
+
+/**
+ * A situação do Senado "incluída na pauta" (`SITUACAO_SENADO`) tem a data de quando a matéria entrou na pauta, não a da
+ * reunião. Estes eventos têm o dia da reunião, como os da Câmara: `senado:<matéria>:pauta:<reunião>` (comissão),
+ * `...:pauta:plen<sessão>` (Plenário do Senado) e `...:pauta:cn<sessão>` (sessão do Congresso).
+ */
+
+/** "10:00:00.000" -> "10:00"; "9:00" -> "09:00"; meia-noite e o que não é hora viram null. */
+const horaDoSenado = (v: unknown): string | null => {
+  const m = /^(\d{1,2}):(\d{2})/.exec(typeof v === "string" ? v.trim() : "");
+  const hora = m ? `${m[1]!.padStart(2, "0")}:${m[2]}` : null;
+  return hora && hora < "24:00" && hora !== "00:00" ? hora : null;
+};
+
+/** Reunião ou sessão que não vai acontecer naquele dia: cancelada, adiada ou "não realizada". Suspensa vale (o dia é o da retomada). */
+const naoAconteceu = (...situacoes: unknown[]) => /cancelad|adiad|n[ãa]o realizad/i.test(situacoes.map((x) => String(x ?? "")).join(" "));
+
+/** A proposta acompanhada de um item de pauta; monta a identificação pelos campos separados porque `identificacao` às vezes traz "(Substitutivo-CD)". */
+function propostaDaPautaDoSenado(sigla: unknown, numero: unknown, ano: unknown, identificacao: unknown, codigoMateria: unknown, ementa: unknown) {
+  const n = Number(numero);
+  const separada = typeof sigla === "string" && Number.isInteger(n) && n > 0 && /^\d{4}$/.test(String(ano)) ? `${sigla.trim()} ${n}/${ano}` : identificacao;
+  return propostaDoSenado({ identificacao: separada, codigoMateria, ementa });
+}
+
+/** Um evento de pauta do Senado: `onde` é a reunião ou sessão em palavras ("59ª Reunião Extraordinária (CAS)"). */
+function pautaDoSenado(p: PropostaEvento & { codigoSenado: number }, casa: Casa, dia: string, hora: string | null, onde: string, item: string, sufixoId: string, visto: string): Evento {
+  return montar(
+    p, casa, { data: dia, hora }, "pauta",
+    limpar(`Na pauta da reunião: ${onde} de ${dmy(dia)}${hora ? ` às ${hora}` : ""}${item}.`),
+    `senado:${p.codigoSenado}:pauta:${sufixoId}`, urlSenado(p.codigoSenado), visto,
+  );
+}
+
+/** ", item 3" ou ", item 2 (extrapauta)"; vazio quando a fonte não numera. */
+const itemDaPauta = (ordem: unknown, tipoPauta: unknown) => {
+  const n = String(ordem ?? "").trim();
+  return `${n ? `, item ${n}` : ""}${/extrapauta/i.test(String(tipoPauta ?? "")) ? " (extrapauta)" : ""}`;
+};
+
+/** As reuniões de `/comissao/agenda/{ini}/{fim}` (um objeto quando só há uma). */
+export const reunioesDaAgendaDeComissoes = (resposta: Solto): Solto[] => lista(resposta?.AgendaReuniao?.reunioes?.reuniao);
+
+/**
+ * Eventos "na pauta" das reuniões de comissão (e de comissão mista do Congresso) de `/comissao/agenda/{ini}/{fim}`.
+ * Só entram as partes deliberativas (`partes` é um objeto quando há uma só); audiência pública (`partes.evento`) não tem matéria.
+ * A matéria é `itens[].doma` (`itens` também vem como objeto quando há um só). Reunião cancelada ou adiada fica de fora.
+ */
+export function eventosDaPautaComissoesSenado(resposta: Solto, visto: string): Evento[] {
+  const out: Evento[] = [];
+  for (const r of reunioesDaAgendaDeComissoes(resposta)) {
+    const dataHora = typeof r?.dataInicio === "string" ? r.dataInicio : "";
+    const codigo = Number(r?.codigo);
+    if (!DATA.test(dataHora.slice(0, 10)) || !Number.isInteger(codigo) || codigo <= 0 || naoAconteceu(r?.situacao, r?.status)) continue;
+    const hora = horaDoSenado(dataHora.slice(11));
+    const sigla = limpar(r?.colegiadoCriador?.sigla, 40);
+    const onde = `${limpar(r?.titulo, 80) || "Reunião"}${sigla ? ` (${sigla})` : ""}`;
+    const casa: Casa = r?.colegiadoCriador?.siglaCasa === "CN" ? "Congresso" : "Senado";
+    for (const parte of lista(r?.partes)) {
+      if (String(parte?.isDeliberativa) !== "true") continue;
+      for (const it of lista(parte?.itens)) {
+        const d = it?.doma;
+        const p = propostaDaPautaDoSenado(d?.sigla, d?.numero, d?.ano, d?.identificacao, d?.codigoMateria, d?.ementa);
+        if (p) out.push(pautaDoSenado(p, casa, dataHora.slice(0, 10), hora, onde, itemDaPauta(it?.ordem, it?.tipoPauta), String(codigo), visto));
+      }
+    }
+  }
+  return out;
+}
+
+/**
+ * As sessões deliberativas do Plenário do Senado entre `de` e `ate` (AAAA-MM-DD) de `/plenario/agenda/mes/{dia}`; é a
+ * lista de quem tem pauta para ler (`/plenario/encontro/{CodigoSessao}/pauta`). As do Congresso (`Casa` "CN") vêm de
+ * `/plenario/agenda/cn/{ini}/{fim}`, que já traz as matérias; sessão especial, de debates ou não deliberativa não tem matéria.
+ */
+export function sessoesDeliberativasDoPlenario(resposta: Solto, de: string, ate: string): Solto[] {
+  return lista(resposta?.AgendaPlenario?.Sessoes?.Sessao).filter((s) => {
+    const dia = typeof s?.Data === "string" ? s.Data : "";
+    const tipo = String(s?.TipoSessao ?? "");
+    return s?.Casa === "SF" && DATA.test(dia) && dia >= de && dia <= ate && Number.isInteger(Number(s?.CodigoSessao)) && Number(s.CodigoSessao) > 0
+      && /deliberativa/i.test(tipo) && !/n[ãa]o\s+deliberativa/i.test(tipo) && !naoAconteceu(s?.SituacaoSessao);
+  });
+}
+
+/**
+ * Eventos "na pauta" de uma sessão deliberativa do Plenário do Senado: `sessao` é o item de `/plenario/agenda/mes/{dia}` e
+ * `pauta` a resposta de `/plenario/encontro/{CodigoSessao}/pauta` (corpo vazio, ou null, enquanto a pauta não saiu).
+ * Item retirado ou adiado fica de fora; a numeração `sequencial` repete entre pauta e extrapauta, e por isso o texto diz qual.
+ */
+export function eventosDaPautaPlenarioSenado(sessao: Solto, pauta: Solto, visto: string): Evento[] {
+  const dia = typeof sessao?.Data === "string" ? sessao.Data : "";
+  const codigo = Number(sessao?.CodigoSessao);
+  if (!DATA.test(dia) || !Number.isInteger(codigo) || codigo <= 0) return [];
+  const hora = horaDoSenado(sessao?.Hora);
+  const tipo = frase(limpar(sessao?.TipoSessao, 80) || "Sessão");
+  const onde = `${tipo} (Plenário do Senado)`;
+  const out: Evento[] = [];
+  for (const it of lista(pauta?.ServicoPlenario?.itensPauta?.itemPauta)) {
+    if (it?.retirado === "S" || it?.adiado === "S") continue;
+    const m = it?.materiaLegislativa;
+    const p = propostaDaPautaDoSenado(m?.siglaIdentificacao, m?.numeroIdentificacao, m?.anoIdentificacao, m?.identificacao, it?.codMateria ?? m?.codMateria, m?.ementa ?? it?.ementa);
+    if (p) out.push(pautaDoSenado(p, "Senado", dia, hora, onde, itemDaPauta(it?.sequencial, it?.tipoItemPauta?.descricao), `plen${codigo}`, visto));
+  }
+  return out;
+}
+
+/**
+ * Eventos "na pauta" das sessões do Congresso de `/plenario/agenda/cn/{ini}/{fim}`, que já traz `Materias.Materia[]` de cada
+ * sessão (objeto quando há uma só). Quase tudo ali é PLN e veto, que não são acompanhados; entra o que for PL, PLP, PEC, MPV ou PDL.
+ */
+export function eventosDaPautaCongresso(resposta: Solto, de: string, ate: string, visto: string): Evento[] {
+  const out: Evento[] = [];
+  for (const s of lista(resposta?.AgendaPlenarioCN?.Sessoes?.Sessao)) {
+    const dia = typeof s?.Data === "string" ? s.Data : "";
+    const codigo = Number(s?.CodigoSessao);
+    if (!DATA.test(dia) || dia < de || dia > ate || !Number.isInteger(codigo) || codigo <= 0 || naoAconteceu(s?.SituacaoSessao)) continue;
+    const hora = horaDoSenado(s?.Hora);
+    const onde = `${frase(limpar(s?.TipoSessao, 80) || "Sessão")} (Congresso Nacional)`;
+    for (const m of lista(s?.Materias?.Materia)) {
+      const p = propostaDaPautaDoSenado(m?.SiglaMateria, m?.NumeroMateria, m?.AnoMateria, m?.DescricaoIdentificacaoMateria, m?.CodigoMateria, m?.Ementa);
+      if (p) out.push(pautaDoSenado(p, "Congresso", dia, hora, onde, itemDaPauta(m?.SequenciaOrdem, m?.DescricaoTipoPauta), `cn${codigo}`, visto));
+    }
+  }
+  return out;
+}
+
+/** Evento de pauta do Senado com o dia da reunião (id `senado:<matéria>:pauta:<reunião>`). */
+const pautaPelaReuniao = (e: Pick<Evento, "id" | "tipo">) => e.tipo === "pauta" && /^senado:\d+:pauta:/.test(e.id);
+
+/**
+ * Ids dos eventos de pauta do Senado datados pela inclusão (`senado:<matéria>:s<tipo>:<dia>:<colegiado>`) que as telas devem
+ * deixar de fora da pauta de hoje em diante: a mesma matéria já tem o evento com o dia da reunião, de hoje em diante. Sem isto,
+ * "incluída na pauta hoje" apareceria como "na pauta hoje" ao lado da reunião da semana seguinte. O evento continua no
+ * arquivo (e em "o que mudou", como fato do dia da inclusão); só não conta como pauta.
+ */
+export function pautasSubstituidasPelaReuniao(eventos: readonly Pick<Evento, "id" | "tipo" | "data" | "codigoSenado">[], hoje: string): Set<string> {
+  const comReuniao = new Set(eventos.filter((e) => pautaPelaReuniao(e) && e.data >= hoje && e.codigoSenado).map((e) => e.codigoSenado));
+  return new Set(
+    eventos.filter((e) => e.tipo === "pauta" && !pautaPelaReuniao(e) && e.id.startsWith("senado:") && e.codigoSenado && comReuniao.has(e.codigoSenado)).map((e) => e.id),
+  );
 }
 
 /* ---------------- junção e leitura ---------------- */
