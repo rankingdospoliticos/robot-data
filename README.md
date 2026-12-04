@@ -7,6 +7,7 @@ Robôs que coletam dados oficiais e publicam arquivos JSON pequenos, lidos pelo 
 | Arquivo | Fonte oficial | Frequência |
 | --- | --- | --- |
 | `emendas/indice.json` e `emendas/<UF>.json` | Portal da Transparência (arquivo completo de emendas parlamentares), somado por município e ano | diária |
+| `brasilia/quem-decide.json` | Líderes, comissões permanentes (presidente e titulares), frentes parlamentares da Câmara e relator das propostas na pauta (dados abertos da Câmara e do Senado) | diária, 6h40 de Brasília |
 | `brasilia/semana.json` | Votações do Plenário da Câmara e do Senado (dados abertos) e decisões do Plenário do STF (notícias oficiais), com texto didático escrito por IA e conferido automaticamente | de hora em hora em dias úteis e uma vez por madrugada |
 
 ## Endereços públicos
@@ -14,6 +15,7 @@ Robôs que coletam dados oficiais e publicam arquivos JSON pequenos, lidos pelo 
 - `https://raw.githubusercontent.com/rankingdospoliticos/robot-data/dados/emendas/indice.json`
 - `https://raw.githubusercontent.com/rankingdospoliticos/robot-data/dados/emendas/SP.json` (e as demais UFs)
 - `https://raw.githubusercontent.com/rankingdospoliticos/robot-data/dados/brasilia/semana.json`
+- `https://raw.githubusercontent.com/rankingdospoliticos/robot-data/dados/brasilia/quem-decide.json`
 
 ## Não edite o código aqui
 
