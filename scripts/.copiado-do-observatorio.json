@@ -1,5 +1,6 @@
 [
   "scripts/robos/brasilia.ts",
+  "scripts/robos/cota.ts",
   "scripts/robos/discursos.ts",
   "scripts/robos/emendas.mjs",
   "scripts/robos/quem-decide.ts",
@@ -18,6 +19,7 @@
   "src/lib/brasilia/tema.ts",
   "src/lib/brasilia/tipos.ts",
   "src/lib/brasilia/votos.ts",
+  "src/lib/cota/cota.ts",
   "src/lib/emendas/agregar.ts",
   "src/lib/emendas/arquivo-uf.ts",
   "src/lib/regras.ts",
