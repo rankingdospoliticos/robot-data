@@ -181,9 +181,9 @@ export function temaPorPontos(texto: string): Tema {
   return melhor;
 }
 
-/** Tema de uma decisão do Plenário do STF: título simples e título oficial da notícia. */
-export const temaDaDecisao = (d: Pick<DecisaoSTF, "texto" | "tituloOficial">): Tema =>
-  temaDoTexto(`${d.texto?.titulo ?? ""} ${d.tituloOficial}`);
+/** Tema de uma decisão do Plenário do STF: o que o Jev escolheu no robô (p18) ou, sem isso, a regra sobre o título simples e o oficial. */
+export const temaDaDecisao = (d: Pick<DecisaoSTF, "texto" | "tituloOficial" | "tema">): Tema =>
+  d.tema ?? temaDoTexto(`${d.texto?.titulo ?? ""} ${d.tituloOficial}`);
 
 /** Tema de um item da pauta do Plenário do STF, pelo assunto escrito na pauta; sem assunto, `geral`. */
 export const temaDoItemDaPauta = (i: Pick<ItemPautaSTF, "tema">): Tema => temaDoTexto(i.tema ?? "");

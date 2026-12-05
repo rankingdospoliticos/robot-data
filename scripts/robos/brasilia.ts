@@ -30,6 +30,8 @@
 // IA: Claude Haiku 5.5 pela API da Anthropic (ANTHROPIC_API_KEY). Sem chave, publica sem a camada
 // didática (título vem da ementa). Texto já gerado (na semana ou no histórico) é reaproveitado se a
 // entrada da pauta não mudou.
+// Jev (TYPESAFE_API_KEY): o assunto de cada decisão do STF (`tema`), uma consulta por decisão sem tema
+// (`comAssuntoDoSTF`, perguntas em src/lib/brasilia/assunto-jev.ts). Sem a chave, o site usa a regra.
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
@@ -38,6 +40,7 @@ import {
   PRINCIPAIS, agruparCamara, agruparSenado, placarDosVotos, tipoDeVotacao, ordenarPautas,
   type ItemSenado, type PropCamara, type VotacaoCamara,
 } from "../../src/lib/brasilia/agrupar.ts";
+import { pedidoDaDecisao, temasDaResposta, URL_JEV } from "../../src/lib/brasilia/assunto-jev.ts";
 import { conferirTexto, explicacaoConfere, tituloDaEmenta } from "../../src/lib/brasilia/editorial.ts";
 import { escolherGlossario, textosDaPauta } from "../../src/lib/brasilia/glossario.ts";
 import {
@@ -441,6 +444,62 @@ async function postsDesde(inicio: string): Promise<Solto[]> {
     if (lista(r).length < 100) return posts;
   }
   throw new Error(`STF: mais de 3.000 notícias desde ${inicio}`);
+}
+
+/* ---------------- assunto das decisões do STF pelo Jev (p18) ---------------- */
+
+const CHAVE_JEV = process.env["TYPESAFE_API_KEY"]?.trim() ?? "";
+/** Teto de consultas por execução: o histórico tem umas 60 decisões em 90 dias e cada uma é consultada uma vez só. */
+const MAX_JEV_STF = 200;
+
+/** Uma consulta; null quando o Jev não respondeu no formato. Chave recusada: ErroDefinitivo, e as outras nem tentam. */
+async function assuntoDaDecisao(d: DecisaoSTF): Promise<DecisaoSTF["tema"] | null> {
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(URL_JEV, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${CHAVE_JEV}`, "Content-Type": "application/json" },
+        body: JSON.stringify(pedidoDaDecisao(d)),
+        signal: AbortSignal.timeout(15_000),
+      });
+      if (r.status === 401 || r.status === 403) throw new ErroDefinitivo(`chave recusada (${r.status})`);
+      if (r.ok) {
+        const temas = temasDaResposta(await r.json().catch(() => null));
+        return temas ? (temas[0] ?? "geral") : null;
+      }
+      if (r.status !== 429 && r.status < 500) return null;
+    } catch (e) {
+      if (e instanceof ErroDefinitivo) throw e;
+    }
+    await esperar(1500 * 2 ** i);
+  }
+  return null;
+}
+
+/**
+ * O assunto de cada decisão sem tema (nova, ou que mudou e foi reescrita): uma consulta ao Jev, gravada na decisão para não
+ * pagar de novo. Sem a chave, com o Jev fora ou com resposta fora do formato, a decisão fica sem `tema` e o site usa a regra.
+ */
+async function comAssuntoDoSTF(decisoes: DecisaoSTF[]): Promise<DecisaoSTF[]> {
+  let parado = CHAVE_JEV ? "" : "sem TYPESAFE_API_KEY";
+  let consultas = 0;
+  const n = { mantidos: 0, jev: 0, regra: 0 };
+  const out = await emLotes(decisoes, IA_PARALELO, async (d) => {
+    if (d.tema) { n.mantidos++; return d; }
+    if (!parado && consultas < MAX_JEV_STF) {
+      consultas++;
+      try {
+        const tema = await assuntoDaDecisao(d);
+        if (tema) { n.jev++; return { ...d, tema }; }
+      } catch (e) {
+        parado = (e as Error).message;
+      }
+    }
+    n.regra++;
+    return d;
+  });
+  console.log(`STF, assunto: ${n.mantidos} mantidos, ${n.jev} pelo Jev (${consultas} consultas), ${n.regra} pela regra${parado ? ` (Jev: ${parado})` : ""}.`);
+  return out;
 }
 
 async function stf(inicio: string, decisoesAntes: DecisaoSTF[], ignoradasAntes: Set<string>): Promise<{ decisoes: DecisaoSTF[]; ignoradas: string[] }> {
@@ -924,7 +983,7 @@ async function main() {
     votos = null;
     console.warn(`Votos: não atualizados nesta execução (${(e as Error).message}).`);
   }
-  const decisoes = juntarPorId(stfAntigas, st.valor?.decisoes ?? [], INICIO_HISTORICO).sort(porData);
+  const decisoes = await comAssuntoDoSTF(juntarPorId(stfAntigas, st.valor?.decisoes ?? [], INICIO_HISTORICO).sort(porData));
   const ignoradas = [...new Set([...(st.valor?.ignoradas ?? []), ...ignoradasAntes])].slice(0, 5000);
 
   // O período só conta como lido quando as três fontes responderam por inteiro.

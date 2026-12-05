@@ -12,6 +12,8 @@
  * vira `null`. Nenhum valor de reserva é inventado aqui.
  */
 import { juntarCasas } from "./juntar.ts";
+import { TEMAS_DO_SITE } from "./quem-decide.ts";
+import type { Tema } from "./tema.ts";
 
 export const VERSAO_SEMANA = 1;
 
@@ -119,6 +121,8 @@ export type DecisaoSTF = {
   texto: TextoDidatico | null;
   glossario: TermoGlossario[];
   hash: string;
+  /** Assunto escolhido pelo Jev no robô (p18; "geral" quando a notícia não diz o assunto). Sem ele, vale a regra (`temaDaDecisao`). */
+  tema?: Tema;
 };
 
 export type EstadoFonte = "ok" | "falhou";
@@ -220,7 +224,8 @@ export function lerDecisao(s: Solto): DecisaoSTF | null {
   const id = texto(s?.id, 80), d = data(s?.data), tituloOficial = texto(s?.tituloOficial, 300), link = url(s?.url);
   const situacao = s?.situacao === "decidido" || s?.situacao === "maioria" ? s.situacao : null;
   if (!id || !d || !tituloOficial || !link || !situacao) return null;
-  return { id, data: d, situacao, processo: texto(s?.processo, 60), tituloOficial, url: link, texto: lerTexto(s?.texto), glossario: lerGlossario(s?.glossario), hash: texto(s?.hash, 128) ?? "" };
+  const tema = TEMAS_DO_SITE.find((t) => t === s?.tema);
+  return { id, data: d, situacao, processo: texto(s?.processo, 60), tituloOficial, url: link, texto: lerTexto(s?.texto), glossario: lerGlossario(s?.glossario), hash: texto(s?.hash, 128) ?? "", ...(tema ? { tema } : {}) };
 }
 
 const estado = (v: unknown): EstadoFonte => (v === "ok" ? "ok" : "falhou");

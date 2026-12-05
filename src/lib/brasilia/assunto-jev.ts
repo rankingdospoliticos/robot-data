@@ -72,8 +72,43 @@ export function pedidoDoAssunto(resumo: string, palavrasChave: string) {
   };
 }
 
+/**
+ * Decisões do Plenário do STF (p18): as mesmas opções e a mesma leitura da resposta (`temasDaResposta`), com o estado da
+ * decisão no lugar do resumo do discurso. No Supremo todo caso passa pela Justiça, então ser julgado ali não decide o tema:
+ * "segurança e justiça" fica com crime e segurança, e o funcionamento da Justiça e dos órgãos públicos vai para governo.
+ */
+const CRITERIO_NO_STF: Partial<Record<string, string>> = {
+  seguranca_e_justica: "Crime e segurança: polícia, presídios, armas, crime organizado, crimes, penas e processo penal.",
+  eleicoes_e_governo: "Eleições e governo: partidos, eleições, mandatos, improbidade e corrupção, as regras de órgãos e cargos públicos, de assembleias e câmaras municipais e o funcionamento da Justiça.",
+};
+
+const PERGUNTA_ASSUNTO_STF = {
+  type: "choice",
+  instructions: "Qual é o assunto do caso julgado pelo Supremo descrito em `decisao`?",
+  criteria: Object.fromEntries(Object.entries(OPCOES).map(([nome, { criterio }]) => [nome, CRITERIO_NO_STF[nome] ?? criterio])),
+} as const;
+
+const PERGUNTA_TEM_ASSUNTO_STF = {
+  type: "noul",
+  instructions: "A `decisao` diz o que estava em disputa no caso julgado?",
+  criteria: {
+    true: "Diz o que estava em disputa: um imposto, uma cobrança, uma lei, um crime, um direito ou uma regra de governo.",
+    false: "Só diz que o Supremo julgou, decidiu ou formou maioria, sem dizer sobre o quê.",
+  },
+} as const;
+
+/** O corpo da consulta de uma decisão do STF: título simples e abertura (quando há) e o título da notícia oficial. */
+export function pedidoDaDecisao(d: { tituloOficial: string; texto: { titulo: string; abertura: string } | null }) {
+  const decisao = [d.texto?.titulo, d.texto?.abertura].map((s) => s?.trim()).filter(Boolean).join(". ");
+  return {
+    model: MODELO_JEV,
+    state: decisao ? { decisao, titulo_da_noticia: d.tituloOficial } : { decisao: d.tituloOficial },
+    questions: { assunto: PERGUNTA_ASSUNTO_STF, tem_assunto: PERGUNTA_TEM_ASSUNTO_STF },
+  };
+}
+
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const objeto = (v: unknown): Record<string, any> | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as Record<string, unknown>) : null);
+const objeto =(v: unknown): Record<string, any> | null => (v && typeof v === "object" && !Array.isArray(v) ? (v as Record<string, unknown>) : null);
 const nota = (v: unknown): number | null => (typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 1 ? v : null);
 
 /** O tema da resposta do Jev: [] quando o resumo não diz o assunto, [tema] no resto, null se a resposta não está no formato. */

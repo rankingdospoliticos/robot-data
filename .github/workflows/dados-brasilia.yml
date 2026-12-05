@@ -13,7 +13,8 @@ name: Dados de Brasília (Congresso e STF)
 # O site lê esses arquivos, então as telas se atualizam sem deploy.
 #
 # Segredo necessário: ANTHROPIC_API_KEY (Settings > Secrets and variables > Actions). Sem ele, o
-# robô publica só o dado oficial, com o título tirado da ementa.
+# robô publica só o dado oficial, com o título tirado da ementa. Opcional: TYPESAFE_API_KEY (o Jev escolhe
+# o assunto de cada decisão do STF; sem ela, o site usa a regra por palavras).
 
 on:
   schedule:
@@ -63,6 +64,7 @@ jobs:
       - name: Coleta e escreve
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
         run: node scripts/robos/brasilia.ts --saida ../dados/brasilia/semana.json
 
       - name: Publica no ramo dados
