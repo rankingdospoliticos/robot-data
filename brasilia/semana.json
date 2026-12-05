@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-05T10:56:46.935Z",
+ "geradoEm": "2026-12-05T17:56:04.366Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -244,29 +244,34 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz fixa regras de jornada e férias para jovens aprendizes",
-    "abertura": "O texto cria regras próprias para o contrato de aprendizagem de adolescentes, jovens e pessoas com deficiência. O Senado aprovou o texto e o enviou à Câmara dos Deputados.",
-    "detalhes": "O texto altera a Consolidação das Leis do Trabalho (CLT) e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023. Ele também cria uma conta vinculada à aprendizagem, ligada ao Fundo de Amparo ao Trabalhador (FAT). Na votação, o Senado aprovou o texto com as correções feitas pela Câmara, ressalvado um destaque. A Emenda nº 16 foi votada de forma nominal, com 35 votos sim e 33 não. Agora o texto segue para a Câmara dos Deputados."
+    "titulo": "Estatuto do Aprendiz cria regras para contratar jovens e pessoas com deficiência",
+    "abertura": "Jovens e pessoas com deficiência ganham regras próprias de aprendizagem, com garantia de direitos e de renda. O Senado aprovou o texto com as correções feitas pela Câmara dos Deputados, e ele segue agora para a Câmara.",
+    "detalhes": "O texto cria o Estatuto do Aprendiz e altera a CLT, a Lei 6.019, de 1974, e a Lei 14.601, de 2023. Ele também trata de férias, licença, carga horária, jornada e multa por infração. A maior parte da votação foi simbólica, sem registro do voto de cada senador. Sobre a Emenda nº 16 houve votação nominal, com 35 votos sim e 33 não, e depois foi aprovada a redação final."
    },
    "glossario": [
     {
-     "termo": "conta vinculada",
-     "explicacao": "Conta bancária ligada a uma finalidade específica. O dinheiro nela fica reservado para esse uso.",
+     "termo": "CLT",
+     "explicacao": "Consolidação das Leis do Trabalho, o conjunto de regras que protege quem trabalha com carteira assinada.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Fundo de Amparo ao Trabalhador (FAT)",
-     "explicacao": "Fundo federal ligado ao trabalho. Ele financia programas para trabalhadores.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
      "fonte": "curado"
     },
     {
@@ -288,14 +293,9 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "16ed1a46a3e636a5babc77f3776aaee0"
+   "hash": "07a3dab005e9916bc28dfed139cde968"
   },
   {
    "id": "camara:2458742",
@@ -1993,6 +1993,33 @@
  ],
  "stf": [
   {
+   "id": "stf:168467",
+   "data": "2026-12-05",
+   "situacao": "decidido",
+   "processo": null,
+   "tituloOficial": "Validação de regras da Lei de Liberdade Econômica é destaque no Supremo na Semana",
+   "url": "https://noticias.stf.jus.br/postsnoticias/validacao-de-regras-da-lei-de-liberdade-economica-e-destaque-no-supremo-na-semana/",
+   "texto": {
+    "titulo": "Atividades de baixo risco ganham menos burocracia; licenciamento ambiental fica de fora",
+    "abertura": "Negócios de baixo risco terão menos exigências burocráticas para funcionar. Por maioria, o STF declarou válidas essas regras, que não valem para o licenciamento ambiental nem afastam a proteção a povos indígenas, quilombolas e comunidades tradicionais.",
+    "detalhes": "As regras buscam reduzir a burocracia para atividades econômicas de baixo risco. Elas não se aplicam ao licenciamento ambiental. A decisão também preserva a proteção constitucional a povos indígenas, quilombolas e comunidades tradicionais."
+   },
+   "glossario": [
+    {
+     "termo": "licenciamento ambiental",
+     "explicacao": "Autorização do poder público para obras ou atividades que podem afetar o meio ambiente.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "comunidades tradicionais",
+     "explicacao": "Grupos que mantêm modo de vida próprio, ligado à terra e à natureza.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "88dfccdd73116c3a586156c3906f48a7",
+   "tema": "economia"
+  },
+  {
    "id": "stf:168461",
    "data": "2026-12-04",
    "situacao": "decidido",
@@ -2031,7 +2058,8 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6392db02c6c3c8c63e22717f78184aa7"
+   "hash": "6392db02c6c3c8c63e22717f78184aa7",
+   "tema": "contas"
   },
   {
    "id": "stf:168397",
@@ -2062,7 +2090,8 @@
      "fonte": "curado"
     }
    ],
-   "hash": "80ebe7f35bad55e1f5b55f26af74d9ce"
+   "hash": "80ebe7f35bad55e1f5b55f26af74d9ce",
+   "tema": "economia"
   },
   {
    "id": "stf:168330",
@@ -2093,7 +2122,8 @@
      "fonte": "ia"
     }
    ],
-   "hash": "fa1b9ad9102ff6328c9f902bd5b84f00"
+   "hash": "fa1b9ad9102ff6328c9f902bd5b84f00",
+   "tema": "estado"
   }
  ],
  "stfIgnoradas": [
