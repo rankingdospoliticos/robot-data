@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T20:21:08.850Z",
+ "geradoEm": "2026-12-05T01:57:41.288Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -161,19 +161,19 @@
    },
    "tituloEmenta": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal…",
    "texto": {
-    "titulo": "Repasses ao DF passam a ser corrigidos todo ano pela receita da União",
-    "abertura": "Os repasses da União ao Fundo Constitucional do Distrito Federal passariam a ser corrigidos todo ano pela variação da receita corrente líquida da União. O Senado aprovou a proposta em dois turnos e ela segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta altera a Constituição Federal. Ela garante a correção anual dos recursos transferidos ao fundo. No primeiro turno, o placar foi de 59 votos sim e 1 não, com as Emendas nºs 1 a 5. No segundo turno, foram 63 votos sim e nenhum não."
+    "titulo": "Repasses ao Fundo do DF passam a acompanhar a receita da União",
+    "abertura": "Os valores que a União envia ao Fundo Constitucional do DF passam a ser corrigidos todo ano pela variação da receita corrente líquida da União. O Senado aprovou a mudança na Constituição em dois turnos, e a proposta segue para a Câmara dos Deputados.",
+    "detalhes": "A mudança altera a Constituição para garantir a correção anual dos recursos enviados ao Fundo Constitucional do DF. No primeiro turno, a votação foi nominal, com 59 votos sim e 1 não, com as Emendas nºs 1 a 5. No segundo turno, foram 63 votos sim e nenhum não. Agora, a proposta vai à Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "Fundo Constitucional do Distrito Federal",
-     "explicacao": "Fundo criado pela Constituição para financiar serviços públicos do Distrito Federal, pago com recursos da União.",
+     "termo": "Fundo Constitucional do DF",
+     "explicacao": "É um fundo criado pela Constituição para ajudar a pagar algumas despesas do Distrito Federal, com recursos repassados pela União.",
      "fonte": "ia"
     },
     {
      "termo": "receita corrente líquida",
-     "explicacao": "Total de receitas do governo federal que sobra depois de descontar certas transferências obrigatórias.",
+     "explicacao": "É o total de dinheiro que o governo arrecada, descontadas algumas transferências obrigatórias. Serve de base para várias regras de gasto.",
      "fonte": "ia"
     },
     {
@@ -182,7 +182,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "63821b2aa6baa8e54aceb8e61988e685"
+   "hash": "d4196c0ef243e27ce85eeee0706bb6b3"
   },
   {
    "id": "senado:174061",
@@ -1027,29 +1027,14 @@
    ],
    "tituloEmenta": "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS)",
    "texto": {
-    "titulo": "Nova política de convivência e economia solidária usaria verba de grandes fortunas",
-    "abertura": "Ela cria uma política pública para centros de convivência, acolhimento em saúde e economia solidária, com inclusão social e cultural. A Câmara aprovou a matéria, que agora vai ao Senado Federal.",
-    "detalhes": "A lei cria a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS), com princípios, diretrizes e apoio ao Sistema Único de Saúde (SUS). Ela cita o Imposto sobre Grandes Fortunas como fonte de recursos. Foram três votações simbólicas, sem registro de voto de cada deputado, incluindo a aprovação da subemenda substitutiva da Comissão de Saúde, ressalvado um destaque, e da redação final. Depois, o texto segue ao Senado Federal."
+    "titulo": "Nova política nacional cria centros de convivência e apoia economia solidária",
+    "abertura": "A ideia é financiar convivência, cultura e economia solidária, com recursos que podem vir do Imposto sobre Grandes Fortunas. A Câmara dos Deputados aprovou o texto e a decisão segue para o Senado Federal.",
+    "detalhes": "O texto cria a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS). Ele prevê apoio a centros de convivência, atendimento multiprofissional e ligação com o Sistema Único de Saúde (SUS). Os deputados aprovaram uma subemenda substitutiva da Comissão de Saúde, com exceção de um destaque, e depois aprovaram a redação final. Não houve registro do voto de cada deputado, em votação simbólica. A situação atual é aguardar a apreciação do Senado Federal."
    },
    "glossario": [
     {
-     "termo": "economia solidária",
-     "explicacao": "Forma de trabalho em que pessoas se juntam em grupo e dividem ganhos e decisões.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Imposto sobre Grandes Fortunas",
-     "explicacao": "Tributo sobre o patrimônio de pessoas muito ricas.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
      "termo": "subemenda substitutiva",
-     "explicacao": "Mudança grande em um texto em análise, que troca o conteúdo anterior por um novo.",
+     "explicacao": "Texto novo que troca a parte principal da proposta por outra versão.",
      "fonte": "ia"
     },
     {
@@ -1063,6 +1048,11 @@
      "fonte": "curado"
     },
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
@@ -1073,7 +1063,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "dbeb38f988ad37afe0f375987f17370a"
+   "hash": "816c1f1451f9ccbff16cefb837aeac26"
   },
   {
    "id": "camara:2405324",
@@ -1481,33 +1471,28 @@
    },
    "tituloEmenta": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre…",
    "texto": {
-    "titulo": "Equoterapia poderá entrar no SUS como prática integrativa e complementar",
-    "abertura": "A terapia com cavalos poderá ser oferecida pelo SUS dentro de práticas de saúde integrativas e complementares. O Senado aprovou a mudança, que agora segue para sanção.",
-    "detalhes": "A mudança altera a Lei nº 13.830, de 13 de maio de 2019. Ela inclui a equoterapia entre as práticas da Política Nacional de Práticas Integrativas e Complementares (PNPIC), no âmbito do Sistema Único de Saúde (SUS). A votação foi simbólica, sem registro de voto de cada senador. O texto vai à sanção."
+    "titulo": "Equoterapia pode entrar nas práticas de saúde oferecidas pelo SUS",
+    "abertura": "A equoterapia, terapia feita com cavalos, pode passar a fazer parte das práticas integrativas e complementares do SUS. O Senado aprovou a mudança e ela segue para sanção.",
+    "detalhes": "O projeto altera a Lei nº 13.830, de 2019, que criou a Política Nacional de Práticas Integrativas e Complementares (PNPIC). A mudança permite incluir a equoterapia entre as práticas previstas nessa política, dentro do Sistema Único de Saúde (SUS). A votação foi simbólica, sem registro do voto de cada senador. Agora a matéria vai à sanção."
    },
    "glossario": [
+    {
+     "termo": "Equoterapia",
+     "explicacao": "Tratamento de saúde feito com a ajuda de cavalos.",
+     "fonte": "ia"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "equoterapia",
-     "explicacao": "Tratamento de saúde que usa cavalos como parte da terapia.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "práticas integrativas e complementares",
-     "explicacao": "Tratamentos de saúde que apoiam a medicina tradicional, sem substituí-la.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "PNPIC",
-     "explicacao": "Política federal que reúne práticas de saúde complementares ao tratamento comum no SUS.",
+     "termo": "Política Nacional de Práticas Integrativas e Complementares",
+     "explicacao": "Conjunto de regras do governo federal sobre tratamentos de saúde que complementam a medicina tradicional.",
      "fonte": "ia"
     }
    ],
-   "hash": "41d1f0300f9e7447b8170a27641f21f1"
+   "hash": "b66b238cd6b966d51f2c68200c179908"
   },
   {
    "id": "camara:2643429",
@@ -1881,6 +1866,47 @@
   }
  ],
  "stf": [
+  {
+   "id": "stf:168461",
+   "data": "2026-12-04",
+   "situacao": "decidido",
+   "processo": "ADI 7945",
+   "tituloOficial": "STF invalida regras do Espírito Santo que restringiam benefícios de ICMS a produtos locais",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-invalida-regras-do-espirito-santo-que-restringiam-beneficios-de-icms-a-produtos-locais/",
+   "texto": {
+    "titulo": "Espírito Santo não pode dar desconto de imposto só para empresas locais",
+    "abertura": "Produtos fabricados no Espírito Santo pagavam menos imposto, e produtos de outros estados não tinham o mesmo desconto. Por maioria, o STF decidiu que essa regra é inconstitucional e não pode mais ser aplicada.",
+    "detalhes": "A ação foi apresentada pelo partido Solidariedade contra a Lei estadual 7.000/2001 e o Decreto 1.090-R/2002, que reduziam a base de cálculo do ICMS para massas, pães, biscoitos, bolachas e carnes produzidas no estado. O STF retirou as partes que condicionavam o benefício à produção, ao abate ou à localização no Espírito Santo, pois a Constituição proíbe diferença tributária por procedência ou destino. O relator, ministro Cristiano Zanin, afirmou que a Lei Complementar 160/2017 não salva essas regras, e foi acompanhado por maioria dos ministros, com ressalvas de Gilmar Mendes. Flávio Dino, Edson Fachin e Nunes Marques queriam derrubar os dispositivos inteiros e fixar a publicação da ata como início dos efeitos."
+   },
+   "glossario": [
+    {
+     "termo": "Inconstitucional",
+     "explicacao": "Contrário à Constituição. Uma norma declarada inconstitucional pelo STF deixa de valer.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "base de cálculo",
+     "explicacao": "Valor sobre o qual o imposto é calculado. Se ele diminui, o imposto também diminui.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "ICMS",
+     "explicacao": "Imposto estadual cobrado sobre a venda de produtos e alguns serviços.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Lei complementar",
+     "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "6392db02c6c3c8c63e22717f78184aa7"
+  },
   {
    "id": "stf:168397",
    "data": "2026-12-02",
