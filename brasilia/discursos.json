@@ -1,9 +1,9 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T17:22:09.502Z",
+ "geradoEm": "2026-12-05T04:19:45.295Z",
  "periodo": {
-  "inicio": "2026-10-06",
-  "fim": "2026-12-04"
+  "inicio": "2026-10-07",
+  "fim": "2026-12-05"
  },
  "discursos": [
   {
@@ -38,7 +38,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada parabenizou o Governador eleito do Rio de Janeiro, Douglas Ruas, e manifestou confiança em sua capacidade técnica e administrativa para superar o histórico de crises políticas no Estado, marcado pela prisão de cinco Governadores e pelo impeachment de outro. Defendeu o combate rigoroso ao…",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -74,7 +74,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada manifestou solidariedade aos Deputados Marcel van Hattem, Carlos Jordy e Gustavo Gayer, por estarem sendo vítimas de perseguição política pelo exercício de suas atribuições constitucionais. Criticou a tentativa de criminalização dos pronunciamentos parlamentares e considerou o desrespeito…",
    "temas": [
-    "direitos"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -146,7 +146,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada defendeu a representatividade feminina em todos os espaços do Parlamento, do Supremo, do Tribunal de Contas, da Justiça Eleitoral e nos demais órgãos públicos como cumprimento de uma obrigação constitucional. Reivindicou a garantia de cadeiras efetivas para mulheres e a inclusão dessa…",
    "temas": [
-    "seguranca"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -164,7 +164,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada manifestou solidariedade às populações de Alter do Chão (PA) e da Ilha do Marajó (PA), afetadas por incêndios criminosos, e cobrou providências do Parlamento para combater os crimes ambientais, além de defender a demarcação de terras indígenas como medida de proteção territorial e…",
    "temas": [
-    "seguranca"
+    "ambiente"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -200,7 +200,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado homenageou o médico ortopedista Rogério Geremias, que arriscou a própria vida ao resgatar um idoso preso em um veículo durante uma enchente em Mogi das Cruzes (SP). Ressaltou o heroísmo e defendeu que a Câmara dos Deputados faça uma justa homenagem ao referido médico. Por fim, manifestou…",
    "temas": [
-    "saude"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -272,7 +272,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado homenageou o Deputado Gilberto Nascimento pela dedicação à Câmara dos Deputados e à representação do Estado de São Paulo. Em seguida, destacou a trajetória política do Deputado Marcel van Hattem, eleito Senador com 3 milhões e 400 mil votos. Por fim, manifestou solidariedade diante das…",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -362,7 +362,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado repudiou as tarifas norte-americanas sobre os setores brasileiros de aviação e açúcar. Na oportunidade, destacou o fortalecimento da Empresa Brasileira de Aeronáutica (Embraer) durante o Governo Lula e criticou Flávio Bolsonaro por defender interesses dos Estados Unidos. Por fim, atribuiu…",
    "temas": [
-    "cidades"
+    "mundo"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -505,7 +505,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado registrou a visita ao plenário do Presidente da Câmara Municipal de Ibiraçu (ES), Breno Oliveira, que apresentou as demandas do Município à bancada capixaba. Por fim, reafirmou o compromisso de destinar recursos e viabilizar investimentos para o Município por meio de emendas…",
-   "temas": [],
+   "temas": [
+    "orcamento"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -558,7 +560,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou o bolsonarismo pela suposta disseminação de fake news sobre o preço do peru, contestou o valor de 700 reais e afirmou ter encontrado uma ave de quatro quilos por 170 reais. Por fim, ofereceu o produto ao Deputado Cabo Gilberto, em nome do Presidente Lula.",
    "temas": [
-    "ambiente"
+    "economia"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -738,7 +740,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada enalteceu a qualidade do trabalho dos consultores legislativos da Câmara dos Deputados, ressaltando a segurança do conteúdo produzido por eles para embasar a atuação parlamentar. Também registrou seu reconhecimento à categoria e manifesta gratidão pela homenagem recebida desses…",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -828,7 +830,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada criticou o Projeto de Lei nº 4.887, de 2023, que cria protocolo escolar antirracista, argumentando que o analfabetismo funcional é o que realmente vitima os negros. Também anunciou projeto que cria um plano nacional de combate ao analfabetismo funcional, ressaltando que o problema não…",
    "temas": [
-    "direitos"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -846,7 +848,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada agradeceu ao Plenário pela aprovação do Projeto de Lei nº 2.559, de 2022, de proibição da aplicação de instrumentos despenalizantes, em crimes de racismo, à Deputada Dandara pelo relatório e ao Presidente Hugo Motta por pautar os projetos da Semana da Consciência Negra conforme o acordo…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -936,7 +938,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada manifestou alegria com a aprovação do Projeto de Lei nº 4.887, de 2023, que cria o Protocolo de Acolhimento e Atendimento às vítimas de racismo na escola, destacando que o racismo é uma das maiores razões de evasão escolar no Brasil. Com base em experiências pessoais e em sua atuação como…",
    "temas": [
-    "direitos"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1008,7 +1010,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou contrariamente ao Projeto de Lei nº 4.887, de 2023, que cria o Protocolo de Acolhimento e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do País. Reconheceu que o projeto tinha boas intenções, mas afirmou que, na avaliação do…",
    "temas": [
-    "direitos"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1044,7 +1046,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou o voto “não” ao Projeto de Lei nº 4.887, de 2023, que cria o Protocolo de Acolhimento e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do País. Contestou a interpretação de que o projeto previa apenas o acionamento da polícia…",
    "temas": [
-    "direitos"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1080,7 +1082,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado deu as boas-vindas à Vice-Prefeita de Meridiano (SP), Juliana Lima de Miranda, e destacou sua atuação no Executivo Municipal como a primeira representante do partido Missão nesse cargo. Também agradeceu sua contribuição para o Município, o Estado de São Paulo e o País, além de elogiá-la…",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1098,7 +1100,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou o Projeto de Lei nº 4.887, de 2023, sobre o combate ao racismo e a promoção da igualdade racial no ambiente escolar. Argumentou que a proposta retirava a autoridade das escolas ao prever o envolvimento da polícia e do Ministério Público em casos de bullying e conflitos entre…",
    "temas": [
-    "direitos"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1134,7 +1136,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu o Projeto de Lei nº 4.887, de 2023, que cria o Protocolo de Acolhimento e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do País. Em seguida, criticou o projeto por considerar que a proposta apresentava exageros e possíveis…",
    "temas": [
-    "direitos"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1170,7 +1172,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu o Projeto de Lei nº 4.887, de 2023, que cria o Protocolo de Acolhimento e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do País. Manifestou apoio ao projeto e reconheceu a responsabilidade das instituições de ensino na formação…",
    "temas": [
-    "direitos"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1278,7 +1280,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu favoravelmente o Projeto de Lei nº 5.542, de 2026, que estabelece requisitos mínimos para a monitoração eletrônica como medida protetiva de urgência prevista na Lei Maria da Penha. Ademais, saudou a presença do Vice-Prefeito, do Presidente da Câmara Municipal e de um Vereador de…",
    "temas": [
-    "seguranca"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1296,7 +1298,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu favoravelmente o Projeto de Lei nº 5.542, de 2026, que estabelece requisitos mínimos para a monitoração eletrônica como medida protetiva de urgência prevista na Lei Maria da Penha. Questionou, contudo, a eficácia da referida lei diante do expressivo aumento dos casos de…",
    "temas": [
-    "seguranca"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1332,7 +1334,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou os Parlamentares que invocam a imunidade parlamentar para justificar manifestações irresponsáveis e defendeu a responsabilização dos agentes políticos por suas declarações. Além disso, reprovou a postura de uma Deputada eleita por São Paulo que negou a existência do feminicídio…",
    "temas": [
-    "trabalho"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1422,7 +1424,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado lamentou o falecimento de Emanoel Souza de Jesus, dirigente sindical e militante do Partido Comunista do Brasil — PCdoB. Enalteceu sua trajetória de mais de 45 anos de luta em defesa dos trabalhadores da Caixa Econômica Federal e sua atuação sindical na Bahia. Ademais, manifestou…",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1458,7 +1460,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado saudou a presença, no Congresso Nacional, de Bira Nobre, Presidente da União Nacional dos Transportadores Autônomos de Cargas — UNITAC no Estado do Espírito Santo. Parabenizou o dirigente pela dedicação à categoria e ressaltou a importância dos caminhoneiros para o País.",
    "temas": [
-    "cidades"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1476,7 +1478,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada celebrou os 55 anos da TV Sergipe, afiliada da Rede Globo e primeira emissora de televisão do Estado. Ressaltou a contribuição da emissora para a valorização da cultura, das tradições e da identidade do povo sergipano, bem como para a geração de empregos, a formação de profissionais e o…",
    "temas": [
-    "contas"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1566,7 +1568,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado apresentou um balanço de seu mandato parlamentar, pautado pelo municipalismo, pela educação e pelo turismo. Defendeu a revisão do pacto federativo e destacou a destinação de recursos mediante emendas parlamentares aos Municípios cearenses. Ressaltou a qualidade da educação pública no…",
    "temas": [
-    "educacao"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1584,7 +1586,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado celebrou os 36 anos de emancipação político-administrativa de Queimados (RJ) e homenageou os responsáveis pelo movimento emancipacionista. Agradeceu à população do Município pela confiança depositada nele ao longo de sua trajetória política como Vereador, Prefeito, Deputado Estadual e…",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1656,7 +1658,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado anunciou a apresentação de uma Proposta de Emenda à Constituição (PEC) que propõe mandato de dez anos para os ministros do Supremo Tribunal Federal (STF) e alternância de gênero nas indicações, com o objetivo de ampliar a participação feminina na Corte. Elogiou, ainda, a atuação da…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1818,7 +1820,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado destacou a presença na Casa de Vereadores de Mutum (MG), que estão em Brasília (DF) para a realização de capacitação e em busca de melhorias para o Município. Afirmou, ainda, ter orgulho de contribuir com o Município por meio de emendas parlamentares e de articulação junto ao Governo…",
    "temas": [
-    "trabalho"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1836,7 +1838,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada registrou que, no dia 24 de novembro, presidiu sessão em que foram apreciados, votados e aprovados projetos em defesa da população negra brasileira, dando sequência às atividades do Mês da Consciência Negra. Destacou o Projeto de Lei nº 2.819, de 2020, sobre o atendimento integral e…",
    "temas": [
-    "saude"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1871,9 +1873,7 @@
    },
    "tipo": "Breves comunicações",
    "resumo": "O Parlamentar afirmou que o Deputado André Janones nunca foi candidato a anjo na Casa, mas considerou calúnia a acusação de estupro apresentada contra ele quinze anos depois por uma mulher que teria relatado o fato à Corregedoria Parlamentar e à imprensa. Destacou, ainda, que o Deputado André…",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -1944,7 +1944,7 @@
    "tipo": "Discurso encaminhado",
    "resumo": "O Deputado destacou a importância da aprovação do Projeto de Lei nº 2.475, de 2025, de autoria do Deputado Célio Studart, na forma do substitutivo do Deputado Delegado Matheus Laiola, que enquadra como crime hediondo os maus-tratos dolosos contra cães e gatos que resultem na morte do animal, nas…",
    "temas": [
-    "ambiente"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2015,7 +2015,9 @@
    },
    "tipo": "Discurso encaminhado",
    "resumo": "A Deputada celebrou a aprovação, pela Comissão de Direitos Humanos do Senado Federal, do Projeto de Lei nº 306, de 2025, de sua autoria, que aperfeiçoa a Política Nacional de Busca de Pessoas Desaparecidas (Lei 13.812/2019). Destacou que a proposta estabelece três categorias de desaparecimento…",
-   "temas": [],
+   "temas": [
+    "seguranca"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=26%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -2050,7 +2052,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada manifestou preocupação com a presença de publicidade de sites de prostituição e serviços de acompanhantes em estádios, campeonatos regionais e camisetas de times de futebol, citando, como exemplo, o site Fatal Model e sua associação ao time de futebol do Corinthians. Alertou, ainda, para…",
    "temas": [
-    "cidades"
+    "economia"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2086,7 +2088,7 @@
    "tipo": "Como líder",
    "resumo": "O Deputado comunicou a apresentação do Projeto de Lei nº 5.538, de 2026, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta. Destacou que o projeto homenageia Fernanda Fialho…",
    "temas": [
-    "saude"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2176,7 +2178,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado destacou os avanços do turismo no Ceará, atribuídos à parceria entre o Governo do Estado e o Governo Federal. Mencionou o recorde histórico de mais de 110 mil turistas internacionais chegando diretamente a Fortaleza (CE) em 2026, resultado de quatro novos voos internacionais anunciados…",
    "temas": [
-    "cidades"
+    "economia"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2212,7 +2214,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado defendeu a imunidade parlamentar prevista no art. 53 da Constituição Federal. Na oportunidade, criticou os Ministros do Supremo Tribunal Federal (STF) por supostas violações constitucionais e perseguição a Senadores eleitos de Direita. Por fim, manifestou solidariedade ao Deputado Marcel…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2248,7 +2250,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado registrou a presença do Presidente da Assembleia Legislativa do Espírito Santo, Marcelo Santos, de Cariacica (ES), eleito Deputado Federal. Na oportunidade, destacou a trajetória política do Parlamentar, homenageou o ex-Deputado Aloízio Santos, pai do visitante, e ressaltou o…",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2266,7 +2268,7 @@
    "tipo": "Como líder",
    "resumo": "O Deputado celebrou a reeleição do Presidente Lula e a aprovação de medidas de equilíbrio fiscal. Na oportunidade, destacou avanços no emprego, no salário mínimo e na atração de investimentos estrangeiros. Defendeu a neoindustrialização, a exploração de minerais estratégicos, a transição energética…",
    "temas": [
-    "educacao"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2284,7 +2286,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado justificou o voto contrário ao Projeto de Lei Complementar nº 299, de 2026, que trata do ajuste fiscal do Governo Federal. Na oportunidade, alertou para a redução estimada de 6,8 bilhões de reais no financiamento da saúde em 2027 e mencionou a realidade do Sistema Único de Saúde (SUS)…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2464,7 +2466,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada destacou a contribuição da população negra para a formação do País e apontou a persistência do racismo nas estruturas do Estado. Celebrou a aprovação de três projetos voltados ao enfrentamento do racismo: o Projeto de Lei nº 2.819, de 2020, que dispõe sobre medidas de garantia da equidade…",
    "temas": [
-    "saude"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2500,7 +2502,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado agradeceu o apoio à aprovação do Projeto de Lei nº 1.969, de 2022, sobre a chacina de Acari (RJ) e respondeu ao Deputado Hildo Rocha, esclarecendo que o custo da matéria, próximo de 200 mil reais, é insignificante. Afirmou que o caso das Mães de Acari foi julgado pela Corte Interamericana…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2518,7 +2520,7 @@
    "tipo": "Fala do presidente ou no exercício da presidência",
    "resumo": "A Presidente informou que as sessões do dia faziam parte de compromisso assumido pelos líderes e pelo Presidente Hugo em razão do mês da consciência negra, esclarecendo que todos os projetos em pauta passaram pela Mesa Diretora e pelas lideranças. Em seguida, destacou que a consciência negra é…",
    "temas": [
-    "direitos"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2536,7 +2538,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Afirmou…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2554,7 +2556,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada manifestou apoio ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado em proteger jovens e famílias, em referência ao desaparecimento de onze jovens na favela de Acari (RJ) nos anos 1990, caso pelo qual o Brasil foi condenado pela Corte Interamericana de…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2572,7 +2574,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Afirmou…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2590,7 +2592,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Também…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2608,7 +2610,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Além…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2644,7 +2646,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2662,7 +2664,7 @@
    "tipo": "Questão de ordem",
    "resumo": "O Deputado apresentou questão de ordem para questionar se o Deputado que apresentou a orientação de voto estava qualificado pelo bloco para fazê-la, tendo em vista que os Líderes do MDB e do Progressistas teriam informado não serem contrários ao Projeto de Lei nº 1.969, de 2022, sobre a chacina de…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2680,7 +2682,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Além…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2698,7 +2700,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Destacou…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2716,7 +2718,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação do substitutivo ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Defendeu…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2734,7 +2736,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu o Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Reconheceu o direito das vítimas à indenização…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2752,7 +2754,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu o Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ), manifestando discordância em relação ao projeto, segundo dois argumentos principais: a ausência de trânsito em julgado da decisão sobre o…",
    "temas": [
-    "cidades"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2770,7 +2772,7 @@
    "tipo": "Parecer",
    "resumo": "O Deputado proferiu parecer favorável ao Projeto de Lei nº 1.969, de 2022, que reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari (RJ) e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari. Também sustentou a…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2806,7 +2808,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou violações reiteradas à Constituição Federal, especialmente ao artigo 53, que trata das prerrogativas parlamentares. Dirigindo-se à Deputada Benedita da Silva, Constituinte em 1988, manifestou indignação com uma ação do Supremo Tribunal Federal contra o Deputado Marcel van Hatten…",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2842,7 +2844,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado justificou seu voto contrário à instituição do feriado nacional do Dia da Consciência Negra, celebrado em 20 de novembro. Argumentou que a data mais adequada seria 13 de maio, em referência à assinatura da Lei Áurea, em 1888, e explicou que fez o registro em razão dos questionamentos que…",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2860,7 +2862,7 @@
    "tipo": "Parecer",
    "resumo": "A Deputada apresentou parecer favorável ao Projeto de Lei nº 7.103, de 2014, que propõe a alteração do Estatuto da Igualdade Racial (Lei 12.288/2010) para tornar obrigatória a inclusão do quesito cor ou raça em todos os prontuários, registros e cadastramentos individuais do Sistema de Informação em…",
    "temas": [
-    "direitos"
+    "saude"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -2931,7 +2933,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado manifestou solidariedade ao seu assessor Elson Santana, que enfrentava o falecimento de sua mãe, Dona Demendilia Gomes Santana, ocorrido na madrugada. Além disso, destacou que, na perspectiva cristã, a morte é uma passagem para a felicidade, a vida e a alegria eternas.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -3020,7 +3024,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado registrou a presença de Vereadores e do Presidente da Câmara Municipal do Município de Ibiraçu (ES). Na sequência, informou que os Parlamentares estão em Brasília em busca de recursos para a cidade, especialmente para a reforma do Pronto Atendimento (PA) e para investimentos na…",
    "temas": [
-    "agro"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3056,7 +3060,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado questionou a ordem de chamada dos inscritos para discursar e pediu à Câmara que verificasse o sistema de registro. Em seguida, criticou a aprovação de recursos para o Governo Federal e afirmou que o déficit das contas públicas chegaria a R$ 150 bilhões, em contraste com o saldo positivo…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3110,7 +3114,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado saudou a presença, no Plenário da Câmara dos Deputados, do Prefeito de Brejões (BA), Ricardo Cerqueira, acompanhado de Secretários Municipais. Elogiou a gestão do Prefeito e destacou sua visita a Brasília (DF) em busca de recursos e investimentos para o Município. Ademais, comprometeu-se…",
    "temas": [
-    "estado"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3182,7 +3186,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado lamentou os estragos provocados por uma microexplosão atmosférica em Tupanciretã (RS). Elogiou a atuação conjunta dos Governos Federal e Estadual e das Prefeituras da região no atendimento à população atingida. Destacou a liberação de quase 9 milhões de reais pelo Governo Lula para as…",
    "temas": [
-    "agro"
+    "ambiente"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3200,7 +3204,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada parabenizou Ana Elisa Almeida pela reeleição à Presidência do Conselho Federal de Medicina Veterinária — CFMV, destacando a atuação da entidade no debate sobre o ensino a distância na área da saúde. Ademais, celebrou a aprovação, pela Comissão de Constituição e Justiça e de Cidadania…",
    "temas": [
-    "saude"
+    "educacao"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3236,7 +3240,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada lamentou o falecimento do jornalista e sindicalista Emanoel Souza, militante histórico do Partido Comunista do Brasil (PCdoB). Destacou sua trajetória de luta pela democracia na Bahia. Ademais, manifestou solidariedade aos familiares, amigos e companheiros de militância política.",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3254,7 +3258,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou o bolsonarismo por subordinar a Direita brasileira aos interesses da família Bolsonaro. Recriminou a pretensão do Senador Flávio Bolsonaro de disputar a Presidência da República em 2030, em detrimento do Governador de São Paulo, Tarcísio de Freitas, e de outras lideranças. Ao…",
    "temas": [
-    "direitos"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3272,7 +3276,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado celebrou a aprovação do Projeto de Lei Complementar nº 299, de 2026, que trata do ajuste fiscal. Criticou os pagamentos acima do teto constitucional, especialmente no Poder Judiciário, o déficit da previdência dos militares e o volume excessivo de recursos destinados às emendas…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3326,7 +3330,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada lamentou o falecimento do bancário e sindicalista Emanoel Souza e do jurista Fábio Konder Comparato, considerando suas mortes grandes perdas para a Bahia e para o Brasil. Destacou a atuação do primeiro na conquista de direitos para os trabalhadores e a trajetória do segundo em defesa da…",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3397,7 +3401,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou Parlamentares que comemoraram a cotação do dólar a seis reais e lembrou que a moeda já havia atingido R$ 6,18 em janeiro de 2025, antes de recuar. Atribuiu as oscilações cambiais a movimentos observados também em outros países e criticou a falta de debate sobre as altas taxas de…",
-   "temas": [],
+   "temas": [
+    "economia"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -3414,7 +3420,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado contestou a ideia de que os juros altos fossem apenas um sintoma da situação econômica e questionou se isso significa que o Brasil tem uma das economias mais fragilizadas do mundo. Criticou a autonomia do Banco Central, que tem transferido o poder de decisão ao mercado financeiro e aos…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3450,7 +3456,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado manifestou respeito pela Deputada Clarícia Tércio, mas contestou suas críticas ao culto em ação de graças pela vitória do Presidente Lula. Afirmou que evangélicos que votaram em Lula também têm o direito de agradecer a Deus por sua eleição, assim como os eleitores de Jair Bolsonaro…",
    "temas": [
-    "direitos"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3468,7 +3474,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada deu as boas-vindas ao Secretário de Esporte de Apiacá (ES), Diego Viana, e ao Vereador Edson, da Comunidade de Bom Sucesso, e destacou a atuação das lideranças na busca por recursos e melhorias para o Município. Ressaltou as necessidades de Apiacá, especialmente em infraestrutura…",
    "temas": [
-    "homenagens"
+    "cidades"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3486,7 +3492,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada criticou a realização de um culto em Pernambuco em comemoração à vitória do Presidente Lula. Questionou a iniciativa diante dos cortes orçamentários que atingiram R$ 10 bilhões na saúde e afetaram também a educação. Acusou integrantes do PT de adotarem, durante a campanha, discursos sobre…",
    "temas": [
-    "direitos"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3504,7 +3510,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado registrou a presença do Vice-Prefeito de Vassouras (RJ), Cássio Cardoso, o Cassinho, e do Vereador Matheus Merenciano. Agradeceu os quase 1.400 votos recebidos no Município e destacou a importância da cidade para a região. Também agradeceu a visita de representantes do Hospital…",
    "temas": [
-    "saude"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3540,7 +3546,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado registrou a presença dos Vereadores de Aperibé (RJ) em Brasília (DF) em busca de recursos para o Município. Além disso, mencionou o Deputado Ícaro de Valmir, saudou os aperibeenses, afirmou ser cidadão aperibeense e agradeceu a votação recebida na cidade.",
    "temas": [
-    "cidades"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3558,7 +3564,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou a condução das investigações sobre o caso Banco Master e questionou a ausência de denúncias após um ano de apuração. Alegou haver mensagens entre o Ministro Alexandre de Moraes e Daniel Vorcaro, além de um contrato de R$ 129 milhões ligado à esposa do Ministro, e cobrou…",
    "temas": [
-    "economia"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3594,7 +3600,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado contestou a denúncia apresentada pela Procuradoria-Geral da República contra o Deputado Marcelo Van Hattem no Supremo Tribunal Federal, por manifestações feitas na tribuna da Câmara. Alegou que a Constituição assegurava imunidade parlamentar por opiniões, palavras e votos e defendeu a…",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3648,7 +3654,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado manifestou preocupação com as mudanças climáticas e com a seca provocada pelo fenômeno El Niño no semiárido de Sergipe, destacando a situação do Alto Sertão Sergipano, onde a bacia leiteira enfrenta falta de reservas de alimentação, venda de matrizes a preços baixos e ameaça à produção…",
    "temas": [
-    "ambiente"
+    "agro"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=25%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3792,7 +3798,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado agradeceu à Câmara dos Deputados, ao Presidente Hugo Motta, ao Líder Pedro Lucas Fernandes e aos consultores da Casa pelo apoio na relatoria de Projeto de Lei Complementa nº 299, de 2026, de grande relevância para o povo brasileiro, o Governo Federal, Estados e Municípios. Afirmou ter…",
    "temas": [
-    "seguranca"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3810,7 +3816,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada favoravelmente ao artigo 6º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3864,7 +3870,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada contrariamente ao artigo 6º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -3954,7 +3960,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada favoravelmente ao artigo 6º do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4008,7 +4014,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado esclareceu ao Parlamentar Cabo Gilberto Silva que não há prejuízo nem calote em relação à Lei Kandir, destacando que o acordo para a votação do Projeto de Lei Complementar nº 299, de 2026, antecipou o prazo de pagamento anteriormente previsto de 2031 a 2037, para 2030, com parcelas de 2…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4062,7 +4068,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado afirmou que os Governadores perderiam 100% e que, após muita pressão no Senado Federal e atuação da liderança da Oposição, houve acordo para reduzir em 50% o prejuízo. Questionou as argumentações de Parlamentares do Governo contrários a mudanças na Câmara, defendeu que a Casa não deve…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4187,9 +4193,7 @@
    },
    "tipo": "Pela ordem",
    "resumo": "A Deputada solicitou à Coordenadora da bancada feminina que, ao usar a tribuna nessa condição, aborde assuntos de interesse de todas as mulheres Parlamentares, evitando trazer matérias polêmicas com as quais boa parte das integrantes da bancada não concorda, e que respeite a opinião contrária das…",
-   "temas": [
-    "direitos"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -4224,7 +4228,7 @@
    "tipo": "Como líder",
    "resumo": "A Deputada manifestou apoio à aprovação do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico, argumentando que…",
    "temas": [
-    "direitos"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -4782,7 +4786,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Art. 1º do Projeto de Lei Complementar nº 299, de 2026, cujo objetivo é conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5232,7 +5236,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da proposição sobre o ajuste fiscal, o Projeto de Lei Complementar nº 299, de 2026, que altera legislação para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5466,7 +5470,7 @@
    "tipo": "Como líder",
    "resumo": "A Deputada anunciou voto favorável ao Projeto de Lei Complementar nº 299, de 2026, apesar das críticas do PCdoB ao projeto de ajuste fiscal — alteração da Lei Complementar nº 200/2023 —, por responsabilidade política e confiança no Governo Lula. Destacou emendas apresentadas para excluir…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5520,7 +5524,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu o Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "trabalho"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5555,7 +5559,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [],
+   "temas": [
+    "contas"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5587,7 +5593,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [],
+   "temas": [
+    "contas"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5604,7 +5612,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado afirmou que a oposição, derrotada nas urnas, continua utilizando mentiras e fake news como método político, sem respeitar o povo brasileiro. Destacou o histórico do Presidente Lula de compromisso com o SUS, a educação pública, o salário mínimo, o BPC e as universidades federais, e…",
    "temas": [
-    "contas"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5639,7 +5647,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [],
+   "temas": [
+    "contas"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5655,7 +5665,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [],
+   "temas": [
+    "contas"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5671,7 +5683,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [],
+   "temas": [
+    "contas"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5687,7 +5701,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação do Projeto de Lei Complementar nº 299, de 2026, que altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade…",
-   "temas": [],
+   "temas": [
+    "contas"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -5740,7 +5756,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou o voto contrário ao requerimento de adiamento da discussão do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -5902,7 +5918,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou o voto da Oposição contrário ao requerimento de urgência para tramitação do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas…",
    "temas": [
-    "saude"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6190,7 +6206,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado manifestou pesar pelo falecimento do professor universitário Gismário Ferreira Nobre, estudioso do Semiárido e coordenador do Programa Territórios da Cidadania em Sergipe. Destacou sua atuação como Secretário Agrário do Partido dos Trabalhadores — PT e articulador do Ministério do…",
    "temas": [
-    "educacao"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6262,7 +6278,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado defendeu a consulta do Governo Federal aos Estados e aos Municípios na elaboração e na execução do Orçamento federal. Manifestou preocupação com os impactos do Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo instrumentos de gestão fiscal e orçamentária (ajuste…",
    "temas": [
-    "contas"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6352,7 +6368,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado antecipou a posição do Partido Socialismo e Liberdade — PSOL no debate sobre o Projeto de Lei Complementar nº 299, de 2026, que confere ao Poder Executivo instrumentos de gestão fiscal e orçamentária (ajuste fiscal). Criticou a primazia do superávit primário em detrimento dos gastos…",
    "temas": [
-    "seguranca"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6442,7 +6458,7 @@
    "tipo": "Discurso encaminhado",
    "resumo": "A Deputada celebrou a sanção da Lei nº 15.479, de 2026, a Lei do Pix Pensão, que altera o Código de Processo Civil para permitir a transferência automática mensal da prestação alimentícia, a pedido do beneficiário, inclusive quando o devedor é autônomo, empresário individual ou trabalhador informal…",
    "temas": [
-    "seguranca"
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6478,7 +6494,7 @@
    "tipo": "Fala do presidente ou no exercício da presidência",
    "resumo": "A Presidente da sessão solene do Congresso Nacional em homenagem aos 60 anos da Empresa Brasileira de Promoção Internacional do Turismo - Embratur criticou a concentração de recursos de emendas parlamentares em eventos de entretenimento, em detrimento de projetos estruturantes do turismo. Ademais…",
    "temas": [
-    "homenagens"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6514,7 +6530,7 @@
    "tipo": "Fala do presidente ou no exercício da presidência",
    "resumo": "A Deputada presidiu a sessão solene do Congresso Nacional destinada a celebrar os 60 anos da Agência Brasileira de Promoção Internacional do Turismo — Embratur. Destacou a contribuição da instituição para a projeção internacional do Brasil, a expansão do turismo e a geração de empregos e renda…",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6532,7 +6548,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado registrou a presença do Vereador Ivan Soares, de Ecoporanga, no norte do Espírito Santo. Destacou seu trabalho como Vereador e servidor público da saúde e afirmou que está em Brasília (DF) em busca de recursos para o Município. Mencionou recursos destinados ao hospital e a chegada de…",
    "temas": [
-    "trabalho"
+    "saude"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6640,7 +6656,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do substitutivo ao Projeto de Decreto Legislativo nº 756, de 2025, que aprova o texto do Tratado de Assistência Jurídica Mútua em Matéria Penal entre a República Federativa do Brasil e o Japão, assinado em Tóquio, em 25 de janeiro de 2024. Em seguida…",
    "temas": [
-    "seguranca"
+    "mundo"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6748,7 +6764,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada homenageou os conselheiros tutelares pelo trabalho na defesa dos direitos das crianças e dos adolescentes e defendeu a valorização desses profissionais e o fortalecimento dos conselhos tutelares. Além disso, celebrou a realização do Pré-Caju, em Aracaju (SE), ressaltou a participação de…",
    "temas": [
-    "direitos"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6838,7 +6854,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado afirmou que o 20 de novembro, Dia Nacional de Zumbi e da Consciência Negra, lembra os 350 anos de escravidão no Brasil e homenageia Zumbi dos Palmares. Defendeu a reflexão sobre a luta para libertar e incluir a população negra na vida social, econômica e religiosa do País. Além disso…",
    "temas": [
-    "direitos"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -6928,7 +6944,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Parlamentar cobrou do Presidente da Câmara dos Deputados, Deputado Hugo Motta, o cumprimento de compromisso assumido com as bancadas de Rondônia, Roraima e Amapá de dar andamento à Proposta de Emenda à Constituição (PEC) nº 47, de 2023, que prevê a inclusão, em quadro em extinção da administração…",
    "temas": [
-    "estado"
+    "trabalho"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7000,7 +7016,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado enalteceu a presença no plenário de Fernando Nègre, primeiro Vereador negro de Marechal Cândido Rondon (PR), e de Adriano Remonti, ex-Vereador e ex-presidente da Câmara Municipal de Toledo (PR). Destacou o trabalho de ambos na militância do campo popular progressista e na defesa da…",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7017,9 +7033,7 @@
    },
    "tipo": "Breves comunicações",
    "resumo": "Em discurso de despedida, o Deputado relembrou sua atuação na defesa dos direitos humanos e das populações historicamente excluídas. Também destacou encerrar o mandato com as mãos limpas e a consciência em paz, isento de corrupção, e expressou profunda gratidão pelos votos recebidos nas urnas.",
-   "temas": [
-    "estado"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -7036,7 +7050,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado relatou o risco de perda de 1.300 empregos na fazenda Jayoro, em Presidente Figueiredo (AM), ante a possível descontinuidade da compra de açúcar pela Recofarma. Em solidariedade aos trabalhadores, anunciou que solicitará ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços a…",
    "temas": [
-    "economia"
+    "trabalho"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7072,7 +7086,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada registrou os 96 anos da Ordem dos Advogados do Brasil - OAB, destacando sua defesa da democracia. Relembrou a Lei nº 14.612, de 2023, de sua autoria, que incluiu no Estatuto da OAB a punição por assédio e discriminação contra advogadas e estagiárias com a perda da carteira profissional.",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7126,7 +7140,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada saudou o Prefeito William, de Grandes Rios (PR), e destacou sua atuação política no Município e no Vale do Ivaí. Além disso, agradeceu pela visita a Brasília e pela parceria em iniciativas voltadas ao desenvolvimento da cidade. Também reconheceu o apoio recebido da população de Grandes…",
    "temas": [
-    "trabalho"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7180,7 +7194,7 @@
    "tipo": "Breves comunicações",
    "resumo": "A Deputada apresentou uma Proposta de Emenda à Constituição (PEC) para ampliar o Fundo de Desenvolvimento Sustentável e incluir os nove Estados da Amazônia Legal, entre eles Pará, Maranhão, Mato Grosso e Tocantins. Além disso, destacou que o Pará respondeu por cerca de 40% da economia da Região…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7378,7 +7392,7 @@
    "tipo": "Homenagem",
    "resumo": "O Deputado, durante a sessão solene do Congresso Nacional destinada a homenagear os 30 anos de criação da Agência Nacional de Energia Elétrica (Aneel), destacou a importância da Agência para garantir segurança jurídica, institucional e política ao setor elétrico, atraindo investimentos nacionais e…",
    "temas": [
-    "cidades"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7396,7 +7410,7 @@
    "tipo": "Fala do presidente ou no exercício da presidência",
    "resumo": "O Presidente declarou aberta a sessão solene do Congresso Nacional destinada a homenagear os 30 anos de criação da Agência Nacional de Energia Elétrica - Aneel. Destacou que homenagear a Aneel é reconhecer a instituição do Estado que presta bons serviços ao povo brasileiro e ao consumidor, sustenta…",
    "temas": [
-    "cidades"
+    "homenagens"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7504,7 +7518,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou a pressão do mercado financeiro sobre o Governo Lula pela adoção de medidas de ajuste fiscal. Condenou o Projeto de Lei Complementar nº 299, de 2026, que altera o arcabouço fiscal para ampliar os instrumentos de gestão das contas públicas, por considerar que reduz recursos…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7558,7 +7572,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou a atuação do Presidente da Câmara dos Deputados, Hugo Motta, pelo encaminhamento de Parlamentares de Direita ao Conselho de Ética, enquanto integrantes da Esquerda envolvidos em agressões não receberam o mesmo tratamento. Recriminou ainda a iniciativa de Hugo Motta de priorizar a…",
    "temas": [
-    "economia"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7666,7 +7680,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu a Medida Provisória nº 1.398, de 2026, que abre crédito extraordinário, em favor Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica, relacionando a necessidade do recurso aos efeitos do El Niño, à seca no Maranhão e em…",
    "temas": [
-    "economia"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7720,7 +7734,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu a Medida Provisória nº 1.397, de 2026, que abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00, para o fim que especifica. Afirmou que votaria contra a medida provisória, por entender que o Governo já usou o crédito previsto e…",
    "temas": [
-    "economia"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7738,7 +7752,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu a Medida Provisória nº 1.397, de 2026, que abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00, para o fim que especifica, afirmando que ela ajuda a economia brasileira, a manutenção dos empregos e a geração de divisas, ao abrir…",
    "temas": [
-    "economia"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7756,7 +7770,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do parecer da comissão mista da Medida Provisória nº 1.389, de 2026, que abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 6.605.000.000,00, para os fins que especifica, no caso de subvenção aos combustíveis diesel e…",
    "temas": [
-    "economia"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7774,7 +7788,7 @@
    "tipo": "Discussão",
    "resumo": "O Deputado discutiu a Medida Provisória nº 1.389, de 2026, que abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 6.605.000.000,00, para os fins que especifica. Além disso, criticou medidas provisórias do Governo Lula e afirmou que o Governo não tem…",
    "temas": [
-    "contas"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7810,7 +7824,7 @@
    "tipo": "Pela ordem",
    "resumo": "A Deputada orientou a bancada na votação da Medida Provisória nº 1.383, de 2026, que abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica, para socorro às vítimas, assistência humanitária e…",
    "temas": [
-    "economia"
+    "orcamento"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7828,7 +7842,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação do requerimento de urgência do Projeto de Lei nº 294, de 2015, que dispõe sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
    "temas": [
-    "direitos"
+    "trabalho"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7846,7 +7860,7 @@
    "tipo": "Encaminhamento de votação",
    "resumo": "A Deputada encaminhou favoravelmente a votação do Requerimento de Urgência ao Projeto de Lei nº 294, de 2015, que altera as Leis nºs 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão…",
    "temas": [
-    "direitos"
+    "trabalho"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7936,7 +7950,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado relatou a situação de calamidade pública causada por chuvas intensas no Distrito de Canabrava, localizado no Município de Malhada (BA), após período de seca na região sudoeste da Bahia. Informou que havia chovido 240 milímetros no Distrito de Canabrava na madrugada de sábado para domingo…",
    "temas": [
-    "direitos"
+    "ambiente"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7954,7 +7968,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado afirmou que a sua bancada discutiu projeto que a extrema direita tenta desqualificar ao alegar retirada de recursos da educação e da saúde, e sustentou que o debate central deve ser o ataque às desonerações, a tributação das grandes fortunas e a redução da taxa de juros. Além disso…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -7990,7 +8004,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou o ajuste fiscal do Governo Federal, que classificou como fake, por considerar que não há corte real na máquina pública e que haverá cortes na saúde e nos repasses aos Estados, o que chamou de calote institucionalizado. Também questionou a política econômica de baixar juros à…",
    "temas": [
-    "seguranca"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8008,7 +8022,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado abordou a crise institucional brasileira, defendendo o equilíbrio entre os Poderes da República, o respeito aos limites constitucionais de cada Poder e a necessidade de discutir o funcionamento do sistema de Justiça. Além disso, condenou os atos de violência de 8 de janeiro de 2023, mas…",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8044,7 +8058,7 @@
    "tipo": "Pela ordem",
    "resumo": "O Deputado defendeu o ajuste fiscal proposto pelo Governo Lula como medida necessária para garantir equilíbrio financeiro no início do quarto mandato presidencial e criticou a Oposição por priorizar os interesses do mercado financeiro. Além disso, apontou os juros elevados e a Taxa de Juros Selic…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8080,7 +8094,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou o Presidente Lula e previu que o chefe do Executivo não concluiria o quarto mandato, sob o argumento de descumprimento de promessas eleitorais. Questionou o ajuste fiscal proposto pelo Governo, ao citar previsão de corte de 9 bilhões de reais na saúde em 2027, e apontou possíveis…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8098,7 +8112,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou o Presidente Lula e previu que o chefe do Executivo não concluiria o quarto mandato, sob o argumento de descumprimento de promessas eleitorais. Questionou o ajuste fiscal proposto pelo Governo, ao citar previsão de corte de 9 bilhões de reais na saúde em 2027, e apontou possíveis…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8242,7 +8256,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado questionou se o Presidente Lula seria defensor do regime iraniano, citando declaração atribuída ao Presidente em conversa com o Primeiro-Ministro espanhol Pedro Sánchez, na qual teria afirmado que o Irã não produz armas nucleares nem faz enriquecimento de urânio. Classificou a posição…",
    "temas": [
-    "contas"
+    "mundo"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8295,7 +8309,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado elogiou o Presidente Lula por sua liderança internacional na articulação de um encontro entre Trump, Xi Jinping e Putin. Destacou sua atuação como promotor da paz mundial, ressaltando sua postura voltada ao diálogo para tentar encerrar a guerra e sua grandeza como estadista.",
-   "temas": [],
+   "temas": [
+    "mundo"
+   ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -8311,9 +8327,7 @@
    },
    "tipo": "Breves comunicações",
    "resumo": "O Deputado evocou sua trajetória na vida pública a partir das vivências como sacerdote, professor e cidadão originário de Soledade (PB). Declarou que sempre compreendeu a política como uma ponte para caminhar ao lado do povo, e não como uma escada para subir acima dele. Por fim, reafirmou seu…",
-   "temas": [
-    "educacao"
-   ],
+   "temas": [],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
@@ -8330,7 +8344,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado criticou o calote de 50 bilhões de reais de parte do agronegócio no Banco do Brasil, defendendo a execução do patrimônio desses devedores para realizar o ajuste fiscal. Repudiou a alegação de que o Governo pretenda taxar o Pix, atribuindo articulações contra a ferramenta a aliados de…",
    "temas": [
-    "agro"
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8366,7 +8380,7 @@
    "tipo": "Breves comunicações",
    "resumo": "O Deputado anunciou encontros regionais do MST na Bahia, entre 18 de novembro e 18 de dezembro, para avaliar e planejar ações voltadas à reforma agrária, aos assentamentos, ao crédito, à produção e à infraestrutura. Além disso, criticou informações sobre possível taxação do Pix, classificando-as…",
    "temas": [
-    "ambiente"
+    "agro"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8420,7 +8434,7 @@
    "tipo": "Discurso encaminhado",
    "resumo": "O Deputado destacou a aprovação, na Comissão de Viação e Transportes, de seu parecer ao Projeto de Lei nº 2.707, de 2025, de autoria do Deputado Romero Rodrigues, que obriga seguradoras e empresas recuperadoras de veículos a encaminhar informações sobre automóveis furtados ou roubados aos órgãos de…",
    "temas": [
-    "cidades"
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=18%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -8490,7 +8504,9 @@
    },
    "tipo": "Fala da presidência",
    "resumo": "Abertura de sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524878"
   },
   {
@@ -8506,7 +8522,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal. Reconhecimento aos Ex-Secretários-Gerais da Mesa e agradecimento aos servidores ativos e aposentados do Senado Federal.",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524879"
   },
@@ -8523,7 +8539,7 @@
    "tipo": "Discurso",
    "resumo": "Sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal. Reconhecimento aos Ex-Secretários-Gerais da Mesa e destaque para o papel técnico e institucional dos servidores do órgão na consolidação da democracia brasileira.",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524880"
   },
@@ -8540,7 +8556,7 @@
    "tipo": "Discurso",
    "resumo": "Sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal. Destaque para a importância técnica e institucional do órgão na condução das sessões e sua atuação na garantia da continuidade dos trabalhos legislativos durante a pandemia de covid-19.",
    "temas": [
-    "saude"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524882"
   },
@@ -8556,7 +8572,9 @@
    },
    "tipo": "Discurso",
    "resumo": "Sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal. Destaque para a evolução institucional do órgão e seu o papel central na organização, consolidação e orientação do processo legislativo para os parlamentares.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524892"
   },
   {
@@ -8572,7 +8590,7 @@
    "tipo": "Discurso",
    "resumo": "Sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal. Reconhecimento ao assessoramento técnico prestado pelos servidores do órgão.",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524896"
   },
@@ -8622,7 +8640,9 @@
    },
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de sessão especial destinada a celebrar os 80 anos da Secretaria-Geral da Mesa do Senado Federal.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524904"
   },
   {
@@ -8706,7 +8726,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Homenagem aos 80 anos da Secretaria-Geral da Mesa do Senado Federal, com destaque para a excelência técnica e o conhecimento de seus servidores.",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524911"
   },
@@ -8722,7 +8742,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Requerimento (RQS) n° 753, de 2026, que \"Requer o adiamento da discussão do Projeto de Decreto Legislativo nº 934/2025, para oitiva da Comissão de Relações Exteriores e Defesa Nacional.\"",
-   "temas": [],
+   "temas": [
+    "mundo"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524913"
   },
   {
@@ -8737,7 +8759,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Requerimento (RQS) n° 753, de 2026, que \"Requer o adiamento da discussão do Projeto de Decreto Legislativo nº 934/2025, para oitiva da Comissão de Relações Exteriores e Defesa Nacional.\"",
-   "temas": [],
+   "temas": [
+    "mundo"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524915"
   },
   {
@@ -8753,7 +8777,7 @@
    "tipo": "Pela ordem",
    "resumo": "Menção à tragédia provocada por tornados no estado de Santa Catarina recentemente e agradecimento à Força Aérea Nacional pelo apoio prestado às vítimas.",
    "temas": [
-    "direitos"
+    "ambiente"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524917"
   },
@@ -8821,7 +8845,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei Complementar (PLP) n° 109, de 2025, que \"Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos agentes regulados para fins de fiscalização e regulação do setor, nos termos do § 1º do art. 145 da…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524926"
   },
@@ -9059,7 +9083,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Projeto de Lei (PL) n° 1365, de 2022, Novo piso salarial de médicos e cirurgiões-dentistas, que \"Modifica o salário-mínimo dos médicos e cirurgiões dentistas, previsto na Lei nº 3.999, de 15 de dezembro de 1961, e majora os valores da hora extra e do adicional noturno dos…",
    "temas": [
-    "saude"
+    "trabalho"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524949"
   },
@@ -9076,7 +9100,7 @@
    "tipo": "Pela ordem",
    "resumo": "Considerações a respeito dos recentes escândalos políticos envolvendo o STF e do papel do Senado Federal no balanceamento dos Poderes da República.",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524951"
   },
@@ -9093,7 +9117,7 @@
    "tipo": "Pela ordem",
    "resumo": "Críticas a atuação do STF, especialmente dirigidas ao Ministro Edson Fachin, com destaque para o inquérito das fake news, que mesmo após seu término continua com efeitos deletérios para a democracia brasileira.",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524954"
   },
@@ -9127,7 +9151,7 @@
    "tipo": "Pela ordem",
    "resumo": "Elogio à deputada federal recém eleita pelo estado de Minas Gerais, Ana Elisa, que vem sofrendo inúmeros ataques pela internet relacionados sobretudo à sua condição de jovem mulher negra.",
    "temas": [
-    "cidades"
+    "direitos"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524959"
   },
@@ -9144,7 +9168,7 @@
    "tipo": "Discurso",
    "resumo": "Prestação de contas de seus 16 anos no Senado, com destaque para a destinação de mais de R$ 1 bilhão em emendas ao Acre e projetos nas áreas de educação, agricultura familiar e segurança pública. Critica à radicalização política e aos ataques sofridos por estudantes da Universidade Federal do Acre…",
    "temas": [
-    "educacao"
+    "orcamento"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524961"
   },
@@ -9212,7 +9236,7 @@
    "tipo": "Fala da presidência",
    "resumo": "Abertura de Sessão Especial destinada a celebrar os 25 anos do Grupo de Líderes Empresariais (Lide).",
    "temas": [
-    "economia"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524669"
   },
@@ -9229,7 +9253,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Sessão Especial destinada a celebrar os 25 anos do Grupo de Líderes Empresariais (Lide), destacando a instituição como fórum estratégico de interlocução produtiva e formulação de pensamento econômico no Brasil.",
    "temas": [
-    "economia"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524670"
   },
@@ -9246,7 +9270,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de Sessão Especial destinada a celebrar os 25 anos do Grupo de Líderes Empresariais (Lide).",
    "temas": [
-    "economia"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524678"
   },
@@ -9262,7 +9286,9 @@
    },
    "tipo": "Discurso",
    "resumo": "Agradecimento aos jornalistas João Pedro de Lara Resende e Marcelo Ferreira pela publicação da matéria “O último turno de Paim”, no jornal Correio Braziliense, sobre a trajetória política de S. Exa..",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524680"
   },
   {
@@ -9294,7 +9320,9 @@
    },
    "tipo": "Fala da presidência",
    "resumo": "Abertura de Sessão Especial destinada a celebrar a criação da Frente Parlamentar pela Paz Mundial.",
-   "temas": [],
+   "temas": [
+    "mundo"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524616"
   },
   {
@@ -9310,7 +9338,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Sessão Especial destinada a celebrar a criação da Frente Parlamentar pela Paz Mundial.",
    "temas": [
-    "seguranca"
+    "mundo"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524617"
   },
@@ -9326,7 +9354,9 @@
    },
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de Sessão Especial destinada a celebrar a criação da Frente Parlamentar pela Paz Mundial.",
-   "temas": [],
+   "temas": [
+    "mundo"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524633"
   },
   {
@@ -9359,7 +9389,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Manifestação de apoio à vitória democrata nas eleições americanas, com críticas à política migratória e às medidas econômicas de Donald Trump.",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524636"
   },
@@ -9427,7 +9457,7 @@
    "tipo": "Pela liderança",
    "resumo": "Agradecimento à Presidência do Senado Federal pela designação de S. Exa. como Relator-Geral do Orçamento da União para 2027, com apresentação do cronograma de votação até 17 de dezembro.",
    "temas": [
-    "seguranca"
+    "orcamento"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524644"
   },
@@ -9512,7 +9542,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Projeto de Lei (PL) n° 1473, de 2025, que \"Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para tornar mais rígidas as disposições a respeito da medida de internação; e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para…",
    "temas": [
-    "direitos"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524649"
   },
@@ -9679,9 +9709,7 @@
    },
    "tipo": "Resposta à questão de ordem",
    "resumo": "Resposta à questão de ordem para pontuar que já houve decisão pela Mesa do Congresso Nacional sobre o tema e que o registro será recolhido. Esclarecimentos sobre o voto do Senador Flávio Bolsonaro, possibilitado pelo formato semipresencial da sessão, que permite aos Senadores registrar presença e…",
-   "temas": [
-    "cidades"
-   ],
+   "temas": [],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524661"
   },
   {
@@ -9697,7 +9725,7 @@
    "tipo": "Pela ordem",
    "resumo": "Discurso em defesa da saída do Senador Flávio Bolsonaro do território nacional. Críticas ao ministro Alexandre de Moraes por ter determinado o recolhimento do passaporte de S. Exa. 7 minutos após o término da eleição.",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524662"
   },
@@ -9714,7 +9742,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Projeto de Resolução do Senado (PRS) n° 50, de 2026, que \"Altera a Resolução do Senado Federal nº 43, de 2001, para excepcionar da vedação à contratação de operações de crédito nos 120 dias anteriores ao término do mandato do Chefe do Poder Executivo as operações de reestruturação…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524664"
   },
@@ -9731,7 +9759,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Projeto de Resolução do Senado (PRS) n° 50, de 2026, que \"Altera a Resolução do Senado Federal nº 43, de 2001, para excepcionar da vedação à contratação de operações de crédito nos 120 dias anteriores ao término do mandato do Chefe do Poder Executivo as operações de reestruturação…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524665"
   },
@@ -9748,7 +9776,7 @@
    "tipo": "Como relator",
    "resumo": "Como Relator sobre o Projeto de Resolução do Senado (PRS) n° 50, de 2026, que \"Altera a Resolução do Senado Federal nº 43, de 2001, para excepcionar da vedação à contratação de operações de crédito nos 120 dias anteriores ao término do mandato do Chefe do Poder Executivo as operações de…",
    "temas": [
-    "estado"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524667"
   },
@@ -9765,7 +9793,7 @@
    "tipo": "Discurso",
    "resumo": "Defesa da democracia, do diálogo e da construção de consensos, com reconhecimento da legitimidade dos resultados eleitorais e da necessidade de respeito às diferenças políticas.",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524684"
   },
@@ -9833,7 +9861,7 @@
    "tipo": "Discurso",
    "resumo": "Apelo ao enfrentamento dos problemas nacionais após o encerramento do processo eleitoral, com superação de divergências ideológicas e partidárias em favor do interesse público.",
    "temas": [
-    "contas"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524688"
   },
@@ -9884,7 +9912,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Requerimento (RQS) n° 735, de 2026, que \"Requer a realização de Sessão Especial destinada a celebrar o Dia do Biomédico.\" Apelo para inclusão do requerimento em pauta.",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524693"
   },
@@ -10649,7 +10677,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) n° 20, de 2026, que \"Dá nova redação ao art. 228 da Constituição Federal para alterar a maioridade penal.\" Apelo para que seja realizada a votação da proposta em plenário.",
    "temas": [
-    "estado"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524757"
   },
@@ -10666,7 +10694,7 @@
    "tipo": "Discurso",
    "resumo": "Celebração da vitória eleitoral do Presidente Lula. Agradecimento às lideranças políticas e aos movimentos sociais que contribuíram para o resultado das urnas, com homenagem especial aos idosos, jovens, mulheres e demais segmentos da sociedade que participaram decisivamente do processo eleitoral.",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524568"
   },
@@ -10683,7 +10711,7 @@
    "tipo": "Pela liderança",
    "resumo": "Regozijo com a reeleição do Presidente Lula para o quarto mandato, com destaque para sua trajetória política, suas realizações sociais e a participação popular no processo eleitoral. Reconhecimento à contribuição dos eleitores do Estado de Pernambuco e da Região Nordeste para o resultado das urnas…",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524570"
   },
@@ -10717,7 +10745,7 @@
    "tipo": "Pela ordem",
    "resumo": "Críticas a uma suposta intromissão indevida do Supremo Tribunal Federal na competência do Tribunal Superior Eleitoral, em decisão proferida pelo do Ministro Cristiano Zanin.",
    "temas": [
-    "seguranca"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524572"
   },
@@ -10751,7 +10779,7 @@
    "tipo": "Como relator - para proferir parecer",
    "resumo": "Como Relator - Para proferir parecer sobre o Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos a linhas de financiamento reembolsável para a renovação…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524575"
   },
@@ -10768,7 +10796,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos a linhas de financiamento reembolsável para a renovação de frota; altera as Leis nºs…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524578"
   },
@@ -10785,7 +10813,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos a linhas de financiamento reembolsável para a renovação de frota; altera as Leis nºs…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524579"
   },
@@ -10802,7 +10830,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos a linhas de financiamento reembolsável para a renovação de frota; altera as Leis nºs…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524580"
   },
@@ -10819,7 +10847,7 @@
    "tipo": "Pela liderança",
    "resumo": "Pela Liderança sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524582"
   },
@@ -10836,7 +10864,7 @@
    "tipo": "Encaminhamento",
    "resumo": "Encaminhamento sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524584"
   },
@@ -10853,7 +10881,7 @@
    "tipo": "Como relator",
    "resumo": "Como Relator sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524585"
   },
@@ -10870,7 +10898,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Considerações sobre o destaque para votação em separado constante do Requerimento nº 731, de 2026, (Requer, pela Liderança do PL, destaque para votação em separado da Emenda nº 2 ao Projeto de Lei nº 5649/2026.) ao Projeto de Lei (PL) n° 5649, de 2026, que \"Autoriza a concessão de apoio financeiro…",
    "temas": [
-    "economia"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524586"
   },
@@ -10904,7 +10932,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Medida Provisória (MPV) n° 1375, de 2026, Adicional de fronteira a servidores que atuam em localidades estratégicas, que \"Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a…",
    "temas": [
-    "trabalho"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524589"
   },
@@ -11023,7 +11051,7 @@
    "tipo": "Pela ordem",
    "resumo": "Prestação de homenagem por ocasião do Dia do Servidor Público.",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524596"
   },
@@ -11040,7 +11068,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Medida Provisória (MPV) n° 1375, de 2026, Adicional de fronteira a servidores que atuam em localidades estratégicas, que \"Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a…",
    "temas": [
-    "trabalho"
+    "seguranca"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524597"
   },
@@ -11125,7 +11153,7 @@
    "tipo": "Pela ordem",
    "resumo": "Prestação de homenagem por ocasião do Dia do Servidor Público.",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524604"
   },
@@ -11141,7 +11169,9 @@
    },
    "tipo": "Fala da presidência",
    "resumo": "Abertura de sessão especial destinada a celebrar os 120 anos do primeiro voo do 14-Bis, o Dia do Aviador e o Dia da Força Aérea Brasileira.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524553"
   },
   {
@@ -11157,7 +11187,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Sessão especial destinada a celebrar os 120 anos do primeiro voo do 14-Bis, o Dia do Aviador e o Dia da Força Aérea Brasileira. Ênfase na interdependência entre a defesa nacional e o investimento em ciência e tecnologia.",
    "temas": [
-    "economia"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524554"
   },
@@ -11174,7 +11204,7 @@
    "tipo": "Discurso",
    "resumo": "Sessão especial destinada a celebrar os 120 anos do primeiro voo do 14-Bis, o Dia do Aviador e o Dia da Força Aérea Brasileira. Defesa da ampliação e da previsibilidade dos recursos destinados às Forças Armadas. Homenagem ao Senador Astronauta Marcos Pontes pelos 20 anos da Missão Centenário à…",
    "temas": [
-    "cidades"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524555"
   },
@@ -11190,7 +11220,9 @@
    },
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de sessão especial destinada a celebrar os 120 anos do primeiro voo do 14-Bis, o Dia do Aviador e o Dia da Força Aérea Brasileira.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524564"
   },
   {
@@ -11205,7 +11237,9 @@
    },
    "tipo": "Fala da presidência",
    "resumo": "Abertura de Sessão Especial destinada a celebrar os 60 anos da Universidade Estadual de Campinas (Unicamp).",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524461"
   },
   {
@@ -11221,7 +11255,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Sessão Especial destinada a celebrar os 60 anos da Universidade Estadual de Campinas (Unicamp), destacando seu papel de excelência e liderança em ensino, pesquisa científica e inovação tecnológica no Brasil, na América Latina e no mundo.",
    "temas": [
-    "educacao"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524462"
   },
@@ -11238,7 +11272,7 @@
    "tipo": "Discurso",
    "resumo": "Sessão Especial destinada a celebrar os 60 anos da Universidade Estadual de Campinas (Unicamp). Reconhecimento da excelência acadêmica e científica da Unicamp como símbolo da capacidade do ensino público superior em gerar pesquisa, inovação e desenvolvimento socioeconômico para o Brasil.",
    "temas": [
-    "educacao"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524463"
   },
@@ -11254,7 +11288,9 @@
    },
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de Sessão Especial destinada a celebrar os 60 anos da Universidade Estadual de Campinas (Unicamp).",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524474"
   },
   {
@@ -11372,7 +11408,7 @@
    "tipo": "Discurso",
    "resumo": "Homenagem aos professores, com reconhecimento da relevância do magistério na formação da cidadania.",
    "temas": [
-    "trabalho"
+    "educacao"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524478"
   },
@@ -11678,7 +11714,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei Complementar (PLP) n° 186, de 2026, que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número de empregados do Microempreendedor Individual (MEI), conceder remissão de créditos de titularidade da União…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524504"
   },
@@ -11746,7 +11782,7 @@
    "tipo": "Explicação pessoal",
    "resumo": "Explicação pessoal sobre o Projeto de Lei Complementar (PLP) n° 186, de 2026, que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número de empregados do Microempreendedor Individual (MEI), conceder remissão de créditos de titularidade…",
    "temas": [
-    "contas"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524512"
   },
@@ -11763,7 +11799,7 @@
    "tipo": "Como relator",
    "resumo": "Como Relator sobre o Projeto de Lei Complementar (PLP) n° 186, de 2026, que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número de empregados do Microempreendedor Individual (MEI), conceder remissão de créditos de titularidade da…",
    "temas": [
-    "contas"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524514"
   },
@@ -11848,7 +11884,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre o Projeto de Lei Complementar (PLP) n° 186, de 2026, que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número de empregados do Microempreendedor Individual (MEI), conceder remissão de créditos de titularidade da União…",
    "temas": [
-    "economia"
+    "contas"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524519"
   },
@@ -11915,7 +11951,9 @@
    },
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Requerimento (RQS) n° 709, de 2026, que \"Requer a realização de Sessão Especial destinada a celebrar os 30 anos de história do Coral do Senado Federal\". Pede a inserção na pauta para a votação do referido Requerimento.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524526"
   },
   {
@@ -11931,7 +11969,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Projeto de Lei Complementar (PLP) n° 186, de 2026, que \"Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número de empregados do Microempreendedor Individual (MEI), conceder remissão de créditos de titularidade da…",
    "temas": [
-    "trabalho"
+    "economia"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524528"
   },
@@ -11965,7 +12003,7 @@
    "tipo": "Pela ordem",
    "resumo": "Pela ordem sobre o Requerimento (RQS) n° 708, de 2026, que \"Requer a realização de Sessão Especial destinada a homenagear as cientistas brasileiras.\"",
    "temas": [
-    "contas"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524530"
   },
@@ -11999,7 +12037,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Medida Provisória (MPV) n° 1370, de 2026, Instituição do Exame Nacional de Avaliação da Formação Médica - Enamed, que \"Altera a Lei nº 12.871, de 22 de outubro de 2013, a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 6.932, de 7 de julho de 1981, a Lei nº 13.959, de 18 de…",
    "temas": [
-    "seguranca"
+    "saude"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524534"
   },
@@ -12033,7 +12071,7 @@
    "tipo": "Discussão",
    "resumo": "Discussão sobre a Medida Provisória (MPV) n° 1370, de 2026, Instituição do Exame Nacional de Avaliação da Formação Médica - Enamed, que \"Altera a Lei nº 12.871, de 22 de outubro de 2013, a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 6.932, de 7 de julho de 1981, a Lei nº 13.959, de 18 de…",
    "temas": [
-    "saude"
+    "educacao"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524536"
   },
@@ -12101,7 +12139,7 @@
    "tipo": "Fala da presidência",
    "resumo": "Abertura de sessão especial destinada a celebrar o Dia do Médico.",
    "temas": [
-    "saude"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524340"
   },
@@ -12152,7 +12190,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de sessão especial destinada a celebrar o Dia do Médico. Homenagem póstuma ao Dr. José Luiz Dantas Mestrinho, com a entrega de placa à família. Agradecimento ao Sr. Allan Garcês, à Deputada Carla Dickson e aos Deputados Luiz Ovando e Zacharias Calil.",
    "temas": [
-    "saude"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524371"
   },
@@ -12271,7 +12309,7 @@
    "tipo": "Discurso",
    "resumo": "Satisfação em anunciar conquistas legislativas no exercício do mandato de S. Exa., com destaque para a Lei nº 15526/2026, que institui o novo Seguro Rural brasileiro e para a Lei nº 15510/2026, que cria a Semana Nacional da Empresa Júnior.",
    "temas": [
-    "seguranca"
+    "agro"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524381"
   },
@@ -12288,7 +12326,7 @@
    "tipo": "Discurso",
    "resumo": "Celebração dos 80 anos do Hospital Universitário Santa Terezinha, de Joaçaba-SC.",
    "temas": [
-    "seguranca"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524383"
   },
@@ -13189,7 +13227,7 @@
    "tipo": "Discurso",
    "resumo": "Críticas à divulgação de notícias sobre a possível extinção de programas sociais e supostas ameaças ao voto feminino, no caso da eleição do Senador Flávio Bolsonaro como Presidente da República.",
    "temas": [
-    "trabalho"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524318"
   },
@@ -13358,7 +13396,9 @@
    },
    "tipo": "Pronunciamento",
    "resumo": "Abertura de sessão solene destinada a homenagear o Dia Mundial da Alimentação.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524566"
   },
   {
@@ -13390,7 +13430,9 @@
    },
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de sessão solene destinada a homenagear o Dia Mundial da Alimentação.",
-   "temas": [],
+   "temas": [
+    "homenagens"
+   ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524615"
   },
   {
@@ -13406,7 +13448,7 @@
    "tipo": "Fala da presidência",
    "resumo": "Abertura de Sessão Especial destinada a homenagear os 45 anos da Associação do Senhor Jesus (ASJ), fundada pelo padre Eduardo Dougherty, SJ, em Valinhos (SP), responsável pela Rede Século 21, nos termos do Requerimento 307/2026.",
    "temas": [
-    "direitos"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524304"
   },
@@ -13423,7 +13465,7 @@
    "tipo": "Discurso proferido da presidência",
    "resumo": "Sessão Especial destinada a homenagear os 45 anos da Associação do Senhor Jesus (ASJ), fundada pelo padre Eduardo Dougherty, SJ, em Valinhos (SP), responsável pela Rede Século 21.",
    "temas": [
-    "direitos"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524305"
   },
@@ -13440,7 +13482,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Encerramento de Sessão Especial destinada a homenagear os 45 anos da Associação do Senhor Jesus (ASJ), fundada pelo padre Eduardo Dougherty, SJ, em Valinhos (SP), responsável pela Rede Século 21, nos termos do Requerimento 307/2026.",
    "temas": [
-    "direitos"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524313"
   },
@@ -13474,7 +13516,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Críticas à descontinuidade de políticas públicas entre governos e defesa da preservação de iniciativas bem-sucedidas. Defesa do investimento na educação pública de qualidade, no SUS e na vacinação, com críticas ao negacionismo.",
    "temas": [
-    "saude"
+    "estado"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524280"
   },
@@ -13559,7 +13601,7 @@
    "tipo": "Pela liderança",
    "resumo": "Reconhecimento do legado do ex-Senador Rodrigo Pacheco e apresentação do trabalho e das prioridades para o exercício do mandato de S. Exa. como Senador, em especial o compromisso com o desenvolvimento do Estado de Minas Gerais. .",
    "temas": [
-    "trabalho"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524289"
   },
@@ -13576,7 +13618,7 @@
    "tipo": "Pronunciamento",
    "resumo": "Considerações sobre a convivência e amizade com o Senador Renzo Braz, na Câmara dos Deputados, quando exerceu três mandatos consecutivos naquela Casa, representando o Estado do Amapá. Destaque para a aprovação, por unanimidade do Ex-Senador Rodrigo Pacheco para o cargo de Ministro do Tribunal de…",
    "temas": [
-    "estado"
+    "homenagens"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524290"
   },
@@ -13681,314 +13723,10 @@
     "trabalho"
    ],
    "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524302"
-  },
-  {
-   "id": "senado:524248",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:825",
-    "nome": "Paulo Paim",
-    "partido": "PT",
-    "uf": "RS"
-   },
-   "tipo": "Discurso",
-   "resumo": "Defesa da PEC Nº 221/2019, que reduz a jornada de trabalho para 40 horas semanais, sem redução salarial, com destaque para os possíveis efeitos positivos sobre a qualidade devida, a qualificação profissional, a geração de empregos, a produtividade e a modernização das relações de trabalho.",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524248"
-  },
-  {
-   "id": "senado:524250",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5008",
-    "nome": "Humberto Costa",
-    "partido": "PT",
-    "uf": "PE"
-   },
-   "tipo": "Discurso",
-   "resumo": "Agradecimento aos eleitores do Estado de Pernambuco pela reeleição de S. Exa. ao Senado Federal. Defesa da candidatura do Presidente Lula e de um projeto de país soberano e inclusivo.",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524250"
-  },
-  {
-   "id": "senado:524252",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:6335",
-    "nome": "Damares Alves",
-    "partido": "REPUBLICANOS",
-    "uf": "DF"
-   },
-   "tipo": "Discurso",
-   "resumo": "Crítica ao custo de vida, à insegurança pública e à atuação política do STF, com destaque para o resultado das eleições como manifestação da população em favor de uma agenda conservadora. Defesa da atuação da próxima legislatura na preservação das competências institucionais e celebração da…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524252"
-  },
-  {
-   "id": "senado:524253",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5783",
-    "nome": "Zenaide Maia",
-    "partido": "PSD",
-    "uf": "RN"
-   },
-   "tipo": "Discurso",
-   "resumo": "Defesa da aprovação da PEC nº 221/2019, que reduz a jornada de trabalho para 40 horas semanais, sem redução salarial, em favor da dignidade e da saúde dos trabalhadores.",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524253"
-  },
-  {
-   "id": "senado:524254",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:475",
-    "nome": "Confúcio Moura",
-    "partido": "MDB",
-    "uf": "RO"
-   },
-   "tipo": "Discurso proferido da presidência",
-   "resumo": "Cumprimentos aos candidatos que participaram das eleições de 2026, com destaque para os eleitos no Estado de Rondônia, e lamento pela derrota de candidatos com atuação destacada na área da educação. Breve histórico da trajetória e dos princípios do Partido Liberal e apelo por uma atuação política…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524254"
-  },
-  {
-   "id": "senado:524256",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:825",
-    "nome": "Paulo Paim",
-    "partido": "PT",
-    "uf": "RS"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524256"
-  },
-  {
-   "id": "senado:524258",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5748",
-    "nome": "Veneziano Vital do Rêgo",
-    "partido": "MDB",
-    "uf": "PB"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524258"
-  },
-  {
-   "id": "senado:524260",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:6338",
-    "nome": "Teresa Leitão",
-    "partido": "PT",
-    "uf": "PE"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524260"
-  },
-  {
-   "id": "senado:524261",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5783",
-    "nome": "Zenaide Maia",
-    "partido": "PSD",
-    "uf": "RN"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524261"
-  },
-  {
-   "id": "senado:524263",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5352",
-    "nome": "Rogério Carvalho",
-    "partido": "PT",
-    "uf": "SE"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524263"
-  },
-  {
-   "id": "senado:524265",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5924",
-    "nome": "Oriovisto Guimarães",
-    "partido": "PSDB",
-    "uf": "PR"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524265"
-  },
-  {
-   "id": "senado:524266",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:825",
-    "nome": "Paulo Paim",
-    "partido": "PT",
-    "uf": "RS"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "Pela ordem sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524266"
-  },
-  {
-   "id": "senado:524267",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5012",
-    "nome": "Randolfe Rodrigues",
-    "partido": "PT",
-    "uf": "AP"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524267"
-  },
-  {
-   "id": "senado:524268",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5008",
-    "nome": "Humberto Costa",
-    "partido": "PT",
-    "uf": "PE"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524268"
-  },
-  {
-   "id": "senado:524270",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5207",
-    "nome": "Renan Filho",
-    "partido": "MDB",
-    "uf": "AL"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524270"
-  },
-  {
-   "id": "senado:524272",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5906",
-    "nome": "Dra. Eudócia",
-    "partido": "PSDB",
-    "uf": "AL"
-   },
-   "tipo": "Discussão",
-   "resumo": "Discussão sobre a Proposta de Emenda à Constituição (PEC) N° 221, de 2019, Fim da escala 6x1, que \"Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524272"
-  },
-  {
-   "id": "senado:524274",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:5977",
-    "nome": "Leany Lemos",
-    "partido": "PSB",
-    "uf": "DF"
-   },
-   "tipo": "Discurso",
-   "resumo": "Prestação do compromisso regimental e posse da Sra. Leany Barreiro de Sousa Lemos, primeira Suplente da Senadora Leila Barros.",
-   "temas": [],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524274"
-  },
-  {
-   "id": "senado:524276",
-   "casa": "Senado",
-   "data": "2026-10-06",
-   "parlamentar": {
-    "chave": "senado:6331",
-    "nome": "Sergio Moro",
-    "partido": "PL",
-    "uf": "PR"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "Discurso sobre a saída do orador do Senado para assunção de cargo no governo do Estado do Paraná. Agradecimento aos colegas e aos eleitores do Paraná, e afirmação de que levará para o governo estadual o compromisso de promover desenvolvimento, liberdade, justiça e oportunidades.",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524276"
   }
  ],
  "leitura": {
-  "camara": "2026-12-04T17:22:09.502Z",
-  "senado": "2026-12-04T17:22:09.502Z"
+  "camara": "2026-12-05T04:19:45.295Z",
+  "senado": "2026-12-05T04:19:45.295Z"
  }
 }
