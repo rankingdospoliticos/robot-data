@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-05T01:57:41.288Z",
+ "geradoEm": "2026-12-05T10:56:46.935Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-11-27",
-  "fim": "2026-12-04"
+  "inicio": "2026-11-28",
+  "fim": "2026-12-05"
  },
  "pautas": [
   {
@@ -296,6 +296,132 @@
     }
    ],
    "hash": "16ed1a46a3e636a5babc77f3776aaee0"
+  },
+  {
+   "id": "camara:2458742",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "sigla": "PEC",
+   "numero": 34,
+   "ano": 2024,
+   "identificacao": "PEC 34/2024",
+   "tipo": "Proposta de Emenda à Constituição",
+   "apelido": null,
+   "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458742",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478291",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+   "destino": null,
+   "placar": {
+    "sim": 465,
+    "nao": 0,
+    "abstencao": 0
+   },
+   "etapas": [
+    {
+     "data": "2026-12-04",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-04",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-04",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-04",
+     "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+     "placar": {
+      "sim": 448,
+      "nao": 3,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-04",
+     "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-04",
+     "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-04",
+     "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+     "placar": {
+      "sim": 465,
+      "nao": 0,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-04",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
+   "texto": {
+    "titulo": "Primeira infância passa a ter direitos e garantias na Constituição",
+    "abertura": "A Constituição passa a incluir a primeira infância entre os beneficiários de direitos e garantias. A Câmara dos Deputados aprovou a mudança em dois turnos, e o próximo passo é o Senado Federal.",
+    "detalhes": "A mudança inclui a primeira infância como beneficiária de direitos e garantias na Constituição Federal de 1988. No primeiro turno, foram 448 votos sim e 3 não. No segundo turno, foram 465 votos sim e nenhum contra. A redação final foi aprovada por votação simbólica e a proposta segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "primeira infância",
+     "explicacao": "Período inicial da vida de uma criança, logo após o nascimento.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "segundo turno",
+     "explicacao": "Segunda etapa de votação, necessária para que uma emenda à Constituição seja aprovada.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Proposta de emenda à Constituição",
+     "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "079f1931f48da817182019a30be0ed4a"
   },
   {
    "id": "camara:2562481",
@@ -1977,7 +2103,6 @@
   "9cd7f161be0cf2428fbf6912362cf1d4",
   "3c4f691fa49e0c121671f61874b4eaed",
   "31599918041a5793fdc93702089e2989",
-  "271a30b44fb35cda54f95e7c9f83fb70",
-  "c1bfa6d9fe34eff7f799b9a3942e0989"
+  "271a30b44fb35cda54f95e7c9f83fb70"
  ]
 }
