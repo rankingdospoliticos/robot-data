@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-05T17:56:04.366Z",
+ "geradoEm": "2026-12-06T10:36:49.990Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-06",
-  "fim": "2026-12-05"
+  "inicio": "2026-09-07",
+  "fim": "2026-12-06"
  },
  "pautas": [
   {
@@ -12381,7 +12381,7 @@
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-05"
+  "fim": "2026-12-06"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
