@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T11:37:03.585Z",
+ "geradoEm": "2026-12-07T23:55:36.478Z",
  "camara": {
-  "total": 513,
+  "total": 512,
   "partidos": [
    {
     "sigla": "PL",
@@ -30,7 +30,7 @@
    },
    {
     "sigla": "MDB",
-    "n": 38
+    "n": 37
    },
    {
     "sigla": "PODE",
@@ -91,7 +91,7 @@
   ],
   "fonte": "Câmara dos Deputados — Dados Abertos",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados",
-  "lidoEm": "2026-12-04T10:46:40.898Z",
+  "lidoEm": "2026-12-07T23:55:38.313Z",
   "membros": [
    {
     "id": "camara:204379",
@@ -2294,12 +2294,6 @@
     "nome": "Natália Bonavides",
     "partido": "PT",
     "uf": "RN"
-   },
-   {
-    "id": "camara:233218",
-    "nome": "Nelinho Freitas",
-    "partido": "MDB",
-    "uf": "CE"
    },
    {
     "id": "camara:204449",

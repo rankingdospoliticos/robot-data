@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-07T11:47:43.708Z",
+ "geradoEm": "2026-12-07T23:55:36.476Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -199,7 +199,7 @@
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ccbbf854-1a31-4206-9731-49686c86f16f",
    "resultado": "aprovado",
    "resultadoTexto": "Aprovado o projeto, com as correções comunicadas pela Câmara dos Deputados, ressalvado o destaque.",
-   "destino": null,
+   "destino": "Destino: à Câmara dos Deputados.",
    "placar": null,
    "etapas": [
     {
@@ -244,15 +244,25 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz cria regras para contratar jovens e pessoas com deficiência",
-    "abertura": "Jovens e pessoas com deficiência ganham regras próprias de aprendizagem, com garantia de direitos e de renda. O Senado aprovou o texto com as correções feitas pela Câmara dos Deputados, e ele segue agora para a Câmara.",
-    "detalhes": "O texto cria o Estatuto do Aprendiz e altera a CLT, a Lei 6.019, de 1974, e a Lei 14.601, de 2023. Ele também trata de férias, licença, carga horária, jornada e multa por infração. A maior parte da votação foi simbólica, sem registro do voto de cada senador. Sobre a Emenda nº 16 houve votação nominal, com 35 votos sim e 33 não, e depois foi aprovada a redação final."
+    "titulo": "Estatuto do Aprendiz muda contratos de jovens e pessoas com deficiência",
+    "abertura": "O Estatuto do Aprendiz define regras para o contrato de aprendizagem, como prazo, carga horária, férias e multas. O Senado aprovou o texto com correções feitas pela Câmara, e ele volta para a Câmara dos Deputados.",
+    "detalhes": "A proposta altera a CLT, a Lei nº 6.019, de 1974, e a Lei nº 14.601, de 2023. Os senadores aprovaram um pedido de urgência por votação simbólica, sem registro do voto de cada um. Depois, a Emenda nº 16 foi aprovada por 35 votos a 33, em votação nominal. A redação final também foi aprovada, e o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "CLT",
-     "explicacao": "Consolidação das Leis do Trabalho, o conjunto de regras que protege quem trabalha com carteira assinada.",
+     "termo": "contrato de aprendizagem",
+     "explicacao": "Contrato de trabalho para formar jovens e pessoas com deficiência em uma profissão, com regras próprias.",
      "fonte": "ia"
+    },
+    {
+     "termo": "pedido de urgência",
+     "explicacao": "Pedido para que a proposta seja votada antes da fila normal de votações.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
@@ -295,7 +305,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "07a3dab005e9916bc28dfed139cde968"
+   "hash": "951215e446fa82d228d147e0f2df7cec"
   },
   {
    "id": "camara:2458742",
@@ -692,11 +702,16 @@
    },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00",
    "texto": {
-    "titulo": "Governo recebe R$ 360 milhões para ajudar população atingida por eventos extremos",
-    "abertura": "O Ministério da Integração e do Desenvolvimento Regional recebe R$ 360 milhões de crédito extraordinário para atender a população atingida por eventos climáticos extremos em todo o país. O Senado aprovou a medida provisória e ela vai à promulgação.",
-    "detalhes": "A medida abre crédito extraordinário de R$ 360 milhões em favor do Ministério da Integração e do Desenvolvimento Regional. A votação foi simbólica, por isso não há registro do voto de cada senador. A medida foi aprovada e segue para promulgação."
+    "titulo": "Governo recebe R$ 360 milhões extras para atender vítimas de eventos climáticos extremos",
+    "abertura": "A medida dá ao Ministério da Integração e do Desenvolvimento Regional R$ 360 milhões extras para ajudar a população atingida por eventos climáticos extremos em todo o país. O Senado aprovou a medida, e o próximo passo é a promulgação.",
+    "detalhes": "Trata-se de um crédito extraordinário, uma verba nova aberta fora do orçamento comum para uma finalidade específica. A votação foi simbólica, sem registro de voto de cada senador. A matéria segue para promulgação e passa a valer como norma jurídica."
    },
    "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
     {
      "termo": "Crédito extraordinário",
      "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
@@ -706,14 +721,9 @@
      "termo": "Medida provisória",
      "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Promulgação",
-     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
-     "fonte": "curado"
     }
    ],
-   "hash": "71d24277b382cfd9f3c951d8b78e8966"
+   "hash": "03840d4071986275018a3cd76d8c4998"
   },
   {
    "id": "senado:175455",
@@ -745,20 +755,15 @@
    },
    "tituloEmenta": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência…",
    "texto": {
-    "titulo": "Ministérios recebem R$ 925 milhões extras para combater efeitos do El Niño",
-    "abertura": "O governo ganha R$ 925 milhões em crédito extraordinário para abastecimento e segurança alimentar diante do El Niño. O Senado aprovou a medida provisória, que segue para promulgação.",
-    "detalhes": "A medida abre crédito extraordinário de R$ 925 milhões para os ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome. A votação foi simbólica, sem registro do voto de cada senador, e não houve placar. Agora a medida vai à promulgação."
+    "titulo": "Ministérios recebem R$ 925 milhões para alimentos no enfrentamento ao El Niño",
+    "abertura": "O dinheiro vem de um crédito extraordinário para ações de abastecimento e segurança alimentar contra o El Niño. O Senado aprovou a Medida Provisória, e o próximo passo é a promulgação.",
+    "detalhes": "A medida abre crédito extraordinário de R$ 925 milhões. O valor vai aos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome. A aprovação foi feita por votação simbólica, sem registro do voto de cada senador. Agora a decisão segue para promulgação."
    },
    "glossario": [
     {
      "termo": "Crédito extraordinário",
      "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
      "fonte": "curado"
-    },
-    {
-     "termo": "segurança alimentar",
-     "explicacao": "Garantia de que a população tenha comida suficiente e de qualidade.",
-     "fonte": "ia"
     },
     {
      "termo": "Medida provisória",
@@ -769,9 +774,14 @@
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     }
    ],
-   "hash": "065681133963bc1ebbd3b4f75d38037a"
+   "hash": "3f96f92187f35e7b948f1e84bf583905"
   },
   {
    "id": "senado:176004",
@@ -803,33 +813,28 @@
    },
    "tituloEmenta": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00",
    "texto": {
-    "titulo": "Governo abre R$ 6,5 bilhões para financiar exportadores e fornecedores",
-    "abertura": "Recursos de R$ 6,5 bilhões vão para Encargos Financeiros da União, ligados ao Plano Brasil Soberano. O Senado aprovou a medida provisória, e o próximo passo é a promulgação.",
-    "detalhes": "A medida provisória abre crédito extraordinário de R$ 6,5 bilhões em favor de Encargos Financeiros da União, para o fim que especifica. A votação foi simbólica, sem registro do voto de cada senador. A medida provisória foi aprovada em 2 de dezembro de 2026 e segue para promulgação."
+    "titulo": "Dinheiro extra de R$ 6,5 bilhões vai a exportadores e fornecedores",
+    "abertura": "O governo abre crédito de R$ 6,5 bilhões para financiar exportadores e seus fornecedores. O Senado aprovou a medida, que segue para promulgação.",
+    "detalhes": "O crédito é em favor de Encargos Financeiros da União, no valor de R$ 6,5 bilhões. O dinheiro é destinado ao financiamento de exportadores e fornecedores no âmbito do Plano Brasil Soberano. A votação foi simbólica, sem registro do voto de cada senador. A norma já foi transformada em norma jurídica e vai à promulgação."
    },
    "glossario": [
-    {
-     "termo": "Encargos Financeiros da União",
-     "explicacao": "Conta do governo federal usada para pagar custos de dívidas e financiamentos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
-     "fonte": "curado"
-    },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
     },
     {
-     "termo": "Crédito extraordinário",
-     "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
+     "termo": "Encargos Financeiros da União",
+     "explicacao": "Parte do orçamento federal que reúne despesas financeiras do governo central.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
     }
    ],
-   "hash": "f7a325cc64b8928a3f9d40bf8a454f71"
+   "hash": "6c738e41e4359f40b39a9447fd71679e"
   },
   {
    "id": "camara:110593",
@@ -1015,19 +1020,19 @@
    ],
    "tituloEmenta": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
    "texto": {
-    "titulo": "Escolas teriam feriado em outubro para homenagear professores",
-    "abertura": "Escolas deixariam de ter aula no dia de homenagem aos professores e profissionais de educação. A Câmara dos Deputados aprovou a mudança, e o texto vai ao Senado Federal.",
-    "detalhes": "A proposta cria o feriado escolar e o Dia Nacional dos Professores, Professoras e Profissionais de Educação, em outubro. Quatro requerimentos foram rejeitados antes da votação do substitutivo da Comissão de Educação, aprovado por votação simbólica, sem placar registrado. A redação final, assinada pela relatora Dep. Dandara (PT-MG), também foi aprovada de forma simbólica. Agora, a matéria segue para o Senado Federal."
+    "titulo": "Escolas terão feriado em outubro para homenagear professores",
+    "abertura": "Escolas passam a ter um feriado letivo em outubro, dia de homenagem a professores e profissionais de educação. A Câmara dos Deputados aprovou o texto, que ainda precisa da redação final antes de seguir adiante.",
+    "detalhes": "O texto aprovado é um substitutivo da Comissão de Educação. Ele cria o feriado letivo e o Dia Nacional dos Professores, Professoras e Profissionais de Educação. A votação foi simbólica, sem registro de voto de cada deputado, e a redação final também foi aprovada assim. Quatro requerimentos foram rejeitados e o texto ainda não virou lei."
    },
    "glossario": [
     {
-     "termo": "feriado escolar",
-     "explicacao": "Dia em que as escolas não têm aula, mas a data não é feriado para todo o país.",
+     "termo": "feriado letivo",
+     "explicacao": "Dia sem aula que conta como dia de escola.",
      "fonte": "ia"
     },
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -1036,27 +1041,22 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     },
     {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
     }
    ],
-   "hash": "58162fc7fe0424d6b179ef5e3d1d8697"
+   "hash": "72f3ba877e7286fdefbc088483f813bb"
   },
   {
    "id": "camara:2629121",
