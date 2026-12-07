@@ -1,6 +1,6 @@
 {
  "v": 1,
- "fonteAtualizadaEm": "2026-12-03",
+ "fonteAtualizadaEm": "2026-12-07",
  "ultimoMes": "2026-11",
  "anos": [
   2026,
@@ -56,11 +56,11 @@
  },
  "criterio": "Soma dos pagamentos (Valor Recebido) à prefeitura e a entidades sem fins lucrativos com sede no município, no ano do pagamento. Empresas, pessoas físicas, governo estadual e federal e estatais ficam fora do total, porque a sede de quem recebe não diz onde o dinheiro foi usado. Favorecidos sem identificação não entram.",
  "qualidade": {
-  "linhasLidas": 840295,
-  "valorLido": 285811226461,
+  "linhasLidas": 840615,
+  "valorLido": 285919430139,
   "semFavorecidoIdentificado": {
-   "linhas": 6725,
-   "valor": 11028296174
+   "linhas": 6731,
+   "valor": 11028732822
   },
   "semMunicipio": {
    "linhas": 3801,
@@ -94,11 +94,11 @@
  "arquivos": {
   "AC": {
    "municipios": 22,
-   "bytes": 56074
+   "bytes": 56115
   },
   "AL": {
    "municipios": 102,
-   "bytes": 156747
+   "bytes": 156751
   },
   "AM": {
    "municipios": 62,
@@ -110,11 +110,11 @@
   },
   "BA": {
    "municipios": 417,
-   "bytes": 664081
+   "bytes": 664228
   },
   "CE": {
    "municipios": 184,
-   "bytes": 294478
+   "bytes": 294514
   },
   "DF": {
    "municipios": 1,
@@ -122,19 +122,19 @@
   },
   "ES": {
    "municipios": 78,
-   "bytes": 151840
+   "bytes": 151854
   },
   "GO": {
    "municipios": 246,
-   "bytes": 405286
+   "bytes": 405363
   },
   "MA": {
    "municipios": 216,
-   "bytes": 286483
+   "bytes": 286516
   },
   "MG": {
    "municipios": 853,
-   "bytes": 1299760
+   "bytes": 1299884
   },
   "MS": {
    "municipios": 79,
@@ -142,19 +142,19 @@
   },
   "MT": {
    "municipios": 142,
-   "bytes": 197891
+   "bytes": 197924
   },
   "PA": {
    "municipios": 144,
-   "bytes": 225206
+   "bytes": 225234
   },
   "PB": {
    "municipios": 223,
-   "bytes": 355826
+   "bytes": 355873
   },
   "PE": {
    "municipios": 184,
-   "bytes": 308888
+   "bytes": 308890
   },
   "PI": {
    "municipios": 224,
@@ -162,11 +162,11 @@
   },
   "PR": {
    "municipios": 399,
-   "bytes": 702717
+   "bytes": 702835
   },
   "RJ": {
    "municipios": 92,
-   "bytes": 181017
+   "bytes": 181063
   },
   "RN": {
    "municipios": 167,
@@ -174,15 +174,15 @@
   },
   "RO": {
    "municipios": 52,
-   "bytes": 114767
+   "bytes": 114788
   },
   "RR": {
    "municipios": 15,
-   "bytes": 37036
+   "bytes": 37074
   },
   "RS": {
    "municipios": 497,
-   "bytes": 895248
+   "bytes": 895312
   },
   "SC": {
    "municipios": 295,
@@ -190,15 +190,15 @@
   },
   "SE": {
    "municipios": 75,
-   "bytes": 133539
+   "bytes": 133568
   },
   "SP": {
    "municipios": 645,
-   "bytes": 1037652
+   "bytes": 1037790
   },
   "TO": {
    "municipios": 139,
-   "bytes": 242725
+   "bytes": 242746
   }
  }
 }
