@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-05T03:01:37.383Z",
+ "geradoEm": "2026-12-07T23:14:00.149Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -7252,17 +7252,6 @@
    },
    "reuniao": "2026-12-09"
   },
-  "PL 1202/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:220538",
-    "nome": "Albuquerque",
-    "partido": "REPUBLICANOS",
-    "uf": "RR"
-   },
-   "reuniao": "2026-12-09"
-  },
   "PL 1207/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CCJC",
@@ -7361,17 +7350,6 @@
     "uf": "RJ"
    },
    "desde": "2025-07-01"
-  },
-  "PL 1354/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:204567",
-    "nome": "Raimundo Costa",
-    "partido": "PSD",
-    "uf": "BA"
-   },
-   "reuniao": "2026-12-09"
   },
   "PL 1361/2025 Senado": {
    "casa": "Senado",
@@ -7537,17 +7515,6 @@
     "uf": "RO"
    },
    "reuniao": "2026-12-08"
-  },
-  "PL 1649/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:178964",
-    "nome": "Heitor Schuch",
-    "partido": "PSD",
-    "uf": "RS"
-   },
-   "reuniao": "2026-12-09"
   },
   "PL 1668/2023 Senado": {
    "casa": "Senado",
@@ -7945,6 +7912,17 @@
    },
    "reuniao": "2026-12-08"
   },
+  "PL 2331/2022 Senado": {
+   "casa": "Senado",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "senado:3777",
+    "nome": "Eduardo Gomes",
+    "partido": "PL",
+    "uf": "TO"
+   },
+   "desde": "2026-12-07"
+  },
   "PL 2370/2021 Câmara": {
    "casa": "Câmara",
    "orgao": "CE",
@@ -8176,17 +8154,6 @@
    },
    "desde": "2025-11-14"
   },
-  "PL 2626/2025 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CDU",
-   "relator": {
-    "chave": "camara:220563",
-    "nome": "Icaro de Valmir",
-    "partido": "REPUBLICANOS",
-    "uf": "SE"
-   },
-   "reuniao": "2026-12-09"
-  },
   "PL 2629/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CESPO",
@@ -8252,6 +8219,17 @@
     "uf": "RJ"
    },
    "reuniao": "2026-12-09"
+  },
+  "PL 2720/2023 Senado": {
+   "casa": "Senado",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "senado:5973",
+    "nome": "Cid Gomes",
+    "partido": "PSB",
+    "uf": "CE"
+   },
+   "desde": "2026-12-07"
   },
   "PL 2742/2022 Câmara": {
    "casa": "Câmara",
@@ -8591,17 +8569,6 @@
     "nome": "Roberto Monteiro Pai",
     "partido": "PL",
     "uf": "RJ"
-   },
-   "reuniao": "2026-12-09"
-  },
-  "PL 3207/2025 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:204351",
-    "nome": "Dr. Luiz Ovando",
-    "partido": "PP",
-    "uf": "MS"
    },
    "reuniao": "2026-12-09"
   },
@@ -9650,17 +9617,6 @@
    },
    "reuniao": "2026-12-09"
   },
-  "PL 5545/2020 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CE",
-   "relator": {
-    "chave": "camara:220533",
-    "nome": "Prof. Reginaldo Veras",
-    "partido": "PV",
-    "uf": "DF"
-   },
-   "reuniao": "2026-12-09"
-  },
   "PL 555/2026 Senado": {
    "casa": "Senado",
    "orgao": "CCJ",
@@ -10101,17 +10057,6 @@
    },
    "reuniao": "2026-12-09"
   },
-  "PL 783/2023 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:178954",
-    "nome": "Lucio Mosquini",
-    "partido": "PL",
-    "uf": "RO"
-   },
-   "reuniao": "2026-12-09"
-  },
   "PL 785/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CPASF",
@@ -10134,17 +10079,6 @@
    },
    "reuniao": "2026-12-09"
   },
-  "PL 806/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:204567",
-    "nome": "Raimundo Costa",
-    "partido": "PSD",
-    "uf": "BA"
-   },
-   "reuniao": "2026-12-09"
-  },
   "PL 8085/2014 Câmara": {
    "casa": "Câmara",
    "orgao": "PL808514",
@@ -10153,17 +10087,6 @@
     "nome": "Aureo Ribeiro",
     "partido": "SOLIDARIEDADE",
     "uf": "RJ"
-   },
-   "reuniao": "2026-12-09"
-  },
-  "PL 821/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:220538",
-    "nome": "Albuquerque",
-    "partido": "REPUBLICANOS",
-    "uf": "RR"
    },
    "reuniao": "2026-12-09"
   },
@@ -10321,17 +10244,6 @@
    },
    "reuniao": "2026-12-09"
   },
-  "PL 950/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CAPADR",
-   "relator": {
-    "chave": "camara:73768",
-    "nome": "Dilceu Sperafico",
-    "partido": "PP",
-    "uf": "PR"
-   },
-   "reuniao": "2026-12-09"
-  },
   "PL 966/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CE",
@@ -10375,17 +10287,6 @@
     "uf": "CE"
    },
    "desde": "2025-03-25"
-  },
-  "PLP 176/2024 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CPOVOS",
-   "relator": {
-    "chave": "camara:104552",
-    "nome": "Socorro Neri",
-    "partido": "PP",
-    "uf": "AC"
-   },
-   "reuniao": "2026-12-08"
   },
   "PLP 186/2024 Câmara": {
    "casa": "Câmara",
@@ -10442,17 +10343,6 @@
    },
    "desde": "2026-11-10"
   },
-  "PLP 55/2025 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CICS",
-   "relator": {
-    "chave": "camara:220662",
-    "nome": "Lucas Ramos",
-    "partido": "PSB",
-    "uf": "PE"
-   },
-   "reuniao": "2026-12-08"
-  },
   "PLP 80/2026 Senado": {
    "casa": "Senado",
    "orgao": "PLEN",
@@ -10490,8 +10380,8 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-05T03:01:37.383Z",
-   "senado": "2026-12-05T03:01:37.383Z"
+   "camara": "2026-12-07T23:14:00.149Z",
+   "senado": "2026-12-07T23:14:00.149Z"
   }
  }
 }
