@@ -1,15 +1,15 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-06T10:36:49.990Z",
+ "geradoEm": "2026-12-07T11:47:43.708Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
-  "stf": "ok"
+  "stf": "falhou"
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-07",
-  "fim": "2026-12-06"
+  "inicio": "2026-09-08",
+  "fim": "2026-12-07"
  },
  "pautas": [
   {
