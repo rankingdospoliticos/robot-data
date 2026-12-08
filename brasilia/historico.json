@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-08T13:27:51.601Z",
+ "geradoEm": "2026-12-08T22:00:05.016Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -493,24 +493,39 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz muda regras de contratação de jovens aprendizes",
-    "abertura": "Muda as regras do contrato de aprendizagem para adolescentes, jovens e pessoas com deficiência. O Senado aprovou o texto, que segue agora para a Câmara dos Deputados.",
-    "detalhes": "O texto cria o Estatuto do Aprendiz e altera a Consolidação das Leis do Trabalho (CLT), além de duas outras leis. Também trata de férias, carga horária, multas e da renda familiar usada em cálculos. Os senadores aprovaram a Emenda nº 16 por 35 votos a 33 e, depois, o texto com as correções feitas pela Câmara. Agora, o texto segue para a Câmara dos Deputados."
+    "titulo": "Estatuto do Aprendiz define regras de contrato, jornada e férias para jovens",
+    "abertura": "O texto reúne regras de contrato de aprendizagem para jovens, adolescentes e pessoas com deficiência. O Senado aprovou o texto e o enviou à Câmara dos Deputados.",
+    "detalhes": "O texto altera a CLT, a Lei 6.019, de 1974, e a Lei 14.601, de 2023. No Senado, o pedido de urgência foi aprovado por votação simbólica. A Emenda 16 foi rejeitada por votação simbólica e depois aprovada em votação nominal, por 35 votos sim e 33 não, sem abstenção. A redação final também foi aprovada, e agora o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "contrato de aprendizagem",
-     "explicacao": "Contrato de trabalho em que o jovem trabalha e, ao mesmo tempo, recebe formação profissional.",
+     "explicacao": "Contrato de trabalho em que o jovem aprende uma profissão enquanto trabalha.",
      "fonte": "ia"
     },
     {
-     "termo": "Consolidação das Leis do Trabalho (CLT)",
-     "explicacao": "Conjunto de leis que regulam o trabalho com carteira assinada no Brasil.",
-     "fonte": "ia"
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -524,11 +539,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Prejudicada",
      "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
      "fonte": "curado"
@@ -537,14 +547,9 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "af861d97f4a97607781c08be6f70294b"
+   "hash": "ba43a1bf111de6c7bf8347c330a1f982"
   },
   {
    "id": "camara:2655570",
@@ -1060,19 +1065,19 @@
    ],
    "tituloEmenta": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional",
    "texto": {
-    "titulo": "Primeira infância passa a ter direitos e garantias na Constituição",
-    "abertura": "A Constituição passa a incluir a primeira infância entre os beneficiários de direitos e garantias. A Câmara dos Deputados aprovou a mudança em dois turnos, e o próximo passo é o Senado Federal.",
-    "detalhes": "A mudança inclui a primeira infância como beneficiária de direitos e garantias na Constituição Federal de 1988. No primeiro turno, foram 448 votos sim e 3 não. No segundo turno, foram 465 votos sim e nenhum contra. A redação final foi aprovada por votação simbólica e a proposta segue para o Senado Federal."
+    "titulo": "Primeira infância ganha lugar na Constituição com direitos e proteção legal",
+    "abertura": "A Constituição passaria a incluir a primeira infância entre os beneficiários de direitos e garantias. A Câmara aprovou a mudança em dois turnos, e agora o tema segue para o Senado.",
+    "detalhes": "A Câmara aprovou o texto em primeiro turno com 448 votos sim e 3 não, em votação nominal, com registro de cada deputado. No segundo turno, foram 465 votos sim e nenhum não. Os deputados aprovaram um pedido para votar o segundo turno no mesmo dia, sem esperar o prazo normal. A redação final foi aprovada de forma simbólica, com a relatora Dep. Amanda Gentil (PP-MA). O texto foi enviado ao Senado, que ainda precisa analisá-lo."
    },
    "glossario": [
     {
-     "termo": "primeira infância",
-     "explicacao": "Período inicial da vida de uma criança, logo após o nascimento.",
-     "fonte": "ia"
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
     },
     {
      "termo": "segundo turno",
-     "explicacao": "Segunda etapa de votação, necessária para que uma emenda à Constituição seja aprovada.",
+     "explicacao": "Segunda votação obrigatória para mudar a Constituição. Precisa de quórum e de maioria qualificada.",
      "fonte": "ia"
     },
     {
@@ -1081,8 +1086,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -1106,12 +1111,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
+     "termo": "quebra de interstício",
+     "explicacao": "Dispensa do prazo mínimo entre uma votação e outra.",
+     "fonte": "ia"
     }
    ],
-   "hash": "079f1931f48da817182019a30be0ed4a"
+   "hash": "153d2f430a8526522e9bdefe57e02b63"
   },
   {
    "id": "camara:2562481",
@@ -3747,6 +3752,90 @@
    "hash": "87d7d2e2201f7c3d87c00584e9c618fe"
   },
   {
+   "id": "senado:173897",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 1134,
+   "ano": 2025,
+   "identificacao": "PL 1134/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação aos veículos por eles conduzidos.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173897",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6e2e2f8d-af2f-423e-a71f-73e488807518",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com a Emenda nº 4, de redação.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 842, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto, com a Emenda nº 4, de redação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 246, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1134,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
+   "texto": {
+    "titulo": "Novos padrões de segurança e saúde para veículos de motoristas profissionais",
+    "abertura": "A medida trata de padrões de segurança e saúde para motoristas profissionais e os veículos que eles conduzem. O Senado aprovou o texto e ele segue para sanção.",
+    "detalhes": "A lei alterada é o Código de Trânsito Brasileiro, de 1997. O texto trata da padronização de segurança e de saúde dos veículos conduzidos por motoristas profissionais. O Senado aprovou o pedido de urgência e o texto de forma simbólica, sem registro do voto de cada senador. Foi aprovada a Emenda nº 4, de redação, e depois a redação final. A matéria vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "1a4462363da330712bb75b0b1eb7832f"
+  },
+  {
    "id": "camara:110593",
    "casa": "Câmara",
    "data": "2026-12-03",
@@ -3930,20 +4019,15 @@
    ],
    "tituloEmenta": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
    "texto": {
-    "titulo": "Escolas terão feriado em outubro para homenagear professores",
-    "abertura": "Escolas passam a ter um feriado letivo em outubro, dia de homenagem a professores e profissionais de educação. A Câmara dos Deputados aprovou o texto, que ainda precisa da redação final antes de seguir adiante.",
-    "detalhes": "O texto aprovado é um substitutivo da Comissão de Educação. Ele cria o feriado letivo e o Dia Nacional dos Professores, Professoras e Profissionais de Educação. A votação foi simbólica, sem registro de voto de cada deputado, e a redação final também foi aprovada assim. Quatro requerimentos foram rejeitados e o texto ainda não virou lei."
+    "titulo": "Feriado escolar em outubro para homenagear professores segue ao Senado",
+    "abertura": "Escolas ganhariam um feriado letivo, sem aulas, em outubro, dia de homenagem aos professores e profissionais de educação. A Câmara dos Deputados aprovou o texto e enviou a matéria ao Senado Federal, que ainda precisa votar.",
+    "detalhes": "O texto cria o feriado escolar e o Dia Nacional dos Professores, Professoras e Profissionais de Educação. A Câmara votou um substitutivo apresentado pela Comissão de Educação, e não houve registro de voto de cada deputado. A redação final foi assinada pela relatora, Dep. Dandara (PT-MG). Agora o texto segue para o Senado Federal."
    },
    "glossario": [
     {
      "termo": "feriado letivo",
-     "explicacao": "Dia sem aula que conta como dia de escola.",
+     "explicacao": "Dia em que a escola para e não tem aula, mas continua sendo dia de escola.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     },
     {
      "termo": "Substitutivo",
@@ -3951,8 +4035,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -3961,12 +4050,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     }
    ],
-   "hash": "72f3ba877e7286fdefbc088483f813bb"
+   "hash": "64f6aa034d1df191832b67f68ebd9976"
   },
   {
    "id": "camara:2629121",
@@ -8767,6 +8856,75 @@
     }
    ],
    "hash": "30a5d8bd4567733c01cb4e29125fd8f3"
+  },
+  {
+   "id": "senado:158351",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 2720,
+   "ano": 2023,
+   "identificacao": "PL 2720/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3cae81d7-f67c-46c4-8ed5-c9976b85b23b",
+   "resultado": "outro",
+   "resultadoTexto": "Requerimento nº 847, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 847, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2720,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
+   "texto": {
+    "titulo": "Negar conta a político ou réu poderá virar crime",
+    "abertura": "Pelo texto, discriminar pessoas expostas politicamente, investigadas ou rés passaria a ser crime, inclusive a recusa de conta bancária ou de crédito. O Plenário do Senado aprovou só o pedido de urgência; a votação do mérito ainda não aconteceu.",
+    "detalhes": "A proposta altera a Lei nº 13.506, de 2017, para dizer como os bancos devem agir quando negam abrir ou manter uma conta, ou recusam crédito. O pedido de urgência partiu dos líderes e foi aprovado por votação simbólica, sem registro do voto de cada senador. A proposta está na Ordem do Dia, a pauta do Plenário, e o próximo passo é a votação do mérito."
+   },
+   "glossario": [
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Ordem do Dia",
+     "explicacao": "Lista de assuntos que o Plenário pode votar em uma sessão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "c86215cc602094b0bf5a19eb5b2c7dbf"
   },
   {
    "id": "camara:2516578",
