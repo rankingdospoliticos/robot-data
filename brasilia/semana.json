@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-07T23:55:36.476Z",
+ "geradoEm": "2026-12-08T13:27:51.601Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-11-30",
-  "fim": "2026-12-07"
+  "inicio": "2026-12-01",
+  "fim": "2026-12-08"
  },
  "pautas": [
   {
@@ -244,39 +244,24 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz muda contratos de jovens e pessoas com deficiência",
-    "abertura": "O Estatuto do Aprendiz define regras para o contrato de aprendizagem, como prazo, carga horária, férias e multas. O Senado aprovou o texto com correções feitas pela Câmara, e ele volta para a Câmara dos Deputados.",
-    "detalhes": "A proposta altera a CLT, a Lei nº 6.019, de 1974, e a Lei nº 14.601, de 2023. Os senadores aprovaram um pedido de urgência por votação simbólica, sem registro do voto de cada um. Depois, a Emenda nº 16 foi aprovada por 35 votos a 33, em votação nominal. A redação final também foi aprovada, e o texto segue para a Câmara dos Deputados."
+    "titulo": "Estatuto do Aprendiz muda regras de contratação de jovens aprendizes",
+    "abertura": "Muda as regras do contrato de aprendizagem para adolescentes, jovens e pessoas com deficiência. O Senado aprovou o texto, que segue agora para a Câmara dos Deputados.",
+    "detalhes": "O texto cria o Estatuto do Aprendiz e altera a Consolidação das Leis do Trabalho (CLT), além de duas outras leis. Também trata de férias, carga horária, multas e da renda familiar usada em cálculos. Os senadores aprovaram a Emenda nº 16 por 35 votos a 33 e, depois, o texto com as correções feitas pela Câmara. Agora, o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "contrato de aprendizagem",
-     "explicacao": "Contrato de trabalho para formar jovens e pessoas com deficiência em uma profissão, com regras próprias.",
+     "explicacao": "Contrato de trabalho em que o jovem trabalha e, ao mesmo tempo, recebe formação profissional.",
      "fonte": "ia"
     },
     {
-     "termo": "pedido de urgência",
-     "explicacao": "Pedido para que a proposta seja votada antes da fila normal de votações.",
+     "termo": "Consolidação das Leis do Trabalho (CLT)",
+     "explicacao": "Conjunto de leis que regulam o trabalho com carteira assinada no Brasil.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -303,9 +288,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "951215e446fa82d228d147e0f2df7cec"
+   "hash": "af861d97f4a97607781c08be6f70294b"
   },
   {
    "id": "camara:2458742",

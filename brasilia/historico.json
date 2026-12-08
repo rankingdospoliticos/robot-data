@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-07T23:55:36.476Z",
+ "geradoEm": "2026-12-08T13:27:51.601Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-08",
-  "fim": "2026-12-07"
+  "inicio": "2026-09-09",
+  "fim": "2026-12-08"
  },
  "pautas": [
   {
@@ -493,39 +493,24 @@
    },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz muda contratos de jovens e pessoas com deficiência",
-    "abertura": "O Estatuto do Aprendiz define regras para o contrato de aprendizagem, como prazo, carga horária, férias e multas. O Senado aprovou o texto com correções feitas pela Câmara, e ele volta para a Câmara dos Deputados.",
-    "detalhes": "A proposta altera a CLT, a Lei nº 6.019, de 1974, e a Lei nº 14.601, de 2023. Os senadores aprovaram um pedido de urgência por votação simbólica, sem registro do voto de cada um. Depois, a Emenda nº 16 foi aprovada por 35 votos a 33, em votação nominal. A redação final também foi aprovada, e o texto segue para a Câmara dos Deputados."
+    "titulo": "Estatuto do Aprendiz muda regras de contratação de jovens aprendizes",
+    "abertura": "Muda as regras do contrato de aprendizagem para adolescentes, jovens e pessoas com deficiência. O Senado aprovou o texto, que segue agora para a Câmara dos Deputados.",
+    "detalhes": "O texto cria o Estatuto do Aprendiz e altera a Consolidação das Leis do Trabalho (CLT), além de duas outras leis. Também trata de férias, carga horária, multas e da renda familiar usada em cálculos. Os senadores aprovaram a Emenda nº 16 por 35 votos a 33 e, depois, o texto com as correções feitas pela Câmara. Agora, o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "contrato de aprendizagem",
-     "explicacao": "Contrato de trabalho para formar jovens e pessoas com deficiência em uma profissão, com regras próprias.",
+     "explicacao": "Contrato de trabalho em que o jovem trabalha e, ao mesmo tempo, recebe formação profissional.",
      "fonte": "ia"
     },
     {
-     "termo": "pedido de urgência",
-     "explicacao": "Pedido para que a proposta seja votada antes da fila normal de votações.",
+     "termo": "Consolidação das Leis do Trabalho (CLT)",
+     "explicacao": "Conjunto de leis que regulam o trabalho com carteira assinada no Brasil.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -552,9 +537,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "951215e446fa82d228d147e0f2df7cec"
+   "hash": "af861d97f4a97607781c08be6f70294b"
   },
   {
    "id": "camara:2655570",
@@ -12298,85 +12288,6 @@
    ],
    "hash": "265ab5af077c8cbca4a931ea987581a6",
    "tema": "trabalho"
-  },
-  {
-   "id": "stf:166003",
-   "data": "2026-09-08",
-   "situacao": "decidido",
-   "processo": "ADI 6081",
-   "tituloOficial": "STF invalida norma de Santa Catarina que criava regras impositivas para repasse mensal de recursos da saúde",
-   "url": "https://noticias.stf.jus.br/postsnoticias/stf-invalida-norma-de-santa-catarina-que-criava-regras-impositivas-para-repasse-mensal-de-recursos-da-saude/",
-   "texto": {
-    "titulo": "Santa Catarina perde regra que obrigava repasses mensais para a saúde",
-    "abertura": "O STF considerou inconstitucionais trechos de lei de Santa Catarina que obrigavam o governo a repassar mensalmente a verba prevista para a saúde. Com isso, cabe ao governador definir o cronograma de pagamentos.",
-    "detalhes": "A decisão derrubou trechos da Lei 17.527/2018 de Santa Catarina, que fixavam o repasse da verba da saúde ao Fundo Estadual de Saúde em duodécimos. A ação foi proposta pelo próprio governo estadual, e a votação foi unânime no Plenário Virtual, encerrado em 28 de agosto. O relator, ministro Cristiano Zanin, disse que a regra nacional está na Lei Complementar federal 141/2012 e que a Assembleia Legislativa invadiu a competência do governador."
-   },
-   "glossario": [
-    {
-     "termo": "Inconstitucional",
-     "explicacao": "Contrário à Constituição. Uma norma declarada inconstitucional pelo STF deixa de valer.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "duodécimos",
-     "explicacao": "Repasse mensal, equivalente a 1/12 do orçamento anual, que o Executivo faz aos outros poderes e órgãos autônomos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Plenário virtual",
-     "explicacao": "Sessão em que os ministros do STF votam por um sistema eletrônico, ao longo de alguns dias, sem reunião presencial.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Lei complementar",
-     "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "7d6cdd22206256aecd1a1cbfd38966c8",
-   "tema": "contas"
-  },
-  {
-   "id": "stf:166016",
-   "data": "2026-09-08",
-   "situacao": "decidido",
-   "processo": "ADI 7947",
-   "tituloOficial": "Supremo confirma regras do TSE para partidos que deixam de prestar contas",
-   "url": "https://noticias.stf.jus.br/postsnoticias/supremo-confirma-regras-do-tse-para-partidos-que-deixam-de-prestar-contas/",
-   "texto": {
-    "titulo": "Partidos que não prestarem contas à Justiça podem ter órgãos suspensos",
-    "abertura": "Órgãos estaduais e municipais podem ser suspensos se não entregarem nenhuma prestação de contas à Justiça Eleitoral. O STF decidiu, por unanimidade, que essas regras são constitucionais.",
-    "detalhes": "PRD e Solidariedade alegavam que a regra criou uma punição sem previsão em lei. O relator, ministro Dias Toffoli, disse que a resolução só definiu o procedimento para uma medida já aceita pelo STF na ADI 6032. A suspensão não é automática: o partido tem direito a processo com contraditório e ampla defesa, e erros contábeis não levam à suspensão, que pode ser revertida se as contas forem regularizadas. O pedido para que o órgão nacional assumisse todas as funções do órgão suspenso foi rejeitado."
-   },
-   "glossario": [
-    {
-     "termo": "prestação de contas",
-     "explicacao": "Entrega à Justiça Eleitoral do registro de todo o dinheiro que o partido recebeu e gastou.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Ação direta de inconstitucionalidade",
-     "explicacao": "Ação que pede ao STF para declarar que uma lei ou norma contraria a Constituição.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "contraditório e ampla defesa",
-     "explicacao": "Direito de o partido ser ouvido e apresentar sua defesa antes de sofrer uma punição.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "9181bf656bd8ab729521094ba354deb5",
-   "tema": "estado"
   }
  ],
  "cobertura": {
