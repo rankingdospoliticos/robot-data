@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-07T23:55:36.478Z",
+ "geradoEm": "2026-12-09T15:07:18.995Z",
  "camara": {
   "total": 512,
   "partidos": [
@@ -3199,11 +3199,11 @@
     "n": 6
    },
    {
-    "sigla": "PSDB",
-    "n": 4
+    "sigla": "PODE",
+    "n": 3
    },
    {
-    "sigla": "PODE",
+    "sigla": "PSDB",
     "n": 3
    },
    {
@@ -3212,6 +3212,10 @@
    },
    {
     "sigla": "AVANTE",
+    "n": 1
+   },
+   {
+    "sigla": "NOVO",
     "n": 1
    },
    {
@@ -3225,7 +3229,7 @@
   ],
   "fonte": "Senado Federal — Dados Abertos",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "lidoEm": "2026-12-04T11:37:05.504Z",
+  "lidoEm": "2026-12-09T15:07:20.524Z",
   "membros": [
    {
     "id": "senado:5672",
@@ -3352,6 +3356,12 @@
     "nome": "Eduardo Braga",
     "partido": "MDB",
     "uf": "AM"
+   },
+   {
+    "id": "senado:5976",
+    "nome": "Eduardo Girão",
+    "partido": "NOVO",
+    "uf": "CE"
    },
    {
     "id": "senado:3777",
@@ -3628,12 +3638,6 @@
     "nome": "Romário",
     "partido": "S/Partido",
     "uf": "RJ"
-   },
-   {
-    "id": "senado:5974",
-    "nome": "Sargento Reginauro",
-    "partido": "PSDB",
-    "uf": "CE"
    },
    {
     "id": "senado:6331",

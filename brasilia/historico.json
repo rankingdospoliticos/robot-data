@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-09T06:55:22.339Z",
+ "geradoEm": "2026-12-09T15:07:18.993Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -4407,14 +4407,14 @@
    },
    "tituloEmenta": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para incluir os motéis no Cadastro de…",
    "texto": {
-    "titulo": "Motéis entram no Cadastur, cadastro de serviços turísticos",
-    "abertura": "Motéis passam a poder se registrar no Cadastur, o cadastro oficial de prestadores de serviços turísticos. O Senado aprovou a mudança, e ela segue para a sanção do presidente.",
-    "detalhes": "A mudança altera a Lei nº 11.771, de 17 de setembro de 2008, para incluir os motéis no Cadastur. Antes, o Senado aprovou, por votação simbólica, um pedido de urgência da Comissão de Desenvolvimento Regional e Turismo. Depois, aprovou o texto também por votação simbólica, sem registro de voto de cada senador. A matéria vai à sanção."
+    "titulo": "Motéis entram no cadastro de prestadores de serviços turísticos",
+    "abertura": "Motéis passam a ser incluídos no Cadastur, o cadastro de prestadores de serviços turísticos. O Senado aprovou a matéria, que segue para sanção.",
+    "detalhes": "A decisão altera a Lei nº 11.771, de 17 de setembro de 2008. Antes da votação final, o Senado aprovou um pedido de urgência para o tema. O projeto foi aprovado em votação simbólica, sem registro do voto de cada senador. Agora, a matéria vai à sanção."
    },
    "glossario": [
     {
      "termo": "Cadastur",
-     "explicacao": "Cadastro de Prestadores de Serviços Turísticos, onde ficam registradas as empresas do setor de turismo.",
+     "explicacao": "Cadastro de Prestadores de Serviços Turísticos, registro oficial de empresas que atuam no turismo.",
      "fonte": "ia"
     },
     {
@@ -4423,13 +4423,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -4438,7 +4438,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f88e901ceb2d26eee3c036ca0a51e770"
+   "hash": "018ff68e6f0007e2ec95e2e3ab5edca7"
   },
   {
    "id": "senado:173897",
@@ -10953,12 +10953,21 @@
     "senadoIniciou": false
    },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos…",
-   "texto": null,
+   "texto": {
+    "titulo": "Camaragibe (PE) poderá contratar empréstimo de US$ 50 milhões para mobilidade urbana",
+    "abertura": "Camaragibe, em Pernambuco, poderá pegar empréstimo de US$ 50 milhões na Corporação Andina de Fomento, com garantia do governo federal, para financiar parte do Programa de Desenvolvimento e Mobilidade Urbana. O Senado aprovou a autorização, e a decisão segue para promulgação.",
+    "detalhes": "A autorização é para uma operação de crédito externo feita pelo Município de Camaragibe. A República Federativa do Brasil dá a garantia do empréstimo. A votação foi simbólica, sem registro do voto de cada senador e sem placar. Antes, o Senado aprovou um pedido de urgência e a redação final do texto. A matéria vai à promulgação."
+   },
    "glossario": [
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado de banco ou organismo de outro país.",
+     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -10966,13 +10975,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
