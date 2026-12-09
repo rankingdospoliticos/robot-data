@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-08T22:00:05.016Z",
+ "geradoEm": "2026-12-09T06:55:22.339Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-12-01",
-  "fim": "2026-12-08"
+  "inicio": "2026-12-02",
+  "fim": "2026-12-09"
  },
  "pautas": [
   {
@@ -668,6 +668,64 @@
    "hash": "120a94c55f3f5f61e656dea58de1c862"
   },
   {
+   "id": "senado:176006",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "MPV",
+   "numero": 1398,
+   "ano": 2026,
+   "identificacao": "MPV 1398/2026",
+   "tipo": "Medida Provisória",
+   "apelido": "Crédito Extraordinário - Ações de proteção e defesa civil para a população atingida por desastres climáticos em todo país.",
+   "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176006",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2c9576ed-917e-4792-a2d8-5b250281e75a",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a medida provisória.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a medida provisória.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00",
+   "texto": {
+    "titulo": "Defesa civil ganha R$ 300 milhões extras para vítimas de desastres climáticos",
+    "abertura": "O dinheiro será usado em ações de proteção e defesa civil para quem foi atingido por desastres climáticos em todo o país. O Senado aprovou a medida provisória, que segue para promulgação.",
+    "detalhes": "A medida abre crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional. Foi aprovada por votação simbólica, sem registro de voto de cada senador e sem placar. A medida segue para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Crédito extraordinário",
+     "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "1e0c97731656ca48e7f6bd6fb216f9af"
+  },
+  {
    "id": "senado:175449",
    "casa": "Senado",
    "data": "2026-12-02",
@@ -832,6 +890,637 @@
    "hash": "6c738e41e4359f40b39a9447fd71679e"
   },
   {
+   "id": "camara:2215994",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 4558,
+   "ano": 2019,
+   "identificacao": "PL 4558/2019",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências.\r\n\r\nNOVA EMENTA: Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2215994",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1792898",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o Substitutivo do Senado Federal ao Projeto de Lei nº 4.558, de 2019.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Rejeitado o Substitutivo do Senado Federal ao Projeto de Lei nº 4.558, de 2019.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe…",
+   "texto": {
+    "titulo": "Vítimas de queimaduras terão direitos a tratamento no SUS e transporte gratuito",
+    "abertura": "A lei define atenção e direitos para pessoas com sequelas de queimaduras, como tratamento multidisciplinar pelo SUS e transporte gratuito. A Câmara dos Deputados rejeitou a versão do Senado e o texto segue para sanção.",
+    "detalhes": "A Câmara manteve o texto que ela mesma aprovou e rejeitou o substitutivo do Senado Federal. A votação foi simbólica, sem registro do voto de cada deputado. Depois da sanção do presidente da República, o texto pode virar lei."
+   },
+   "glossario": [
+    {
+     "termo": "tratamento multidisciplinar",
+     "explicacao": "Atendimento feito por equipes de áreas diferentes, como médicos, fisioterapeutas e psicólogos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "de0cfbdd357a5b68f2c7505b795a497c"
+  },
+  {
+   "id": "camara:2310535",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 4309,
+   "ano": 2021,
+   "identificacao": "PL 4309/2021",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2310535",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2118405",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.309, de 2021, da Comissão de Constituição e Justiça e de Cidadania.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-02",
+     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; Não: 28; Abstenção: 1; Total: 426.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.309, de 2021, da Comissão de Constituição e Justiça e de Cidadania.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Tabata Amaral (PSB/SP).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana",
+   "texto": {
+    "titulo": "Cidades ganham regras nacionais para plantar e proteger árvores",
+    "abertura": "O Plenário da Câmara aprovou uma política nacional para cuidar das árvores das cidades. O próximo passo é o envio do texto ao Senado Federal.",
+    "detalhes": "O texto cria um comitê gestor, ligado ao Ministério do Meio Ambiente. Prevê planos nacional, estadual e municipal de arborização urbana, além de um sistema nacional de informações sobre as árvores. Inclui crimes contra a arborização urbana na Lei dos Crimes Ambientais e revoga um trecho da mesma lei sobre danificar plantas ornamentais em logradouros públicos. A aprovação final foi simbólica, sem registro do voto de cada parlamentar; a urgência tinha passado por 397 votos a 28, com 1 abstenção."
+   },
+   "glossario": [
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "comitê gestor",
+     "explicacao": "Grupo que organiza e acompanha uma política pública.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "arborização urbana",
+     "explicacao": "Plantio e cuidado de árvores nas cidades.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Lei dos Crimes Ambientais",
+     "explicacao": "Lei que define punições para quem causa danos ao meio ambiente.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "logradouros públicos",
+     "explicacao": "Espaços de uso comum da população, como ruas e praças.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "f40013c14ce34b0e3d3cc4e28e2a148c"
+  },
+  {
+   "id": "camara:2361928",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 2525,
+   "ano": 2023,
+   "identificacao": "PL 2525/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361928",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2271571",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 2.525, de 2023, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.525, de 2023, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Benes Leocádio (UNIÃO-RN).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Institui a Política de Convivência com a Seca Nordestina",
+   "texto": {
+    "titulo": "Nova política traz água, energia solar e proteção à Caatinga no semiárido",
+    "abertura": "Cria regras para conviver com a seca no Nordeste, com foco em água, energia solar e cuidado com a Caatinga. A Câmara dos Deputados decidiu isso, e o próximo passo é o Senado Federal.",
+    "detalhes": "A lei cria um programa de segurança hídrica para garantir água às famílias do semiárido, na zona rural e na zona urbana. Também cria um programa de financiamento para comprar e instalar placas de energia solar, e outro para preservar e usar a Caatinga de forma sustentável. A Câmara votou em dois passos, ambos em 8 de dezembro de 2026: primeiro o Substitutivo e depois a Redação Final, ambos por votação simbólica, sem registro do voto de cada deputado. Agora a proposta segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "segurança hídrica",
+     "explicacao": "Garantia de acesso regular à água para consumo e produção.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "fe601a3be6a1c7ec741134ec0151ad68"
+  },
+  {
+   "id": "camara:2476625",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 4734,
+   "ano": 2024,
+   "identificacao": "PL 4734/2024",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476625",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2835637",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.734, de 2024, adotada pelo relator da Comissão de Defesa do Consumidor.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.734, de 2024, adotada pelo relator da Comissão de Defesa do Consumidor.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Kim Kataguiri (Missão/SP).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor…",
+   "texto": {
+    "titulo": "Consumidor poderá cancelar na hora contratos com renovação automática",
+    "abertura": "Quem tem contrato com renovação automática poderá cancelar de imediato. A Câmara dos Deputados aprovou a mudança, e ela segue para o Senado Federal.",
+    "detalhes": "A mudança altera a Lei nº 8.078, de 11 de setembro de 1990, o Código de Defesa do Consumidor. Em 8 de dezembro de 2026, os deputados aprovaram uma subemenda substitutiva por votação simbólica, sem registro do voto de cada parlamentar. Depois, aprovaram a redação final, também simbólica."
+   },
+   "glossario": [
+    {
+     "termo": "renovação automática",
+     "explicacao": "Contrato que se renova sozinho ao fim do prazo, sem nova assinatura.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "subemenda substitutiva",
+     "explicacao": "Texto novo que troca o conteúdo de outra proposta em análise.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "864882a07165dcf9364154957d1d1f27"
+  },
+  {
+   "id": "camara:582806",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 5875,
+   "ano": 2013,
+   "identificacao": "PL 5875/2013",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Acrescenta art. 47-A à Lei nº 8.080, de 19 de setembro de 1990, para determinar a criação do cartão de identificação do usuário do Sistema Único de Saúde (SUS).",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582806",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1104986",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 5.875, de 2013, da Comissão de Saúde.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-02",
+     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.875, de 2013, da Comissão de Saúde.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Rejeitadas as Emendas de Plenário ao Substitutivo.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Adriana Ventura (Novo/SP).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Acrescenta art. 47-A à Lei nº 8.080, de 19 de setembro de 1990, para determinar a criação do…",
+   "texto": {
+    "titulo": "Usuário do SUS ganha cartão de identificação em todo o país",
+    "abertura": "O cartão vai reunir dados de identificação do paciente usados no atendimento. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado Federal.",
+    "detalhes": "O texto mexe na Lei nº 8.080, de 19 de setembro de 1990, conhecida como Lei Orgânica da Saúde. Ele acrescenta o artigo 47-A, que determina a criação do cartão de identificação do usuário do Sistema Único de Saúde. A Câmara aprovou um Substitutivo da Comissão de Saúde, texto novo que troca o projeto original, e rejeitou as Emendas de Plenário. A votação foi simbólica, sem registro do voto de cada deputado, e a Redação Final foi assinada pela relatora."
+   },
+   "glossario": [
+    {
+     "termo": "Lei Orgânica da Saúde",
+     "explicacao": "Lei de 1990 que organiza o SUS e as regras da saúde pública.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "a19a49ef205f74d9bcf3c1dd0d8350b6"
+  },
+  {
+   "id": "senado:155313",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 2905,
+   "ano": 2022,
+   "identificacao": "PL 2905/2022",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16 de julho de 1997 (Lei Geral de Telecomunicações), 10.792, de 1º de dezembro de 2003, e 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre a comunicação nos estabelecimentos prisionais; e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155313",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/09152b0b-fbff-428c-8dba-ea358466238c",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o substitutivo da Câmara dos Deputados, com supressões e adequações redacionais.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o substitutivo da Câmara dos Deputados, com supressões e adequações redacionais.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 259, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
+   "texto": {
+    "titulo": "Operadoras de celular terão de ajudar a bloquear sinal em presídios",
+    "abertura": "Empresas de telefonia terão de fornecer informações e facilitar o bloqueio de comunicações dentro de presídios. O Senado aprovou o substitutivo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "A decisão altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei de Crimes Hediondos e o Código Penal. O texto trata da comunicação nos estabelecimentos prisionais, com regras para presos, operadoras e agentes públicos. A votação foi simbólica, sem registro do voto de cada senador, e depois o Senado aprovou a redação final."
+   },
+   "glossario": [
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Lei Geral de Telecomunicações",
+     "explicacao": "Lei que organiza os serviços de telefonia e internet no país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "8faeb163a2978067959ce2fad4fca724"
+  },
+  {
+   "id": "senado:171596",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 5807,
+   "ano": 2025,
+   "identificacao": "PL 5807/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de posse de artefatos e embalagens para falsificação de produtos alimentícios, bebidas ou suplementos alimentares, incluir bebidas e suplementos alimentares no tipo penal previsto no art. 272 e estabelecer qualificadora para o resultado morte ou lesão corporal grave ou gravíssima nesse crime; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para incluir entre os crimes hediondos o crime de falsificação, corrupção, adulteração ou alteração de substâncias, produtos alimentícios, bebidas ou suplementos alimentares na sua forma qualificada; e altera as Leis nºs 8.176, de 8 de fevereiro de 1991, 12.305, de 2 de agosto de 2010, e 9.478, de 6 de agosto de 1997.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171596",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d4a9965a-d5f5-4167-86d2-343618061f0a",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Emenda nº 12 (Substitutivo), ficam prejudicados o projeto e as demais emendas, ressalvado o destaque.",
+   "destino": "Destino: à Câmara dos Deputados.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 974, de 2025, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Emenda nº 12 (Substitutivo), ficam prejudicados o projeto e as demais emendas, ressalvado o destaque.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovada a Emenda nº 9.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Encerrada a discussão, sem emendas, o Substitutivo é dado como definitivamente adotado, sem votação.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5807,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
+   "texto": {
+    "titulo": "Falsificar alimentos, bebidas e suplementos pode virar crime hediondo",
+    "abertura": "Quem falsificar alimentos, bebidas ou suplementos e causar morte ou lesão grave pode ser punido como crime hediondo. Os senadores aprovaram a medida, que agora segue para a Câmara dos Deputados.",
+    "detalhes": "A mudança altera o Código Penal (Decreto-Lei nº 2.848, de 1940) e a Lei dos Crimes Hediondos (Lei nº 8.072, de 1990). Os senadores aprovaram um substitutivo, que troca o texto original, e as outras emendas ficaram sem efeito. A votação foi simbólica, ou seja, sem registro do voto de cada senador. Também mudam outras três leis e o caso segue para a Câmara dos Deputados."
+   },
+   "glossario": [
+    {
+     "termo": "lesão grave",
+     "explicacao": "Ferimento que causa danos sérios à saúde da pessoa.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "crime hediondo",
+     "explicacao": "Crime de extrema gravidade, com regras de punição mais duras e mais restritas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Prejudicada",
+     "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "0abee5d4299e34d1e520348c02a97f80"
+  },
+  {
+   "id": "senado:173510",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PL",
+   "numero": 1383,
+   "ano": 2024,
+   "identificacao": "PL 1383/2024",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para incluir os motéis no Cadastro de Prestadores de Serviços Turísticos (Cadastur).",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173510",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f1ae9ccb-9641-40e7-bd26-0efc4868663e",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 6, de 2026, da Comissão de Desenvolvimento Regional e Turismo, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1383,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para incluir os motéis no Cadastro de…",
+   "texto": {
+    "titulo": "Motéis entram no Cadastur, cadastro de serviços turísticos",
+    "abertura": "Motéis passam a poder se registrar no Cadastur, o cadastro oficial de prestadores de serviços turísticos. O Senado aprovou a mudança, e ela segue para a sanção do presidente.",
+    "detalhes": "A mudança altera a Lei nº 11.771, de 17 de setembro de 2008, para incluir os motéis no Cadastur. Antes, o Senado aprovou, por votação simbólica, um pedido de urgência da Comissão de Desenvolvimento Regional e Turismo. Depois, aprovou o texto também por votação simbólica, sem registro de voto de cada senador. A matéria vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Cadastur",
+     "explicacao": "Cadastro de Prestadores de Serviços Turísticos, onde ficam registradas as empresas do setor de turismo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "f88e901ceb2d26eee3c036ca0a51e770"
+  },
+  {
    "id": "senado:173897",
    "casa": "Senado",
    "data": "2026-12-08",
@@ -877,9 +1566,9 @@
    },
    "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
    "texto": {
-    "titulo": "Novos padrões de segurança e saúde para veículos de motoristas profissionais",
-    "abertura": "A medida trata de padrões de segurança e saúde para motoristas profissionais e os veículos que eles conduzem. O Senado aprovou o texto e ele segue para sanção.",
-    "detalhes": "A lei alterada é o Código de Trânsito Brasileiro, de 1997. O texto trata da padronização de segurança e de saúde dos veículos conduzidos por motoristas profissionais. O Senado aprovou o pedido de urgência e o texto de forma simbólica, sem registro do voto de cada senador. Foi aprovada a Emenda nº 4, de redação, e depois a redação final. A matéria vai à sanção."
+    "titulo": "Motoristas profissionais terão novas regras de segurança e saúde nos veículos",
+    "abertura": "Muda o Código de Trânsito Brasileiro para definir padrões de segurança e saúde dos motoristas profissionais em relação aos veículos que eles dirigem. O Senado Federal aprovou a proposta, e a matéria vai à sanção.",
+    "detalhes": "A lei alterada é o Código de Trânsito Brasileiro, Lei nº 9.503, de 1997. Os senadores aprovaram primeiro a urgência e depois o texto, com a Emenda nº 4, de redação, em votação simbólica, sem registro de voto de cada parlamentar. Em seguida, a redação final foi aprovada, também em votação simbólica. A matéria vai à sanção."
    },
    "glossario": [
     {
@@ -898,6 +1587,11 @@
      "fonte": "curado"
     },
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
@@ -913,7 +1607,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1a4462363da330712bb75b0b1eb7832f"
+   "hash": "631c850dfb4a558e4da5c32b70633aca"
   },
   {
    "id": "camara:110593",
@@ -1987,6 +2681,85 @@
    "hash": "cc59d08a3a35ef45cd915846a31f2a55"
   },
   {
+   "id": "camara:2648616",
+   "casa": "Câmara",
+   "data": "2026-11-17",
+   "sigla": "MPV",
+   "numero": 1398,
+   "ano": 2026,
+   "identificacao": "MPV 1398/2026",
+   "tipo": "Medida Provisória",
+   "apelido": null,
+   "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648616",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185402",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Medida Provisória nº 1.398, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização, acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+     "placar": null
+    },
+    {
+     "data": "2026-11-17",
+     "descricao": "Aprovada a Medida Provisória nº 1.398, de 2026.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00",
+   "texto": {
+    "titulo": "Governo abre R$ 300 milhões extras para ajudar cidades em emergência",
+    "abertura": "A verba vai para ações de defesa civil e ajuda a municípios atingidos por seca, inundação, incêndio florestal ou calamidade pública. A Câmara aprovou a medida provisória, que agora segue para o Senado.",
+    "detalhes": "A medida abre crédito extraordinário de R$ 300 milhões em favor do Ministério da Integração e do Desenvolvimento Regional. Os deputados aprovaram antes o parecer da comissão mista sobre a urgência e o efeito no orçamento, em votação simbólica. Depois, aprovaram a medida, também em votação simbólica, sem registro do voto de cada parlamentar."
+   },
+   "glossario": [
+    {
+     "termo": "defesa civil",
+     "explicacao": "Conjunto de órgãos que cuidam do socorro e da prevenção em desastres.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Crédito extraordinário",
+     "explicacao": "Autorização de gasto fora do Orçamento aprovado, permitida só para despesas urgentes e imprevisíveis, como calamidades. É aberto por medida provisória.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Comissão mista",
+     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Pressupostos constitucionais",
+     "explicacao": "Os dois requisitos que a Constituição exige de uma medida provisória: relevância e urgência. Sem eles, a medida nem é analisada.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "e4643deb8004247e8d6f225926d4a12c"
+  },
+  {
    "id": "senado:158351",
    "casa": "Senado",
    "data": "2026-12-08",
@@ -2054,6 +2827,689 @@
     }
    ],
    "hash": "c86215cc602094b0bf5a19eb5b2c7dbf"
+  },
+  {
+   "id": "senado:176797",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 62,
+   "ano": 2026,
+   "identificacao": "PRS 62/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza a Caixa Econômica Federal a contratar operação de crédito externo, com garantia da República Federativa do Brasil, junto ao Banco Internacional para Reconstrução e Desenvolvimento (BIRD), no valor de US$ 500.000.000,00 (quinhentos milhões de dólares dos Estados Unidos da América), destinados ao financiamento do Programa de Linha de Crédito do Banco Mundial - CAIXA de Financiamento a Investimentos Sustentável e para Transição para Economia de Baixo Carbono.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176797",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f1c19fe5-7435-4a75-8587-871687b7f4c7",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 140, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 248, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza a Caixa Econômica Federal a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
+   "texto": {
+    "titulo": "Caixa poderá tomar US$ 500 milhões do Banco Mundial para investimentos sustentáveis",
+    "abertura": "A Caixa Econômica Federal poderá pegar US$ 500 milhões de empréstimo no Banco Mundial para financiar investimentos sustentáveis e a transição para uma economia de baixo carbono. O Senado autorizou a operação, com garantia do Brasil, e ela vai à promulgação.",
+    "detalhes": "O empréstimo é uma operação de crédito externo: a Caixa toma o dinheiro e o Brasil dá a garantia. Os recursos vão ao programa CAIXA de Financiamento a Investimentos Sustentável e para Transição para Economia de Baixo Carbono. A votação foi simbólica, sem voto registrado de cada senador. Foram três etapas: pedido de urgência, aprovação e redação final."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado de um credor de outro país ou de uma instituição internacional.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "fab5b979bb2d99632a64e60d31f76403"
+  },
+  {
+   "id": "senado:176800",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 65,
+   "ano": 2026,
+   "identificacao": "PRS 65/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor de EUR 257.120.000,00 (duzentos e cinquenta e sete milhões e cento e vinte mil euros), entre o Banco Regional de Desenvolvimento do Extremo Sul - BRDE e o Asian Infrastructure Investment Bank (AIIB), cujos recursos destinam-se para o financiamento do Programa de Desenvolvimento e Resiliência para a Região Sul.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176800",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a0b3569e-06cd-4727-aaa0-e67887015ad5",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 143, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 256, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor de…",
+   "texto": {
+    "titulo": "Brasil garante empréstimo de € 257 milhões para o Sul",
+    "abertura": "O Brasil dá a garantia para um empréstimo de € 257 milhões que o BRDE vai contratar com o AIIB. O Senado aprovou o texto, que segue para promulgação.",
+    "detalhes": "A decisão autoriza a operação de crédito externo entre o BRDE, banco de desenvolvimento da Região Sul, e o AIIB. Os recursos vão financiar o Programa de Desenvolvimento e Resiliência para a Região Sul, com garantia da República Federativa do Brasil. A votação foi simbólica, sem registro do voto de cada senador. Houve três votações, sobre urgência, o mérito e a redação final, todas aprovadas."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado de banco ou instituição de outro país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "99bf300eb52db2dbbeb449ad57f27e64"
+  },
+  {
+   "id": "senado:176802",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 67,
+   "ano": 2026,
+   "identificacao": "PRS 67/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza a contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor de até US$ 99.200.000,00 (noventa e nove milhões e duzentos mil dólares dos Estados Unidos da América), entre o Município de Joinville, Estado de Santa Catarina, e o Banco Interamericano de Desenvolvimento - BID, cujos recursos destinam-se para o financiamento do Programa “Educação que Transforma: Ampliação e Melhoria da Educação de Joinville”.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176802",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3330346a-8269-44f5-af08-c14f9b198574",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 145, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 253, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza a contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor…",
+   "texto": {
+    "titulo": "Joinville poderá tomar empréstimo de US$ 99,2 milhões do BID para educação",
+    "abertura": "Joinville poderá contratar empréstimo de até US$ 99,2 milhões junto ao BID, com garantia da República Federativa do Brasil para o programa de educação. O Senado aprovou a autorização, e a próxima etapa é a promulgação.",
+    "detalhes": "O dinheiro será usado no Programa Educação que Transforma: Ampliação e Melhoria da Educação de Joinville, em Santa Catarina. A votação foi simbólica, sem registro de voto de cada senador. Foram aprovados o pedido de urgência, o texto principal e a redação final. A decisão segue para a promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "BID",
+     "explicacao": "Banco Interamericano de Desenvolvimento, instituição que empresta dinheiro a países e cidades da América Latina.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "e8780956ab5fa1451c9685c6c0f015f7"
+  },
+  {
+   "id": "senado:176803",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 68,
+   "ano": 2026,
+   "identificacao": "PRS 68/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza o Estado do Amazonas, a contratar operação de crédito externo, com garantia da República Federativa do Brasil, com a Banco Internacional para Reconstrução e Desenvolvimento (BIRD), no valor de US$ 585.000.000,00 (quinhentos e oitenta e cinco milhões de dólares dos Estados Unidos da América).",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176803",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/374a575c-87b6-470e-b16e-e31d816195bd",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 146, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 249, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza o Estado do Amazonas, a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
+   "texto": {
+    "titulo": "Amazonas pode pegar US$ 585 milhões emprestados com garantia do Brasil",
+    "abertura": "O Estado do Amazonas poderá contratar operação de crédito externo com o BIRD, com garantia da República Federativa do Brasil. O Senado aprovou a autorização, que agora vai à promulgação.",
+    "detalhes": "A autorização permite ao Estado do Amazonas contratar US$ 585 milhões com o BIRD (Banco Internacional para Reconstrução e Desenvolvimento). A República Federativa do Brasil dá a garantia dessa operação. A votação foi simbólica, sem registro do voto de cada senador, e a urgência foi aprovada por requerimento da Comissão de Assuntos Econômicos. A redação final também foi aprovada no mesmo dia, 8 de dezembro de 2026."
+   },
+   "glossario": [
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo que um governo ou ente público recebe de instituição de fora do país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "1c41286f12616ec2442ce828b8c35650"
+  },
+  {
+   "id": "senado:176805",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 69,
+   "ano": 2026,
+   "identificacao": "PRS 69/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza contratação de operação de crédito externo, no valor de US$ 120.000.000,00 (cento e vinte milhões de dólares dos Estados Unidos da América), com garantia da União, entre o Município de Florianópolis, Estado de Santa Catarina, e o Banco Interamericano de Desenvolvimento - BID.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176805",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b02eac51-800e-4e0a-8067-07f980054d98",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 147, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 254, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza contratação de operação de crédito externo, no valor de US$ 120.000.000,00 (cento e vinte milhões de dólares…",
+   "texto": {
+    "titulo": "Florianópolis poderá tomar US$ 120 milhões em empréstimo do BID",
+    "abertura": "O Município de Florianópolis, em Santa Catarina, poderá contratar uma operação de crédito externo de US$ 120 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado aprovou a autorização, e o próximo passo é a promulgação.",
+    "detalhes": "A União dá garantia ao empréstimo. A votação foi simbólica, ou seja, não há registro do voto de cada senador. O requerimento de urgência, o projeto e a redação final foram aprovados em 8 de dezembro de 2026. A matéria segue para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado de um credor de outro país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "2f538d18437f78d57751b845020a1630"
+  },
+  {
+   "id": "senado:176806",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 70,
+   "ano": 2026,
+   "identificacao": "PRS 70/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor de US$ 53.000.000,00 (cinquenta e três milhões de dólares dos Estados Unidos da América) entre o Governo do Estado do Piauí e o Banco Interamericano de Desenvolvimento - BID, cujos recursos destinam-se para o financiamento do Projeto de Modernização da Gestão Fiscal do Estado do Piauí - PROFISCO III PI.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176806",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0beb35d5-bb6f-4681-9427-d5f91c5fca2e",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 148, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 255, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor…",
+   "texto": {
+    "titulo": "Piauí poderá tomar US$ 53 milhões no exterior para modernizar gestão fiscal",
+    "abertura": "O Estado do Piauí poderá contratar empréstimo de US$ 53 milhões com o Banco Interamericano de Desenvolvimento, com garantia do governo federal. O Senado aprovou a decisão, que segue para promulgação.",
+    "detalhes": "O dinheiro vai financiar o Projeto de Modernização da Gestão Fiscal do Estado do Piauí, chamado PROFISCO III PI. A votação foi simbólica, sem registro de voto de cada senador. Os senadores aprovaram o pedido de urgência, a decisão em si e a redação final, todos em 8 de dezembro de 2026."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "caf01afbc0d8f8c124a7198af56e41f3"
+  },
+  {
+   "id": "senado:176808",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 72,
+   "ano": 2026,
+   "identificacao": "PRS 72/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza a contratação de operação de crédito externo, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos Estados Unidos da América), com a garantia da República Federativa do Brasil, entre o Município de Camaragibe, Estado de Pernambuco, e a Corporação Andina de Fomento – CAF, destinada ao financiamento parcial do Programa de Desenvolvimento e Mobilidade Urbana de Camaragibe.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176808",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2367ad2d-73dc-4600-a47e-afd76ba986d6",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 150, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 252, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos…",
+   "texto": null,
+   "glossario": [
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "bf9fa2992200b17433488e215b13b99e"
+  },
+  {
+   "id": "senado:176809",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 73,
+   "ano": 2026,
+   "identificacao": "PRS 73/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza a contratação de operação de crédito externo, no valor de EUR 100.000.000,00 (cem milhões de euros), com garantia da União, entre o Município de Curitiba, Estado do Paraná, e o Kreditanstalt für Wiederaufbau - KfW, cujos recursos destinam-se para o financiamento do \"Programa Curitiba Carbono Neutro: Mobilidade Sustentável e Eficiência Energética.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176809",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/744205ef-58e5-462b-bb9e-80ffb3e75212",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 151, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 250, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de EUR 100.000.000,00 (cem milhões de euros), com…",
+   "texto": {
+    "titulo": "Curitiba pode pegar empréstimo de EUR 100 milhões com garantia federal",
+    "abertura": "Curitiba pode pegar empréstimo de EUR 100 milhões do banco KfW, e a União dá garantia para a dívida. O Senado aprovou a autorização, e o próximo passo é a promulgação.",
+    "detalhes": "O dinheiro vai para o Programa Curitiba Carbono Neutro: Mobilidade Sustentável e Eficiência Energética. Trata-se de uma operação de crédito externo, ou seja, empréstimo de fora do país. A votação foi simbólica, sem registro do voto de cada senador. Houve três votações, sobre urgência, o projeto e a redação final, todas aprovadas, e agora a matéria vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado com credor de fora do país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "a94626790137cdeee781461c0c0201d7"
+  },
+  {
+   "id": "senado:176810",
+   "casa": "Senado",
+   "data": "2026-12-08",
+   "sigla": "PRS",
+   "numero": 74,
+   "ano": 2026,
+   "identificacao": "PRS 74/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Autoriza contratação de operação de crédito externo, com a garantia da República Federativa do Brasil no valor de até US$ 117.128.800,00 (cento e dezessete milhões, cento e vinte e oito mil e oitocentos dólares dos Estados Unidos da América), entre o Município de Niterói, Estado do Rio de Janeiro, e o Banco Interamericano de Desenvolvimento - BID.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176810",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ae2c14e6-4bee-464a-ab8e-3684e71b5482",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 152, de 2026, da Comissão de Assuntos Econômicos, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-08",
+     "descricao": "Parecer nº 251, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Autoriza contratação de operação de crédito externo, com a garantia da República Federativa do Brasil no valor de…",
+   "texto": {
+    "titulo": "Niterói pode tomar empréstimo de US$ 117,1 milhões com aval federal",
+    "abertura": "Niterói, no Rio de Janeiro, poderá contratar empréstimo de até US$ 117,1 milhões com o Banco Interamericano de Desenvolvimento, com garantia do governo federal. O Senado aprovou a autorização, que segue para promulgação.",
+    "detalhes": "A operação é um crédito externo, ou seja, dinheiro tomado de um credor de fora do país. Neste caso, o credor é o Banco Interamericano de Desenvolvimento (BID). O Senado votou três vezes, todas de forma simbólica, sem registro do voto de cada senador: urgência, aprovação e redação final. Depois disso, a matéria vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "crédito externo",
+     "explicacao": "Dinheiro emprestado por um credor de fora do país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "542fcbf5ac970fc389f5d2713df67ce6"
   },
   {
    "id": "senado:176706",
@@ -2240,38 +3696,6 @@
    ],
    "hash": "80ebe7f35bad55e1f5b55f26af74d9ce",
    "tema": "economia"
-  },
-  {
-   "id": "stf:168330",
-   "data": "2026-12-01",
-   "situacao": "decidido",
-   "processo": "RE 656558",
-   "tituloOficial": "STF mantém ressarcimento e punições definitivas por improbidade não intencional",
-   "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/",
-   "texto": {
-    "titulo": "Quem causa prejuízo aos cofres públicos sem intenção deve devolver tudo",
-    "abertura": "Quem já foi condenado por ato culposo continua obrigado a devolver o dinheiro aos cofres públicos. O Supremo Tribunal Federal (STF) decidiu que essa obrigação não some, mesmo após a mudança na lei de improbidade.",
-    "detalhes": "A decisão foi tomada em embargos de declaração, recursos que pedem esclarecimento sobre um julgamento já feito. Em novembro de 2024, o STF exigiu intenção para haver improbidade administrativa, e a Lei 14.230/2021 seguiu essa regra desde 25 de outubro de 2021. Condenações definitivas por ato culposo até essa data continuam sendo cumpridas integralmente. A votação foi em sessão virtual, encerrada em 23 de novembro, e prevaleceu o voto do ministro Alexandre de Moraes, para quem o ressarcimento é uma recomposição civil, não uma punição."
-   },
-   "glossario": [
-    {
-     "termo": "ato culposo",
-     "explicacao": "Ato feito por descuido ou negligência, sem intenção de causar dano.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "embargos de declaração",
-     "explicacao": "Recurso usado para pedir que um tribunal esclareça pontos de uma decisão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "improbidade administrativa",
-     "explicacao": "Conduta errada de agente público que prejudica o governo ou desrespeita a lei no cargo.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "fa1b9ad9102ff6328c9f902bd5b84f00",
-   "tema": "estado"
   }
  ],
  "stfIgnoradas": [
