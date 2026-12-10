@@ -25,6 +25,12 @@ export function semHtml(s: string): string {
   return espacos(decodificar(s.replace(/<\s*(br|\/p|\/div|\/li|\/tr)\b[^>]*>/gi, " ").replace(/<[^>]*>/g, "")));
 }
 
+/**
+ * CPF escrito com pontos e traço vira `***.456.789-**`, a forma que o governo usa ao publicar CPF: o arquivo do robô é
+ * público e não deve espalhar o CPF inteiro de quem aparece num ato (aposentadoria, nomeação, acórdão).
+ */
+export const semCpf = (s: string): string => s.replace(/(?<!\d)\d{3}\.(\d{3})\.(\d{3})-\d{2}(?!\d)/g, "***.$1.$2-**");
+
 /** Corta em até `max` caracteres numa palavra, com "…" quando cortou. */
 export function cortarNaPalavra(s: string, max: number): string {
   if (s.length <= max) return s;
@@ -64,13 +70,13 @@ export function atoDoXml(xml: string, secaoPadrao = "DO1", maxTrecho = MAX_TRECH
     if (!abre) return null;
     const at = atributos(abre[0]);
     const id = (at["id"] ?? "").trim(), data = diaDaFonte(at["pubdate"]);
-    const identifica = semHtml(elemento(xml, "Identifica")) || espacos(at["name"] ?? "");
+    const identifica = semCpf(semHtml(elemento(xml, "Identifica")) || espacos(at["name"] ?? ""));
     if (!id || !data || !identifica) return null;
     const tipo = espacos(at["arttype"] ?? "") || identifica.split(" ")[0]!;
     const pdf = (at["pdfpage"] ?? "").trim();
     return {
       id, data, secao: espacos(at["pubname"] ?? "") || secaoPadrao, orgao: espacos(at["artcategory"] ?? ""), tipo, titulo: identifica,
-      ementa: semHtml(elemento(xml, "Ementa")), trecho: cortarNaPalavra(semHtml(elemento(xml, "Texto")), maxTrecho),
+      ementa: semCpf(semHtml(elemento(xml, "Ementa"))), trecho: cortarNaPalavra(semCpf(semHtml(elemento(xml, "Texto"))), maxTrecho),
       // Só endereço da Imprensa Nacional (www., pesquisa. e outros subdomínios de in.gov.br).
       url: /^https?:\/\/([\w-]+\.)*in\.gov\.br\//i.test(pdf) ? pdf : null,
     };
@@ -104,7 +110,10 @@ export function juntarDias(anterior: ArquivoDou | null, lidos: Map<string, AtoDo
   const dentro = new Set(janela);
   const porId = new Map<string, AtoDou>();
   const leitura: ArquivoDou["leitura"] = {};
-  for (const a of anterior?.atos ?? []) if (dentro.has(a.data) && !lidos.has(a.data)) porId.set(a.id, a);
+  // O ato guardado passa de novo pela máscara do CPF: arquivo gravado antes dela não pode manter o CPF inteiro.
+  for (const a of anterior?.atos ?? []) {
+    if (dentro.has(a.data) && !lidos.has(a.data)) porId.set(a.id, { ...a, titulo: semCpf(a.titulo), ementa: semCpf(a.ementa), trecho: semCpf(a.trecho) });
+  }
   for (const d of janela) if (anterior?.leitura[d] && !lidos.has(d)) leitura[d] = anterior.leitura[d]!;
   for (const [dia, atos] of lidos) {
     if (!dentro.has(dia)) continue;
