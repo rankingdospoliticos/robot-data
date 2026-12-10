@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T18:44:48.005Z",
+ "geradoEm": "2026-12-10T19:03:05.443Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -4192,6 +4192,90 @@
     }
    ],
    "hash": "87d7d2e2201f7c3d87c00584e9c618fe"
+  },
+  {
+   "id": "senado:176914",
+   "casa": "Senado",
+   "data": "2026-12-10",
+   "sigla": "PL",
+   "numero": 6155,
+   "ano": 2026,
+   "identificacao": "PL 6155/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d2eabf23-ac8b-417f-b133-052ed14b787b",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 23 a 31, de redação, ressalvados os destaques.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-10",
+     "descricao": "Requerimento nº 876, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovado o projeto, com as Emendas nºs 23 a 31, de redação, ressalvados os destaques.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6155,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
+   "texto": {
+    "titulo": "Grandes empresas digitais poderão pagar nova contribuição sobre dados de usuários",
+    "abertura": "Cria uma contribuição para grandes empresas da economia digital que exploram a atenção dos usuários, intermedeiam bens e serviços ou exploram dados. O Senado aprovou a medida com emendas de redação.",
+    "detalhes": "A proposta também altera a legislação tributária. Ela trata de diferenças temporárias ligadas a créditos inadimplidos, previstas no artigo 6º da Lei 14.467, de 2022. A votação foi simbólica, sem registro do voto de cada senador. A matéria está na ordem do dia e ainda não tem destino definido."
+   },
+   "glossario": [
+    {
+     "termo": "emendas de redação",
+     "explicacao": "Mudanças de forma no texto, sem alterar o conteúdo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "diferenças temporárias",
+     "explicacao": "Diferenças entre o lucro contábil e o lucro para fins de imposto, que se acertam com o tempo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "créditos inadimplidos",
+     "explicacao": "Valores que devedores deixaram de pagar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "464ade0868b8a53e34f8af7a818b7e45"
   },
   {
    "id": "camara:2476909",
