@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T17:02:02.455Z",
+ "geradoEm": "2026-12-10T18:44:48.005Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -73,34 +73,40 @@
     }
    ],
    "ligacao": {
-    "naCamara": [],
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 26,
+      "ano": 2026
+     }
+    ],
     "senadoIniciou": true
    },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
-    "titulo": "Gastos públicos poderão ser contidos quando a dívida crescer",
-    "abertura": "Quando a dívida pública crescer, o governo poderá conter despesas, pela chamada PEC do ajuste fiscal. O Senado aprovou a proposta em dois turnos, por 66 a 8 no segundo, e ela vai à Câmara dos Deputados.",
-    "detalhes": "A proposta cria um Conselho Federal de Governança Fiscal e um Fundo de Investimentos Estruturantes da União. Também institui contribuição de intervenção no domínio econômico sobre serviços digitais de empresas de grande porte. Em 9 de dezembro, o Senado aprovou por 52 a 23 um calendário especial para votar a matéria. Em 10 de dezembro, aprovou o substitutivo em primeiro turno por 68 a 7 e, em segundo turno, por 66 a 8. A redação final foi aprovada de forma simbólica."
+    "titulo": "Governo ganha regra para conter gastos quando a dívida pública crescer",
+    "abertura": "O chamado ajuste fiscal cria uma trava para limitar despesas quando a dívida pública crescer. Os senadores aprovaram o texto em segundo turno, e agora ele segue para a Câmara dos Deputados.",
+    "detalhes": "A proposta muda a Constituição. Ela cria uma contribuição sobre serviços digitais prestados por empresas de grande porte, um Fundo de Investimentos Estruturantes e um Conselho Federal de Governança Fiscal, além de uma câmara de conciliação para precatórios de elevado valor. No Senado, o substitutivo foi aprovado por 68 votos a 7 e a proposta, em segundo turno, por 66 a 8, ambas em votação nominal, e a redação final foi aprovada de forma simbólica."
    },
    "glossario": [
     {
-     "termo": "Proposta de emenda à Constituição",
-     "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "contribuição de intervenção no domínio econômico",
-     "explicacao": "Tributo federal cobrado para intervir em uma área da economia. Neste caso, incide sobre serviços digitais.",
+     "termo": "segundo turno",
+     "explicacao": "Segunda votação obrigatória para as propostas de mudança na Constituição.",
      "fonte": "ia"
     },
     {
-     "termo": "calendário especial",
-     "explicacao": "Regra que muda os prazos normais de votação de uma proposta, para que ela seja votada mais rápido.",
+     "termo": "precatórios",
+     "explicacao": "Dívidas que o governo tem que pagar após decisão final da Justiça.",
      "fonte": "ia"
     },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
@@ -129,7 +135,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7eb5ca91c0b8922ba4395729eb6312f2"
+   "hash": "775089e7d240da48e628f4534b8144b4"
   },
   {
    "id": "camara:2662639",
@@ -1078,9 +1084,9 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Streaming ganha cota de filme nacional e nova contribuição para o cinema",
-    "abertura": "Plataformas de streaming passam a ter regras de conteúdo nacional e a pagar contribuição para o cinema. O Senado aprovou a mudança vinda da Câmara, e o próximo passo é a sanção.",
-    "detalhes": "A lei altera a Medida Provisória nº 2.228-1 e as Leis nºs 11.437 e 12.485. Ela trata de cota de filme nacional, de exceções para empresas de telecomunicações e do destino da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine) ao Fundo Nacional da Cultura. O Senado aprovou o substitutivo da Câmara dos Deputados em votação simbólica, sem registro do voto de cada senador. Depois, aprovou a redação final, e a matéria segue para sanção."
+    "titulo": "Serviços de streaming passam a pagar contribuição para o cinema nacional",
+    "abertura": "Serviços de streaming passam a pagar a contribuição para o desenvolvimento do cinema nacional. O Senado aprovou o texto da Câmara dos Deputados, que segue para sanção.",
+    "detalhes": "A lei altera a Medida Provisória nº 2.228-1 e as Leis nºs 11.437 e 12.485. O texto também trata de cota de conteúdo nacional e de regulação pela Agência Nacional de Cinema (Ancine). A votação foi simbólica, sem registro do voto de cada senador, e a urgência foi aprovada antes. A matéria vai à sanção."
    },
    "glossario": [
     {
@@ -1094,23 +1100,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "Condecine",
-     "explicacao": "Contribuição paga para financiar a produção de filmes e obras audiovisuais no Brasil.",
+     "termo": "cota de conteúdo nacional",
+     "explicacao": "Parte mínima de obras feitas no Brasil que as empresas devem oferecer ao público.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
     },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -1119,17 +1120,17 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "751d2e06b37a7944abbb8de582021cee"
+   "hash": "6507d0721137435e0ab06028c9b8b931"
   },
   {
    "id": "senado:174274",
@@ -1655,9 +1656,9 @@
    },
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
-    "titulo": "Presídios terão novas regras para telefone de presos",
-    "abertura": "Muda o uso de telefone por presos e cria deveres para operadoras de telefonia nos presídios. O Senado aprovou o substitutivo da Câmara e a matéria vai à sanção.",
-    "detalhes": "O texto altera o Código Penal, a Lei de Execução Penal, a Lei Geral de Telecomunicações e a Lei dos Crimes Hediondos. Ele também trata da entrada de telefones em presídios e da criação de milícia. A votação foi simbólica, sem registro de voto de cada senador. Depois, o Senado aprovou a redação final."
+    "titulo": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios",
+    "abertura": "Operadoras de telefonia devem facilitar o bloqueio de comunicações por telefone em presídios e fornecer informações às autoridades. O Senado aprovou o substitutivo da Câmara dos Deputados, e a decisão vai à sanção.",
+    "detalhes": "A decisão altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos, a Lei 10.792, de 2003, e o Código Penal. Também trata de agentes públicos que facilitem a entrada de telefones e o acesso de presos a eles. A votação foi simbólica, sem registro de voto de cada senador. O Senado aprovou o substitutivo com supressões e ajustes de redação, depois aprovou a redação final, e agora vai à sanção."
    },
    "glossario": [
     {
@@ -1681,7 +1682,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "99d2e5d143d7a08632ea8fab3f273211"
+   "hash": "0db912567c73d3264ddf1544f7db9719"
   },
   {
    "id": "senado:171596",
@@ -1734,19 +1735,44 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
-    "titulo": "Falsificar bebidas e suplementos pode virar crime hediondo",
-    "abertura": "Ter embalagens ou equipamentos para falsificar bebida ou suplemento pode virar crime, com pena mais alta. O Senado aprovou a mudança e a enviou à Câmara dos Deputados.",
-    "detalhes": "A mudança inclui bebidas e suplementos no crime de falsificar alimentos, previsto no artigo 272 do Código Penal. Se a falsificação causar morte ou lesão corporal grave, a pena sobe, e o crime entra na lista de crimes hediondos. A votação foi simbólica, sem placar, e aprovou o substitutivo (Emenda nº 12) e a Emenda nº 9. Como o Senado aprovou, o caso segue para a Câmara dos Deputados."
+    "titulo": "Ter embalagens ou outros artefatos para falsificar alimentos e bebidas pode virar crime",
+    "abertura": "Quem tiver embalagens ou outros artefatos para falsificar alimentos, bebidas ou suplementos poderá responder por crime, com pena maior se alguém morrer ou se ferir gravemente. O Senado aprovou o texto e ele segue para a Câmara dos Deputados.",
+    "detalhes": "O texto cria o crime de posse desses artefatos e inclui bebidas e suplementos alimentares no art. 272 do Código Penal, que trata de falsificação. Também cria uma qualificadora para casos de morte ou lesão corporal grave ou gravíssima, que aumenta a pena, e inclui esse crime na lista de crimes hediondos, que têm punição mais dura. Foi votação simbólica, sem registro do voto de cada senador. Os senadores aprovaram um texto substitutivo, que troca o original, e a Emenda nº 9, além de aprovarem o pedido de urgência."
    },
    "glossario": [
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "qualificadora",
+     "explicacao": "Situação que aumenta a pena de um crime.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "crimes hediondos",
+     "explicacao": "Crimes que a lei considera muito graves, com punição mais dura.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
+    },
+    {
+     "termo": "texto substitutivo",
+     "explicacao": "Texto novo que toma o lugar do original.",
+     "fonte": "ia"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1763,14 +1789,9 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
     }
    ],
-   "hash": "9446f5b175dcf4b3480f96c3f980f57a"
+   "hash": "b990811da35acd1fafbf9a49648ad01b"
   },
   {
    "id": "senado:173510",
