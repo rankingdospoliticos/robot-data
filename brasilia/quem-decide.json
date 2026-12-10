@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T15:26:24.861Z",
+ "geradoEm": "2026-12-10T18:46:44.966Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -6316,16 +6316,60 @@
   }
  ],
  "relatores": {
-  "PEC 26/2026 Senado": {
+  "PDL 235/2025 Senado": {
    "casa": "Senado",
-   "orgao": "PLEN",
+   "orgao": "CRE",
    "relator": {
-    "chave": "senado:6336",
-    "nome": "Camilo Santana",
-    "partido": "PT",
-    "uf": "CE"
+    "chave": "senado:5917",
+    "nome": "Fernando Dueire",
+    "partido": "PSD",
+    "uf": "PE"
    },
-   "desde": "2026-12-09"
+   "desde": "2026-12-07"
+  },
+  "PDL 366/2025 Senado": {
+   "casa": "Senado",
+   "orgao": "CRE",
+   "relator": {
+    "chave": "senado:5793",
+    "nome": "Dr. Hiran",
+    "partido": "PP",
+    "uf": "RR"
+   },
+   "desde": "2026-12-07"
+  },
+  "PDL 557/2026 Senado": {
+   "casa": "Senado",
+   "orgao": "CRE",
+   "relator": {
+    "chave": "senado:6341",
+    "nome": "Hamilton Mourão",
+    "partido": "REPUBLICANOS",
+    "uf": "RS"
+   },
+   "desde": "2026-11-23"
+  },
+  "PDL 756/2025 Senado": {
+   "casa": "Senado",
+   "orgao": "CRE",
+   "relator": {
+    "chave": "senado:5977",
+    "nome": "Leany Lemos",
+    "partido": "PSB",
+    "uf": "DF"
+   },
+   "desde": "2026-12-07"
+  },
+  "PL 1455/2022 Senado": {
+   "casa": "Senado",
+   "orgao": "CRE",
+   "relator": {
+    "chave": "senado:1186",
+    "nome": "Luis Carlos Heinze",
+    "partido": "PP",
+    "uf": "RS"
+   },
+   "desde": "2025-02-27"
   },
   "PL 1922/2022 Câmara": {
    "casa": "Câmara",
@@ -6436,6 +6480,17 @@
     "uf": "CE"
    },
    "reuniao": "2026-12-10"
+  },
+  "PL 5017/2019 Senado": {
+   "casa": "Senado",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "senado:5422",
+    "nome": "Marcos Rogério",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "desde": "2026-12-10"
   },
   "PL 5389/2019 Câmara": {
    "casa": "Câmara",
@@ -6563,7 +6618,7 @@
   },
   "relatores": {
    "camara": "2026-12-10T15:26:24.861Z",
-   "senado": "2026-12-10T15:26:24.861Z"
+   "senado": "2026-12-10T18:46:44.966Z"
   }
  }
 }
