@@ -77,8 +77,14 @@ export function votacaoPrincipal(vs: VotacaoCamara[]): { v: VotacaoCamara; decis
   return qualquer ? { v: qualquer, decisiva: false } : null;
 }
 
+/**
+ * Rejeitar o substitutivo ou as emendas da outra Casa não derruba a proposta: a Casa fica com o texto que ela
+ * mesma aprovou e a proposta segue (em geral, para a sanção). Sem selo, para "Rejeitado" não dizer o contrário.
+ */
+const RE_REJEITA_A_OUTRA_CASA = /^Rejeitad[oa]s?,?\s(?:[^,]*,\s)?(?:o|a|os|as)\s(?:Substitutivo|Emendas?)\s(?:do|da)\s(?:Senado|C[âa]mara)/i;
+
 function resultadoDe(v: VotacaoCamara, decisiva: boolean): Resultado {
-  if (!decisiva) return "outro";
+  if (!decisiva || RE_REJEITA_A_OUTRA_CASA.test(v.descricao)) return "outro";
   if (v.aprovacao === 1 || /^Aprovad/i.test(v.descricao)) return "aprovado";
   if (v.aprovacao === 0 || /^Rejeitad/i.test(v.descricao)) return "rejeitado";
   return "outro";
@@ -193,6 +199,7 @@ export type GrupoSenado = {
 
 export function resultadoDoTexto(t: string): Resultado {
   if (/^(Aprovad|Mantid)/i.test(t.trim())) return "aprovado";
+  if (RE_REJEITA_A_OUTRA_CASA.test(t.trim())) return "outro";
   if (/^Rejeitad/i.test(t.trim())) return "rejeitado";
   return "outro";
 }
