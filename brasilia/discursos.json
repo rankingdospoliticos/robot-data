@@ -1,11 +1,299 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-08T21:56:01.980Z",
+ "geradoEm": "2026-12-10T00:53:38.093Z",
  "periodo": {
-  "inicio": "2026-10-10",
-  "fim": "2026-12-08"
+  "inicio": "2026-10-11",
+  "fim": "2026-12-09"
  },
  "discursos": [
+  {
+   "id": "camara:160575:2026-12-04T12:32",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:32",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Como líder",
+   "resumo": "A Deputada destacou realizações do Governo Lula, como a redução do desemprego, do desmatamento e a saída do Brasil do Mapa da Fome, e parabenizou a Deputada Laura Carneiro pela defesa da primeira infância. Criticou, ainda, a extrema direita e o candidato derrotado nas eleições presidenciais, que…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220672:2026-12-04T12:32",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:32",
+   "parlamentar": {
+    "chave": "camara:220672",
+    "nome": "Henderson Pinto",
+    "partido": "UNIÃO",
+    "uf": "PA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado parabenizou a Deputada Amanda Gentil pelo seu parecer sobre a Proposta de Emenda à Constituição nº 34, de 2024, que altera a Constituição Federal para incluir a primeira infância como beneficiária de direitos e garantias. Alertou para a gravidade das queimadas em Santarém (PA) e defendeu…",
+   "temas": [
+    "ambiente"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73692:2026-12-04T12:32",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:32",
+   "parlamentar": {
+    "chave": "camara:73692",
+    "nome": "Osmar Terra",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado registrou agradecimento aos consultores Fábio e Luiz, pela ajuda no trabalho e pela importância na aprovação do texto da Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no texto constitucional. Destacou, ainda, a…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-04T12:28",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:28",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou favoravelmente a base de apoio político do Governo, a Maioria Parlamentar e a Federação Brasil da Esperança na votação, em segundo turno, da Proposta de Emenda à Constituição nº 34, de 2024, que altera a Constituição Federal para incluir a primeira infância como beneficiária de…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204495:2026-12-04T12:28",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:28",
+   "parlamentar": {
+    "chave": "camara:204495",
+    "nome": "Airton Faleiro",
+    "partido": "PT",
+    "uf": "PA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado destacou a visita de uma comitiva ministerial a Santarém (PA) e as medidas adotadas pelo Governo Federal em socorro à população afetada pelas queimadas e pela escassez de água e alimentos. Ressaltou o compromisso do Ministro da Justiça com o aumento do efetivo policial e o endurecimento…",
+   "temas": [
+    "ambiente"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220707:2026-12-04T12:16",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:16",
+   "parlamentar": {
+    "chave": "camara:220707",
+    "nome": "Amanda Gentil",
+    "partido": "PP",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada manifestou-se sobre a aprovação da Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional, destacando que a proposta representa um compromisso constitucional que ultrapassa governos, partidos e…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:156190:2026-12-04T12:08",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:08",
+   "parlamentar": {
+    "chave": "camara:156190",
+    "nome": "Marcel van Hattem",
+    "partido": "NOVO",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado relatou que foi processado pelo ex-Ministro Carlos Lupi após manifestação em rede social na qual afirmou que Lupi tinha conhecimento e foi inerte quanto ao roubo de aposentados do INSS. Informou que a Procuradoria-Geral da República decidiu não dar prosseguimento ao caso e que o Ministro…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204374:2026-12-04T12:08",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:08",
+   "parlamentar": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação em segundo turno da Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional, destacando que a previsão constitucional garante orçamento e, consequentemente, os…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-04T12:04",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:04",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional. Além disso, manifestou que o Plano Clima prevê ações de incentivo de maior renda na agricultura familiar e…",
+   "temas": [
+    "agro"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73692:2026-12-04T12:04",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "12:04",
+   "parlamentar": {
+    "chave": "camara:73692",
+    "nome": "Osmar Terra",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204374:2026-12-04T11:56",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "11:56",
+   "parlamentar": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "tipo": "Como líder",
+   "resumo": "A Deputada ratificou pedido para que a Câmara dos Deputados assuma a defesa dos Parlamentares, como já estaria fazendo o Presidente do Congresso, Senador Davi Alcolumbre, e pediu providências do Presidente da Casa em favor do Deputado Marcel van Hattem. Criticou a situação econômica, apontando a…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:156190:2026-12-04T11:44",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "11:44",
+   "parlamentar": {
+    "chave": "camara:156190",
+    "nome": "Marcel van Hattem",
+    "partido": "NOVO",
+    "uf": "RS"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado anunciou o voto favorável do Partido Novo à Proposta de Emenda à Constituição nº 34, de 2024, que coloca as políticas de primeira infância na Constituição, mas criticou o excesso de temas incluídos na Constituição e defendeu um texto constitucional mais enxuto e objetivo. m seguida…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-04T11:40",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "11:40",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado defendeu a aprovação da Proposta de Emenda à Constituição nº 34, de 2024, que coloca as políticas de primeira infância na Constituição, ao destacar que as crianças são sujeitos de direitos desde o nascimento e que a primeira infância precisava de reconhecimento explícito na Constituição…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220707:2026-12-04T11:28",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "11:28",
+   "parlamentar": {
+    "chave": "camara:220707",
+    "nome": "Amanda Gentil",
+    "partido": "PP",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação da Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional. Na oportunidade, ressaltou o trabalho da Comissão Especial na elaboração do texto destinado a assegurar…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73692:2026-12-04T11:28",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "11:28",
+   "parlamentar": {
+    "chave": "camara:73692",
+    "nome": "Osmar Terra",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado afirmou ser importante a discussão e aprovação da Proposta de Emenda à Constituição nº 34, de 2024, que coloca as políticas de primeira infância na Constituição, agradeceu o trabalho da Relatora Deputada Amanda Gentil e defendeu a centralidade dos programas de acompanhamento em casa, como…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220687:2026-12-04T11:24",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "11:24",
+   "parlamentar": {
+    "chave": "camara:220687",
+    "nome": "Márcio Honaiser",
+    "partido": "SOLIDARIEDADE",
+    "uf": "MA"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado celebrou a aprovação da Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional. Em seguida, apresentou um balanço do mandato, com destaque para a defesa dos direitos das pessoas com deficiência, o…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
   {
    "id": "camara:73692:2026-12-04T11:16",
    "casa": "Câmara",
@@ -18,9 +306,63 @@
     "uf": "RS"
    },
    "tipo": "Pela ordem",
-   "resumo": "O Deputado explicou que o kit obstrução do Partido Liberal (PL) expressava a insatisfação do partido com a deliberação de matérias relevantes em sessões com baixa presença parlamentar. Contudo, defendeu que a Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como…",
+   "resumo": "O Deputado discutiu a Proposta de Emenda à Constituição nº 34, de 2024, que inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional. Na oportunidade, explicou que o kit obstrução do Partido Liberal (PL) expressava a insatisfação do partido com a deliberação de…",
    "temas": [
     "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220543:2026-12-04T10:00",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "10:00",
+   "parlamentar": {
+    "chave": "camara:220543",
+    "nome": "Ricardo Ayres",
+    "partido": "REPUBLICANOS",
+    "uf": "TO"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "O Deputado destacou a promulgação da Proposta de Emenda à Constituição nº 18, de 2025, conhecida como PEC da Segurança Pública, que incorpora o Sistema Único de Segurança Pública (Susp) à Constituição Federal e estabelece a cooperação entre União, Estados, Distrito Federal e Municípios no combate ao…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220588:2026-12-04T10:00",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "10:00",
+   "parlamentar": {
+    "chave": "camara:220588",
+    "nome": "Roberto Duarte",
+    "partido": "REPUBLICANOS",
+    "uf": "AC"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "O Deputado criticou as disputas internas no Partido dos Trabalhadores (PT) e entre partidos aliados ao Governo Federal, apontando divergências sobre a política econômica, a composição ministerial e o espaço das legendas na administração do presidente Luiz Inácio Lula da Silva. Além disso, questionou…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220686:2026-12-04T10:00",
+   "casa": "Câmara",
+   "data": "2026-12-04",
+   "hora": "10:00",
+   "parlamentar": {
+    "chave": "camara:220686",
+    "nome": "Duarte Jr.",
+    "partido": "AVANTE",
+    "uf": "MA"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "O Deputado criticou as disputas internas no Partido dos Trabalhadores (PT) e entre partidos aliados ao Governo Federal, apontando divergências sobre a política econômica, a composição ministerial e o espaço das legendas na administração do presidente Luiz Inácio Lula da Silva. Além disso, questionou…",
+   "temas": [
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=5%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -469,6 +811,510 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado orientou a bancada na votação da Subemenda Substitutiva do Prpjeto de Lei nº 4.675, de 2025, que dispõe sobre as big techs e os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204374:2026-12-03T16:36",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:36",
+   "parlamentar": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-03T16:36",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:36",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-03T16:32",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:32",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204374:2026-12-03T16:32",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:32",
+   "parlamentar": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-03T16:32",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:32",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220700:2026-12-03T16:32",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:32",
+   "parlamentar": {
+    "chave": "camara:220700",
+    "nome": "Florentino Neto",
+    "partido": "PT",
+    "uf": "PI"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-03T16:28",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:28",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-03T16:24",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:24",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:157130:2026-12-03T16:20",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:20",
+   "parlamentar": {
+    "chave": "camara:157130",
+    "nome": "Túlio Gadêlha",
+    "partido": "PSD",
+    "uf": "PE"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da subemenda substitutiva global oferecida ao Projeto de Lei nº 4.675, de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74400:2026-12-03T16:12",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:12",
+   "parlamentar": {
+    "chave": "camara:74400",
+    "nome": "Paulo Pimenta",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado destacou a importância da promulgação da PEC da Segurança Pública, afirmando que a Constituição de 1988 havia limitado a participação da União em ações integradas com os Estados nessa área, lacuna que a PEC preenche ao permitir atuação complementar e integrada do Governo Federal no…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178927:2026-12-03T16:08",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:08",
+   "parlamentar": {
+    "chave": "camara:178927",
+    "nome": "Aliel Machado",
+    "partido": "PV",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado afirmou que o projeto, em apreciação, protege pequenos empreendedores contra atos anticoncorrenciais ao focar empresas com faturamento de 5 bilhões de reais no Brasil e 50 bilhões internacionalmente. Também esclareceu que a designação permite fiscalização sem obrigação automática e que…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74400:2026-12-03T16:08",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:08",
+   "parlamentar": {
+    "chave": "camara:74400",
+    "nome": "Paulo Pimenta",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de adiamento da votação do Projeto de Lei nº 4.675,de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-03T16:04",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:04",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação, por uma sessão, do Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204436:2026-12-03T16:04",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:04",
+   "parlamentar": {
+    "chave": "camara:204436",
+    "nome": "Isnaldo Bulhões Jr.",
+    "partido": "MDB",
+    "uf": "AL"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de adiamento da votação do Projeto de Lei nº 4.675,de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-03T16:04",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:04",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de adiamento da votação do Projeto de Lei nº 4.675,de 2025, que altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-03T16:04",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "16:04",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Requerimento de adiamento da votação, por uma sessão, do Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:157130:2026-12-03T15:56",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:56",
+   "parlamentar": {
+    "chave": "camara:157130",
+    "nome": "Túlio Gadêlha",
+    "partido": "PSD",
+    "uf": "PE"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou contrariamente a votação do Requerimento de adiamento da votação, por uma sessão, do Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178927:2026-12-03T15:52",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:52",
+   "parlamentar": {
+    "chave": "camara:178927",
+    "nome": "Aliel Machado",
+    "partido": "PV",
+    "uf": "PR"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado realizou a leitura do parecer às Emendas de Plenário apresentadas ao Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-03T15:52",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:52",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação do Requerimento de adiamento da votação, por uma sessão, do Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220700:2026-12-03T15:48",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:48",
+   "parlamentar": {
+    "chave": "camara:220700",
+    "nome": "Florentino Neto",
+    "partido": "PT",
+    "uf": "PI"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178927:2026-12-03T15:44",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:44",
+   "parlamentar": {
+    "chave": "camara:178927",
+    "nome": "Aliel Machado",
+    "partido": "PV",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado parabenizou o Deputado Kim Kataguiri pela qualidade do debate técnico e, em seguida, apontou uma diferença fundamental entre o Digital Markets Act (DMA) e a proposta do relatório brasileiro: enquanto o DMA vincula a designação diretamente à obrigação, a proposta brasileira separa essas…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-03T15:44",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:44",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-03T15:40",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:40",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Discussão",
+   "resumo": "A Deputada discutiu o Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178927:2026-12-03T15:32",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:32",
+   "parlamentar": {
+    "chave": "camara:178927",
+    "nome": "Aliel Machado",
+    "partido": "PV",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado manifestou apoio ao Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178881:2026-12-03T15:24",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:24",
+   "parlamentar": {
+    "chave": "camara:178881",
+    "nome": "Aluisio Mendes",
+    "partido": "REPUBLICANOS",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado destacou a promulgação naquele dia da Proposta de Emenda à Constituição (PEC) nº 18, de 2025, conhecida como a PEC da Segurança Pública, cujo objetivo é dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública. Qualificou a…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204387:2026-12-03T15:24",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:24",
+   "parlamentar": {
+    "chave": "camara:204387",
+    "nome": "Sargento Fahur",
+    "partido": "PL",
+    "uf": "PR"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado criticou o Projeto de Lei nº 4.675, de 2025, que trata da regulação dos mercados digitais e das big techs, afirmando que o projeto amplia o poder de intervenção do Estado e do Conselho Administrativo de Defesa Econômica (Cade) sobre as plataformas, cria regulação preventiva, permite novas…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-03T15:16",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:16",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Representante do partido",
+   "resumo": "O Deputado manifestou-se contrariamente ao Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=4%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-03T15:12",
+   "casa": "Câmara",
+   "data": "2026-12-03",
+   "hora": "15:12",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei nº 4.675, de 2025, que dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais…",
    "temas": [
     "economia"
    ],
@@ -10271,886 +11117,6 @@
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
-   "id": "camara:220529:2026-11-18T17:00",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "17:00",
-   "parlamentar": {
-    "chave": "camara:220529",
-    "nome": "Gilson Daniel",
-    "partido": "PODE",
-    "uf": "ES"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado registrou a presença do Vereador Ivan Soares, de Ecoporanga, no norte do Espírito Santo. Destacou seu trabalho como Vereador e servidor público da saúde e afirmou que está em Brasília (DF) em busca de recursos para o Município. Mencionou recursos destinados ao hospital e a chegada de…",
-   "temas": [
-    "saude"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204486:2026-11-18T16:56",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:56",
-   "parlamentar": {
-    "chave": "camara:204486",
-    "nome": "Mauro Benevides Filho",
-    "partido": "UNIÃO",
-    "uf": "CE"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado esclareceu o Projeto de Lei Complementar nº 299, de 2026. que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico, afirmando que não está sendo…",
-   "temas": [
-    "contas"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220574:2026-11-18T16:56",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:56",
-   "parlamentar": {
-    "chave": "camara:220574",
-    "nome": "Cabo Gilberto Silva",
-    "partido": "PL",
-    "uf": "PB"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado criticou as promessas de campanha de Lula, afirmando que houve estelionato eleitoral e crimes eleitorais. Além disso, sustentou que, se as instituições funcionassem, a chapa Lula seria cassada. Também acusou Lula de ter prometido cortar gastos, mas ter cortado R$ 10 bilhões do SUS…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220529:2026-11-18T16:52",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:52",
-   "parlamentar": {
-    "chave": "camara:220529",
-    "nome": "Gilson Daniel",
-    "partido": "PODE",
-    "uf": "ES"
-   },
-   "tipo": "Discussão",
-   "resumo": "O Deputado discutiu o Projeto de Resolução nº 25, de 2026, que instituiu o selo Câmara de Respeito à Voz do Cidadão, com o objetivo de reconhecer e incentivar iniciativas de fortalecimento das ouvidorias, da transparência e da participação popular. Explicou que a distinção será concedida anualmente…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:178966:2026-11-18T16:48",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:48",
-   "parlamentar": {
-    "chave": "camara:178966",
-    "nome": "Geovania de Sá",
-    "partido": "REPUBLICANOS",
-    "uf": "SC"
-   },
-   "tipo": "Parecer",
-   "resumo": "A Deputada proferiu parecer ao Projeto de Resolução nº 25, de 2026, que institui, no âmbito da Câmara dos Deputados o “Selo Câmara de Respeito à Voz do Cidadão”. Ressaltou a importância da iniciativa para a valorização das ouvidorias, o fortalecimento da democracia participativa e o aprimoramento do…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:74161:2026-11-18T16:44",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:44",
-   "parlamentar": {
-    "chave": "camara:74161",
-    "nome": "Reginaldo Lopes",
-    "partido": "PT",
-    "uf": "MG"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado celebrou os 15 anos da Lei de Acesso à Informação Pública, oriunda de proposição de sua autoria, o Projeto de Lei nº 219, de 2003, que regulamenta o inciso XXXIII do art. 5º da Constituição Federal, dispondo sobre prestação de informações detidas pelos órgãos da Administração Pública. Na…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:178887:2026-11-18T16:40",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:40",
-   "parlamentar": {
-    "chave": "camara:178887",
-    "nome": "Rubens Pereira Júnior",
-    "partido": "PT",
-    "uf": "MA"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado orientou a bancada na votação do substitutivo ao Projeto de Decreto Legislativo nº 756, de 2025, que aprova o texto do Tratado de Assistência Jurídica Mútua em Matéria Penal entre a República Federativa do Brasil e o Japão, assinado em Tóquio, em 25 de janeiro de 2024. Em seguida…",
-   "temas": [
-    "mundo"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220561:2026-11-18T16:36",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:36",
-   "parlamentar": {
-    "chave": "camara:220561",
-    "nome": "Delegada Katarina",
-    "partido": "PSD",
-    "uf": "SE"
-   },
-   "tipo": "Parecer",
-   "resumo": "A Deputada realizou a leitura do parecer ao Projeto de Decreto Legislativo nº 756, de 2025, que aprova o texto do Tratado de Assistência Jurídica Mútua em Matéria Penal entre a República Federativa do Brasil e o Japão, assinado em Tóquio, em 25 de janeiro de 2024. Na oportunidade, ressaltou a…",
-   "temas": [
-    "seguranca"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220606:2026-11-18T16:32",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:32",
-   "parlamentar": {
-    "chave": "camara:220606",
-    "nome": "Reimont",
-    "partido": "PT",
-    "uf": "RJ"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado defendeu a convocação dos aprovados em concursos públicos integrantes dos cadastros de reserva das unidades de pesquisa do Ministério de Ciência, Tecnologia e Inovação, com destaque para as sete instituições situadas no Rio de Janeiro (RJ). Além disso, ressaltou a importância do Dia da…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:178887:2026-11-18T16:28",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:28",
-   "parlamentar": {
-    "chave": "camara:178887",
-    "nome": "Rubens Pereira Júnior",
-    "partido": "PT",
-    "uf": "MA"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado destacou as medidas da nova Lei do Microempreendedor Individual (MEI), como o aumento do teto de faturamento, o perdão de dívidas e a criação do Pix MEI, que prevê investimentos de até 5 mil reais. Por fim, anunciou o lançamento do portal pixdomei.com.br para auxiliar os…",
-   "temas": [
-    "economia"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220646:2026-11-18T16:24",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:24",
-   "parlamentar": {
-    "chave": "camara:220646",
-    "nome": "Felipe Becari",
-    "partido": "PODE",
-    "uf": "SP"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado celebrou a aprovação do Projeto de Lei nº 2.475, de 2025, que altera a Lei nº 8.072, de 1990 (Lei dos Crimes Hediondos), para tornar hediondo o crime de maus-tratos aos animais, quando do evento criminoso resultar a morte do animal. Na oportunidade, defendeu o aumento das penas e a…",
-   "temas": [
-    "seguranca"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220594:2026-11-18T16:20",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:20",
-   "parlamentar": {
-    "chave": "camara:220594",
-    "nome": "Coronel Assis",
-    "partido": "PL",
-    "uf": "MT"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado apontou supostas irregularidades em financiamentos rurais que envolveriam 256 bilhões de reais, criticou a falta de fiscalização por parte do Governo Lula e cobrou esclarecimentos sobre os beneficiários dos recursos. Por fim, defendeu a criação de uma Comissão Parlamentar Mista de…",
-   "temas": [
-    "agro"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220561:2026-11-18T16:16",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:16",
-   "parlamentar": {
-    "chave": "camara:220561",
-    "nome": "Delegada Katarina",
-    "partido": "PSD",
-    "uf": "SE"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "A Deputada homenageou os conselheiros tutelares pelo trabalho na defesa dos direitos das crianças e dos adolescentes e defendeu a valorização desses profissionais e o fortalecimento dos conselhos tutelares. Além disso, celebrou a realização do Pré-Caju, em Aracaju (SE), ressaltou a participação de…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:191923:2026-11-18T16:12",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:12",
-   "parlamentar": {
-    "chave": "camara:191923",
-    "nome": "Flávio Nogueira",
-    "partido": "PT",
-    "uf": "PI"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado destacou o rápido envelhecimento da população brasileira e o desafio de preparar o País para o aumento da expectativa de vida e a redução da natalidade. Alertou que a proporção de idosos crescerá significativamente nas próximas décadas, o que exigirá mudanças não apenas na Previdência…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204455:2026-11-18T16:08",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:08",
-   "parlamentar": {
-    "chave": "camara:204455",
-    "nome": "Luiz Lima",
-    "partido": "NOVO",
-    "uf": "RJ"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado informou que o Partido Novo (NOVO) contará com dez Deputados Federais na legislatura de 2027 a 2031 e anunciou que o partido se torna o primeiro de oposição a indicar o seu candidato à Presidência da Câmara dos Deputados, o Deputado Paulo Martins. Afirmou que o candidato representará a…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:98148:2026-11-18T16:08",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:08",
-   "parlamentar": {
-    "chave": "camara:98148",
-    "nome": "Cobalchini",
-    "partido": "MDB",
-    "uf": "SC"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado relatou que os projetos de duplicação das rodovias BR-282 e BR-470, em Santa Catarina, encontram-se praticamente em fase de conclusão, mas que o Superintendente do Departamento Nacional de Infraestrutura de Transportes (DNIT) no Estado informou ter recebido ordem de paralisação de ambos…",
-   "temas": [
-    "cidades"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:178970:2026-11-18T16:04",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:04",
-   "parlamentar": {
-    "chave": "camara:178970",
-    "nome": "João Daniel",
-    "partido": "PT",
-    "uf": "SE"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado afirmou não ser verdade que a Presidenta do Banco do Brasil (BB), Tarciana Paula Gomes Medeiros, teria afirmado que o agronegócio é sonegador, esclarecendo que o banco declarou que menos de 10% do setor praticou sonegação de forma proposital. Por fim, defendeu que a Presidenta do BB não…",
-   "temas": [
-    "agro"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:74060:2026-11-18T16:04",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:04",
-   "parlamentar": {
-    "chave": "camara:74060",
-    "nome": "Daniel Almeida",
-    "partido": "PCdoB",
-    "uf": "BA"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado afirmou que o 20 de novembro, Dia Nacional de Zumbi e da Consciência Negra, lembra os 350 anos de escravidão no Brasil e homenageia Zumbi dos Palmares. Defendeu a reflexão sobre a luta para libertar e incluir a população negra na vida social, econômica e religiosa do País. Além disso…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220574:2026-11-18T16:00",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:00",
-   "parlamentar": {
-    "chave": "camara:220574",
-    "nome": "Cabo Gilberto Silva",
-    "partido": "PL",
-    "uf": "PB"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado afirmou que a situação econômica do País é gravíssima, apontou divisão na base governista e disse que o Presidente Lula teria cometido estelionato eleitoral e diversos crimes eleitorais. Sustentou, ainda, que a população que votou nele vai pagar a conta, com juros e correção monetária.",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:230767:2026-11-18T16:00",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "16:00",
-   "parlamentar": {
-    "chave": "camara:230767",
-    "nome": "Rodrigo da Zaeli",
-    "partido": "PL",
-    "uf": "MT"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado manifestou contrariedade ao arcabouço fiscal em discussão no Senado Federal, alegando que as medidas de ajuste fiscal não representam corte nas despesas da União, mas impõem perdas a Estados e Municípios. Destacou que a prorrogação do pagamento referente à Lei Kandir prejudicará os…",
-   "temas": [
-    "contas"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204528:2026-11-18T15:56",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:56",
-   "parlamentar": {
-    "chave": "camara:204528",
-    "nome": "Adriana Ventura",
-    "partido": "NOVO",
-    "uf": "SP"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "A Deputada criticou os supersalários pagos a uma elite do funcionalismo público brasileiro, afirmando que valores superiores ao teto salarial são pagos por meio de penduricalhos não aprovados em lei. Referiu-se ao Projeto de Lei Complementar nº 299, de 2026, que objetiva conferir ao Poder Executivo…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:136811:2026-11-18T15:52",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:52",
-   "parlamentar": {
-    "chave": "camara:136811",
-    "nome": "Afonso Hamm",
-    "partido": "PP",
-    "uf": "RS"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado registrou a visita, em Brasília, de lideranças municipais do Rio Grande do Sul, em especial dos Vereadores Jackson e Patricke, do Município de Santana da Boa Vista (RS), e agradeceu o apoio recebido nas últimas eleições, afirmando ter sido o Deputado Federal mais votado do partido…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204360:2026-11-18T15:52",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:52",
-   "parlamentar": {
-    "chave": "camara:204360",
-    "nome": "Silvia Cristina",
-    "partido": "PP",
-    "uf": "RO"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "A Parlamentar cobrou do Presidente da Câmara dos Deputados, Deputado Hugo Motta, o cumprimento de compromisso assumido com as bancadas de Rondônia, Roraima e Amapá de dar andamento à Proposta de Emenda à Constituição (PEC) nº 47, de 2023, que prevê a inclusão, em quadro em extinção da administração…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220574:2026-11-18T15:48",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:48",
-   "parlamentar": {
-    "chave": "camara:220574",
-    "nome": "Cabo Gilberto Silva",
-    "partido": "PL",
-    "uf": "PB"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado comemorou a aprovação, pela Comissão de Constituição e Justiça (CCJ), de um projeto de 2019 que previa a concessão de porte de arma a agentes socioeducativos e oficiais de Justiça. Destacou que a medida atendia a uma antiga reivindicação dessas categorias e defendeu que o porte de arma…",
-   "temas": [
-    "seguranca"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220606:2026-11-18T15:48",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:48",
-   "parlamentar": {
-    "chave": "camara:220606",
-    "nome": "Reimont",
-    "partido": "PT",
-    "uf": "RJ"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado citou a nota oficial do Banco do Brasil para esclarecer que 90% dos produtores rurais estão com os créditos em dia. Rejeitou a caracterização do agronegócio como caloteiro, afirmou que a Presidenta Tarciana Medeiros foi mal interpretada e destacou os investimentos do Governo no setor.",
-   "temas": [
-    "agro"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:136811:2026-11-18T15:40",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:40",
-   "parlamentar": {
-    "chave": "camara:136811",
-    "nome": "Afonso Hamm",
-    "partido": "PP",
-    "uf": "RS"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado repudiou a declaração da Presidente do Banco do Brasil que classificou os produtores rurais como \"caloteiros\", atribuindo a queda nos lucros da instituição à sua própria incompetência. Justificou o endividamento agrícola no Rio Grande do Sul pelas severas perdas climáticas e critica a…",
-   "temas": [
-    "agro"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:224333:2026-11-18T15:32",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:32",
-   "parlamentar": {
-    "chave": "camara:224333",
-    "nome": "Welter",
-    "partido": "PT",
-    "uf": "PR"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado enalteceu a presença no plenário de Fernando Nègre, primeiro Vereador negro de Marechal Cândido Rondon (PR), e de Adriano Remonti, ex-Vereador e ex-presidente da Câmara Municipal de Toledo (PR). Destacou o trabalho de ambos na militância do campo popular progressista e na defesa da…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:74041:2026-11-18T15:32",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:32",
-   "parlamentar": {
-    "chave": "camara:74041",
-    "nome": "Luiz Couto",
-    "partido": "PT",
-    "uf": "PB"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "Em discurso de despedida, o Deputado relembrou sua atuação na defesa dos direitos humanos e das populações historicamente excluídas. Também destacou encerrar o mandato com as mãos limpas e a consciência em paz, isento de corrupção, e expressou profunda gratidão pelos votos recebidos nas urnas.",
-   "temas": [],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220713:2026-11-18T15:28",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:28",
-   "parlamentar": {
-    "chave": "camara:220713",
-    "nome": "Saullo Vianna",
-    "partido": "MDB",
-    "uf": "AM"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado relatou o risco de perda de 1.300 empregos na fazenda Jayoro, em Presidente Figueiredo (AM), ante a possível descontinuidade da compra de açúcar pela Recofarma. Em solidariedade aos trabalhadores, anunciou que solicitará ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços a…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:224333:2026-11-18T15:20",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:20",
-   "parlamentar": {
-    "chave": "camara:224333",
-    "nome": "Welter",
-    "partido": "PT",
-    "uf": "PR"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado manifestou apoio ao fim da escala 6×1, à isenção do Imposto de Renda para quem ganha até 5 mil reais e ao ajuste fiscal, afirmando que os programas sociais serão ampliados e o salário mínimo corrigido. Defendeu a queda dos juros como medida essencial para reduzir a dívida pública e os…",
-   "temas": [
-    "contas"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:74856:2026-11-18T15:16",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:16",
-   "parlamentar": {
-    "chave": "camara:74856",
-    "nome": "Laura Carneiro",
-    "partido": "PSD",
-    "uf": "RJ"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "A Deputada registrou os 96 anos da Ordem dos Advogados do Brasil - OAB, destacando sua defesa da democracia. Relembrou a Lei nº 14.612, de 2023, de sua autoria, que incluiu no Estatuto da OAB a punição por assédio e discriminação contra advogadas e estagiárias com a perda da carteira profissional.",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220682:2026-11-18T15:12",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:12",
-   "parlamentar": {
-    "chave": "camara:220682",
-    "nome": "Tadeu Veneri",
-    "partido": "PT",
-    "uf": "PR"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado criticou a suspensão do julgamento no STF sobre o fim da escala 6 por 1. Segundo o Parlamentar, após o Congresso aprovar a medida, o pedido de vista do Ministro Luiz Fux configura uma chicana jurídica para engavetar o tema. Também rebateu alegações de que a redução da jornada quebraria o…",
-   "temas": [
-    "trabalho"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204441:2026-11-18T15:08",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:08",
-   "parlamentar": {
-    "chave": "camara:204441",
-    "nome": "Otoni de Paula",
-    "partido": "PSD",
-    "uf": "RJ"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado, ao comentar o Dia da Consciência Negra, afirmou que a data deve promover o reconhecimento do papel histórico e cultural do cidadão negro e o combate ao racismo estrutural, que mantém mulheres negras e pardas na base da pirâmide social. Também defendeu a reparação histórica como caminho…",
-   "temas": [
-    "direitos"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204410:2026-11-18T15:04",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:04",
-   "parlamentar": {
-    "chave": "camara:204410",
-    "nome": "Luisa Canziani",
-    "partido": "UNIÃO",
-    "uf": "PR"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "A Deputada saudou o Prefeito William, de Grandes Rios (PR), e destacou sua atuação política no Município e no Vale do Ivaí. Além disso, agradeceu pela visita a Brasília e pela parceria em iniciativas voltadas ao desenvolvimento da cidade. Também reconheceu o apoio recebido da população de Grandes…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:74848:2026-11-18T15:00",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "15:00",
-   "parlamentar": {
-    "chave": "camara:74848",
-    "nome": "Jandira Feghali",
-    "partido": "PCdoB",
-    "uf": "RJ"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "A Deputada destacou o Dia Nacional da Consciência Negra, celebrado em 20 de novembro, como data de memória, resistência e reconhecimento da contribuição da população negra para a formação do Brasil. Além disso, apontou a permanência do racismo estrutural e das desigualdades sociais, econômicas e…",
-   "temas": [
-    "direitos"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:73579:2026-11-18T14:56",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:56",
-   "parlamentar": {
-    "chave": "camara:73579",
-    "nome": "Alberto Fraga",
-    "partido": "PL",
-    "uf": "DF"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado criticou as decisões do Poder Judiciário sobre a concessão de saídas temporárias a pessoas presas. Em seguida, afirmou que, na última saída temporária, 1.453 detentos receberam o benefício e 13 não retornaram. Além disso, ressaltou que, nas oito saídas anteriores no Distrito Federal, mais…",
-   "temas": [
-    "seguranca"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:153423:2026-11-18T14:52",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:52",
-   "parlamentar": {
-    "chave": "camara:153423",
-    "nome": "Renilce Nicodemos",
-    "partido": "MDB",
-    "uf": "PA"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "A Deputada apresentou uma Proposta de Emenda à Constituição (PEC) para ampliar o Fundo de Desenvolvimento Sustentável e incluir os nove Estados da Amazônia Legal, entre eles Pará, Maranhão, Mato Grosso e Tocantins. Além disso, destacou que o Pará respondeu por cerca de 40% da economia da Região…",
-   "temas": [
-    "contas"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:160665:2026-11-18T14:52",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:52",
-   "parlamentar": {
-    "chave": "camara:160665",
-    "nome": "Augusto Coutinho",
-    "partido": "REPUBLICANOS",
-    "uf": "PE"
-   },
-   "tipo": "Pela ordem",
-   "resumo": "O Deputado lamentou a morte do cantor Claudionor Germano, aos 94 anos, no Recife (PE), e destacou sua contribuição para a música e a cultura de Pernambuco. Além disso, ressaltou a trajetória de quase oito décadas do artista na divulgação do frevo e na construção da identidade musical pernambucana…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:73579:2026-11-18T14:44",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:44",
-   "parlamentar": {
-    "chave": "camara:73579",
-    "nome": "Alberto Fraga",
-    "partido": "PL",
-    "uf": "DF"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado acusou o Banco do Brasil de irregularidades em financiamentos rurais que teriam causado prejuízo de R$ 250 bilhões. Além disso, citou casos sob investigação no Pará, em Mato Grosso e no Tocantins, incluindo propriedades rurais com registros suspeitos e avaliações questionadas. Também…",
-   "temas": [
-    "agro"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204404:2026-11-18T14:40",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:40",
-   "parlamentar": {
-    "chave": "camara:204404",
-    "nome": "Lucas Redecker",
-    "partido": "PSD",
-    "uf": "RS"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado cobrou a investigação de possíveis vínculos entre integrantes do Supremo Tribunal Federal (STF) e o Banco Master, a partir de mensagens atribuídas ao empresário Daniel Vorcaro. Além disso, manifestou preocupação com o encaminhamento de relatório da Polícia Federal à Procuradoria-Geral da…",
-   "temas": [
-    "seguranca"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220630:2026-11-18T14:36",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:36",
-   "parlamentar": {
-    "chave": "camara:220630",
-    "nome": "Pedro Aihara",
-    "partido": "PP",
-    "uf": "MG"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado comentou a aprovação do Projeto de Lei nº 4.256, de 2019, que autoriza a concessão de porte de arma aos agentes do sistema socioeducativo, esclarecendo que a medida visa garantir a segurança desses profissionais fora dos estabelecimentos onde são cumpridas as medidas de internação…",
-   "temas": [
-    "seguranca"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220654:2026-11-18T14:32",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:32",
-   "parlamentar": {
-    "chave": "camara:220654",
-    "nome": "Delegado Paulo Bilynskyj",
-    "partido": "PL",
-    "uf": "SP"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "O Deputado manifestou apoio à candidatura do Deputado Federal Luiz Philippe de Orleans e Bragança à Presidência da Câmara dos Deputados pelo Partido Liberal (PL), afirmando que ele representa os valores da Direita no Brasil. Em seguida, criticou militantes que teriam participado do \"Exército do…",
-   "temas": [
-    "estado"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204528:2026-11-18T14:20",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "14:20",
-   "parlamentar": {
-    "chave": "camara:204528",
-    "nome": "Adriana Ventura",
-    "partido": "NOVO",
-    "uf": "SP"
-   },
-   "tipo": "Breves comunicações",
-   "resumo": "A Deputada manifestou indignação com a prova do Exame Nacional do Ensino Médio (Enem) e com o Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), afirmando que o exame estaria carregado de ideologia e de militância, em vez de ser para todos os alunos e visões ideológicas…",
-   "temas": [
-    "educacao"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:204572:2026-11-18T13:55",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "13:55",
-   "parlamentar": {
-    "chave": "camara:204572",
-    "nome": "Capitão Alberto Neto",
-    "partido": "PL",
-    "uf": "AM"
-   },
-   "tipo": "Discurso encaminhado",
-   "resumo": "O Deputado criticou o Projeto de Lei Complementar nº 299, de 2026. que confere ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico, afirmando que Governo Lula não…",
-   "temas": [
-    "contas"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220543:2026-11-18T13:55",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "13:55",
-   "parlamentar": {
-    "chave": "camara:220543",
-    "nome": "Ricardo Ayres",
-    "partido": "REPUBLICANOS",
-    "uf": "TO"
-   },
-   "tipo": "Discurso encaminhado",
-   "resumo": "O Deputado registrou a aprovação do Projeto de Lei nº 3.847, de 2025, que cria o Cadastro Nacional e os Cadastros Estaduais de Protetores e Associações da Causa Animal, e do Projeto de Lei nº 4.700, de 2025, que institui o Cadastro Nacional de Protetores de Animais. Defendeu as propostas como…",
-   "temas": [
-    "ambiente"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220588:2026-11-18T13:55",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "13:55",
-   "parlamentar": {
-    "chave": "camara:220588",
-    "nome": "Roberto Duarte",
-    "partido": "REPUBLICANOS",
-    "uf": "AC"
-   },
-   "tipo": "Discurso encaminhado",
-   "resumo": "O Deputado apresentou diagnóstico sobre a deterioração da economia brasileira e criticou a ausência de responsabilidade fiscal do Governo do Presidente Luiz Inácio Lula da Silva, apontando impacto sobre empresas e famílias. Citou dados de pedidos de recuperação judicial e falências, altas na Selic…",
-   "temas": [
-    "contas"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:220686:2026-11-18T13:55",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "13:55",
-   "parlamentar": {
-    "chave": "camara:220686",
-    "nome": "Duarte Jr.",
-    "partido": "AVANTE",
-    "uf": "MA"
-   },
-   "tipo": "Discurso encaminhado",
-   "resumo": "O Deputado apresentou diagnóstico sobre a deterioração da economia brasileira e criticou a ausência de responsabilidade fiscal do Governo do Presidente Luiz Inácio Lula da Silva, apontando impacto sobre empresas e famílias. Citou dados de pedidos de recuperação judicial e falências, altas na Selic…",
-   "temas": [
-    "contas"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:178905:2026-11-18T11:21",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "11:21",
-   "parlamentar": {
-    "chave": "camara:178905",
-    "nome": "Fabio Garcia",
-    "partido": "UNIÃO",
-    "uf": "MT"
-   },
-   "tipo": "Homenagem",
-   "resumo": "O Deputado, durante a sessão solene do Congresso Nacional destinada a homenagear os 30 anos de criação da Agência Nacional de Energia Elétrica (Aneel), destacou a importância da Agência para garantir segurança jurídica, institucional e política ao setor elétrico, atraindo investimentos nacionais e…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:141391:2026-11-18T10:24",
-   "casa": "Câmara",
-   "data": "2026-11-18",
-   "hora": "10:24",
-   "parlamentar": {
-    "chave": "camara:141391",
-    "nome": "Arnaldo Jardim",
-    "partido": "CIDADANIA",
-    "uf": "SP"
-   },
-   "tipo": "Fala do presidente ou no exercício da presidência",
-   "resumo": "O Presidente declarou aberta a sessão solene do Congresso Nacional destinada a homenagear os 30 anos de criação da Agência Nacional de Energia Elétrica - Aneel. Destacou que homenagear a Aneel é reconhecer a instituição do Estado que presta bons serviços ao povo brasileiro e ao consumidor, sustenta…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=19%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
    "id": "senado:524878",
    "casa": "Senado",
    "data": "2026-11-10",
@@ -16095,7 +16061,7 @@
   }
  ],
  "leitura": {
-  "camara": "2026-12-08T21:56:01.980Z",
+  "camara": "2026-12-10T00:53:38.093Z",
   "senado": "2026-12-05T04:19:45.295Z"
  }
 }
