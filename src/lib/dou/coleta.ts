@@ -71,7 +71,8 @@ export function atoDoXml(xml: string, secaoPadrao = "DO1", maxTrecho = MAX_TRECH
     return {
       id, data, secao: espacos(at["pubname"] ?? "") || secaoPadrao, orgao: espacos(at["artcategory"] ?? ""), tipo, titulo: identifica,
       ementa: semHtml(elemento(xml, "Ementa")), trecho: cortarNaPalavra(semHtml(elemento(xml, "Texto")), maxTrecho),
-      url: /^https?:\/\/(www\.)?in\.gov\.br\//i.test(pdf) ? pdf : null,
+      // Só endereço da Imprensa Nacional (www., pesquisa. e outros subdomínios de in.gov.br).
+      url: /^https?:\/\/([\w-]+\.)*in\.gov\.br\//i.test(pdf) ? pdf : null,
     };
   } catch {
     return null;
