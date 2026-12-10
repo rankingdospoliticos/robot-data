@@ -195,11 +195,14 @@ function lerOutraCasa(v: Solto): OutraCasa | null {
   return { casa, data: d, identificacao, url: link, resultado: RESULTADOS.find((r) => r === v?.resultado) ?? "outro", resultadoTexto, destino: texto(v?.destino, 300) };
 }
 
+/** A API da Câmara às vezes troca o espaço de "nº 200" por "?" ("nº?200"). */
+const semInterrogacao = (s: string | null) => s?.replace(/(n[º°])\?(?=\d)/g, "$1 ") ?? null;
+
 export function lerPauta(p: Solto): Pauta | null {
   const id = texto(p?.id, 80), casa = CASAS.find((c) => c === p?.casa), d = data(p?.data);
   const sigla = texto(p?.sigla, 12), numero = inteiroOk(p?.numero), ano = inteiroOk(p?.ano);
-  const ementa = texto(p?.ementa), link = url(p?.url), resultadoTexto = texto(p?.resultadoTexto, 1200);
-  const tituloEmenta = texto(p?.tituloEmenta, 300) ?? ementa;
+  const ementa = semInterrogacao(texto(p?.ementa)), link = url(p?.url), resultadoTexto = texto(p?.resultadoTexto, 1200);
+  const tituloEmenta = semInterrogacao(texto(p?.tituloEmenta, 300)) ?? ementa;
   if (!id || !casa || !d || !sigla || numero == null || ano == null || !ementa || !link || !resultadoTexto || !tituloEmenta) return null;
   const etapas: Etapa[] = [];
   for (const e of lista(p?.etapas)) {

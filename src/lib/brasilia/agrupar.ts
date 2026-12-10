@@ -57,6 +57,14 @@ export function alvoDaVotacao(v: VotacaoCamara): number | null {
 const RE_TEXTO_PRINCIPAL = /^(Aprovad|Rejeitad)[oa]s?,?\s(?:[^,]*,\s)?(?:o|a)\s(Projeto|Proposta de Emenda|Medida Provis|Substitutivo|Emenda Substitutiva|Subemenda Substitutiva)/i;
 const RE_REDACAO_FINAL = /reda[çc][ãa]o final/i;
 
+/** A votação decide o texto da proposta (Câmara: "Aprovado o Projeto…"; Senado: "Votação nominal do Projeto…"), não um destaque ou requerimento. */
+export const ehTextoPrincipal = (descricao: string) =>
+  RE_TEXTO_PRINCIPAL.test(descricao.trim()) || /^Vota[çc][ãa]o nominal d[oa]s?\s(Projeto|Proposta de Emenda|Medida Provis|Substitutivo)/i.test(descricao.trim());
+
+/** Pauta em que só se votou requerimento (urgência, calendário, adiamento): não conta como decisão e não vira cartão. */
+export const soRequerimento = (p: Pick<Pauta, "resultado" | "etapas">) =>
+  p.resultado === "outro" && p.etapas.length > 0 && p.etapas.every((e) => tipoDeVotacao(e.descricao) === "procedimento");
+
 export type GrupoCamara = {
   proposicaoId: number;
   /** Ordem cronológica. Ruído fica de fora; procedimento entra como etapa. */
@@ -227,6 +235,8 @@ export function agruparSenado(itens: ItemSenado[]): GrupoSenado[] {
       destino = p.destino ?? destino;
     }
     if (!etapas.length) continue;
+    // Só requerimento (urgência, calendário especial): sem votação do conteúdo não vira pauta, como na Câmara.
+    if (!materia && etapas.every((e) => tipoDeVotacao(e.descricao) === "procedimento")) continue;
     // Sem "Resultado da matéria" (ex.: votação por partes), vale a última etapa ("...: Aprovada a redação final.").
     const resultadoTexto = materia?.resultadoMateria ?? etapas[etapas.length - 1]!.descricao;
     const frase = materia ? resultadoTexto : resultadoTexto.split(": ").pop()!;

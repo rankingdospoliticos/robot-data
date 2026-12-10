@@ -37,7 +37,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
-  PRINCIPAIS, agruparCamara, agruparSenado, placarDosVotos, tipoDeVotacao, ordenarPautas,
+  PRINCIPAIS, agruparCamara, agruparSenado, placarDosVotos, tipoDeVotacao, ordenarPautas, soRequerimento,
   type ItemSenado, type PropCamara, type VotacaoCamara,
 } from "../../src/lib/brasilia/agrupar.ts";
 import { pedidoDaDecisao, temasDaResposta, URL_JEV } from "../../src/lib/brasilia/assunto-jev.ts";
@@ -327,9 +327,10 @@ titulo
 - Proibido no título: sigla (PL, PEC, MP, ADI...), número de lei ou de processo, "nº", as palavras "projeto", "proposta", "texto" e "matéria", o nome de quem votou e verbos de tramitação ("avança", "aprova", "passa na Câmara").
 - Verbo no presente. Exemplos do TOM (não copie o conteúdo): "Governo recebe R$ 300 milhões extras para socorrer cidades em emergência"; "Escolas poderão mudar o calendário por causa da Copa".
 - Decisão sobre uma lei de um estado ou de uma cidade: diga qual estado ou cidade. Nunca generalize para o país.
+- Título e abertura falam do MESMO efeito principal. Se a proposta tem vários efeitos, o título escolhe o de maior alcance para o cidadão (quem é atingido e quanto), e a abertura começa por esse mesmo efeito, só depois cita os outros. Nunca ponha um efeito no título e outro, diferente, na primeira frase da abertura.
 
 abertura (no máximo 2 frases e 45 palavras)
-- Primeira frase: o efeito prático que mais pesa para o cidadão, o centro do assunto, sem repetir o título com outras palavras. Quando os dados mostram impostos, benefícios fiscais, gasto público, dívida, custo do Estado, burocracia ou regras para trabalhar ou para empreender, esse efeito vem primeiro.
+- Primeira frase: o MESMO efeito principal do título, sem repetir o título com outras palavras e acrescentando o que ele não coube. É o efeito prático que mais pesa para o cidadão, o centro do assunto. Quando os dados mostram impostos, benefícios fiscais, gasto público, dívida, custo do Estado, burocracia ou regras para trabalhar ou para empreender, esse efeito vem primeiro (e então é o do título também). Outros efeitos da proposta só aparecem depois, na segunda frase ou nos detalhes.
 - Segunda frase: quem decidiu, o que decidiu e o próximo passo, se os dados disserem (sanção, a outra Casa, promulgação).
 - Na abertura não cite data, número de proposta, forma de votação, relator nem etapa interna.
 
@@ -959,7 +960,8 @@ async function main() {
 
   // Junta ao que já havia: fonte que falhou não apaga nada dela; o dado novo vence pelo id.
   const novas = await emLotes([...(cam.valor ?? []), ...(sen.valor ?? [])], IA_PARALELO, (b) => didatica(b, pautasAntes));
-  const juntas = juntarPorId(pautasAntigas, novas, INICIO_HISTORICO);
+  // Cartão antigo só de requerimento (gravado antes da regra de 10/12/2026) sai também do histórico.
+  const juntas = juntarPorId(pautasAntigas, novas, INICIO_HISTORICO).filter((p) => !soRequerimento(p));
   const pautas = ordenarPautas(sen.estado === "ok" ? await completarLigacoes(juntas) : juntas);
   // Proposta votada nas duas Casas: o site mostra uma pauta só (`lerSemana`), então a semana leva junto a
   // pauta da outra Casa, mesmo mais velha que os 7 dias, para o cartão sair completo.
