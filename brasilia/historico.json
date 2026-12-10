@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T15:06:10.875Z",
+ "geradoEm": "2026-12-10T17:02:02.455Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -12,6 +12,125 @@
   "fim": "2026-12-10"
  },
  "pautas": [
+  {
+   "id": "senado:176820",
+   "casa": "Senado",
+   "data": "2026-12-10",
+   "sigla": "PEC",
+   "numero": 26,
+   "ano": 2026,
+   "identificacao": "PEC 26/2026",
+   "tipo": "Proposta de Emenda à Constituição",
+   "apelido": "PEC do ajuste fiscal",
+   "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bb67ec5a-5da8-4d0b-8089-faa7d8b5b24d",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a proposta, em segundo turno, nos termos do Parecer da Comissão Diretora, com adequação redacional.",
+   "destino": "A matéria vai à Câmara dos Deputados.",
+   "placar": {
+    "sim": 66,
+    "nao": 8,
+    "abstencao": 0
+   },
+   "etapas": [
+    {
+     "data": "2026-12-09",
+     "descricao": "Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-09",
+     "descricao": "Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta: Aprovado o requerimento",
+     "placar": {
+      "sim": 52,
+      "nao": 23,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovada a Emenda nº 4 (Substitutivo), com adequações redacionais, em primeiro turno. Ficam prejudicadas a proposta e as demais emendas.",
+     "placar": {
+      "sim": 68,
+      "nao": 7,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovada a proposta, em segundo turno, nos termos do Parecer da Comissão Diretora, com adequação redacional.",
+     "placar": {
+      "sim": 66,
+      "nao": 8,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Parecer nº 273, de 2026 - PLEN-SF, da Comissão Diretora: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": true
+   },
+   "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
+   "texto": {
+    "titulo": "Gastos públicos poderão ser contidos quando a dívida crescer",
+    "abertura": "Quando a dívida pública crescer, o governo poderá conter despesas, pela chamada PEC do ajuste fiscal. O Senado aprovou a proposta em dois turnos, por 66 a 8 no segundo, e ela vai à Câmara dos Deputados.",
+    "detalhes": "A proposta cria um Conselho Federal de Governança Fiscal e um Fundo de Investimentos Estruturantes da União. Também institui contribuição de intervenção no domínio econômico sobre serviços digitais de empresas de grande porte. Em 9 de dezembro, o Senado aprovou por 52 a 23 um calendário especial para votar a matéria. Em 10 de dezembro, aprovou o substitutivo em primeiro turno por 68 a 7 e, em segundo turno, por 66 a 8. A redação final foi aprovada de forma simbólica."
+   },
+   "glossario": [
+    {
+     "termo": "Proposta de emenda à Constituição",
+     "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "contribuição de intervenção no domínio econômico",
+     "explicacao": "Tributo federal cobrado para intervir em uma área da economia. Neste caso, incide sobre serviços digitais.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "calendário especial",
+     "explicacao": "Regra que muda os prazos normais de votação de uma proposta, para que ela seja votada mais rápido.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Prejudicada",
+     "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "7eb5ca91c0b8922ba4395729eb6312f2"
+  },
   {
    "id": "senado:172997",
    "casa": "Senado",
@@ -130,73 +249,6 @@
     ],
     "senadoIniciou": false
    }
-  },
-  {
-   "id": "senado:176820",
-   "casa": "Senado",
-   "data": "2026-12-09",
-   "sigla": "PEC",
-   "numero": 26,
-   "ano": 2026,
-   "identificacao": "PEC 26/2026",
-   "tipo": "Proposta de Emenda à Constituição",
-   "apelido": "PEC do ajuste fiscal",
-   "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
-   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820",
-   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bb67ec5a-5da8-4d0b-8089-faa7d8b5b24d",
-   "resultado": "outro",
-   "resultadoTexto": "Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta: Aprovado o requerimento",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-12-09",
-     "descricao": "Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta: Aprovado o requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-09",
-     "descricao": "Requerimento nº 863, de 2026, de Líderes, que solicita calendário especial para a Proposta: Aprovado o requerimento",
-     "placar": {
-      "sim": 52,
-      "nao": 23,
-      "abstencao": 0
-     }
-    }
-   ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": true
-   },
-   "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
-   "texto": {
-    "titulo": "Ajuste fiscal pode criar contribuição sobre serviços digitais de grandes empresas",
-    "abertura": "A proposta cria um limite para o crescimento das despesas quando a dívida pública sobe e prevê uma contribuição sobre serviços digitais de grandes empresas. O Senado aprovou, por 52 votos a 23, um pedido de calendário especial para analisar a proposta.",
-    "detalhes": "A proposta mexe na Constituição. Ela cria o Conselho Federal de Governança Fiscal e o Fundo de Investimentos Estruturantes, prevê uma conciliação prévia para precatórios de valor elevado e aplica contenção de despesas quando a dívida pública crescer. A única votação registrada até agora é sobre o calendário: 52 votos sim e 23 não, em votação nominal, com registro de cada senador. Ainda não há votação sobre o mérito da proposta."
-   },
-   "glossario": [
-    {
-     "termo": "precatórios",
-     "explicacao": "Pagamento que o governo deve depois de uma decisão final da Justiça.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "contenção de despesas",
-     "explicacao": "Limite para os gastos do governo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "34b1262ec0ec9d8d4b78e86c8be0d2f8"
   },
   {
    "id": "senado:176328",
@@ -623,7 +675,7 @@
    "identificacao": "PLP 299/2026",
    "tipo": "Projeto de Lei Complementar",
    "apelido": null,
-   "ementa": "Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
+   "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de dezembro de 2020, a Lei Complementar nº 235, de 27 de agosto de 2026, a Lei Complementar nº 224, de 26 de dezembro de 2025, a Lei nº 11.540, de 12 de novembro de 2007, e a Lei nº 9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655570",
    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199234",
    "resultado": "aprovado",
@@ -733,7 +785,7 @@
      }
     }
    ],
-   "tituloEmenta": "Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de…",
+   "tituloEmenta": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, a Lei Complementar nº 176, de 29 de…",
    "texto": {
     "titulo": "Governo federal ganha novas ferramentas de gestão para a economia",
     "abertura": "A lei dá ao governo federal novos instrumentos de gestão para garantir a estabilidade macroeconômica do país. A Câmara aprovou o texto por 353 votos a 128, e o presidente sancionou a lei.",
@@ -10601,75 +10653,6 @@
     }
    ],
    "hash": "de0cfbdd357a5b68f2c7505b795a497c"
-  },
-  {
-   "id": "senado:158351",
-   "casa": "Senado",
-   "data": "2026-12-08",
-   "sigla": "PL",
-   "numero": 2720,
-   "ano": 2023,
-   "identificacao": "PL 2720/2023",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
-   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351",
-   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3cae81d7-f67c-46c4-8ed5-c9976b85b23b",
-   "resultado": "outro",
-   "resultadoTexto": "Requerimento nº 847, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-12-08",
-     "descricao": "Requerimento nº 847, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
-     "placar": null
-    }
-   ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2720,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
-   "tituloEmenta": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
-   "texto": {
-    "titulo": "Negar conta a político ou réu poderá virar crime",
-    "abertura": "Pelo texto, discriminar pessoas expostas politicamente, investigadas ou rés passaria a ser crime, inclusive a recusa de conta bancária ou de crédito. O Plenário do Senado aprovou só o pedido de urgência; a votação do mérito ainda não aconteceu.",
-    "detalhes": "A proposta altera a Lei nº 13.506, de 2017, para dizer como os bancos devem agir quando negam abrir ou manter uma conta, ou recusam crédito. O pedido de urgência partiu dos líderes e foi aprovado por votação simbólica, sem registro do voto de cada senador. A proposta está na Ordem do Dia, a pauta do Plenário, e o próximo passo é a votação do mérito."
-   },
-   "glossario": [
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Ordem do Dia",
-     "explicacao": "Lista de assuntos que o Plenário pode votar em uma sessão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "c86215cc602094b0bf5a19eb5b2c7dbf"
   },
   {
    "id": "camara:2516578",
