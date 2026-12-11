@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T18:46:44.966Z",
+ "geradoEm": "2026-12-11T02:52:24.456Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -6426,17 +6426,6 @@
    },
    "reuniao": "2026-12-10"
   },
-  "PL 2611/2021 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:226075",
-    "nome": "Priscila Costa",
-    "partido": "PL",
-    "uf": "CE"
-   },
-   "reuniao": "2026-12-10"
-  },
   "PL 2616/2024 Câmara": {
    "casa": "Câmara",
    "orgao": "PLEN",
@@ -6536,17 +6525,6 @@
    },
    "reuniao": "2026-12-10"
   },
-  "PL 6155/2026 Senado": {
-   "casa": "Senado",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "senado:5207",
-    "nome": "Renan Filho",
-    "partido": "MDB",
-    "uf": "AL"
-   },
-   "desde": "2026-12-10"
-  },
   "PL 6461/2019 Câmara": {
    "casa": "Câmara",
    "orgao": "PLEN",
@@ -6617,8 +6595,8 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-10T15:26:24.861Z",
-   "senado": "2026-12-10T18:46:44.966Z"
+   "camara": "2026-12-11T02:52:24.456Z",
+   "senado": "2026-12-11T02:52:24.456Z"
   }
  }
 }
