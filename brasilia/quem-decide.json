@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-11T02:52:24.456Z",
+ "geradoEm": "2026-12-11T11:07:12.905Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -6380,7 +6380,7 @@
     "partido": "PT",
     "uf": "ES"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 2374/2023 Câmara": {
    "casa": "Câmara",
@@ -6391,7 +6391,7 @@
     "partido": "PV",
     "uf": "DF"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 2427/2026 Câmara": {
    "casa": "Câmara",
@@ -6402,7 +6402,7 @@
     "partido": "PP",
     "uf": "CE"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 2493/2026 Câmara": {
    "casa": "Câmara",
@@ -6413,7 +6413,7 @@
     "partido": "PSD",
     "uf": "RJ"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 2500/2025 Câmara": {
    "casa": "Câmara",
@@ -6424,7 +6424,7 @@
     "partido": "PL",
     "uf": "DF"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 2616/2024 Câmara": {
    "casa": "Câmara",
@@ -6435,7 +6435,7 @@
     "partido": "PL",
     "uf": "PB"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 294/2015 Câmara": {
    "casa": "Câmara",
@@ -6446,7 +6446,7 @@
     "partido": "PT",
     "uf": "RJ"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 3492/2019 Câmara": {
    "casa": "Câmara",
@@ -6457,7 +6457,7 @@
     "partido": "REPUBLICANOS",
     "uf": "PR"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 3716/2026 Câmara": {
    "casa": "Câmara",
@@ -6468,18 +6468,7 @@
     "partido": "PP",
     "uf": "CE"
    },
-   "reuniao": "2026-12-10"
-  },
-  "PL 5017/2019 Senado": {
-   "casa": "Senado",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "senado:5422",
-    "nome": "Marcos Rogério",
-    "partido": "PL",
-    "uf": "RO"
-   },
-   "desde": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 5389/2019 Câmara": {
    "casa": "Câmara",
@@ -6490,7 +6479,7 @@
     "partido": "PSD",
     "uf": "CE"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 5430/2025 Câmara": {
    "casa": "Câmara",
@@ -6501,7 +6490,7 @@
     "partido": "PSD",
     "uf": "RJ"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 5538/2026 Câmara": {
    "casa": "Câmara",
@@ -6512,7 +6501,7 @@
     "partido": "AVANTE",
     "uf": "MA"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 573/2024 Câmara": {
    "casa": "Câmara",
@@ -6523,7 +6512,7 @@
     "partido": "PRD",
     "uf": "MG"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 6461/2019 Câmara": {
    "casa": "Câmara",
@@ -6534,7 +6523,7 @@
     "partido": "MDB",
     "uf": "GO"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 657/2025 Câmara": {
    "casa": "Câmara",
@@ -6545,7 +6534,7 @@
     "partido": "PL",
     "uf": "RJ"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PL 896/2023 Câmara": {
    "casa": "Câmara",
@@ -6556,7 +6545,7 @@
     "partido": "PSB",
     "uf": "SP"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PLP 131/2026 Câmara": {
    "casa": "Câmara",
@@ -6567,7 +6556,7 @@
     "partido": "PODE",
     "uf": "SP"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   },
   "PLP 226/2025 Câmara": {
    "casa": "Câmara",
@@ -6578,7 +6567,7 @@
     "partido": "PSD",
     "uf": "GO"
    },
-   "reuniao": "2026-12-10"
+   "reuniao": "2026-12-11"
   }
  },
  "leitura": {
@@ -6595,8 +6584,8 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-11T02:52:24.456Z",
-   "senado": "2026-12-11T02:52:24.456Z"
+   "camara": "2026-12-11T11:07:12.905Z",
+   "senado": "2026-12-11T11:07:12.905Z"
   }
  }
 }
