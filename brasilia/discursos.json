@@ -1,11 +1,443 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T00:53:38.093Z",
+ "geradoEm": "2026-12-11T03:23:34.249Z",
  "periodo": {
-  "inicio": "2026-10-11",
-  "fim": "2026-12-09"
+  "inicio": "2026-10-13",
+  "fim": "2026-12-11"
  },
  "discursos": [
+  {
+   "id": "camara:220574:2026-12-08T21:32",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "21:32",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do substitutivo ao Projeto de Lei nº 2.525, de 2023, que institui a Política de Convivência com a Seca Nordestina. Na oportunidade, parabenizou o Deputado Benes pelo relatório. Em seguida, criticou os governos do Partido dos Trabalhadores (PT) pelas…",
+   "temas": [
+    "ambiente"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220682:2026-12-08T21:32",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "21:32",
+   "parlamentar": {
+    "chave": "camara:220682",
+    "nome": "Tadeu Veneri",
+    "partido": "PT",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do substitutivo ao Projeto de Lei nº 2.525, de 2023, que institui a Política de Convivência com a Seca Nordestina. Na oportunidade, defendeu a valorização do Semiárido e a destinação de recursos e soluções técnicas para o desenvolvimento da região.",
+   "temas": [
+    "ambiente"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-08T21:28",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "21:28",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A deputada orientou a bancada na votação do substitutivo ao Projeto de Lei nº 2.525, de 2023, que institui a Política de Convivência com a Seca Nordestina. Na oportunidade, parabenizou o deputado Benes Leocádio pelo relatório, mas manifestou preocupação com a previsão de incentivos fiscais…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-08T21:28",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "21:28",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do substitutivo ao Projeto de Lei nº 2.525, de 2023, que institui a Política de Convivência com a Seca Nordestina. Na oportunidade, elogiou o relatório do Deputado Benes, mas manifestou preocupação com a possibilidade de concessão de benefícios fiscais…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220652:2026-12-08T15:40",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:40",
+   "parlamentar": {
+    "chave": "camara:220652",
+    "nome": "Delegado Palumbo",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado defendeu a redução da maioridade penal e afirmou que a medida contava com o apoio de 92% da população brasileira. Na oportunidade, criticou os parlamentares contrários à proposta e o tratamento dispensado aos adolescentes infratores no sistema socioeducativo. Por fim, apontou a…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220696:2026-12-08T15:36",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:36",
+   "parlamentar": {
+    "chave": "camara:220696",
+    "nome": "Ivoneide Caetano",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A deputada parabenizou o Governador da Bahia, Jerônimo Rodrigues, por visitar os 417 municípios do estado durante o mandato e atribuiu a reeleição em primeiro turno à atuação municipalista da gestão.",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220698:2026-12-08T15:36",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:36",
+   "parlamentar": {
+    "chave": "camara:220698",
+    "nome": "Beto Preto",
+    "partido": "PSD",
+    "uf": "PR"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado manifestou insatisfação com a demora de 27 anos na construção do Contorno Leste de Apucarana (PR) e cobrou transparência sobre o projeto e o cumprimento do contrato de concessão. Além disso, criticou as condições de pavimentação e manutenção da BR-376. Por fim, anunciou o encaminhamento…",
+   "temas": [
+    "cidades"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160592:2026-12-08T15:32",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:32",
+   "parlamentar": {
+    "chave": "camara:160592",
+    "nome": "Zeca Dirceu",
+    "partido": "PT",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado elogiou as medidas de ajuste fiscal do Presidente Lula, ressaltou a preservação dos investimentos em saúde, educação e políticas sociais, bem como do reajuste do salário mínimo. Além disso, cobrou a redução dos juros pelo Banco Central; questionou os supersalários nas Forças Armadas e no…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204441:2026-12-08T15:32",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:32",
+   "parlamentar": {
+    "chave": "camara:204441",
+    "nome": "Otoni de Paula",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado elogiou o Presidente Lula pelo cumprimento dos compromissos de campanha e defendeu a participação do Legislativo, do Judiciário e dos militares no esforço de ajuste fiscal, com responsabilidades compartilhadas entre as instituições.",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220713:2026-12-08T15:28",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:28",
+   "parlamentar": {
+    "chave": "camara:220713",
+    "nome": "Saullo Vianna",
+    "partido": "MDB",
+    "uf": "AM"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado abordou o ajuste fiscal e relatou denúncias de atrasos nos pagamentos a fornecedores da Prefeitura de Manaus (AM), com prejuízos aos trabalhadores, à prestação de serviços públicos e à economia local. Além disso, questionou a aplicação dos 600 milhões de reais obtidos pela prefeitura…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220612:2026-12-08T15:24",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:24",
+   "parlamentar": {
+    "chave": "camara:220612",
+    "nome": "Bebeto",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado saudou o filho caçula, Emanuel, estudante do sexto período de Medicina, que acompanhava os trabalhos parlamentares na Câmara dos Deputados, e manifestou orgulho pela visita.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:224333:2026-12-08T15:24",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:24",
+   "parlamentar": {
+    "chave": "camara:224333",
+    "nome": "Welter",
+    "partido": "PT",
+    "uf": "PR"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado defendeu a destinação de recursos provenientes da exploração de terras raras e do petróleo da margem equatorial para investimentos em saúde, educação integral e assistência social. Em seguida, posicionou-se contra a redução da maioridade penal e ressaltou a importância de políticas…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:162067:2026-12-08T15:20",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:20",
+   "parlamentar": {
+    "chave": "camara:162067",
+    "nome": "Kiko Celeguim",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado criticou o Governador de São Paulo, Tarcísio de Freitas, pela privatização da Companhia de Saneamento Básico do Estado de São Paulo (Sabesp), que, segundo afirmou, ocorreu abaixo do valor de mercado e resultou em demissões e precarização dos serviços de abastecimento de água. Além disso…",
+   "temas": [
+    "ambiente"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220614:2026-12-08T15:16",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:16",
+   "parlamentar": {
+    "chave": "camara:220614",
+    "nome": "Dr. Daniel Soranz",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado agradeceu a presença dos vereadores Rafael Silva e Bia Bogossian, do Partido Social Democrático (PSD) de Três Rios (RJ), na Câmara dos Deputados para discutir a ampliação do tratamento de câncer no estado.",
+   "temas": [
+    "saude"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220656:2026-12-08T15:16",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:16",
+   "parlamentar": {
+    "chave": "camara:220656",
+    "nome": "Fernanda Pessoa",
+    "partido": "PSD",
+    "uf": "CE"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "A Deputada defendeu a aprovação de proposição de sua autoria, o Projeto de Lei nº 1.059, de 2023, que dispõe sobre a revogação da limitação do exercício da advocacia em todo território nacional. Ressaltou que a proposta é extinguir a obrigatoriedade da inscrição suplementar na Ordem dos Advogados do…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220612:2026-12-08T15:12",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:12",
+   "parlamentar": {
+    "chave": "camara:220612",
+    "nome": "Bebeto",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado destacou o projeto de ligação ferroviária entre o Porto do Açu e a Baixada Fluminense e defendeu a ampliação do transporte ferroviário de cargas no País. Além disso, apontou o abandono de trechos da Ferrovia 118 e cobrou do Ministério dos Transportes e da Agência Nacional de Transportes…",
+   "temas": [
+    "cidades"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204559:2026-12-08T15:08",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:08",
+   "parlamentar": {
+    "chave": "camara:204559",
+    "nome": "Zé Neto",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado posicionou-se contra a redução da maioridade penal e defendeu o sistema socioeducativo. Citou dados do Conselho Nacional de Justiça (CNJ) sobre os índices de reincidência criminal, inferiores entre adolescentes submetidos à socioeducação em comparação com adultos do sistema prisional…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:171617:2026-12-08T15:04",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:04",
+   "parlamentar": {
+    "chave": "camara:171617",
+    "nome": "Paulão",
+    "partido": "PT",
+    "uf": "AL"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado posicionou-se contra a redução da maioridade penal, ressaltou a complexidade constitucional da matéria e alertou para os riscos da inserção de jovens no sistema prisional. Além disso, defendeu a criação do Ministério da Segurança Pública e a integração das forças policiais com os estados…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220706:2026-12-08T15:04",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:04",
+   "parlamentar": {
+    "chave": "camara:220706",
+    "nome": "Padovani",
+    "partido": "PP",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado registrou a visita de vereadores de Três Barras do Paraná (PR) a Brasília (DF) em busca de recursos para agricultura e educação. Na oportunidade, informou a aquisição de mil cadeiras de rodas motorizadas destinadas aos municípios e destacou a parceria para contemplar a população local.",
+   "temas": [
+    "orcamento"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204441:2026-12-08T15:00",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "15:00",
+   "parlamentar": {
+    "chave": "camara:204441",
+    "nome": "Otoni de Paula",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado manifestou solidariedade ao Governador eleito de Minas Gerais, Cleitinho, diante dos ataques de bolsonaristas. Criticou a tentativa, que atribuiu à família Bolsonaro, de subordinar as lideranças da direita brasileira aos interesses familiares. Por fim, defendeu a existência de uma direita…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:98615:2026-12-08T14:56",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "14:56",
+   "parlamentar": {
+    "chave": "camara:98615",
+    "nome": "Ismael",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado celebrou os 80 anos da Igreja Evangélica Assembleia de Deus em Brusque (SC), recordou a participação do pai na história da instituição e parabenizou os pioneiros e a comunidade religiosa.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178970:2026-12-08T14:52",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "14:52",
+   "parlamentar": {
+    "chave": "camara:178970",
+    "nome": "João Daniel",
+    "partido": "PT",
+    "uf": "SE"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado criticou a defesa da redução da maioridade penal, associou a violência à exclusão social produzida pelo capitalismo e defendeu investimentos em educação pública e políticas sociais. Em seguida, apoiou a redução de emendas parlamentares e de despesas dos Poderes para viabilizar o ajuste…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:205476:2026-12-08T14:48",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "14:48",
+   "parlamentar": {
+    "chave": "camara:205476",
+    "nome": "Charles Fernandes",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado defendeu a redução da alíquota do Instituto Nacional do Seguro Social (INSS) dos municípios, diante das dificuldades financeiras das prefeituras, sobretudo no Nordeste. Além disso, mencionou o encontro promovido pela União dos Municípios da Bahia, que reuniu mais de trezentos prefeitos; e…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204455:2026-12-08T14:40",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "14:40",
+   "parlamentar": {
+    "chave": "camara:204455",
+    "nome": "Luiz Lima",
+    "partido": "NOVO",
+    "uf": "RJ"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O deputado defendeu a redução da maioridade penal e citou pesquisas da Quaest e do Datafolha que indicaram apoio popular à medida. Além disso, criticou a oposição de parlamentares do Partido Socialismo e Liberdade (PSOL), do Partido Comunista do Brasil (PC do B) e do Partido dos Trabalhadores (PT) à…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
   {
    "id": "camara:160575:2026-12-04T12:32",
    "casa": "Câmara",
@@ -11045,78 +11477,6 @@
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=24%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
-   "id": "camara:139285:2026-11-19T11:16",
-   "casa": "Câmara",
-   "data": "2026-11-19",
-   "hora": "11:16",
-   "parlamentar": {
-    "chave": "camara:139285",
-    "nome": "Lídice da Mata",
-    "partido": "PSB",
-    "uf": "BA"
-   },
-   "tipo": "Fala do presidente ou no exercício da presidência",
-   "resumo": "A Presidente da sessão solene do Congresso Nacional em homenagem aos 60 anos da Embratur destacou os investimentos do Governo da Bahia na reurbanização do subúrbio de Salvador (BA). Ressaltou o potencial turístico do Veículo Leve sobre Trilhos — VLT, dos novos equipamentos de lazer e da gastronomia…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:139285:2026-11-19T11:00",
-   "casa": "Câmara",
-   "data": "2026-11-19",
-   "hora": "11:00",
-   "parlamentar": {
-    "chave": "camara:139285",
-    "nome": "Lídice da Mata",
-    "partido": "PSB",
-    "uf": "BA"
-   },
-   "tipo": "Fala do presidente ou no exercício da presidência",
-   "resumo": "A Presidente da sessão solene do Congresso Nacional em homenagem aos 60 anos da Empresa Brasileira de Promoção Internacional do Turismo - Embratur criticou a concentração de recursos de emendas parlamentares em eventos de entretenimento, em detrimento de projetos estruturantes do turismo. Ademais…",
-   "temas": [
-    "orcamento"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:178987:2026-11-19T10:40",
-   "casa": "Câmara",
-   "data": "2026-11-19",
-   "hora": "10:40",
-   "parlamentar": {
-    "chave": "camara:178987",
-    "nome": "Orlando Silva",
-    "partido": "PCdoB",
-    "uf": "SP"
-   },
-   "tipo": "Homenagem",
-   "resumo": "O Deputado celebrou, em sessão solene do Congresso Nacional, os 60 anos da Agência Brasileira de Promoção Internacional do Turismo — Embratur. Destacou a parceria da instituição com o Ministério do Esporte na implementação da estratégia do Presidente Lula de inserir o Brasil no calendário esportivo…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
-   "id": "camara:139285:2026-11-19T10:20",
-   "casa": "Câmara",
-   "data": "2026-11-19",
-   "hora": "10:20",
-   "parlamentar": {
-    "chave": "camara:139285",
-    "nome": "Lídice da Mata",
-    "partido": "PSB",
-    "uf": "BA"
-   },
-   "tipo": "Fala do presidente ou no exercício da presidência",
-   "resumo": "A Deputada presidiu a sessão solene do Congresso Nacional destinada a celebrar os 60 anos da Agência Brasileira de Promoção Internacional do Turismo — Embratur. Destacou a contribuição da instituição para a projeção internacional do Brasil, a expansão do turismo e a geração de empregos e renda…",
-   "temas": [
-    "homenagens"
-   ],
-   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=20%2F11%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
-  },
-  {
    "id": "senado:524878",
    "casa": "Senado",
    "data": "2026-11-10",
@@ -16061,7 +16421,7 @@
   }
  ],
  "leitura": {
-  "camara": "2026-12-10T00:53:38.093Z",
+  "camara": "2026-12-11T03:23:34.249Z",
   "senado": "2026-12-05T04:19:45.295Z"
  }
 }
