@@ -42,7 +42,16 @@ jobs:
         run: |
           git config user.name "robot-data-bot"
           git config user.email "robot-data-bot@users.noreply.github.com"
-          if git fetch origin dados:dados 2>/dev/null; then
+          # Só cria o ramo do zero se ele não existe (código 2). Falha de rede ou do GitHub derruba o job aqui,
+          # em vez de começar com um ramo vazio, refazer a carga inteira e ter o push recusado no fim.
+          achou=0
+          git ls-remote --exit-code --heads origin dados >/dev/null || achou=$?
+          if [ "$achou" -ne 0 ] && [ "$achou" -ne 2 ]; then
+            echo "Não foi possível consultar o ramo dados (código $achou): parando sem coletar nada."
+            exit 1
+          fi
+          if [ "$achou" -eq 0 ]; then
+            git fetch origin dados:dados
             git worktree add ../dados dados
           else
             git worktree add --detach ../dados

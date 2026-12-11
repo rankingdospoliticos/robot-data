@@ -18,14 +18,21 @@ name: Dados de Brasília (Congresso e STF)
 
 on:
   schedule:
-    - cron: "23 10-23 * * 1-5" # de hora em hora, das 7h às 20h de Brasília, em dias úteis
+    # Horários pedidos: de hora em hora, das 7h às 20h de Brasília, em dias úteis, e uma vez por madrugada, todo dia.
+    # O agendador do GitHub não garante: entre 21/11 e 11/12/2026 rodou umas 2 vezes por dia útil, com horas de atraso.
+    # Por isso o site mostra a hora da última leitura, e `conferir-dados.yml` avisa quando o dado envelhece.
+    - cron: "23 10-23 * * 1-5" # 7h às 20h de Brasília, em dias úteis
     - cron: "23 2 * * *" # uma vez por madrugada, todo dia (sessões que entram pela noite e fim de semana)
   workflow_dispatch: {}
   push:
     branches: [main]
+    # Sem src/** inteiro: um push que mexe em src/** dispara vários robôs no mesmo grupo de concorrência, e o GitHub
+    # cancela as execuções que ficam esperando (só cabe uma esperando). Aqui só o que este robô importa.
     paths:
       - scripts/robos/brasilia.ts
-      - src/**
+      - src/lib/brasilia/**
+      - src/lib/regras.ts
+      - src/lib/servidor/numeros.ts
       - .github/workflows/dados-brasilia.yml
 
 permissions:
@@ -52,7 +59,16 @@ jobs:
         run: |
           git config user.name "robot-data-bot"
           git config user.email "robot-data-bot@users.noreply.github.com"
-          if git fetch origin dados:dados 2>/dev/null; then
+          # Só cria o ramo do zero se ele não existe (código 2). Falha de rede ou do GitHub derruba o job aqui,
+          # em vez de começar com um ramo vazio, refazer a carga inteira e ter o push recusado no fim.
+          achou=0
+          git ls-remote --exit-code --heads origin dados >/dev/null || achou=$?
+          if [ "$achou" -ne 0 ] && [ "$achou" -ne 2 ]; then
+            echo "Não foi possível consultar o ramo dados (código $achou): parando sem coletar nada."
+            exit 1
+          fi
+          if [ "$achou" -eq 0 ]; then
+            git fetch origin dados:dados
             git worktree add ../dados dados
           else
             git worktree add --detach ../dados

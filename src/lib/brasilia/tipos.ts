@@ -1,8 +1,8 @@
 /**
  * Forma do arquivo `brasilia/semana.json` (ramo `dados` deste repositório) e o leitor que o valida.
  *
- * O arquivo é gerado pelo robô `scripts/robos/brasilia.ts` (GitHub Actions, de hora em hora em dias
- * úteis): votações do Plenário da Câmara e do Senado dos últimos 7 dias, já agrupadas por proposição,
+ * O arquivo é gerado pelo robô `scripts/robos/brasilia.ts` (GitHub Actions, pedido de hora em hora em dias
+ * úteis; o agendador atrasa e pula execuções): votações do Plenário da Câmara e do Senado dos últimos 7 dias, já agrupadas por proposição,
  * com a camada didática escrita pela IA e conferida (números, regras editoriais), mais as decisões do
  * Plenário do STF lidas das notícias oficiais do Supremo.
  *
@@ -132,6 +132,8 @@ export type Semana = {
   geradoEm: string;
   periodo: { inicio: string; fim: string };
   fontes: { camara: EstadoFonte; senado: EstadoFonte; stf: EstadoFonte };
+  /** Quando (ISO) cada fonte parou de responder; só existe para a que está "falhou" e que o robô sabe desde quando. */
+  fontesSemRespostaDesde?: Partial<Record<"camara" | "senado" | "stf", string>>;
   /** Modelo que escreveu a camada didática. */
   modelo: string | null;
   pautas: Pauta[];
@@ -249,11 +251,17 @@ export function lerSemana(bruto: Solto, juntar = true): Semana | null {
   const lidas = lista(bruto.pautas).map(lerPauta).filter((p): p is Pauta => p !== null);
   const pautas = juntar ? juntarCasas(lidas) : lidas;
   const stf = lista(bruto.stf).map(lerDecisao).filter((s): s is DecisaoSTF => s !== null);
+  const desde: NonNullable<Semana["fontesSemRespostaDesde"]> = {};
+  for (const f of ["camara", "senado", "stf"] as const) {
+    const quando = texto(bruto?.fontesSemRespostaDesde?.[f], 40);
+    if (quando && !Number.isNaN(Date.parse(quando)) && estado(bruto?.fontes?.[f]) === "falhou") desde[f] = quando;
+  }
   return {
     versao: inteiroOk(bruto.versao) ?? 0,
     geradoEm,
     periodo: { inicio, fim },
     fontes: { camara: estado(bruto?.fontes?.camara), senado: estado(bruto?.fontes?.senado), stf: estado(bruto?.fontes?.stf) },
+    ...(Object.keys(desde).length ? { fontesSemRespostaDesde: desde } : {}),
     modelo: texto(bruto.modelo, 80),
     pautas,
     stf,

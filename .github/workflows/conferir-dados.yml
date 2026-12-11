@@ -1,0 +1,38 @@
+name: Conferir a idade dos dados
+
+# Olha os arquivos do ramo "dados" e falha se algum passou do limite de idade ou se a Câmara, o Senado ou o STF segue sem
+# responder há mais de 24 h (limites em src/lib/brasilia/idade-dos-dados.ts). Os robôs seguram o dado anterior e terminam
+# verdes quando uma fonte cai, então a única forma de o GitHub avisar o dono é esta execução falhar: o aviso chega pelo
+# e-mail de "execução falhou" do próprio GitHub. Não escreve nada, não usa segredo e não manda e-mail por serviço de fora.
+
+on:
+  schedule:
+    - cron: "17 12 * * *" # 9h17 de Brasília, todo dia
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: conferir-dados
+  cancel-in-progress: false
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Ações fixadas pelo commit (não pela etiqueta, que pode ser movida).
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: dados
+          path: dados
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22.x" # 22.18+ lê o .ts direto
+
+      - name: Confere
+        run: node scripts/robos/conferir-idade.ts --dados dados

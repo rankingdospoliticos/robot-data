@@ -47,7 +47,7 @@ import {
   lerComposicao, lerSemana, lerSTFExtra, VERSAO_COMPOSICAO, VERSAO_SEMANA, VERSAO_STF,
   type Bancada, type Composicao, type DecisaoSTF, type EstadoFonte, type ItemPautaSTF, type Ligacao, type Pauta, type PautaSTF, type Semana, type STFExtra, type TextoDidatico,
 } from "../../src/lib/brasilia/tipos.ts";
-import { conferirItemPauta, contarPartidos, juntarPorId, ligacaoDaFicha, lerMinistrosDoPortal, precisaCarga, processoNaNoticia, type Cobertura } from "../../src/lib/brasilia/coleta.ts";
+import { conferirItemPauta, contarPartidos, fontesSemRespostaDesde, inicioBuscaSTF, juntarPorId, ligacaoDaFicha, lerMinistrosDoPortal, novaCobertura, precisaCarga, processoNaNoticia, type Cobertura } from "../../src/lib/brasilia/coleta.ts";
 import { ligarPautas } from "../../src/lib/brasilia/juntar.ts";
 import { membrosDaCamara, membrosDoSenado, mesmaBancada } from "../../src/lib/brasilia/membros.ts";
 import { juntarVotos, lerVotos, pautasSemVotos, votacaoDaCamara, votacoesDoSenado, votacoesParaLer, type ArquivoVotos, type VotacaoNova } from "../../src/lib/brasilia/votos.ts";
@@ -956,7 +956,11 @@ async function main() {
   if (!CHAVE) console.warn(SEM_IA ? "IA desligada (--sem-ia)." : "ANTHROPIC_API_KEY ausente: publica sem a camada didática.");
 
   const [cam, sen] = [await fonte("Câmara", () => camara(inicioBusca)), await fonte("Senado", () => senado(inicioBusca))];
-  const st = await fonte("STF", () => stf(inicioBusca, stfAntigas, ignoradasAntes));
+  // Falha só do STF não dispara a carga de 90 dias nem para a cobertura (ver `novaCobertura`): quando ele volta, busca desde o dia da queda.
+  // Queda de antes de o robô guardar o instante: vale o fim do último período lido por inteiro.
+  const legado = cobertura ? new Date(Date.parse(`${cobertura.fim}T23:59:59-03:00`)).toISOString() : null;
+  const stfDesde = anterior?.fontes.stf === "falhou" ? (anterior.fontesSemRespostaDesde?.stf ?? legado) : null;
+  const st = await fonte("STF", () => stf(inicioBuscaSTF(inicioBusca, stfDesde, INICIO_HISTORICO), stfAntigas, ignoradasAntes));
 
   // Junta ao que já havia: fonte que falhou não apaga nada dela; o dado novo vence pelo id.
   const novas = await emLotes([...(cam.valor ?? []), ...(sen.valor ?? [])], IA_PARALELO, (b) => didatica(b, pautasAntes));
@@ -988,12 +992,15 @@ async function main() {
   const decisoes = await comAssuntoDoSTF(juntarPorId(stfAntigas, st.valor?.decisoes ?? [], INICIO_HISTORICO).sort(porData));
   const ignoradas = [...new Set([...(st.valor?.ignoradas ?? []), ...ignoradasAntes])].slice(0, 5000);
 
-  // O período só conta como lido quando as três fontes responderam por inteiro.
-  const tudoOk = !!cam.valor && !!sen.valor && !!st.valor && senadoDiasFalhos === 0;
-  const novaCobertura = tudoOk && (carga || cobertura) ? { inicio: carga ? INICIO_HISTORICO : cobertura!.inicio, fim: FIM } : cobertura;
-  const base = { versao: VERSAO_SEMANA, geradoEm: new Date().toISOString(), fontes: { camara: cam.estado, senado: sen.estado, stf: st.estado }, modelo: CHAVE ? MODELO : (historico?.modelo ?? anterior?.modelo ?? null) };
+  // O período só conta como lido quando a Câmara e o Senado responderam por inteiro (o STF tem a busca dele, acima).
+  const casasOk = !!cam.valor && !!sen.valor && senadoDiasFalhos === 0;
+  const coberturaDepois = novaCobertura(cobertura, casasOk, carga, INICIO_HISTORICO, FIM);
+  const agora = new Date().toISOString();
+  const estados = { camara: cam.estado, senado: sen.estado, stf: st.estado };
+  const semResposta = fontesSemRespostaDesde(estados, anterior, agora, legado);
+  const base = { versao: VERSAO_SEMANA, geradoEm: agora, fontes: estados, ...(Object.keys(semResposta).length ? { fontesSemRespostaDesde: semResposta } : {}), modelo: CHAVE ? MODELO : (historico?.modelo ?? anterior?.modelo ?? null) };
   const hist: Semana & { cobertura: Cobertura | null; cargaTentadaEm: string | null; stfIgnoradas: string[] } = {
-    ...base, periodo: { inicio: INICIO_HISTORICO, fim: FIM }, pautas, stf: decisoes, cobertura: novaCobertura,
+    ...base, periodo: { inicio: INICIO_HISTORICO, fim: FIM }, pautas, stf: decisoes, cobertura: coberturaDepois,
     cargaTentadaEm: carga ? hojeBR : cargaTentadaEm, stfIgnoradas: ignoradas,
   };
   const semana: Semana & { stfIgnoradas: string[] } = {
@@ -1024,7 +1031,7 @@ async function main() {
     console.log(`${nome}: ${x.pautas.length} pautas (Câmara ${conta(x.pautas, ["Câmara"])}, Senado/Congresso ${conta(x.pautas, ["Senado", "Congresso"])}; ${x.pautas.filter((p) => !p.texto).length} sem texto da IA), ${x.stf.length} decisões do STF.`);
   }
   if (votos) console.log(`Votos: ${votos.votacoes.length} votações nominais (Câmara ${votos.votacoes.filter((v) => v.casa === "Câmara").length}, Senado/Congresso ${votos.votacoes.filter((v) => v.casa !== "Câmara").length}), ${Object.keys(votos.parlamentares).length} parlamentares; ${pautasSemVotos(pautas, votos, Infinity).length} pautas da Câmara ainda sem votos lidos.`);
-  console.log(`Cobertura do histórico: ${novaCobertura ? `${novaCobertura.inicio} a ${novaCobertura.fim}` : "nenhuma"}.`);
+  console.log(`Cobertura do histórico: ${coberturaDepois ? `${coberturaDepois.inicio} a ${coberturaDepois.fim}` : "nenhuma"}.`);
   console.log(`Rede: ${requisicoes} requisições. Duração: ${((Date.now() - t0) / 1000).toFixed(0)} s.`);
   console.log(`IA: ${chamadas} chamadas, ${tokensEntrada} tokens de entrada, ${tokensSaida} de saída (${MODELO}, esforço ${ESFORCO}).`);
   if (cam.estado === "falhou" && sen.estado === "falhou") process.exitCode = 1;

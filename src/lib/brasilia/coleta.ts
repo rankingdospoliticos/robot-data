@@ -5,7 +5,7 @@
  * Módulo puro, sem import de rede ou de Node: o robô importa direto (Node lê o .ts) e o Vitest testa.
  */
 
-import type { Ligacao, MinistroSTF, NumeroNaCasa } from "./tipos.ts";
+import type { EstadoFonte, Ligacao, MinistroSTF, NumeroNaCasa, Semana } from "./tipos.ts";
 
 /* ---------------- histórico ---------------- */
 
@@ -20,6 +20,44 @@ const diaMenos = (iso: string, n: number) => new Date(Date.parse(`${iso}T12:00:0
 export function precisaCarga(cobertura: Cobertura | null, hoje: string, historicoDias: number, inicioCurto: string): boolean {
   if (!cobertura) return true;
   return cobertura.inicio > diaMenos(hoje, historicoDias) || cobertura.fim < inicioCurto;
+}
+
+/**
+ * Cobertura depois desta execução: só avança (ou nasce, na carga longa) quando as Casas responderam por inteiro.
+ * O STF fica de fora de propósito: com ele fora do ar a cobertura parava, o buraco crescia e o robô refazia a
+ * carga de 90 dias nas Casas todos os dias sem ganhar nada. O que o STF perdeu volta por `inicioBuscaSTF`.
+ */
+export function novaCobertura(cobertura: Cobertura | null, casasOk: boolean, carga: boolean, inicioHistorico: string, fim: string): Cobertura | null {
+  return casasOk && (carga || cobertura) ? { inicio: carga ? inicioHistorico : cobertura!.inicio, fim } : cobertura;
+}
+
+type Fontes = Semana["fontes"];
+type Desde = NonNullable<Semana["fontesSemRespostaDesde"]>;
+
+/**
+ * Desde quando cada fonte que falhou nesta execução está sem responder: a que já falhava na execução anterior
+ * mantém o instante guardado (`legado` vale para a falha de antes de o robô guardar isso; sem ele, agora); a que
+ * falhou agora pela primeira vez ganha `agora`. Fonte que respondeu não entra.
+ */
+export function fontesSemRespostaDesde(estados: Fontes, anterior: Pick<Semana, "fontes" | "fontesSemRespostaDesde"> | null, agora: string, legado: string | null): Desde {
+  const out: Desde = {};
+  for (const f of ["camara", "senado", "stf"] as const) {
+    if (estados[f] !== "falhou") continue;
+    out[f] = anterior?.fontes[f] === "falhou" ? (anterior.fontesSemRespostaDesde?.[f] ?? legado ?? agora) : agora;
+  }
+  return out;
+}
+
+/**
+ * De que dia o STF é buscado: a janela da execução, ou, se ele estava fora do ar, desde o dia anterior à queda
+ * (nunca antes do começo do histórico), para as decisões do buraco entrarem quando ele voltar. Sem isso, o STF
+ * fora por mais de uma semana perderia decisões, já que a falha dele não dispara mais a carga longa.
+ */
+export function inicioBuscaSTF(inicioBusca: string, semRespostaDesde: string | null | undefined, inicioHistorico: string): string {
+  if (!semRespostaDesde) return inicioBusca;
+  const dia = new Date(Date.parse(semRespostaDesde) - 3 * 3600e3).toISOString().slice(0, 10);
+  const antes = diaMenos(dia, 1);
+  return [antes < inicioBusca ? antes : inicioBusca, inicioHistorico].reduce((a, b) => (a > b ? a : b));
 }
 
 /** Junta por `id` (o novo vence), descarta o que tem `data` antes de `desde`. A ordem fica com quem chama. */

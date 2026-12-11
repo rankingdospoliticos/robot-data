@@ -1,5 +1,6 @@
 [
   "scripts/robos/brasilia.ts",
+  "scripts/robos/conferir-idade.ts",
   "scripts/robos/cota.ts",
   "scripts/robos/discursos.ts",
   "scripts/robos/dou.ts",
@@ -14,6 +15,7 @@
   "src/lib/brasilia/editorial.ts",
   "src/lib/brasilia/eventos.ts",
   "src/lib/brasilia/glossario.ts",
+  "src/lib/brasilia/idade-dos-dados.ts",
   "src/lib/brasilia/juntar.ts",
   "src/lib/brasilia/membros.ts",
   "src/lib/brasilia/quem-decide.ts",

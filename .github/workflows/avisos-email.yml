@@ -30,12 +30,23 @@ jobs:
         run: |
           set -euo pipefail
           for vez in $(seq 1 25); do
-            # Um token novo a cada chamada: ele vale poucos minutos.
-            TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=observatorio-avisos" | jq -r .value)
-            RESPOSTA=$(curl -sS -X POST -H "Authorization: Bearer $TOKEN" -w '\n%{http_code}' "$SITE/api/public/avisos-email")
-            CODIGO=$(echo "$RESPOSTA" | tail -n1)
-            CORPO=$(echo "$RESPOSTA" | sed '$d')
-            echo "Chamada $vez: HTTP $CODIGO $CORPO"
+            # Erro passageiro do site ou do serviço de e-mail (5xx, sem resposta): mais 2 tentativas, com espera.
+            for tentativa in 1 2 3; do
+              # Um token novo a cada chamada: ele vale poucos minutos.
+              TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=observatorio-avisos" | jq -r .value)
+              RESPOSTA=$(curl -sS -X POST -H "Authorization: Bearer $TOKEN" -w '\n%{http_code}' "$SITE/api/public/avisos-email") || RESPOSTA=$'\n000'
+              CODIGO=$(echo "$RESPOSTA" | tail -n1)
+              CORPO=$(echo "$RESPOSTA" | sed '$d')
+              echo "Chamada $vez, tentativa $tentativa: HTTP $CODIGO $CORPO"
+              case "$CODIGO" in
+                5*|000) if [ "$tentativa" -lt 3 ]; then sleep 30; fi ;;
+                *) break ;;
+              esac
+            done
+            # Qualquer resposta que não seja 200 (inclusive o 502 de quando o serviço de e-mail recusa) falha o workflow,
+            # e o GitHub avisa por e-mail.
             if [ "$CODIGO" != "200" ]; then exit 1; fi
-            if [ "$(echo "$CORPO" | jq -r '.pendente')" != "true" ]; then break; fi
+            if [ "$(echo "$CORPO" | jq -r '.pendente')" != "true" ]; then exit 0; fi
           done
+          echo "Ainda havia resumos para mandar depois de 25 chamadas."
+          exit 1
