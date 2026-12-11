@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T19:03:05.443Z",
+ "geradoEm": "2026-12-11T03:42:27.658Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8,8 +8,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-11",
-  "fim": "2026-12-10"
+  "inicio": "2026-09-12",
+  "fim": "2026-12-11"
  },
  "pautas": [
   {
@@ -84,30 +84,20 @@
    },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
-    "titulo": "Governo ganha regra para conter gastos quando a dívida pública crescer",
-    "abertura": "O chamado ajuste fiscal cria uma trava para limitar despesas quando a dívida pública crescer. Os senadores aprovaram o texto em segundo turno, e agora ele segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta muda a Constituição. Ela cria uma contribuição sobre serviços digitais prestados por empresas de grande porte, um Fundo de Investimentos Estruturantes e um Conselho Federal de Governança Fiscal, além de uma câmara de conciliação para precatórios de elevado valor. No Senado, o substitutivo foi aprovado por 68 votos a 7 e a proposta, em segundo turno, por 66 a 8, ambas em votação nominal, e a redação final foi aprovada de forma simbólica."
+    "titulo": "Ajuste fiscal cria contribuição sobre serviços digitais de grandes empresas",
+    "abertura": "Grandes empresas de serviços digitais passarão a pagar uma contribuição nova à União. O Senado aprovou a medida em dois turnos e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A medida muda a Constituição para conter despesas quando a dívida pública crescer e cria o Conselho Federal de Governança Fiscal. Também cria contribuição de intervenção no domínio econômico sobre serviços digitais de grandes empresas, além de um Fundo de Investimentos Estruturantes. No primeiro turno, o placar foi de 68 votos a 7; no segundo, de 66 a 8, ambos nominais, e a redação final foi simbólica. Agora, a proposta segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "segundo turno",
-     "explicacao": "Segunda votação obrigatória para as propostas de mudança na Constituição.",
+     "termo": "dívida pública",
+     "explicacao": "Total que o governo deve a bancos, investidores e outros credores.",
      "fonte": "ia"
     },
     {
-     "termo": "precatórios",
-     "explicacao": "Dívidas que o governo tem que pagar após decisão final da Justiça.",
+     "termo": "contribuição de intervenção no domínio econômico",
+     "explicacao": "Tipo de tributo cobrado pela União sobre determinadas atividades econômicas.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
     },
     {
      "termo": "Redação final",
@@ -130,12 +120,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Prejudicada",
      "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
      "fonte": "curado"
     }
    ],
-   "hash": "775089e7d240da48e628f4534b8144b4"
+   "hash": "951ff633ad381b1ac207a647cc53944e"
   },
   {
    "id": "senado:172997",
@@ -255,6 +250,102 @@
     ],
     "senadoIniciou": false
    }
+  },
+  {
+   "id": "camara:2119881",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "sigla": "PEC",
+   "numero": 287,
+   "ano": 2016,
+   "identificacao": "PEC 287/2016",
+   "tipo": "Proposta de Emenda à Constituição",
+   "apelido": null,
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1514975",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
+   "destino": null,
+   "placar": {
+    "sim": 356,
+    "nao": 116,
+    "abstencao": 3
+   },
+   "etapas": [
+    {
+     "data": "2026-12-10",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
+     "placar": {
+      "sim": 339,
+      "nao": 102,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
+     "placar": {
+      "sim": 356,
+      "nao": 116,
+      "abstencao": 3
+     }
+    }
+   ],
+   "tituloEmenta": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a…",
+   "texto": {
+    "titulo": "Regras de aposentadoria podem exigir mais idade e tempo de contribuição",
+    "abertura": "Trabalhadores e servidores públicos podem ter de cumprir mais idade e tempo de contribuição para se aposentar. A Câmara aprovou o texto em primeiro turno, por 356 votos sim, 116 não e 3 abstenções, e a votação segue em aberto.",
+    "detalhes": "A proposta altera artigos da Constituição sobre a seguridade social e cria regras de transição. Também aparecem temas como pensão por morte, aposentadoria especial e Benefício de Prestação Continuada (BPC). A votação foi nominal, com 356 votos sim e 116 não. Antes, um requerimento de preferência foi aprovado por 339 votos sim e 102 não, e os destaques ficaram de fora desta aprovação."
+   },
+   "glossario": [
+    {
+     "termo": "seguridade social",
+     "explicacao": "Conjunto de direitos ligados à saúde, à previdência e à assistência para quem precisa.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "aposentadoria especial",
+     "explicacao": "Aposentadoria com regras próprias para quem trabalha em atividades de risco ou desgaste.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Benefício de Prestação Continuada (BPC)",
+     "explicacao": "Ajuda mensal paga pelo governo a idosos e pessoas com deficiência de baixa renda.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Proposta de emenda à Constituição",
+     "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "c3aa2c70b73b0c8436a34a2c18bdcf0c"
   },
   {
    "id": "senado:176328",
@@ -523,16 +614,6 @@
      }
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PEC",
-      "numero": 1,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal…",
    "texto": {
     "titulo": "Repasses ao Fundo do DF passam a acompanhar a receita da União",
@@ -556,7 +637,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d4196c0ef243e27ce85eeee0706bb6b3"
+   "hash": "d4196c0ef243e27ce85eeee0706bb6b3",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 1,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:174061",
@@ -606,16 +697,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6461,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
     "titulo": "Estatuto do Aprendiz define regras para contratos de jovens aprendizes",
@@ -669,7 +750,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "af861d97f4a97607781c08be6f70294b"
+   "hash": "af861d97f4a97607781c08be6f70294b",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6461,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2655570",
@@ -1115,7 +1206,7 @@
   {
    "id": "camara:2662639",
    "casa": "Câmara",
-   "data": "2026-12-09",
+   "data": "2026-12-10",
    "sigla": "PL",
    "numero": 6155,
    "ano": 2026,
@@ -1222,29 +1313,84 @@
      "data": "2026-12-09",
      "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Claudio Cajado (PP/BA).",
      "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovadas as Emendas do Senado Federal nºs 2, 4, 6, 7, 8 e 9 ao Projeto de Lei nº 6.155, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Rejeitadas as Emendas do Senado Federal nºs 1, 3 e 5 ao Projeto de Lei nº 6.155, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovada a Emenda do Senado n° 6.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovada a Emenda de Redação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Claudio Cajado (PP/BA).",
+     "placar": null
     }
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais podem pagar nova contribuição sobre dados e atenção",
-    "abertura": "A CIDE-Digital cobraria grandes empresas que exploram atenção digital, intermediam bens ou serviços digitais e exploram dados. A Câmara dos Deputados aprovou a medida por 361 votos a 122, e agora o Senado Federal decide.",
-    "detalhes": "A medida também trata de perdas com créditos inadimplidos, ligadas ao artigo 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. A votação foi nominal: 361 sim, 122 não e 2 abstenções. As emendas foram rejeitadas e um trecho foi suprimido. A redação final foi aprovada de forma simbólica."
+    "titulo": "Grandes empresas digitais terão de pagar nova contribuição",
+    "abertura": "Empresas de grande porte da economia digital terão de pagar nova contribuição sobre atenção digital, intermediação de bens e serviços e exploração de dados. A Câmara aprovou o texto por 361 votos a 122, e ele segue para sanção.",
+    "detalhes": "O texto cria a CIDE-Digital, contribuição de intervenção no domínio econômico, e altera a legislação tributária. Também trata das diferenças temporárias de perdas com créditos inadimplidos, citadas na Lei nº 14.467, de 2022. Em 9 de dezembro, o Plenário aprovou o texto por 361 votos a 122, com 2 abstenções. Em 10 de dezembro, aprovou seis emendas do Senado e rejeitou três; a redação final também foi aprovada, e a proposta segue para sanção."
    },
    "glossario": [
     {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
      "termo": "CIDE-Digital",
-     "explicacao": "Tipo de tributo cobrado de empresas para regular um setor da economia.",
+     "explicacao": "Nome dado a uma contribuição nova, cobrada de grandes empresas da economia digital.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "diferenças temporárias",
+     "explicacao": "Diferenças no cálculo de impostos que aparecem em um ano e se acertam em anos seguintes.",
      "fonte": "ia"
     },
     {
      "termo": "créditos inadimplidos",
-     "explicacao": "Valores que devedores deixaram de pagar.",
+     "explicacao": "Dívidas que a pessoa ou empresa deixou de pagar.",
      "fonte": "ia"
     },
     {
-     "termo": "legislação tributária",
-     "explicacao": "Conjunto de regras sobre impostos e outros tributos.",
-     "fonte": "ia"
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
@@ -1287,7 +1433,129 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c5a810f08c844ec5d14b3a48fbc345ff"
+   "hash": "4024acfaf8a4da45549f694898157695"
+  },
+  {
+   "id": "senado:176914",
+   "casa": "Senado",
+   "data": "2026-12-10",
+   "sigla": "PL",
+   "numero": 6155,
+   "ano": 2026,
+   "identificacao": "PL 6155/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d2eabf23-ac8b-417f-b133-052ed14b787b",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 23 a 31, de redação, ressalvados os destaques.",
+   "destino": "Destino: à Câmara dos Deputados.",
+   "placar": {
+    "sim": 47,
+    "nao": 25,
+    "abstencao": 0
+   },
+   "etapas": [
+    {
+     "data": "2026-12-10",
+     "descricao": "Requerimento nº 876, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovado o projeto, com as Emendas nºs 23 a 31, ressalvados os destaques.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovado o projeto, com as Emendas nºs 23 a 31, de redação, ressalvados os destaques.",
+     "placar": {
+      "sim": 47,
+      "nao": 25,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovado o art. 35 do projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Aprovado o inciso V do art. 13 do projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-10",
+     "descricao": "Parecer nº 275, de 2026-PLEN-SF, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6155,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
+   "texto": {
+    "titulo": "Grandes empresas digitais teriam que pagar nova contribuição federal",
+    "abertura": "Empresas digitais de grande porte teriam que pagar uma nova contribuição sobre serviços digitais, intermediação digital e exploração econômica de dados. O Senado aprovou a medida, que segue agora para a Câmara dos Deputados.",
+    "detalhes": "A proposta cria a CIDE-Digital, uma contribuição de intervenção no domínio econômico. Ela também trata das diferenças temporárias de valores ligados a créditos inadimplidos, citados no art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. A votação final foi nominal, com 47 votos sim e 25 não, com as Emendas nºs 23 a 31, de redação. Outras etapas foram simbólicas, sem registro do voto de cada senador. Agora o texto segue para a Câmara dos Deputados."
+   },
+   "glossario": [
+    {
+     "termo": "CIDE-Digital",
+     "explicacao": "Contribuição federal cobrada de grandes empresas da economia digital.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "diferenças temporárias",
+     "explicacao": "Valores que entram no cálculo de impostos em anos diferentes.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "créditos inadimplidos",
+     "explicacao": "Dinheiro a receber de clientes que não pagaram.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "6514405d1eb0139963b7a6bc4cf44a71"
   },
   {
    "id": "camara:2458742",
@@ -1982,10 +2250,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00",
    "texto": {
     "titulo": "Governo recebe R$ 360 milhões extras para atender vítimas de eventos climáticos extremos",
@@ -2009,7 +2273,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "03840d4071986275018a3cd76d8c4998"
+   "hash": "03840d4071986275018a3cd76d8c4998",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175455",
@@ -2035,10 +2303,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência…",
    "texto": {
     "titulo": "Ministérios recebem R$ 925 milhões para alimentos no enfrentamento ao El Niño",
@@ -2067,7 +2331,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3f96f92187f35e7b948f1e84bf583905"
+   "hash": "3f96f92187f35e7b948f1e84bf583905",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176004",
@@ -2093,10 +2361,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$6.494.296.446,00",
    "texto": {
     "titulo": "Dinheiro extra de R$ 6,5 bilhões vai a exportadores e fornecedores",
@@ -2120,7 +2384,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6c738e41e4359f40b39a9447fd71679e"
+   "hash": "6c738e41e4359f40b39a9447fd71679e",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175261",
@@ -4194,90 +4462,6 @@
    "hash": "87d7d2e2201f7c3d87c00584e9c618fe"
   },
   {
-   "id": "senado:176914",
-   "casa": "Senado",
-   "data": "2026-12-10",
-   "sigla": "PL",
-   "numero": 6155,
-   "ano": 2026,
-   "identificacao": "PL 6155/2026",
-   "tipo": "Projeto de Lei",
-   "apelido": null,
-   "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
-   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
-   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d2eabf23-ac8b-417f-b133-052ed14b787b",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 23 a 31, de redação, ressalvados os destaques.",
-   "destino": null,
-   "placar": null,
-   "etapas": [
-    {
-     "data": "2026-12-10",
-     "descricao": "Requerimento nº 876, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-10",
-     "descricao": "Aprovado o projeto, com as Emendas nºs 23 a 31, de redação, ressalvados os destaques.",
-     "placar": null
-    }
-   ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6155,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
-   "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
-   "texto": {
-    "titulo": "Grandes empresas digitais poderão pagar nova contribuição sobre dados de usuários",
-    "abertura": "Cria uma contribuição para grandes empresas da economia digital que exploram a atenção dos usuários, intermedeiam bens e serviços ou exploram dados. O Senado aprovou a medida com emendas de redação.",
-    "detalhes": "A proposta também altera a legislação tributária. Ela trata de diferenças temporárias ligadas a créditos inadimplidos, previstas no artigo 6º da Lei 14.467, de 2022. A votação foi simbólica, sem registro do voto de cada senador. A matéria está na ordem do dia e ainda não tem destino definido."
-   },
-   "glossario": [
-    {
-     "termo": "emendas de redação",
-     "explicacao": "Mudanças de forma no texto, sem alterar o conteúdo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "diferenças temporárias",
-     "explicacao": "Diferenças entre o lucro contábil e o lucro para fins de imposto, que se acertam com o tempo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Valores que devedores deixaram de pagar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "464ade0868b8a53e34f8af7a818b7e45"
-  },
-  {
    "id": "camara:2476909",
    "casa": "Câmara",
    "data": "2026-12-09",
@@ -4313,20 +4497,20 @@
    ],
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda…",
    "texto": {
-    "titulo": "Condenado por estupro de vulnerável perderia cargo e mandato automaticamente",
-    "abertura": "Quem for condenado por estupro de vulnerável perde o cargo, a função pública ou o mandato eletivo, sem precisar de nova decisão. A Câmara dos Deputados aprovou a mudança, e ela segue para o Senado Federal.",
-    "detalhes": "A mudança altera o Código Penal, de 1940, para que a perda do cargo, da função pública ou do mandato eletivo seja automática após condenação por estupro de vulnerável. Em 3 de dezembro de 2026, a Câmara aprovou por unanimidade o regime de urgência para o tema. Em 9 de dezembro, o texto foi aprovado por votação simbólica, sem registro de voto de cada deputado, e a redação final também; agora segue para o Senado Federal."
+    "titulo": "Condenado por estupro de vulnerável perde cargo e mandato automaticamente",
+    "abertura": "Quem for condenado por estupro de vulnerável perde o cargo, a função pública ou o mandato eletivo de forma automática. A Câmara dos Deputados aprovou a mudança, que agora segue para o Senado Federal.",
+    "detalhes": "A mudança altera o Código Penal, criado em 1940. Em 3 de dezembro de 2026, a Câmara aprovou por unanimidade um requerimento de urgência. Em 9 de dezembro, aprovou uma subemenda substitutiva por votação simbólica, e depois a redação final, também simbólica. Não há registro do voto de cada deputado. O texto segue para o Senado Federal."
    },
    "glossario": [
     {
-     "termo": "Código Penal",
-     "explicacao": "Lei que define os crimes e as penas no Brasil.",
+     "termo": "requerimento de urgência",
+     "explicacao": "Pedido para que a proposta seja votada mais rápido, sem seguir todas as etapas normais.",
      "fonte": "ia"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
+     "termo": "subemenda substitutiva",
+     "explicacao": "Texto novo que troca parte da proposta original por outra redação.",
+     "fonte": "ia"
     },
     {
      "termo": "Votação simbólica",
@@ -4357,9 +4541,14 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
     }
    ],
-   "hash": "afeb3f0723cba68319819a16b42a2d5b"
+   "hash": "9347f93c669f74679b62076dd9757b11"
   },
   {
    "id": "camara:2578689",
@@ -4397,14 +4586,19 @@
    ],
    "tituloEmenta": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde…",
    "texto": {
-    "titulo": "Exames de laboratório no SUS podem ganhar regras nacionais",
-    "abertura": "O texto cria a Política Nacional de Diagnóstico Laboratorial, que organiza exames nos postos e laboratórios do SUS. Os deputados aprovaram o texto, e ele segue agora para o Senado Federal.",
-    "detalhes": "O texto cria a Política Nacional de Diagnóstico Laboratorial e traz diretrizes para aplicá-la no Sistema Único de Saúde (SUS). Ele busca organizar e fortalecer a integração entre postos de saúde, laboratórios de análises clínicas e a coleta de material. A Câmara aprovou um substitutivo do relator da Comissão de Saúde, com um destaque ressalvado, e também a redação final. A votação foi simbólica, sem registro do voto de cada deputado. O próximo passo é o envio do texto ao Senado Federal."
+    "titulo": "Exames de laboratório do SUS podem ganhar política nacional própria",
+    "abertura": "Postos de saúde e laboratórios do SUS poderão seguir diretrizes nacionais para coletar e analisar exames. A Câmara dos Deputados aprovou o texto em votação simbólica, sem registro de voto de cada deputado.",
+    "detalhes": "A proposta cria a Política Nacional de Diagnóstico Laboratorial e define como ela será colocada em prática no Sistema Único de Saúde. O texto aprovado é o substitutivo do relator da Comissão de Saúde, com a ressalva de um destaque. A redação final também foi aprovada em votação simbólica, sem placar. Hoje, a proposta aguarda encaminhamento."
    },
    "glossario": [
     {
-     "termo": "Sistema Único de Saúde (SUS)",
-     "explicacao": "Sistema público de saúde do Brasil, usado por toda a população.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Política Nacional de Diagnóstico Laboratorial",
+     "explicacao": "Conjunto de regras nacionais para organizar os exames feitos em laboratórios.",
      "fonte": "ia"
     },
     {
@@ -4433,7 +4627,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "83caefaaa00a8ca936eede23718db93d"
+   "hash": "1889df95ccca1146776acb1c8d895f55"
   },
   {
    "id": "camara:2650051",
@@ -4466,34 +4660,29 @@
    ],
    "tituloEmenta": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de…",
    "texto": {
-    "titulo": "Copa do Mundo Feminina de 2027 pode ter importações sem impostos federais",
-    "abertura": "Produtos e serviços trazidos do exterior para a Copa do Mundo Feminina de 2027 podem ter isenção de impostos federais. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado Federal.",
-    "detalhes": "A medida muda regras de impostos federais, como Imposto de Importação, IPI e Cofins-Importação. Também trata do regime aduaneiro especial de admissão temporária, usado para entrada temporária de bens. A votação foi simbólica, sem registro de voto de cada deputado. O texto foi aprovado em 9 de dezembro de 2026 e segue para o Senado Federal."
+    "titulo": "Copa do Mundo Feminina de 2027 ganha isenção de impostos sobre importações",
+    "abertura": "Importações ligadas à Copa do Mundo Feminina de 2027 podem ficar isentas de impostos federais. A Câmara dos Deputados aprovou o texto, que segue para o Senado Federal.",
+    "detalhes": "A proposta trata de medidas tributárias e aduaneiras para o evento. Ela cita impostos como o Imposto de Importação, o IPI e a Cofins-Importação. A votação foi simbólica, ou seja, não há registro do voto de cada parlamentar. A Câmara aprovou um substitutivo da Comissão de Finanças e Tributação e depois a redação final."
    },
    "glossario": [
     {
-     "termo": "Imposto de Importação",
-     "explicacao": "Imposto cobrado sobre produtos que entram no Brasil vindos de outros países.",
-     "fonte": "ia"
-    },
-    {
      "termo": "IPI",
-     "explicacao": "Imposto sobre Produtos Industrializados, cobrado na fabricação de produtos.",
+     "explicacao": "Imposto federal sobre produtos industrializados.",
      "fonte": "ia"
     },
     {
      "termo": "Cofins-Importação",
-     "explicacao": "Contribuição cobrada sobre produtos e serviços que vêm do exterior.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "regime aduaneiro especial de admissão temporária",
-     "explicacao": "Regra que permite trazer bens ao Brasil por um tempo, sem pagar impostos de forma definitiva.",
+     "explicacao": "Contribuição federal cobrada sobre produtos e serviços que vêm do exterior.",
      "fonte": "ia"
     },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -4505,14 +4694,9 @@
      "termo": "Relator",
      "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "ac927a5840086e5082539a4140e73cde"
+   "hash": "21b0975b556bead0d076056b5e30c0e2"
   },
   {
    "id": "camara:2655695",
@@ -4533,16 +4717,6 @@
    "placar": null,
    "etapas": [
     {
-     "data": "2026-12-02",
-     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
-     "placar": null
-    },
-    {
-     "data": "2026-12-02",
-     "descricao": "Aprovado o requerimento nº 4607/2026, Da Sra. Soraya Santos, que solicita urgência (art. 155) para o PL 5756/2026.",
-     "placar": null
-    },
-    {
      "data": "2026-12-09",
      "descricao": "Aprovado o Projeto de Lei nº 5.756, de 2026.",
      "placar": null
@@ -4550,9 +4724,9 @@
    ],
    "tituloEmenta": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e…",
    "texto": {
-    "titulo": "União amplia prazo para estados gastarem verba de internet em escolas",
-    "abertura": "Estados e o Distrito Federal ganham mais tempo para usar, ou devolver, verba federal de internet para escolas públicas. A Câmara dos Deputados aprovou a mudança em votação simbólica, sem registro de voto de cada parlamentar.",
-    "detalhes": "A mudança altera a Lei 14.172, de 2021, criada durante a pandemia de covid-19. O texto amplia o prazo para aplicar os recursos e, se for o caso, para devolvê-los à União. O dinheiro serve para garantir acesso à internet, com fins educacionais, em escolas, alunos e professores da rede pública. A votação foi simbólica, sem placar."
+    "titulo": "Estados e DF ganham mais prazo para gastar verba de internet escolar",
+    "abertura": "Os Estados e o Distrito Federal terão mais tempo para usar os recursos de internet recebidos da União para escolas públicas. A Câmara dos Deputados aprovou a mudança em votação simbólica, sem registro de voto de cada deputado.",
+    "detalhes": "A mudança altera a Lei 14.172, de 2021, que trata do acesso à internet para escolas, alunos e professores da rede pública durante a calamidade pública causada pela covid-19. O novo prazo vale para aplicar o dinheiro e, se for o caso, devolvê-lo. A votação foi simbólica: não há placar nem registro do voto de cada parlamentar. O texto ainda está em fase de publicação na Casa."
    },
    "glossario": [
     {
@@ -4561,22 +4735,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "calamidade pública",
+     "explicacao": "Situação oficial de grave emergência que exige ações especiais do governo.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
     }
    ],
-   "hash": "fc4dd0047462a6ab7ac41e97f8c191c3"
+   "hash": "d4d64085f511776558c3ee7b5e0b5c81"
   },
   {
    "id": "senado:171663",
@@ -4844,11 +5013,6 @@
    "placar": null,
    "etapas": [
     {
-     "data": "2026-12-02",
-     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; Não: 28; Abstenção: 1; Total: 426.",
-     "placar": null
-    },
-    {
      "data": "2026-12-08",
      "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.309, de 2021, da Comissão de Constituição e Justiça e de Cidadania.",
      "placar": null
@@ -4861,29 +5025,39 @@
    ],
    "tituloEmenta": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana",
    "texto": {
-    "titulo": "Cidades terão política nacional para cuidar das árvores urbanas",
-    "abertura": "O texto cria regras nacionais para plantar, proteger e preservar árvores em áreas urbanas. A Câmara dos Deputados aprovou o texto, e ele ainda não virou lei.",
-    "detalhes": "O texto cria a Política Nacional de Arborização Urbana e o Sistema Nacional de Informações sobre Arborização Urbana, com um Comitê Gestor no Ministério do Meio Ambiente. Ele altera a Lei dos Crimes Ambientais para incluir crimes contra a arborização urbana e a Lei do Parcelamento do Solo Urbano para exigir arborização em loteamentos, e retira uma regra sobre destruição de plantas ornamentais em logradouros públicos. Em 2 de dezembro, a Câmara aprovou o requerimento de urgência por 397 votos sim, 28 não e 1 abstenção. Em 8 de dezembro, aprovou a subemenda substitutiva por votação simbólica e, no mesmo dia, a redação final, relatada por Tabata Amaral (PSB/SP)."
+    "titulo": "Crimes contra a arborização urbana entram na lei ambiental",
+    "abertura": "Passa a existir crime ambiental contra a arborização urbana, com inclusão na Lei dos Crimes Ambientais. A Câmara dos Deputados aprovou a mudança em Plenário.",
+    "detalhes": "O texto cria a Política Nacional de Arborização Urbana e o Sistema Nacional de Informações sobre Arborização Urbana, com planos nacional, estadual e municipal. Também cria o Comitê Gestor, ligado ao Ministério do Meio Ambiente, exige arborização em loteamento pela Lei do Parcelamento do Solo Urbano e revoga regra da Lei dos Crimes Ambientais sobre destruição de planta ornamental em logradouro público. A votação foi simbólica, sem registro de voto de cada parlamentar; a Câmara aprovou a subemenda substitutiva e a redação final, assinada pela relatora, Dep. Tabata Amaral (PSB/SP)."
    },
    "glossario": [
     {
-     "termo": "logradouros públicos",
-     "explicacao": "Áreas públicas de uso de todos, como ruas e praças.",
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Sistema Nacional de Informações sobre Arborização Urbana",
+     "explicacao": "Banco de informações do país sobre as árvores das cidades.",
      "fonte": "ia"
     },
     {
-     "termo": "requerimento de urgência",
-     "explicacao": "Pedido para que um texto seja votado logo, sem seguir todas as etapas normais.",
+     "termo": "loteamento",
+     "explicacao": "Divisão de um terreno em lotes para construir casas ou prédios.",
      "fonte": "ia"
     },
     {
-     "termo": "subemenda substitutiva",
-     "explicacao": "Texto novo que troca o conteúdo de outro texto em análise.",
+     "termo": "Lei do Parcelamento do Solo Urbano",
+     "explicacao": "Lei que define como terrenos das cidades podem ser divididos e ocupados.",
      "fonte": "ia"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "logradouro público",
+     "explicacao": "Espaço de uso de todos, como rua, praça ou calçada.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -4892,32 +5066,17 @@
      "fonte": "curado"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
     }
    ],
-   "hash": "292503952e0bf6b91806ce308e3cb369"
+   "hash": "97e8c310c11a70533a1196a81a34fb7e"
   },
   {
    "id": "camara:2361928",
@@ -4950,24 +5109,14 @@
    ],
    "tituloEmenta": "Institui a Política de Convivência com a Seca Nordestina",
    "texto": {
-    "titulo": "Semiárido ganha programas de água e energia solar contra a seca",
-    "abertura": "Famílias do semiárido poderão ter água garantida e financiamento para placas solares. A Câmara dos Deputados aprovou um substitutivo que cria a Política de Convivência com a Seca Nordestina, e ainda falta a etapa final antes de virar lei.",
-    "detalhes": "A política cria o Programa de Segurança Hídrica do Semiárido, que garante água para famílias da zona rural e urbana. Também cria o Programa Semiárido Produtor de Energia, que financia a compra e a instalação de placas solares. Há ainda um programa para preservar e recuperar a Caatinga e um plano para reduzir os efeitos da seca. A votação foi simbólica, sem registro do voto de cada deputado. O substitutivo foi aprovado como veio do relator da CCJ, e depois foi aprovada a redação final."
+    "titulo": "Cria política com água, energia solar e proteção da Caatinga no Semiárido",
+    "abertura": "A nova política garante água a famílias do Semiárido, financia placas solares e protege a Caatinga. A Câmara dos Deputados aprovou o texto, que ainda aguarda novo encaminhamento na própria Casa.",
+    "detalhes": "A Câmara aprovou um substitutivo, que é uma versão nova do texto original. Ele cria o Programa de Segurança Hídrica do Semiárido, para levar água a famílias da zona rural e da zona urbana, e o Programa Semiárido Produtor de Energia, que financia a instalação de placas solares. Também cria o Programa de Preservação, Regeneração e Uso Sustentável da Caatinga. A votação foi simbólica, sem registro do voto de cada deputado, e a redação final também foi aprovada dessa forma."
    },
    "glossario": [
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Caatinga",
-     "explicacao": "Bioma típico do semiárido nordestino, com vegetação adaptada à seca.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -4979,9 +5128,14 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
     }
    ],
-   "hash": "e1876107074ff3fec7f92c8721e30e8d"
+   "hash": "ffb08b251b728cde7f46dfd8f5decb95"
   },
   {
    "id": "camara:2476625",
@@ -5081,11 +5235,6 @@
    "placar": null,
    "etapas": [
     {
-     "data": "2026-12-02",
-     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
-     "placar": null
-    },
-    {
      "data": "2026-12-08",
      "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.875, de 2013, da Comissão de Saúde.",
      "placar": null
@@ -5103,25 +5252,25 @@
    ],
    "tituloEmenta": "Acrescenta art. 47-A à Lei nº 8.080, de 19 de setembro de 1990, para determinar a criação do…",
    "texto": {
-    "titulo": "Usuários do SUS vão ganhar cartão de identificação",
-    "abertura": "A regra manda criar um cartão de identificação para quem usa o Sistema Único de Saúde (SUS). A Câmara dos Deputados aprovou a medida.",
-    "detalhes": "A mudança acrescenta o artigo 47-A à Lei nº 8.080, de 1990, conhecida como Lei Orgânica da Saúde. Antes da votação, os deputados aprovaram por unanimidade um requerimento de urgência, em 2 de dezembro. Em 8 de dezembro, aprovaram um substitutivo da Comissão de Saúde e rejeitaram as emendas de Plenário. A votação foi simbólica, sem registro de voto de cada deputado. A relatora foi a deputada Adriana Ventura."
+    "titulo": "SUS deverá ter cartão de identificação para cada usuário",
+    "abertura": "O SUS deverá criar um cartão de identificação para seus usuários. A Câmara dos Deputados aprovou o texto por votação simbólica, e ele ainda aguarda encaminhamento.",
+    "detalhes": "O texto acrescenta o artigo 47-A à Lei nº 8.080, de 1990, conhecida como Lei Orgânica da Saúde. Ele trata de identificação, dados e atendimento do paciente em todo o território nacional. A votação não teve placar, pois foi simbólica. Os deputados rejeitaram as emendas de plenário e aprovaram a redação final, assinada pela relatora, deputada Adriana Ventura (Novo/SP)."
    },
    "glossario": [
     {
-     "termo": "requerimento de urgência",
-     "explicacao": "Pedido para que uma proposta seja analisada antes da fila normal.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
-     "termo": "emendas de Plenário",
-     "explicacao": "Sugestões de mudança apresentadas pelos deputados durante a votação no Plenário.",
+     "termo": "emendas de plenário",
+     "explicacao": "Sugestões de mudança apresentadas diretamente no plenário, durante a votação.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     },
     {
      "termo": "Relator",
@@ -5129,18 +5278,13 @@
      "fonte": "curado"
     },
     {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -5152,14 +5296,9 @@
      "termo": "Plenário",
      "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "ed3541f544fcaa84edb4b4d9b0be17a7"
+   "hash": "b9509799356d6613d81ae5afef4ecff8"
   },
   {
    "id": "senado:155313",
@@ -6161,16 +6300,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4606,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de…",
    "texto": {
     "titulo": "Bíblia não poderá ser alterada e pregação fica garantida no país",
@@ -6219,7 +6348,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ae6c5596141b829853cae609a52826c3"
+   "hash": "ae6c5596141b829853cae609a52826c3",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4606,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:163448",
@@ -6245,16 +6384,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3446,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre…",
    "texto": {
     "titulo": "Equoterapia pode entrar nas práticas de saúde oferecidas pelo SUS",
@@ -6278,7 +6407,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "b66b238cd6b966d51f2c68200c179908"
+   "hash": "b66b238cd6b966d51f2c68200c179908",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3446,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2335264",
@@ -10554,24 +10693,29 @@
    ],
    "tituloEmenta": "Aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, concluída no âmbito da…",
    "texto": {
-    "titulo": "Câmara aceita convenção da OEA que protege direitos dos idosos",
-    "abertura": "A convenção cria regras internacionais para proteger os direitos das pessoas idosas. Os deputados aprovaram o texto, e o assunto agora segue para o Senado Federal.",
-    "detalhes": "A decisão trata de um Projeto de Decreto Legislativo sobre a Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, celebrada em Washington em 15 de junho de 2015, no âmbito da Organização dos Estados Americanos (OEA). A votação foi simbólica, sem registro de voto de cada deputado. Os deputados aprovaram uma subemenda substitutiva do relator da Comissão de Defesa dos Direitos da Pessoa Idosa, mantiveram o texto e aprovaram a redação final. A matéria vai ao Senado Federal."
+    "titulo": "Tratado de direitos dos idosos da OEA segue para o Senado",
+    "abertura": "O tratado trata da proteção dos direitos humanos dos idosos no âmbito da OEA. A Câmara dos Deputados aprovou o texto, e o assunto segue para o Senado Federal.",
+    "detalhes": "A Câmara votou o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, celebrada em Washington em 15 de junho de 2015. Foi aprovada uma subemenda substitutiva do relator da Comissão de Defesa dos Direitos da Pessoa Idosa, com um destaque ressalvado. Depois, a redação final também foi aprovada, sem registro de voto de cada deputado. O texto segue para o Senado Federal."
    },
    "glossario": [
     {
-     "termo": "Projeto de decreto legislativo",
-     "explicacao": "Trata de assuntos que só o Congresso decide, como aprovar tratados internacionais ou sustar atos do governo. Não passa pela sanção do presidente.",
-     "fonte": "curado"
+     "termo": "OEA",
+     "explicacao": "Organização dos Estados Americanos, que reúne países das Américas.",
+     "fonte": "ia"
     },
     {
      "termo": "subemenda substitutiva",
-     "explicacao": "Mudança que troca parte de um texto por outra redação, feita sobre uma emenda.",
+     "explicacao": "Texto novo que troca parte de outro texto em discussão. Ele substitui o que estava antes.",
      "fonte": "ia"
     },
     {
      "termo": "Relator",
      "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
      "fonte": "curado"
     },
     {
@@ -10585,12 +10729,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "termo": "Projeto de decreto legislativo",
+     "explicacao": "Trata de assuntos que só o Congresso decide, como aprovar tratados internacionais ou sustar atos do governo. Não passa pela sanção do presidente.",
      "fonte": "curado"
     }
    ],
-   "hash": "e519bc4e0f7c257dbcfc3ed79b12ffde"
+   "hash": "5d2c2fc5f1a1fb805340c8d6f621c038"
   },
   {
    "id": "camara:2368275",
@@ -10618,20 +10762,15 @@
    ],
    "tituloEmenta": "Dispõe sobre a Campanha Nacional Pró Ensino de Educação Financeira nas escolas do ensino fundamental e do ensino…",
    "texto": {
-    "titulo": "Escolas poderão receber selo por ensinar educação financeira aos alunos",
-    "abertura": "Escolas públicas e privadas do ensino fundamental e médio poderão aderir a uma campanha nacional de educação financeira e receber o selo Escola Amiga da Educação Financeira. A Câmara rejeitou mudança feita pelo Senado, e o texto vai à sanção.",
-    "detalhes": "A campanha leva educação financeira para as salas de aula. O Ministério da Educação concede o selo, e a escola precisa aderir. O texto também prevê um programa para formar professores da rede pública nesse tema. A votação foi simbólica, sem registro do voto de cada parlamentar. Com a emenda do Senado rejeitada, o texto segue para sanção do presidente."
+    "titulo": "Escolas poderão ganhar selo de educação financeira em todo o país",
+    "abertura": "Escolas de ensino fundamental e médio poderão receber o Selo “Escola Amiga da Educação Financeira” e aderir a uma campanha nacional sobre o tema. A Câmara rejeitou mudanças feitas pelo Senado, e o texto segue para sanção.",
+    "detalhes": "A lei cria a Campanha Nacional Pró-Ensino da Educação Financeira e um programa de formação para professores das escolas públicas. O selo vale para escolas públicas e privadas, e a concessão cabe ao Ministério da Educação. A votação foi simbólica, sem registro do voto de cada parlamentar. Os deputados rejeitaram a emenda do Senado, e a proposta vai à sanção do presidente."
    },
    "glossario": [
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
-    },
-    {
-     "termo": "emenda do Senado",
-     "explicacao": "Mudança que o Senado propõe em um texto que veio da Câmara.",
-     "fonte": "ia"
     },
     {
      "termo": "Emenda",
@@ -10644,7 +10783,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f888fcf9299c3bececa96492c11aecce"
+   "hash": "5cae16d51edaf0a8f6dcdebec4018fad"
   },
   {
    "id": "senado:176152",
@@ -10731,14 +10870,19 @@
    ],
    "tituloEmenta": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe…",
    "texto": {
-    "titulo": "Vítimas de queimaduras terão direitos a tratamento no SUS e transporte gratuito",
-    "abertura": "A lei define atenção e direitos para pessoas com sequelas de queimaduras, como tratamento multidisciplinar pelo SUS e transporte gratuito. A Câmara dos Deputados rejeitou a versão do Senado e o texto segue para sanção.",
-    "detalhes": "A Câmara manteve o texto que ela mesma aprovou e rejeitou o substitutivo do Senado Federal. A votação foi simbólica, sem registro do voto de cada deputado. Depois da sanção do presidente da República, o texto pode virar lei."
+    "titulo": "Vítimas de queimaduras poderão receber tratamento pelo SUS e benefícios fiscais",
+    "abertura": "Vítimas de queimaduras poderão ter benefícios fiscais e tratamento multidisciplinar pelo SUS. A Câmara rejeitou as mudanças feitas pelo Senado, e o texto vai à sanção.",
+    "detalhes": "O texto trata dos direitos e da atenção às pessoas com sequelas graves de queimaduras. Entre os pontos estão tratamento multidisciplinar pelo SUS, transporte público gratuito e reinserção no mercado de trabalho. A votação foi simbólica, sem registro de voto de cada parlamentar. A Câmara rejeitou o substitutivo do Senado, e o texto segue para sanção."
    },
    "glossario": [
     {
+     "termo": "Benefício fiscal",
+     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
+     "fonte": "curado"
+    },
+    {
      "termo": "tratamento multidisciplinar",
-     "explicacao": "Atendimento feito por equipes de áreas diferentes, como médicos, fisioterapeutas e psicólogos.",
+     "explicacao": "Atendimento feito por profissionais de áreas diferentes, como médicos, fisioterapeutas e psicólogos, trabalhando juntos.",
      "fonte": "ia"
     },
     {
@@ -10757,7 +10901,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "de0cfbdd357a5b68f2c7505b795a497c"
+   "hash": "9fdd202e1eaa5550b42928fc776eff3a"
   },
   {
    "id": "camara:2516578",
@@ -12791,10 +12935,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Denomina “Senado Cultural – Senador Eunício Oliveira” o espaço do Senado Federal atualmente denominado Senado Cultural, situado no…",
    "texto": {
     "titulo": "Espaço Senado Cultural passa a se chamar Senador Eunício Oliveira",
@@ -12838,7 +12978,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d743ed320720f7848954ee7be9a0989b"
+   "hash": "d743ed320720f7848954ee7be9a0989b",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2620100",
@@ -15360,33 +15504,6 @@
    ],
    "hash": "e114879500ca6c5d042cef85bee34d71",
    "tema": "contas"
-  },
-  {
-   "id": "stf:166091",
-   "data": "2026-09-11",
-   "situacao": "decidido",
-   "processo": "ADPF 1258",
-   "tituloOficial": "Supremo anula lei municipal que proibia seguradoras de comprar peças de reposição de veículos",
-   "url": "https://noticias.stf.jus.br/postsnoticias/stf-anula-lei-municipal-que-proibia-seguradoras-de-comprar-pecas-de-reposicao-de-veiculos/",
-   "texto": {
-    "titulo": "Seguradoras podem comprar peças de carros em São José do Rio Preto",
-    "abertura": "A cidade não pode mais proibir seguradoras de comprar peças de reposição de veículos. O Supremo Tribunal Federal decidiu, por unanimidade, declarar a lei municipal inconstitucional.",
-    "detalhes": "A lei permitia que só oficinas comprassem essas peças para serviços de funilaria e pintura. A CNSEG alegou que o município invadiu a competência da União para regular os seguros privados. O relator, ministro Gilmar Mendes, afirmou que o Decreto-Lei 73/1966 e uma circular federal já tratam do tema e permitem a compra direta de peças pelas seguradoras. A decisão foi tomada em sessão virtual encerrada em 4 de setembro."
-   },
-   "glossario": [
-    {
-     "termo": "Inconstitucional",
-     "explicacao": "Contrário à Constituição. Uma norma declarada inconstitucional pelo STF deixa de valer.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "7c03972b65ec431288e965832caf8034",
-   "tema": "economia"
   }
  ],
  "cobertura": {

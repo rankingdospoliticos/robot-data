@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-09T15:07:18.995Z",
+ "geradoEm": "2026-12-11T03:42:27.659Z",
  "camara": {
-  "total": 512,
+  "total": 513,
   "partidos": [
    {
     "sigla": "PL",
@@ -30,7 +30,7 @@
    },
    {
     "sigla": "MDB",
-    "n": 37
+    "n": 38
    },
    {
     "sigla": "PODE",
@@ -91,7 +91,7 @@
   ],
   "fonte": "Câmara dos Deputados — Dados Abertos",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados",
-  "lidoEm": "2026-12-07T23:55:38.313Z",
+  "lidoEm": "2026-12-11T03:42:29.431Z",
   "membros": [
    {
     "id": "camara:204379",
@@ -2272,6 +2272,12 @@
     "uf": "SP"
    },
    {
+    "id": "camara:238160",
+    "nome": "Moaceny Félix",
+    "partido": "MDB",
+    "uf": "CE"
+   },
+   {
     "id": "camara:178997",
     "nome": "Moses Rodrigues",
     "partido": "UNIÃO",
@@ -3168,7 +3174,7 @@
   ]
  },
  "senado": {
-  "total": 81,
+  "total": 80,
   "partidos": [
    {
     "sigla": "PL",
@@ -3188,7 +3194,7 @@
    },
    {
     "sigla": "PP",
-    "n": 8
+    "n": 7
    },
    {
     "sigla": "PSB",
@@ -3229,7 +3235,7 @@
   ],
   "fonte": "Senado Federal — Dados Abertos",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "lidoEm": "2026-12-09T15:07:20.524Z",
+  "lidoEm": "2026-12-11T03:42:29.652Z",
   "membros": [
    {
     "id": "senado:5672",
@@ -3302,12 +3308,6 @@
     "nome": "Cid Gomes",
     "partido": "PSB",
     "uf": "CE"
-   },
-   {
-    "id": "senado:739",
-    "nome": "Ciro Nogueira",
-    "partido": "PP",
-    "uf": "PI"
    },
    {
     "id": "senado:6337",
