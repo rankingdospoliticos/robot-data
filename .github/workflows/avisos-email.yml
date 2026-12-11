@@ -1,0 +1,41 @@
+name: Avisos por e-mail
+
+# Pede ao site do Observatório que mande os resumos por e-mail que estão na hora (todo dia útil para quem escolheu o
+# diário, toda segunda para quem escolheu o semanal). Este workflow não lê nem guarda lista de ninguém: ele só diz "está na
+# hora". Quem escolheu, o que cada um acompanha e o e-mail ficam no site.
+# Sem segredo: o site confere o token OIDC do GitHub (audiência "observatorio-avisos") e só aceita este repositório, este
+# arquivo e o ramo main. Enquanto o envio não estiver ligado no site, a resposta é "desligado" e nada acontece.
+
+on:
+  schedule:
+    - cron: "20 9 * * 1-5" # 6h20 de Brasília, de segunda a sexta
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: avisos-email
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SITE: https://observatorio-ranking.lovable.app
+    steps:
+      - name: Pedir os envios ao site
+        run: |
+          set -euo pipefail
+          for vez in $(seq 1 25); do
+            # Um token novo a cada chamada: ele vale poucos minutos.
+            TOKEN=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=observatorio-avisos" | jq -r .value)
+            RESPOSTA=$(curl -sS -X POST -H "Authorization: Bearer $TOKEN" -w '\n%{http_code}' "$SITE/api/public/avisos-email")
+            CODIGO=$(echo "$RESPOSTA" | tail -n1)
+            CORPO=$(echo "$RESPOSTA" | sed '$d')
+            echo "Chamada $vez: HTTP $CODIGO $CORPO"
+            if [ "$CODIGO" != "200" ]; then exit 1; fi
+            if [ "$(echo "$CORPO" | jq -r '.pendente')" != "true" ]; then break; fi
+          done
