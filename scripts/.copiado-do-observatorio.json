@@ -6,6 +6,7 @@
   "scripts/robos/dou.ts",
   "scripts/robos/emendas.mjs",
   "scripts/robos/quem-decide.ts",
+  "scripts/robos/territorio.ts",
   "src/lib/brasilia/agrupar.ts",
   "src/lib/brasilia/assunto-jev.ts",
   "src/lib/brasilia/coleta-discursos.ts",
@@ -28,5 +29,8 @@
   "src/lib/emendas/agregar.ts",
   "src/lib/emendas/arquivo-uf.ts",
   "src/lib/regras.ts",
-  "src/lib/servidor/numeros.ts"
+  "src/lib/servidor/numeros.ts",
+  "src/lib/territorio/arquivos.ts",
+  "src/lib/territorio/coleta.ts",
+  "src/lib/territorio/fontes.ts"
 ]
