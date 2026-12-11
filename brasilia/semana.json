@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-11T03:42:27.658Z",
+ "geradoEm": "2026-12-11T18:26:34.540Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -84,20 +84,45 @@
    },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
-    "titulo": "Ajuste fiscal cria contribuição sobre serviços digitais de grandes empresas",
-    "abertura": "Grandes empresas de serviços digitais passarão a pagar uma contribuição nova à União. O Senado aprovou a medida em dois turnos e ela segue para a Câmara dos Deputados.",
-    "detalhes": "A medida muda a Constituição para conter despesas quando a dívida pública crescer e cria o Conselho Federal de Governança Fiscal. Também cria contribuição de intervenção no domínio econômico sobre serviços digitais de grandes empresas, além de um Fundo de Investimentos Estruturantes. No primeiro turno, o placar foi de 68 votos a 7; no segundo, de 66 a 8, ambos nominais, e a redação final foi simbólica. Agora, a proposta segue para a Câmara dos Deputados."
+    "titulo": "Gastos do governo podem ser contidos quando a dívida pública crescer",
+    "abertura": "Quando a dívida pública crescer, gastos do governo poderão ser contidos, pela chamada PEC do ajuste fiscal. O Senado aprovou a proposta em segundo turno e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A PEC também cria o Conselho Federal de Governança Fiscal e um Fundo de Investimentos Estruturantes, além de tratar de precatórios de elevado valor e de transparência de remunerações. Cria ainda contribuição sobre serviços digitais prestados por empresas de grande porte e define critérios para benefícios da seguridade social, como o BPC. No primeiro turno, a Emenda nº 4 foi aprovada por 68 votos a 7; no segundo, a proposta teve 66 votos a 8, em votação nominal. A redação final foi aprovada de forma simbólica, e o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "dívida pública",
-     "explicacao": "Total que o governo deve a bancos, investidores e outros credores.",
+     "termo": "Proposta de emenda à Constituição",
+     "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Fundo de Investimentos Estruturantes",
+     "explicacao": "Fundo criado para reunir recursos destinados a investimentos de grande porte.",
      "fonte": "ia"
     },
     {
-     "termo": "contribuição de intervenção no domínio econômico",
-     "explicacao": "Tipo de tributo cobrado pela União sobre determinadas atividades econômicas.",
+     "termo": "precatórios",
+     "explicacao": "Dívidas que o governo deve após decisões definitivas da Justiça, pagas em ordem de fila.",
      "fonte": "ia"
+    },
+    {
+     "termo": "seguridade social",
+     "explicacao": "Conjunto de direitos na área de saúde, previdência e assistência social.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "BPC",
+     "explicacao": "Benefício de Prestação Continuada, pago pela assistência social a pessoas de baixa renda.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
     },
     {
      "termo": "Redação final",
@@ -115,11 +140,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
@@ -130,12 +150,12 @@
      "fonte": "curado"
     }
    ],
-   "hash": "951ff633ad381b1ac207a647cc53944e"
+   "hash": "a1335c9e08fedf191cac0f8df7380c42"
   },
   {
    "id": "camara:2119881",
    "casa": "Câmara",
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "sigla": "PEC",
    "numero": 287,
    "ano": 2016,
@@ -181,38 +201,23 @@
       "nao": 116,
       "abstencao": 3
      }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Aprovado o requerimento nº 4663/2026, Do Sr. Paulo Pimenta que requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
+     "placar": null
     }
    ],
    "tituloEmenta": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a…",
    "texto": {
-    "titulo": "Regras de aposentadoria podem exigir mais idade e tempo de contribuição",
-    "abertura": "Trabalhadores e servidores públicos podem ter de cumprir mais idade e tempo de contribuição para se aposentar. A Câmara aprovou o texto em primeiro turno, por 356 votos sim, 116 não e 3 abstenções, e a votação segue em aberto.",
-    "detalhes": "A proposta altera artigos da Constituição sobre a seguridade social e cria regras de transição. Também aparecem temas como pensão por morte, aposentadoria especial e Benefício de Prestação Continuada (BPC). A votação foi nominal, com 356 votos sim e 116 não. Antes, um requerimento de preferência foi aprovado por 339 votos sim e 102 não, e os destaques ficaram de fora desta aprovação."
+    "titulo": "Regras de aposentadoria podem mudar: idade e tempo de contribuição",
+    "abertura": "Regras de aposentadoria e pensão podem mudar, com foco em idade e tempo de contribuição, mas ainda não valem. Os deputados aprovaram o texto e ele segue para nova votação na Câmara.",
+    "detalhes": "A proposta mexe em regras da seguridade social, como aposentadoria de servidores e de trabalhadores, pensão por morte, aposentadoria especial de professores e o Benefício de Prestação Continuada (BPC). Em 10 de dezembro de 2026, o Plenário aprovou a Proposta de Emenda à Constituição nº 26, de 2026, em primeiro turno, por votação nominal: 356 sim, 116 não e 3 abstenções. A aprovação ressalvou os destaques, ou seja, pedidos de mudança em trechos específicos ainda serão analisados. No dia seguinte, os deputados aprovaram dispensar o intervalo entre os dois turnos. A PEC 287/2016 foi arquivada e separada da tramitação desta proposta."
    },
    "glossario": [
     {
-     "termo": "seguridade social",
-     "explicacao": "Conjunto de direitos ligados à saúde, à previdência e à assistência para quem precisa.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "aposentadoria especial",
-     "explicacao": "Aposentadoria com regras próprias para quem trabalha em atividades de risco ou desgaste.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Benefício de Prestação Continuada (BPC)",
-     "explicacao": "Ajuda mensal paga pelo governo a idosos e pessoas com deficiência de baixa renda.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
      "fonte": "curado"
     },
     {
@@ -221,12 +226,32 @@
      "fonte": "curado"
     },
     {
+     "termo": "primeiro turno",
+     "explicacao": "Primeira de duas votações que uma PEC precisa passar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
     }
    ],
-   "hash": "c3aa2c70b73b0c8436a34a2c18bdcf0c"
+   "hash": "d7e22909a88a86aff3ddf490efb7b3a4"
   },
   {
    "id": "camara:2662639",
@@ -387,9 +412,9 @@
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais terão de pagar nova contribuição",
-    "abertura": "Empresas de grande porte da economia digital terão de pagar nova contribuição sobre atenção digital, intermediação de bens e serviços e exploração de dados. A Câmara aprovou o texto por 361 votos a 122, e ele segue para sanção.",
-    "detalhes": "O texto cria a CIDE-Digital, contribuição de intervenção no domínio econômico, e altera a legislação tributária. Também trata das diferenças temporárias de perdas com créditos inadimplidos, citadas na Lei nº 14.467, de 2022. Em 9 de dezembro, o Plenário aprovou o texto por 361 votos a 122, com 2 abstenções. Em 10 de dezembro, aprovou seis emendas do Senado e rejeitou três; a redação final também foi aprovada, e a proposta segue para sanção."
+    "titulo": "Grandes empresas digitais passam a pagar nova contribuição ao governo federal",
+    "abertura": "Grandes empresas da economia digital passam a pagar nova contribuição sobre atenção, intermediação e dados. A Câmara e o Senado aprovaram a medida, que segue para sanção presidencial.",
+    "detalhes": "A lei cria a CIDE-Digital, contribuição para empresas digitais de grande porte que exploram atenção, intermediam bens, serviços ou conteúdos ou exploram dados. O texto também trata de diferenças temporárias ligadas a perdas com créditos não pagos, citando a Lei 14.467, de 2022, e altera a legislação tributária. Em 9 de dezembro de 2026, a Câmara aprovou o substitutivo por 361 votos sim, 122 não e 2 abstenções. Em 10 de dezembro, aprovou as emendas do Senado nºs 2, 4, 6, 7, 8 e 9, rejeitou as de nºs 1, 3 e 5, e aprovou a redação final; por isso o texto segue para sanção."
    },
    "glossario": [
     {
@@ -398,38 +423,23 @@
      "fonte": "curado"
     },
     {
-     "termo": "CIDE-Digital",
-     "explicacao": "Nome dado a uma contribuição nova, cobrada de grandes empresas da economia digital.",
-     "fonte": "ia"
-    },
-    {
      "termo": "diferenças temporárias",
-     "explicacao": "Diferenças no cálculo de impostos que aparecem em um ano e se acertam em anos seguintes.",
+     "explicacao": "Valores de perdas contábeis que mudam de ano para ano antes de virarem gasto ou ganho definitivo.",
      "fonte": "ia"
-    },
-    {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Dívidas que a pessoa ou empresa deixou de pagar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "emendas do Senado",
+     "explicacao": "Mudanças feitas pelo Senado, que a Câmara pode aceitar ou recusar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -456,9 +466,14 @@
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
     }
    ],
-   "hash": "4024acfaf8a4da45549f694898157695"
+   "hash": "709556c1fadc93e47deb4757a6f7d7ad"
   },
   {
    "id": "senado:176914",
@@ -529,29 +544,44 @@
    },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais teriam que pagar nova contribuição federal",
-    "abertura": "Empresas digitais de grande porte teriam que pagar uma nova contribuição sobre serviços digitais, intermediação digital e exploração econômica de dados. O Senado aprovou a medida, que segue agora para a Câmara dos Deputados.",
-    "detalhes": "A proposta cria a CIDE-Digital, uma contribuição de intervenção no domínio econômico. Ela também trata das diferenças temporárias de valores ligados a créditos inadimplidos, citados no art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. A votação final foi nominal, com 47 votos sim e 25 não, com as Emendas nºs 23 a 31, de redação. Outras etapas foram simbólicas, sem registro do voto de cada senador. Agora o texto segue para a Câmara dos Deputados."
+    "titulo": "Grandes empresas da economia digital deverão pagar nova contribuição",
+    "abertura": "Empresas de grande porte da economia digital passariam a pagar a CIDE-Digital, nova contribuição ao governo. O Senado aprovou o texto por 47 votos a 25 e ele segue para a Câmara dos Deputados.",
+    "detalhes": "A contribuição incide sobre serviços de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos e exploração econômica de dados. O texto também trata das perdas com créditos inadimplidos, previstas no art. 6º da Lei nº 14.467, de 2022, e altera a legislação tributária. O Senado aprovou primeiro a urgência e depois a votação simbólica do texto principal. Na votação nominal, o placar foi de 47 sim e 25 não, com as Emendas nºs 23 a 31 de redação; em seguida, a redação final foi aprovada."
    },
    "glossario": [
     {
      "termo": "CIDE-Digital",
-     "explicacao": "Contribuição federal cobrada de grandes empresas da economia digital.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "diferenças temporárias",
-     "explicacao": "Valores que entram no cálculo de impostos em anos diferentes.",
+     "explicacao": "Tributo cobrado pelo governo para intervir em setores específicos da economia.",
      "fonte": "ia"
     },
     {
      "termo": "créditos inadimplidos",
-     "explicacao": "Dinheiro a receber de clientes que não pagaram.",
+     "explicacao": "Valores que clientes deixam de pagar e que as empresas registram como perdas.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -565,22 +595,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "6514405d1eb0139963b7a6bc4cf44a71"
+   "hash": "0eeee4321b5a6e5bd963e62a08da78bc"
   },
   {
    "id": "camara:2458742",
@@ -1191,10 +1211,15 @@
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
     "titulo": "Serviços de streaming passam a pagar contribuição para o cinema nacional",
-    "abertura": "Serviços de streaming passam a pagar a contribuição para o desenvolvimento do cinema nacional. O Senado aprovou o texto da Câmara dos Deputados, que segue para sanção.",
-    "detalhes": "A lei altera a Medida Provisória nº 2.228-1 e as Leis nºs 11.437 e 12.485. O texto também trata de cota de conteúdo nacional e de regulação pela Agência Nacional de Cinema (Ancine). A votação foi simbólica, sem registro do voto de cada senador, e a urgência foi aprovada antes. A matéria vai à sanção."
+    "abertura": "Serviços de streaming passam a pagar contribuição para o cinema nacional e terão cota de conteúdo nacional. O Senado aprovou o substitutivo vindo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "A lei altera a Medida Provisória nº 2.228-1, de 2001, e as Leis nºs 11.437, de 2006, e 12.485, de 2011. A Agência Nacional de Cinema (Ancine) recebe funções de regulação e fiscalização. A votação foi simbólica, sem registro de voto de cada senador. Houve três etapas: pedido de urgência, aprovação do substitutivo e redação final."
    },
    "glossario": [
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
@@ -1206,18 +1231,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "cota de conteúdo nacional",
-     "explicacao": "Parte mínima de obras feitas no Brasil que as empresas devem oferecer ao público.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -1229,14 +1249,9 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "6507d0721137435e0ab06028c9b8b931"
+   "hash": "1683fe2515e1712a7c1e1663a84de663"
   },
   {
    "id": "senado:174274",
@@ -1733,23 +1748,28 @@
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
     "titulo": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios",
-    "abertura": "Operadoras de telefonia devem facilitar o bloqueio de comunicações por telefone em presídios e fornecer informações às autoridades. O Senado aprovou o substitutivo da Câmara dos Deputados, e a decisão vai à sanção.",
-    "detalhes": "A decisão altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos, a Lei 10.792, de 2003, e o Código Penal. Também trata de agentes públicos que facilitem a entrada de telefones e o acesso de presos a eles. A votação foi simbólica, sem registro de voto de cada senador. O Senado aprovou o substitutivo com supressões e ajustes de redação, depois aprovou a redação final, e agora vai à sanção."
+    "abertura": "Operadoras de telefonia devem fornecer informações e ajudar a bloquear comunicações por celular dentro de presídios. O Senado aprovou o texto da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "O texto altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos, o Código Penal e a Lei nº 10.792. Ele também cria regras sobre investimento de União, estados e Distrito Federal em presídios, e aumenta a pena para crime de milícia e para agente público que descumprir seus deveres. A votação foi simbólica, em 8 de dezembro de 2026, com aprovação da redação final no mesmo dia."
    },
    "glossario": [
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
+     "termo": "milícia",
+     "explicacao": "Grupo armado e organizado que atua de forma ilegal, muitas vezes ligado a agentes públicos.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1758,7 +1778,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0db912567c73d3264ddf1544f7db9719"
+   "hash": "25b3090faf838abe8b619fb584b7fabc"
   },
   {
    "id": "senado:171596",
@@ -1803,6 +1823,11 @@
     "naCamara": [
      {
       "sigla": "PL",
+      "numero": 2307,
+      "ano": 2007
+     },
+     {
+      "sigla": "PL",
       "numero": 5807,
       "ano": 2025
      }
@@ -1811,30 +1836,30 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
-    "titulo": "Ter embalagens ou outros artefatos para falsificar alimentos e bebidas pode virar crime",
-    "abertura": "Quem tiver embalagens ou outros artefatos para falsificar alimentos, bebidas ou suplementos poderá responder por crime, com pena maior se alguém morrer ou se ferir gravemente. O Senado aprovou o texto e ele segue para a Câmara dos Deputados.",
-    "detalhes": "O texto cria o crime de posse desses artefatos e inclui bebidas e suplementos alimentares no art. 272 do Código Penal, que trata de falsificação. Também cria uma qualificadora para casos de morte ou lesão corporal grave ou gravíssima, que aumenta a pena, e inclui esse crime na lista de crimes hediondos, que têm punição mais dura. Foi votação simbólica, sem registro do voto de cada senador. Os senadores aprovaram um texto substitutivo, que troca o original, e a Emenda nº 9, além de aprovarem o pedido de urgência."
+    "titulo": "Falsificar bebidas e suplementos pode virar crime hediondo, com pena maior",
+    "abertura": "A falsificação qualificada de alimentos, bebidas ou suplementos entraria na lista de crime hediondo. O Senado aprovou a medida, que agora segue para a Câmara dos Deputados.",
+    "detalhes": "O texto cria o crime de guardar embalagens e equipamentos para falsificar alimentos, bebidas ou suplementos. Ele também inclui bebidas e suplementos no artigo 272 do Código Penal e cria uma qualificadora para casos de morte ou de lesão corporal grave ou gravíssima. Por fim, põe a forma qualificada desse crime na Lei dos Crimes Hediondos (Lei nº 8.072). A Casa aprovou um substitutivo (Emenda nº 12) e a Emenda nº 9, ambos por votação simbólica, sem registro de votos de cada senador. A discussão foi encerrada sem novas emendas e a matéria segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
+     "termo": "crime hediondo",
+     "explicacao": "Crime grave, com regras mais duras de punição, como prisão mais longa e não aceitação de fiança.",
+     "fonte": "ia"
+    },
+    {
      "termo": "qualificadora",
-     "explicacao": "Situação que aumenta a pena de um crime.",
+     "explicacao": "Circunstância que aumenta a pena de um crime, por exemplo quando alguém morre.",
      "fonte": "ia"
     },
     {
-     "termo": "crimes hediondos",
-     "explicacao": "Crimes que a lei considera muito graves, com punição mais dura.",
+     "termo": "lesão corporal grave ou gravíssima",
+     "explicacao": "Ferimento que deixa sequelas sérias, como perda de função do corpo, ou que coloca a vida em risco.",
      "fonte": "ia"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
-    },
-    {
-     "termo": "texto substitutivo",
-     "explicacao": "Texto novo que toma o lugar do original.",
-     "fonte": "ia"
     },
     {
      "termo": "Emenda",
@@ -1842,13 +1867,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -1865,9 +1885,14 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
     }
    ],
-   "hash": "b990811da35acd1fafbf9a49648ad01b"
+   "hash": "9446f5b175dcf4b3480f96c3f980f57a"
   },
   {
    "id": "senado:173510",
@@ -2418,9 +2443,9 @@
    ],
    "tituloEmenta": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe…",
    "texto": {
-    "titulo": "Vítimas de queimaduras poderão receber tratamento pelo SUS e benefícios fiscais",
-    "abertura": "Vítimas de queimaduras poderão ter benefícios fiscais e tratamento multidisciplinar pelo SUS. A Câmara rejeitou as mudanças feitas pelo Senado, e o texto vai à sanção.",
-    "detalhes": "O texto trata dos direitos e da atenção às pessoas com sequelas graves de queimaduras. Entre os pontos estão tratamento multidisciplinar pelo SUS, transporte público gratuito e reinserção no mercado de trabalho. A votação foi simbólica, sem registro de voto de cada parlamentar. A Câmara rejeitou o substitutivo do Senado, e o texto segue para sanção."
+    "titulo": "Vítimas de queimaduras poderão ter benefício fiscal e transporte gratuito",
+    "abertura": "Pessoas vitimadas por queimaduras poderão receber benefício fiscal e transporte público gratuito. A Câmara rejeitou o substitutivo do Senado, e o texto segue para sanção.",
+    "detalhes": "A proposta trata da atenção e dos direitos das pessoas vitimadas por queimaduras. Ela cita tratamento multidisciplinar pelo Sistema Único de Saúde (SUS), reinserção no mercado de trabalho e benefício fiscal. Em 8 de dezembro de 2026, a Câmara rejeitou o substitutivo do Senado em votação simbólica, sem registro do voto de cada deputado. O texto segue para sanção."
    },
    "glossario": [
     {
@@ -2429,9 +2454,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "tratamento multidisciplinar",
-     "explicacao": "Atendimento feito por profissionais de áreas diferentes, como médicos, fisioterapeutas e psicólogos, trabalhando juntos.",
-     "fonte": "ia"
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
     },
     {
      "termo": "Sanção",
@@ -2439,8 +2464,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -2449,7 +2474,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9fdd202e1eaa5550b42928fc776eff3a"
+   "hash": "48ed7dfaddfe7f648451b36310fb125a"
   },
   {
    "id": "camara:2620905",
@@ -2565,20 +2590,25 @@
    },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo no valor de até EUR 200.000.000,00 (duzentos milhões de euros)…",
    "texto": {
-    "titulo": "Brasil poderá contratar empréstimo de até EUR 200 milhões para mobilidade urbana",
-    "abertura": "O Brasil poderá contratar empréstimo externo de até EUR 200 milhões com o banco alemão KfW para mobilidade urbana sustentável. O Senado aprovou a autorização, e a matéria vai à promulgação.",
-    "detalhes": "A votação foi simbólica, sem registro do voto de cada senador. Antes da votação final, o Senado aprovou um pedido de urgência. Depois, aprovou a redação final do texto. Os recursos vão para o Programa de Apoio Financeiro Setorial, chamado Estruturação da Mobilidade Urbana Sustentável no Brasil (P-MUS), do Ministério das Cidades."
+    "titulo": "Governo pode fazer empréstimo de 200 milhões de euros com banco alemão",
+    "abertura": "O Senado autoriza o governo a contratar empréstimo de até 200 milhões de euros com o banco alemão KfW. A decisão segue agora para promulgação, a etapa final para virar norma.",
+    "detalhes": "A autorização vale para o financiamento do Programa de Apoio Financeiro Setorial - Estruturação da Mobilidade Urbana Sustentável no Brasil (P-MUS), de interesse do Ministério das Cidades. O empréstimo é uma operação de crédito externo, com valor de até 200 milhões de euros em principal. A votação foi simbólica, sem registro do voto de cada senador. A urgência, a aprovação e a redação final foram feitas na mesma data, 9 de dezembro de 2026."
    },
    "glossario": [
     {
-     "termo": "mobilidade urbana sustentável",
-     "explicacao": "Formas de se deslocar pela cidade com menos impacto ao meio ambiente, como transporte público e bicicleta.",
+     "termo": "KfW",
+     "explicacao": "Banco alemão de desenvolvimento, que empresta dinheiro para projetos em outros países.",
      "fonte": "ia"
     },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado de credor de outro país. O governo paga depois, com juros.",
+     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -2601,7 +2631,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "be0db3cfc366b14b4f9e821018d13be0"
+   "hash": "05e373b5fba190d278be5d49d4098832"
   },
   {
    "id": "senado:176799",
@@ -2643,9 +2673,9 @@
    },
    "tituloEmenta": "Autoriza a República Federativa do Brasil a celebrar Acordo de Reescalonamento de Dívida com a República de Gana…",
    "texto": {
-    "titulo": "Brasil poderá renegociar com Gana dívida de US$ 74,8 milhões",
-    "abertura": "O Brasil poderá mudar as datas e condições de pagamento de dívidas que Gana tem com o país, ligadas a exportações. O Senado aprovou a medida, que segue para promulgação.",
-    "detalhes": "A decisão trata de créditos oficiais brasileiros à exportação, no valor de até US$ 74,8 milhões. Foi aprovado um reescalonamento de dívida com Gana, feito por acordo internacional. A votação foi simbólica, sem registro de voto de cada senador, e a redação final também foi aprovada. A matéria vai à promulgação."
+    "titulo": "Brasil poderá renegociar dívida de Gana de US$ 74,8 milhões",
+    "abertura": "O Brasil poderá mudar os prazos de pagamento de uma dívida de Gana de até US$ 74,8 milhões, ligada a exportações brasileiras. O Senado aprovou a medida, que vai à promulgação.",
+    "detalhes": "A medida autoriza o governo a assinar um acordo de reescalonamento de dívida com a República de Gana. Reescalonar significa mudar prazos e condições de pagamento. Os créditos são oficiais à exportação, ou seja, empréstimos ligados a compras de produtos brasileiros. A votação foi simbólica, sem registro de voto de cada senador, e a redação final também foi aprovada."
    },
    "glossario": [
     {
@@ -2654,13 +2684,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "créditos oficiais brasileiros à exportação",
-     "explicacao": "Empréstimos do governo brasileiro para que outro país pague compras de produtos brasileiros.",
-     "fonte": "ia"
-    },
-    {
      "termo": "reescalonamento de dívida",
-     "explicacao": "Mudança das datas e das condições para pagar uma dívida.",
+     "explicacao": "Mudança nos prazos e nas condições para pagar uma dívida.",
      "fonte": "ia"
     },
     {
@@ -2684,7 +2709,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c3f5333b6f5834d826a155f86bc79dd7"
+   "hash": "85edc1715180496dd5649ea83982070e"
   },
   {
    "id": "senado:176801",
@@ -2726,9 +2751,9 @@
    },
    "tituloEmenta": "Autoriza o Estado de Goiás a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
-    "titulo": "Goiás pode tomar US$ 90,4 milhões em empréstimo do exterior",
-    "abertura": "O Estado de Goiás poderá contratar um empréstimo de US$ 90,4 milhões com o Banco Interamericano de Desenvolvimento, com garantia do Brasil. O Senado aprovou a autorização, que segue para promulgação.",
-    "detalhes": "A medida autoriza uma operação de crédito externo do governo de Goiás. Segundo o texto, o recurso vai a programa de modernização e gestão fiscal. O Senado aprovou a urgência e o projeto em votação simbólica, sem registro de voto de cada senador, e aprovou a redação final no mesmo dia. Agora a matéria vai à promulgação."
+    "titulo": "Goiás poderá tomar US$ 90,4 milhões em empréstimo do BID",
+    "abertura": "O Estado de Goiás poderá contratar empréstimo de US$ 90,4 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado aprovou a autorização, com garantia do governo federal, e o próximo passo é a promulgação.",
+    "detalhes": "A decisão permite que Goiás faça uma operação de crédito externo com o BID, com garantia da República Federativa do Brasil. O dinheiro financia um programa de modernização e gestão fiscal. A votação foi simbólica, sem registro de voto de cada senador, e a urgência foi aprovada antes. A redação final também foi aprovada, e a matéria segue para promulgação."
    },
    "glossario": [
     {
@@ -2738,22 +2763,17 @@
     },
     {
      "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo tomado de uma instituição de fora do país.",
+     "explicacao": "Empréstimo feito com instituição de fora do país, em moeda estrangeira.",
      "fonte": "ia"
     },
     {
-     "termo": "gestão fiscal",
-     "explicacao": "Forma como um governo organiza suas receitas e despesas.",
+     "termo": "garantia da República Federativa do Brasil",
+     "explicacao": "Compromisso do governo federal de pagar a dívida caso o Estado não pague.",
      "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -2772,7 +2792,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "399542722a91540901dc778a8336c53f"
+   "hash": "f99a876c9c7fa6cb8bc877035df72522"
   },
   {
    "id": "senado:176807",
@@ -2814,9 +2834,9 @@
    },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor…",
    "texto": {
-    "titulo": "Maranhão poderá tomar empréstimo de US$ 52,9 milhões com garantia federal",
-    "abertura": "O Estado do Maranhão poderá contratar US$ 52,9 milhões em financiamento externo, com garantia do governo federal, para modernizar a gestão fiscal local. O Senado aprovou a autorização, e o próximo passo é a promulgação.",
-    "detalhes": "A resolução permite a operação de crédito externo entre o Estado e o Banco Interamericano de Desenvolvimento, com garantia da República Federativa do Brasil. Os recursos vão para o Projeto de Modernização da Gestão Fiscal do Estado do Maranhão. A decisão foi tomada em 9 de dezembro de 2026, por votação simbólica, sem registro de voto de cada senador. Após aprovar a urgência e a redação final, a matéria vai à promulgação."
+    "titulo": "Maranhão poderá pegar empréstimo de US$ 52,9 milhões no BID",
+    "abertura": "O Governo do Maranhão poderá contratar empréstimo de US$ 52,9 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado autorizou a operação, com garantia da República Federativa do Brasil, e a decisão vai à promulgação.",
+    "detalhes": "A operação de crédito externo é um empréstimo contratado com credor de fora do país. A República Federativa do Brasil dá a garantia da operação. Os recursos vão financiar o Projeto de Modernização da Gestão Fiscal do Estado do Maranhão (PROFISCO III MA). A votação foi simbólica, sem registro de voto de cada senador, e o pedido de urgência também foi aprovado dessa forma."
    },
    "glossario": [
     {
@@ -2826,22 +2846,12 @@
     },
     {
      "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo tomado em outro país ou com banco estrangeiro.",
+     "explicacao": "Empréstimo contratado com credor de outro país.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -2853,9 +2863,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "8273464a8fd25c90ac0ad369218caab0"
+   "hash": "fc1a39546581c9d32a91f70b851f8e04"
   },
   {
    "id": "senado:176876",
@@ -2897,24 +2912,14 @@
    },
    "tituloEmenta": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) e o redutor a ser…",
    "texto": {
-    "titulo": "Governo terá redutor no imposto sobre suas compras em 2027",
-    "abertura": "As compras da administração pública direta, de autarquias e de fundações públicas, inclusive importações, terão redutor na CBS. O Senado aprovou a medida, que segue para promulgação.",
-    "detalhes": "A decisão fixa a alíquota de referência da CBS e o redutor para o exercício de 2027. O redutor vale para as operações contratadas por essas entidades, inclusive as importações. A votação foi simbólica, em 9 de dezembro de 2026, sem registro de voto de cada senador. Antes, o Plenário aprovou pedido de urgência, e depois aprovou a redação final."
+    "titulo": "Contratos públicos de 2027 terão imposto menor sobre bens e serviços",
+    "abertura": "Compras e contratos de órgãos públicos, autarquias e fundações passam a ter redutor na Contribuição sobre Bens e Serviços em 2027. O Senado aprovou a medida, e ela vai à promulgação.",
+    "detalhes": "A resolução fixa a alíquota de referência da Contribuição sobre Bens e Serviços para 2027. Ela também define o redutor aplicado às alíquotas nas operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive importações. A votação foi simbólica, sem registro de voto de cada senador. Depois da aprovação, a matéria segue para a promulgação."
    },
    "glossario": [
     {
-     "termo": "autarquias",
-     "explicacao": "São órgãos públicos com atividades próprias, criados por lei e ligados ao governo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "fundações públicas",
-     "explicacao": "São entidades criadas pelo poder público para atividades de interesse social.",
-     "fonte": "ia"
-    },
-    {
      "termo": "redutor",
-     "explicacao": "É um desconto aplicado sobre a porcentagem do imposto.",
+     "explicacao": "É um fator que diminui a alíquota de um imposto em determinadas operações.",
      "fonte": "ia"
     },
     {
@@ -2924,12 +2929,12 @@
     },
     {
      "termo": "alíquota de referência",
-     "explicacao": "É a porcentagem básica de imposto que serve de base para o cálculo.",
+     "explicacao": "É a porcentagem base de um imposto, usada como ponto de partida para o cálculo.",
      "fonte": "ia"
     },
     {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     },
     {
@@ -2938,22 +2943,17 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "2c1a17020b5677832b9df2dad5d59d1a"
+   "hash": "e51310c07e292bee3d41093e3195bbe5"
   },
   {
    "id": "senado:176797",
@@ -2996,13 +2996,18 @@
    "tituloEmenta": "Autoriza a Caixa Econômica Federal a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
     "titulo": "Caixa pode tomar US$ 500 milhões do Banco Mundial para investimentos sustentáveis",
-    "abertura": "A Caixa pode contratar US$ 500 milhões do Banco Mundial (BIRD), com garantia do Brasil, para financiar investimentos sustentáveis. O Senado aprovou a medida, que vai à promulgação.",
-    "detalhes": "A decisão autoriza um crédito externo para a Caixa Econômica Federal, sem alterar outra lei citada. O dinheiro serve ao Programa de Linha de Crédito do Banco Mundial - CAIXA de Financiamento a Investimentos Sustentável e para Transição para Economia de Baixo Carbono. Em 8 de dezembro de 2026, o Senado aprovou o pedido de urgência e, em seguida, a medida, ambos por votação simbólica, sem placar nominal. A redação final também foi aprovada na mesma data e o texto segue para promulgação."
+    "abertura": "A Caixa Econômica Federal pode tomar um empréstimo de US$ 500 milhões junto ao BIRD, com garantia da União. O Senado aprovou a medida, que agora segue para promulgação.",
+    "detalhes": "O dinheiro vai financiar o Programa de Linha de Crédito do Banco Mundial - CAIXA de Financiamento a Investimentos Sustentável e para Transição para Economia de Baixo Carbono. A União dá garantia à operação, que é um empréstimo vindo de fora do país. A votação foi simbólica, sem registro do voto de cada senador. Depois da promulgação, a autorização passa a valer."
    },
    "glossario": [
     {
      "termo": "BIRD",
-     "explicacao": "Banco Internacional para Reconstrução e Desenvolvimento, instituição do Banco Mundial que empresta a países e órgãos públicos.",
+     "explicacao": "Banco Internacional para Reconstrução e Desenvolvimento, instituição financeira ligada ao Banco Mundial que empresta dinheiro a países.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "garantia da União",
+     "explicacao": "Compromisso do governo federal de responder pela dívida caso a Caixa não consiga pagar.",
      "fonte": "ia"
     },
     {
@@ -3011,9 +3016,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "crédito externo",
-     "explicacao": "Empréstimo feito com instituição de fora do país.",
-     "fonte": "ia"
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -3021,27 +3026,17 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
     }
    ],
-   "hash": "48340e4def7143d4f4d7c4fac635d605"
+   "hash": "ffc1d42fbbf14e450f34ff2a25b6b2bb"
   },
   {
    "id": "senado:176800",
@@ -3084,8 +3079,8 @@
    "tituloEmenta": "Autoriza contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor de…",
    "texto": {
     "titulo": "Brasil garante empréstimo de 257 milhões de euros para a Região Sul",
-    "abertura": "O BRDE, banco de desenvolvimento do Extremo Sul, poderá tomar 257 milhões de euros do banco asiático AIIB, com garantia do Brasil. O dinheiro financia um programa de desenvolvimento e resiliência da região, e o Senado aprovou a medida, que vai à promulgação.",
-    "detalhes": "A autorização vale para uma operação de crédito externo, com garantia da União. O programa usa recursos para adaptação à mudança climática na Região Sul. A votação foi simbólica, sem registro de voto de cada senador. Houve aprovação do pedido de urgência, do projeto e da redação final."
+    "abertura": "O Brasil dá garantia para o BRDE contratar um empréstimo de 257 milhões de euros com o Asian Infrastructure Investment Bank (AIIB). O Senado aprovou a medida, que agora vai à promulgação.",
+    "detalhes": "A operação de crédito externo tem garantia da União e o dinheiro financia o Programa de Desenvolvimento e Resiliência para a Região Sul, voltado à adaptação à mudança climática. A medida foi aprovada em votações simbólicas, sem registro do voto de cada senador, incluindo a urgência, o conteúdo e a redação final. Agora ela segue para promulgação, o último passo antes de virar norma."
    },
    "glossario": [
     {
@@ -3099,9 +3094,9 @@
      "fonte": "ia"
     },
     {
-     "termo": "garantia da União",
-     "explicacao": "Compromisso do governo federal de pagar a dívida se quem tomou o empréstimo não pagar.",
-     "fonte": "ia"
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -3124,7 +3119,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "24433b7baecf98f413c40f210f68b572"
+   "hash": "b466348f30b4216207871dcf9723c742"
   },
   {
    "id": "senado:176802",
@@ -3166,11 +3161,16 @@
    },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor…",
    "texto": {
-    "titulo": "Joinville pode tomar empréstimo de US$ 99,2 milhões do BID para educação",
-    "abertura": "O governo federal dá garantia a um empréstimo de até US$ 99,2 milhões que Joinville, em Santa Catarina, vai contratar com o BID para ampliar a educação. O Senado aprovou a autorização, e o próximo passo é a promulgação.",
-    "detalhes": "A decisão autoriza a contratação de operação de crédito externo de até US$ 99,2 milhões, com a garantia da República Federativa do Brasil. O dinheiro vem do Banco Interamericano de Desenvolvimento (BID) e vai ao programa Educação que Transforma: Ampliação e Melhoria da Educação de Joinville. Todas as votações foram simbólicas, sem placar, e a próxima etapa é a promulgação."
+    "titulo": "Joinville poderá tomar empréstimo de US$ 99,2 milhões do BID para educação",
+    "abertura": "Joinville, em Santa Catarina, poderá contratar empréstimo de até US$ 99,2 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado autorizou a operação, com garantia da União, e o texto vai agora para promulgação.",
+    "detalhes": "A autorização é para uma operação de crédito externo. O dinheiro vai financiar o programa “Educação que Transforma: Ampliação e Melhoria da Educação de Joinville”. A votação foi simbólica, então não há registro do voto de cada senador. Antes, o Senado aprovou um pedido de urgência e, depois, a redação final, ambos sem placar. A decisão segue para promulgação."
    },
    "glossario": [
+    {
+     "termo": "garantia da União",
+     "explicacao": "Compromisso do governo federal de pagar a dívida caso o devedor não pague.",
+     "fonte": "ia"
+    },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
@@ -3178,13 +3178,8 @@
     },
     {
      "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo tomado de um banco ou organização de fora do país.",
+     "explicacao": "Empréstimo feito com banco ou instituição de fora do país.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -3192,17 +3187,22 @@
      "fonte": "curado"
     },
     {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
     }
    ],
-   "hash": "d6fbd9dde4719408cdfbbc071031d0c2"
+   "hash": "bb0e19774aab215f6dd93284c9d03bb6"
   },
   {
    "id": "senado:176803",
@@ -3244,14 +3244,14 @@
    },
    "tituloEmenta": "Autoriza o Estado do Amazonas, a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
-    "titulo": "Amazonas poderá tomar US$ 585 milhões em empréstimo com garantia da União",
-    "abertura": "O Estado do Amazonas poderá contratar uma operação de crédito externo de US$ 585 milhões com o BIRD, com garantia da União. O Senado aprovou a autorização, e o próximo passo é a promulgação.",
-    "detalhes": "A decisão autoriza o Estado do Amazonas a fazer a operação com garantia da República Federativa do Brasil. Os senadores aprovaram primeiro a urgência e depois o projeto, por votação simbólica, sem registro do voto de cada senador. A redação final também foi aprovada. A matéria segue para promulgação."
+    "titulo": "Amazonas poderá tomar empréstimo de US$ 585 milhões no exterior",
+    "abertura": "O Estado do Amazonas poderá contratar operação de crédito externo de US$ 585 milhões, com garantia da União. O Senado aprovou a medida, que segue para promulgação.",
+    "detalhes": "A União dá garantia ao empréstimo, feito com o Banco Internacional para Reconstrução e Desenvolvimento (BIRD). A votação foi simbólica, sem registro do voto de cada senador. Os senadores aprovaram a urgência, o texto e a redação final. Depois, a matéria vai à promulgação."
    },
    "glossario": [
     {
      "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo contratado com instituição financeira estrangeira ou internacional.",
+     "explicacao": "Empréstimo tomado de credor de fora do país.",
      "fonte": "ia"
     },
     {
@@ -3262,11 +3262,6 @@
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -3285,7 +3280,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c324aff4510fecdc3f2052f9a4b7028f"
+   "hash": "0bd068da1b2915a806a2d80747e05351"
   },
   {
    "id": "senado:176805",
@@ -3327,25 +3322,25 @@
    },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo, no valor de US$ 120.000.000,00 (cento e vinte milhões de dólares…",
    "texto": {
-    "titulo": "Florianópolis pode contratar US$ 120 milhões em empréstimo do BID",
-    "abertura": "O Município de Florianópolis, em Santa Catarina, recebe autorização para contratar US$ 120 milhões do Banco Interamericano de Desenvolvimento (BID), com garantia da União. O Senado aprovou a medida, que segue para promulgação.",
-    "detalhes": "A decisão autoriza uma operação de crédito externo entre a cidade e o BID. O tema do crédito é desenvolvimento urbano, em programas de financiamento. A votação foi simbólica, ou seja, sem registro do voto de cada senador. Os senadores aprovaram o pedido de urgência, o projeto e a redação final, e a matéria vai à promulgação."
+    "titulo": "Florianópolis poderá contratar empréstimo de US$ 120 milhões no BID",
+    "abertura": "O Município de Florianópolis, em Santa Catarina, poderá contratar uma operação de crédito externo de US$ 120 milhões com o Banco Interamericano de Desenvolvimento (BID), com garantia da União. O Senado Federal aprovou a autorização, e o texto segue para promulgação.",
+    "detalhes": "A decisão autoriza a cidade a tomar o empréstimo com o BID e tem a garantia da União, ou seja, o governo federal responde se a cidade não pagar. A votação foi simbólica, sem registro de voto de cada senador. Antes, o Senado aprovou um pedido de urgência e a redação final. A próxima etapa é a promulgação."
    },
    "glossario": [
     {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado com uma instituição de outro país ou internacional, em dinheiro de fora do Brasil.",
+     "fonte": "ia"
+    },
+    {
      "termo": "garantia da União",
-     "explicacao": "Compromisso do governo federal de honrar a dívida caso o devedor não pague.",
+     "explicacao": "Compromisso do governo federal de pagar a dívida caso quem tomou o empréstimo não consiga pagar.",
      "fonte": "ia"
     },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo feito com banco ou instituição de fora do país.",
-     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -3368,7 +3363,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b2861fa67b44c2f81b8682d9cbacf1e3"
+   "hash": "2e9255cfa1646122a44a539580832d66"
   },
   {
    "id": "senado:176806",
@@ -3410,9 +3405,9 @@
    },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor…",
    "texto": {
-    "titulo": "Piauí pode tomar US$ 53 milhões do BID para modernizar gestão fiscal",
-    "abertura": "Empréstimo do BID ao Piauí terá garantia da União e financia a modernização da gestão fiscal do estado. O Senado aprovou a autorização, e o próximo passo é a promulgação.",
-    "detalhes": "A resolução autoriza o Governo do Piauí a contratar crédito externo de US$ 53 milhões com o Banco Interamericano de Desenvolvimento (BID). A União dá garantia ao empréstimo. O dinheiro financia o Projeto de Modernização da Gestão Fiscal do Estado do Piauí (PROFISCO III PI). A votação foi simbólica, sem registro de voto de cada senador, e a matéria foi aprovada em 8 de dezembro de 2026."
+    "titulo": "Piauí poderá tomar empréstimo de US$ 53 milhões do BID com garantia da União",
+    "abertura": "O Estado do Piauí poderá contratar um empréstimo de US$ 53 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado aprovou a autorização, e o próximo passo é a promulgação.",
+    "detalhes": "A autorização é para uma operação de crédito externo, com garantia da União. Os recursos vão para o Projeto de Modernização da Gestão Fiscal do Estado do Piauí, chamado PROFISCO III PI. A votação foi simbólica, sem placar por parlamentar. Os senadores aprovaram a urgência, o projeto e a redação final."
    },
    "glossario": [
     {
@@ -3421,14 +3416,14 @@
      "fonte": "curado"
     },
     {
-     "termo": "crédito externo",
-     "explicacao": "Dinheiro emprestado ao governo por banco ou instituição de outro país.",
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado de banco ou instituição de outro país ou internacional.",
      "fonte": "ia"
     },
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
+     "termo": "garantia da União",
+     "explicacao": "Compromisso do governo federal de responder pela dívida, caso o devedor não pague.",
+     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -3436,17 +3431,22 @@
      "fonte": "curado"
     },
     {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
     }
    ],
-   "hash": "35bb4d52dc8fa8d50a3f065869175e3e"
+   "hash": "9a42685223f8a1cc9c1552d8fa002366"
   },
   {
    "id": "senado:176808",
@@ -3488,25 +3488,25 @@
    },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos…",
    "texto": {
-    "titulo": "Camaragibe (PE) poderá tomar empréstimo de US$ 50 milhões para mobilidade urbana",
-    "abertura": "O município de Camaragibe, em Pernambuco, poderá contratar empréstimo de US$ 50 milhões com a Corporação Andina de Fomento. O Senado Federal aprovou a autorização, e a matéria vai à promulgação.",
-    "detalhes": "A decisão autoriza a operação de crédito externo, com garantia da República Federativa do Brasil. O dinheiro financia em parte o Programa de Desenvolvimento e Mobilidade Urbana de Camaragibe. A votação foi simbólica, sem registro de voto de cada senador. O pedido de urgência foi aprovado antes, e a redação final também foi aprovada."
+    "titulo": "Camaragibe (PE) poderá tomar empréstimo de US$ 50 milhões",
+    "abertura": "Camaragibe, em Pernambuco, poderá contratar empréstimo de US$ 50 milhões com a Corporação Andina de Fomento, com garantia do governo federal. O Senado aprovou a autorização, que segue para promulgação.",
+    "detalhes": "O dinheiro financia em parte o Programa de Desenvolvimento e Mobilidade Urbana de Camaragibe. O Senado aprovou a medida por votação simbólica, sem registro de voto de cada senador. Antes, aprovou um pedido de urgência e, depois, a redação final. A decisão vai à promulgação."
    },
    "glossario": [
+    {
+     "termo": "Corporação Andina de Fomento",
+     "explicacao": "Instituição financeira que empresta dinheiro para projetos de desenvolvimento.",
+     "fonte": "ia"
+    },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
     },
     {
-     "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo tomado com banco ou instituição de fora do país.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "garantia",
-     "explicacao": "Compromisso de pagar a dívida caso o devedor não pague.",
-     "fonte": "ia"
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -3529,7 +3529,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "63e43d3f5f6dc96200c51f431e32c1bd"
+   "hash": "5e9197e0e67fd07bc0f09556e0fab4d3"
   },
   {
    "id": "senado:176809",
@@ -3571,19 +3571,14 @@
    },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de EUR 100.000.000,00 (cem milhões de euros), com…",
    "texto": {
-    "titulo": "Curitiba poderá pegar empréstimo de 100 milhões de euros com banco alemão",
-    "abertura": "Curitiba poderá contratar empréstimo de 100 milhões de euros com o banco alemão KfW, com garantia da União. O Senado aprovou a autorização, que segue para promulgação.",
-    "detalhes": "O dinheiro financia o Programa Curitiba Carbono Neutro: Mobilidade Sustentável e Eficiência Energética. A votação foi simbólica, sem registro do voto de cada senador. Houve três votações em 8 de dezembro de 2026: urgência, aprovação do texto e redação final."
+    "titulo": "Curitiba poderá tomar empréstimo de 100 milhões de euros para mobilidade sustentável",
+    "abertura": "Curitiba poderá contratar empréstimo de 100 milhões de euros com o banco alemão KfW, com garantia da União. O Senado aprovou a autorização, e a decisão segue para promulgação.",
+    "detalhes": "A operação financia o Programa Curitiba Carbono Neutro: Mobilidade Sustentável e Eficiência Energética. A votação foi simbólica, sem registro de voto de cada senador, com requerimento de urgência, aprovação da proposta e redação final. Todas as etapas ocorreram em 8 de dezembro de 2026. A matéria já virou norma e vai à promulgação."
    },
    "glossario": [
     {
-     "termo": "KfW",
-     "explicacao": "Banco de desenvolvimento da Alemanha, controlado pelo governo alemão.",
-     "fonte": "ia"
-    },
-    {
      "termo": "garantia da União",
-     "explicacao": "Compromisso do governo federal de pagar a dívida se o município não pagar.",
+     "explicacao": "Compromisso do governo federal de responder pela dívida se o município não pagar.",
      "fonte": "ia"
     },
     {
@@ -3592,9 +3587,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
+     "termo": "requerimento de urgência",
+     "explicacao": "Pedido para que uma matéria seja votada antes do prazo normal.",
+     "fonte": "ia"
     },
     {
      "termo": "Redação final",
@@ -3607,12 +3602,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "4b01a76126e3858a2ff38ca7946eaad1"
+   "hash": "4e6bec021ebae99a7993bffbc25a84a8"
   },
   {
    "id": "senado:176810",
@@ -3654,19 +3654,29 @@
    },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo, com a garantia da República Federativa do Brasil no valor de…",
    "texto": {
-    "titulo": "Niterói poderá contratar empréstimo de US$ 117,1 milhões com garantia do Brasil",
-    "abertura": "A União dá garantia para o Município de Niterói fazer uma operação de crédito externo de até US$ 117,1 milhões. O Senado aprovou o pedido, que segue para promulgação.",
-    "detalhes": "O texto autoriza o Município de Niterói, no Rio de Janeiro, a contratar a operação com o Banco Interamericano de Desenvolvimento (BID). A União entra como garantia do empréstimo. A votação foi simbólica, ou seja, não há registro de voto de cada senador. A urgência, o projeto e a redação final foram aprovados no mesmo dia, em 8 de dezembro de 2026."
+    "titulo": "Niterói poderá contratar empréstimo de US$ 117,1 milhões com garantia da União",
+    "abertura": "Niterói poderá contratar empréstimo de até US$ 117,1 milhões com o Banco Interamericano de Desenvolvimento, com garantia da União. O Senado autorizou a operação, e a medida vai à promulgação.",
+    "detalhes": "O dinheiro é uma operação de crédito externo e se destina a programa de desenvolvimento urbano e sustentabilidade. O Senado aprovou por votação simbólica, sem registro do voto de cada senador, em 8 de dezembro de 2026. Antes, aprovou a urgência e a redação final do texto. A medida vai à promulgação."
    },
    "glossario": [
     {
-     "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo tomado de fora do país, em moeda estrangeira.",
+     "termo": "garantia da União",
+     "explicacao": "Promessa do governo federal de pagar a dívida se o devedor não pagar.",
      "fonte": "ia"
     },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo feito com uma instituição de fora do país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -3690,7 +3700,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "deb5793f5a3cfc5ccb1034e7065e0d9c"
+   "hash": "13438334b16bc853c48bea985ae70a93"
   }
  ],
  "stf": [
