@@ -1,10 +1,13 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-11T18:26:34.540Z",
+ "geradoEm": "2026-12-11T22:17:16.451Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
   "stf": "falhou"
+ },
+ "fontesSemRespostaDesde": {
+  "stf": "2026-12-07T02:59:59.000Z"
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
@@ -412,9 +415,9 @@
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais passam a pagar nova contribuição ao governo federal",
-    "abertura": "Grandes empresas da economia digital passam a pagar nova contribuição sobre atenção, intermediação e dados. A Câmara e o Senado aprovaram a medida, que segue para sanção presidencial.",
-    "detalhes": "A lei cria a CIDE-Digital, contribuição para empresas digitais de grande porte que exploram atenção, intermediam bens, serviços ou conteúdos ou exploram dados. O texto também trata de diferenças temporárias ligadas a perdas com créditos não pagos, citando a Lei 14.467, de 2022, e altera a legislação tributária. Em 9 de dezembro de 2026, a Câmara aprovou o substitutivo por 361 votos sim, 122 não e 2 abstenções. Em 10 de dezembro, aprovou as emendas do Senado nºs 2, 4, 6, 7, 8 e 9, rejeitou as de nºs 1, 3 e 5, e aprovou a redação final; por isso o texto segue para sanção."
+    "titulo": "Grandes empresas digitais passam a pagar nova contribuição sobre seus serviços",
+    "abertura": "Grandes empresas da economia digital passarão a pagar uma contribuição sobre serviços digitais, uso de dados e atenção dos usuários. A Câmara dos Deputados aprovou o texto, que agora aguarda sanção.",
+    "detalhes": "A CIDE-Digital será cobrada de agentes econômicos de grande porte que prestam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos, ou exploração econômica de dados. O texto também trata de perdas com créditos inadimplidos, conforme o art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. Em 9 de dezembro, a Câmara aprovou o substitutivo do relator da Comissão de Comunicação por votação nominal: 361 sim, 122 não e 2 abstenções. Em 10 de dezembro, aceitou as emendas do Senado nº 2, 4, 6, 7, 8 e 9, rejeitou as de nº 1, 3 e 5, e aprovou a redação final. A proposta segue para sanção."
    },
    "glossario": [
     {
@@ -423,8 +426,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "diferenças temporárias",
-     "explicacao": "Valores de perdas contábeis que mudam de ano para ano antes de virarem gasto ou ganho definitivo.",
+     "termo": "CIDE-Digital",
+     "explicacao": "Tipo de tributo cobrado para intervir em áreas da economia, neste caso a digital.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "exploração da atenção digital",
+     "explicacao": "Ganho com o tempo e a atenção que os usuários dão a serviços digitais.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "créditos inadimplidos",
+     "explicacao": "Dívidas que clientes deixam de pagar.",
      "fonte": "ia"
     },
     {
@@ -433,9 +446,19 @@
      "fonte": "curado"
     },
     {
-     "termo": "emendas do Senado",
-     "explicacao": "Mudanças feitas pelo Senado, que a Câmara pode aceitar ou recusar.",
-     "fonte": "ia"
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
     },
     {
      "termo": "Redação final",
@@ -445,11 +468,6 @@
     {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -466,14 +484,9 @@
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
     }
    ],
-   "hash": "709556c1fadc93e47deb4757a6f7d7ad"
+   "hash": "2151d02db759fe0eafe46efcba3cc20d"
   },
   {
    "id": "senado:176914",
@@ -544,44 +557,29 @@
    },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas da economia digital deverão pagar nova contribuição",
-    "abertura": "Empresas de grande porte da economia digital passariam a pagar a CIDE-Digital, nova contribuição ao governo. O Senado aprovou o texto por 47 votos a 25 e ele segue para a Câmara dos Deputados.",
-    "detalhes": "A contribuição incide sobre serviços de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos e exploração econômica de dados. O texto também trata das perdas com créditos inadimplidos, previstas no art. 6º da Lei nº 14.467, de 2022, e altera a legislação tributária. O Senado aprovou primeiro a urgência e depois a votação simbólica do texto principal. Na votação nominal, o placar foi de 47 sim e 25 não, com as Emendas nºs 23 a 31 de redação; em seguida, a redação final foi aprovada."
+    "titulo": "Grandes empresas digitais poderão pagar nova contribuição ao governo federal",
+    "abertura": "Empresas digitais de grande porte passariam a pagar nova contribuição sobre exploração de dados, atenção digital e intermediação de vendas. O Senado aprovou a medida, que segue agora para a Câmara dos Deputados.",
+    "detalhes": "A nova contribuição de intervenção no domínio econômico atinge grandes agentes da economia digital que oferecem esses serviços. O texto também mexe em regras do Imposto de Renda e da CSLL. Na votação final, o placar foi de 47 votos a favor e 25 contra, com emendas de redação. Depois da Câmara, o texto segue para a análise final da outra Casa."
    },
    "glossario": [
     {
-     "termo": "CIDE-Digital",
-     "explicacao": "Tributo cobrado pelo governo para intervir em setores específicos da economia.",
+     "termo": "atenção digital",
+     "explicacao": "Uso do tempo e do interesse das pessoas em plataformas e aplicativos online.",
      "fonte": "ia"
     },
     {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Valores que clientes deixam de pagar e que as empresas registram como perdas.",
+     "termo": "contribuição de intervenção no domínio econômico",
+     "explicacao": "Tributo federal cobrado para regular ou atuar em certos setores da economia.",
      "fonte": "ia"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
+     "termo": "emendas de redação",
+     "explicacao": "Ajustes no texto que mudam a forma das palavras, sem mudar o conteúdo da regra.",
+     "fonte": "ia"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -595,12 +593,22 @@
      "fonte": "curado"
     },
     {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "0eeee4321b5a6e5bd963e62a08da78bc"
+   "hash": "85da8018ea17a0721dbc15ed7ffdf7af"
   },
   {
    "id": "camara:2458742",
@@ -1210,15 +1218,15 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Serviços de streaming passam a pagar contribuição para o cinema nacional",
-    "abertura": "Serviços de streaming passam a pagar contribuição para o cinema nacional e terão cota de conteúdo nacional. O Senado aprovou o substitutivo vindo da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "A lei altera a Medida Provisória nº 2.228-1, de 2001, e as Leis nºs 11.437, de 2006, e 12.485, de 2011. A Agência Nacional de Cinema (Ancine) recebe funções de regulação e fiscalização. A votação foi simbólica, sem registro de voto de cada senador. Houve três etapas: pedido de urgência, aprovação do substitutivo e redação final."
+    "titulo": "Streaming terá cota de conteúdo nacional e taxa para o cinema",
+    "abertura": "Serviços de streaming passam a ter cota de conteúdo nacional e a pagar contribuição ao cinema. O Senado aprovou o texto da Câmara dos Deputados, e a proposta segue para sanção do presidente.",
+    "detalhes": "A lei altera a Medida Provisória 2.228-1 e as Leis 11.437 e 12.485, e trata de quem paga a contribuição ao cinema, chamada Condecine. A votação foi simbólica, sem registro do voto de cada senador. O Senado aprovou também a urgência e a redação final, e o texto vai à sanção."
    },
    "glossario": [
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
+     "termo": "cota de conteúdo nacional",
+     "explicacao": "Parte do catálogo que precisa ser de produção brasileira.",
+     "fonte": "ia"
     },
     {
      "termo": "Sanção",
@@ -1231,6 +1239,11 @@
      "fonte": "curado"
     },
     {
+     "termo": "Condecine",
+     "explicacao": "Contribuição paga para financiar o cinema e o audiovisual brasileiro.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
@@ -1238,6 +1251,11 @@
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1251,7 +1269,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1683fe2515e1712a7c1e1663a84de663"
+   "hash": "59240b1b415b23b010e460e6a074606b"
   },
   {
    "id": "senado:174274",
@@ -2443,11 +2461,21 @@
    ],
    "tituloEmenta": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe…",
    "texto": {
-    "titulo": "Vítimas de queimaduras poderão ter benefício fiscal e transporte gratuito",
-    "abertura": "Pessoas vitimadas por queimaduras poderão receber benefício fiscal e transporte público gratuito. A Câmara rejeitou o substitutivo do Senado, e o texto segue para sanção.",
-    "detalhes": "A proposta trata da atenção e dos direitos das pessoas vitimadas por queimaduras. Ela cita tratamento multidisciplinar pelo Sistema Único de Saúde (SUS), reinserção no mercado de trabalho e benefício fiscal. Em 8 de dezembro de 2026, a Câmara rejeitou o substitutivo do Senado em votação simbólica, sem registro do voto de cada deputado. O texto segue para sanção."
+    "titulo": "Vítimas de queimaduras poderão ter tratamento pelo SUS e transporte gratuito",
+    "abertura": "Pessoas vitimadas por queimaduras poderão ter tratamento multidisciplinar pelo SUS e transporte público gratuito. Os deputados rejeitaram o substitutivo do Senado, e o texto segue para sanção.",
+    "detalhes": "A lei trata da atenção e dos direitos de quem sofreu queimaduras. Os temas incluem benefício fiscal e a inserção ou reinserção no mercado de trabalho. A votação foi simbólica, sem registro do voto de cada deputado. Agora o texto aguarda sanção do presidente."
    },
    "glossario": [
+    {
+     "termo": "substitutivo do Senado",
+     "explicacao": "É uma versão do texto feita pelos senadores para substituir a versão da Câmara.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
     {
      "termo": "Benefício fiscal",
      "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
@@ -2459,22 +2487,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     }
    ],
-   "hash": "48ed7dfaddfe7f648451b36310fb125a"
+   "hash": "50aaf4dc6a67c2c98d0272849c77a194"
   },
   {
    "id": "camara:2620905",
