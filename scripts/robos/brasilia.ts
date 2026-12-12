@@ -1,5 +1,5 @@
 // Robô "O que Brasília decidiu": gera, no diretório do --saida (brasilia/ no ramo `dados`):
-//  - semana.json: votações e decisões dos últimos JANELA_DIAS dias (o contrato de /resumo e do Pergunte);
+//  - semana.json: votações e decisões dos últimos JANELA_DIAS dias (o contrato de /decisoes e do Pergunte);
 //    proposta votada nas duas Casas leva também a pauta da outra Casa, de qualquer data (o site junta as
 //    duas num cartão só, `lerSemana`; a ligação vem da ficha do Senado, sem chamada extra para pautas novas);
 //  - historico.json: mesma forma, últimos HISTORICO_DIAS dias, mais `cobertura` (período já lido sem

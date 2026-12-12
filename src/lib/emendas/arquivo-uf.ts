@@ -5,7 +5,7 @@
  *
  * Roda no Node 22.18+ sem compilar (só tipos apagáveis, imports relativos com .ts).
  */
-import { GRUPOS_LOCAIS, TIPOS_DE_EMENDA, maiores, mesesDaCelula, type Municipio, type Resultado } from "./agregar.ts";
+import { GRUPOS_LOCAIS, TIPOS_DE_EMENDA, maiores, mesesDaCelula, normalizar, type Municipio, type Resultado } from "./agregar.ts";
 
 const MAX_AUTORES = 5;
 /**
@@ -66,4 +66,43 @@ export function montarArquivoUF(
     if (Object.keys(anos).length) saida[m.id] = { nome: m.nome, anos };
   }
   return { v: 1, uf, fonteAtualizadaEm: atualizadoEm, autores, areas, municipios: saida };
+}
+
+const MAX_CIDADES_DO_AUTOR = 10;
+
+/**
+ * `emendas/autores.json`: quanto cada autor mandou (pago a prefeituras e entidades) nos anos de `anos` e as 10
+ * cidades que mais receberam. Sai do resultado inteiro, não dos arquivos por cidade, que só guardam os maiores autores.
+ */
+export function montarArquivoAutores(municipios: readonly Municipio[], resultado: Resultado, anos: readonly number[], atualizadoEm: string | null) {
+  const somas = new Map<string, { nome: string; anos: Map<number, Map<string, number>> }>();
+  for (const m of municipios) {
+    for (const ano of anos) {
+      for (const [nome, v] of resultado.celulas.get(m.id)?.get(ano)?.autores ?? []) {
+        const chave = normalizar(nome);
+        if (!chave) continue;
+        let autor = somas.get(chave);
+        if (!autor) somas.set(chave, (autor = { nome, anos: new Map() }));
+        let cidades = autor.anos.get(ano);
+        if (!cidades) autor.anos.set(ano, (cidades = new Map()));
+        cidades.set(m.id, (cidades.get(m.id) ?? 0) + v);
+      }
+    }
+  }
+  const porId = new Map(municipios.map((m) => [m.id, m]));
+  const autores: Record<string, { nome: string; anos: Record<string, { t: number; n: number; c: [string, string, string, number][] }> }> = {};
+  for (const [chave, a] of [...somas].sort((x, y) => x[0].localeCompare(y[0]))) {
+    const porAno: Record<string, { t: number; n: number; c: [string, string, string, number][] }> = {};
+    for (const [ano, cidades] of a.anos) {
+      const t = [...cidades.values()].reduce((s, v) => s + v, 0);
+      if (!(t > 0)) continue;
+      porAno[ano] = {
+        t: reais(t),
+        n: [...cidades.values()].filter((v) => v > 0).length,
+        c: maiores(cidades, MAX_CIDADES_DO_AUTOR).filter(([, v]) => v > 0).map(([id, v]) => [id, porId.get(id)!.nome, porId.get(id)!.uf, reais(v)]),
+      };
+    }
+    if (Object.keys(porAno).length) autores[chave] = { nome: a.nome, anos: porAno };
+  }
+  return { v: 1, fonteAtualizadaEm: atualizadoEm, anos: [...anos].sort((a, b) => b - a), autores };
 }

@@ -35,7 +35,7 @@ import {
   numeroBR,
   somarPagamento,
 } from "../../src/lib/emendas/agregar.ts";
-import { montarArquivoUF } from "../../src/lib/emendas/arquivo-uf.ts";
+import { montarArquivoUF, montarArquivoAutores } from "../../src/lib/emendas/arquivo-uf.ts";
 
 const URL_FONTE = "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO";
 const URL_IBGE = "https://servicodados.ibge.gov.br/api/v1/localidades/municipios?view=nivelado";
@@ -203,6 +203,8 @@ async function main() {
       await writeFile(join(pastaSaida, `${uf}.json`), json);
       arquivos[uf] = { municipios: Object.keys(doc.municipios).length, bytes: Buffer.byteLength(json) };
     }
+
+    await writeFile(join(pastaSaida, "autores.json"), JSON.stringify(montarArquivoAutores(lista, res, anosComMes, atualizadoEm)));
 
     const naoCasaram = [...q.naoCasaram.entries()]
       .map(([chave, v]) => ({ chave, linhas: v.linhas, valor: reais(v.valor) }))
