@@ -1,18 +1,19 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-11T22:17:16.451Z",
+ "geradoEm": "2026-12-12T03:39:29.538Z",
  "fontes": {
   "camara": "ok",
-  "senado": "ok",
+  "senado": "falhou",
   "stf": "falhou"
  },
  "fontesSemRespostaDesde": {
+  "senado": "2026-12-12T03:39:29.538Z",
   "stf": "2026-12-07T02:59:59.000Z"
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-12",
-  "fim": "2026-12-11"
+  "inicio": "2026-09-13",
+  "fim": "2026-12-12"
  },
  "pautas": [
   {
@@ -75,16 +76,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PEC",
-      "numero": 26,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
     "titulo": "Gastos do governo podem ser contidos quando a dívida pública crescer",
@@ -153,7 +144,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a1335c9e08fedf191cac0f8df7380c42"
+   "hash": "a1335c9e08fedf191cac0f8df7380c42",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 26,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:172997",
@@ -288,12 +289,12 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881",
    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1514975",
    "resultado": "aprovado",
-   "resultadoTexto": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
+   "resultadoTexto": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
    "destino": null,
    "placar": {
-    "sim": 356,
-    "nao": 116,
-    "abstencao": 3
+    "sim": 362,
+    "nao": 121,
+    "abstencao": 2
    },
    "etapas": [
     {
@@ -326,40 +327,146 @@
     },
     {
      "data": "2026-12-11",
+     "descricao": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Mantido o texto. Sim: 358; Não: 122; Total: 480.",
+     "placar": {
+      "sim": 358,
+      "nao": 122,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387.",
+     "placar": {
+      "sim": 212,
+      "nao": 174,
+      "abstencao": 1
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Mantido o texto. Sim: 367; Não: 120; Total: 487.",
+     "placar": {
+      "sim": 367,
+      "nao": 120,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Mantido o texto. Sim: 421; Não: 38; Total: 459.",
+     "placar": {
+      "sim": 421,
+      "nao": 38,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Suprimido o texto. Sim: 10; Não: 446; Total: 456.",
+     "placar": {
+      "sim": 10,
+      "nao": 446,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-11",
      "descricao": "Aprovado o requerimento nº 4663/2026, Do Sr. Paulo Pimenta que requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
+     "placar": {
+      "sim": 362,
+      "nao": 121,
+      "abstencao": 2
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
+     "placar": {
+      "sim": 14,
+      "nao": 418,
+      "abstencao": 1
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
+     "placar": {
+      "sim": 360,
+      "nao": 104,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+     "placar": {
+      "sim": 342,
+      "nao": 145,
+      "abstencao": 3
+     }
+    },
+    {
+     "data": "2026-12-11",
+     "descricao": "Aprovada a Redação Final.",
      "placar": null
     }
    ],
    "tituloEmenta": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a…",
    "texto": {
-    "titulo": "Regras de aposentadoria podem mudar: idade e tempo de contribuição",
-    "abertura": "Regras de aposentadoria e pensão podem mudar, com foco em idade e tempo de contribuição, mas ainda não valem. Os deputados aprovaram o texto e ele segue para nova votação na Câmara.",
-    "detalhes": "A proposta mexe em regras da seguridade social, como aposentadoria de servidores e de trabalhadores, pensão por morte, aposentadoria especial de professores e o Benefício de Prestação Continuada (BPC). Em 10 de dezembro de 2026, o Plenário aprovou a Proposta de Emenda à Constituição nº 26, de 2026, em primeiro turno, por votação nominal: 356 sim, 116 não e 3 abstenções. A aprovação ressalvou os destaques, ou seja, pedidos de mudança em trechos específicos ainda serão analisados. No dia seguinte, os deputados aprovaram dispensar o intervalo entre os dois turnos. A PEC 287/2016 foi arquivada e separada da tramitação desta proposta."
+    "titulo": "Regras de aposentadoria e pensão podem mudar, com regras de transição",
+    "abertura": "Podem mudar as regras de aposentadoria e de pensão por morte, inclusive para servidores públicos. Os deputados aprovaram a mudança em dois turnos, com 362 votos sim e 121 não no segundo turno.",
+    "detalhes": "A proposta alterou trechos da Constituição sobre seguridade social e criou regras de transição. Em um dos votos, os deputados mantiveram o texto ao analisar destaques. A redação final foi aprovada por votação simbólica. A PEC 287 de 2016 foi arquivada e ligada a outra proposta, a PEC 26 de 2026, que foi a que seguiu na votação."
    },
    "glossario": [
     {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "termo": "pensão por morte",
+     "explicacao": "Benefício pago à família de quem morre e deixa direito à pensão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "seguridade social",
+     "explicacao": "Conjunto de direitos de saúde, previdência e assistência social garantidos pelo Estado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "regras de transição",
+     "explicacao": "Regras que definem como a mudança vale para quem já contribui ou trabalha antes de ela entrar em vigor.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
      "termo": "Proposta de emenda à Constituição",
      "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "primeiro turno",
-     "explicacao": "Primeira de duas votações que uma PEC precisa passar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
      "fonte": "curado"
     },
     {
@@ -373,7 +480,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d7e22909a88a86aff3ddf490efb7b3a4"
+   "hash": "facab28f232fd2656c74a9086e06e87f"
   },
   {
    "id": "senado:176328",
@@ -1390,39 +1497,24 @@
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais passam a pagar nova contribuição sobre seus serviços",
-    "abertura": "Grandes empresas da economia digital passarão a pagar uma contribuição sobre serviços digitais, uso de dados e atenção dos usuários. A Câmara dos Deputados aprovou o texto, que agora aguarda sanção.",
-    "detalhes": "A CIDE-Digital será cobrada de agentes econômicos de grande porte que prestam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos, ou exploração econômica de dados. O texto também trata de perdas com créditos inadimplidos, conforme o art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. Em 9 de dezembro, a Câmara aprovou o substitutivo do relator da Comissão de Comunicação por votação nominal: 361 sim, 122 não e 2 abstenções. Em 10 de dezembro, aceitou as emendas do Senado nº 2, 4, 6, 7, 8 e 9, rejeitou as de nº 1, 3 e 5, e aprovou a redação final. A proposta segue para sanção."
+    "titulo": "Grandes empresas digitais passarão a pagar nova contribuição sobre serviços digitais",
+    "abertura": "Empresas de grande porte da economia digital vão pagar a CIDE-Digital, nova contribuição sobre a exploração da atenção digital, a intermediação de bens e serviços e o uso econômico de dados. A Câmara aprovou o texto, que agora segue para sanção.",
+    "detalhes": "O texto também trata de perdas com créditos não pagos, citando o art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. Em 9 de dezembro de 2026, o texto foi aprovado em votação nominal, com 361 votos a favor, 122 contra e 2 abstenções. No dia seguinte, a Câmara aprovou seis emendas do Senado, rejeitou três e aprovou a redação final."
    },
    "glossario": [
     {
+     "termo": "CIDE-Digital",
+     "explicacao": "Contribuição nova, criada pelo texto, paga por empresas grandes da economia digital.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "atenção digital",
+     "explicacao": "Uso do tempo e da atenção das pessoas em plataformas e serviços online.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "CIDE-Digital",
-     "explicacao": "Tipo de tributo cobrado para intervir em áreas da economia, neste caso a digital.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "exploração da atenção digital",
-     "explicacao": "Ganho com o tempo e a atenção que os usuários dão a serviços digitais.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Dívidas que clientes deixam de pagar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -1441,8 +1533,18 @@
      "fonte": "curado"
     },
     {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -1461,7 +1563,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2151d02db759fe0eafe46efcba3cc20d"
+   "hash": "fefd46013d95b9178767ef467e970d67"
   },
   {
    "id": "senado:176914",
@@ -1520,16 +1622,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6155,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
     "titulo": "Grandes empresas digitais poderão pagar nova contribuição ao governo federal",
@@ -1583,7 +1675,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "85da8018ea17a0721dbc15ed7ffdf7af"
+   "hash": "85da8018ea17a0721dbc15ed7ffdf7af",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6155,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2458742",
@@ -2141,16 +2243,6 @@
      }
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 80,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da…",
    "texto": {
     "titulo": "Navios no Norte e Nordeste seguem sem taxa extra sobre o frete",
@@ -2194,7 +2286,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3dcf20969611b2c264a945004adbd838"
+   "hash": "3dcf20969611b2c264a945004adbd838",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 80,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176006",
@@ -2205,7 +2307,7 @@
    "ano": 2026,
    "identificacao": "MPV 1398/2026",
    "tipo": "Medida Provisória",
-   "apelido": "Crédito Extraordinário - Ações de proteção e defesa civil para a população atingida por desastres climáticos em todo país.",
+   "apelido": "Crédito Extraordinário - Ações de proteção e defesa civil para a população atingida por desastres climáticos em todo paí",
    "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica.",
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176006",
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2c9576ed-917e-4792-a2d8-5b250281e75a",
@@ -2220,10 +2322,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00",
    "texto": {
     "titulo": "Defesa civil ganha R$ 300 milhões extras para vítimas de desastres climáticos",
@@ -2252,7 +2350,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1e0c97731656ca48e7f6bd6fb216f9af"
+   "hash": "1e0c97731656ca48e7f6bd6fb216f9af",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175449",
@@ -4508,11 +4610,6 @@
    "placar": null,
    "etapas": [
     {
-     "data": "2026-12-03",
-     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
-     "placar": null
-    },
-    {
      "data": "2026-12-09",
      "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.754, de 2024, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
      "placar": null
@@ -4525,25 +4622,20 @@
    ],
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda…",
    "texto": {
-    "titulo": "Condenado por estupro de vulnerável perde cargo e mandato automaticamente",
-    "abertura": "Quem for condenado por estupro de vulnerável perde o cargo, a função pública ou o mandato eletivo de forma automática. A Câmara dos Deputados aprovou a mudança, que agora segue para o Senado Federal.",
-    "detalhes": "A mudança altera o Código Penal, criado em 1940. Em 3 de dezembro de 2026, a Câmara aprovou por unanimidade um requerimento de urgência. Em 9 de dezembro, aprovou uma subemenda substitutiva por votação simbólica, e depois a redação final, também simbólica. Não há registro do voto de cada deputado. O texto segue para o Senado Federal."
+    "titulo": "Condenado por estupro de vulnerável perde cargo, função ou mandato automaticamente",
+    "abertura": "Quem for condenado por estupro de vulnerável perde o cargo, a função pública ou o mandato eletivo de forma automática. A Câmara dos Deputados aprovou a mudança, e o texto segue para o Senado Federal.",
+    "detalhes": "A mudança altera o Código Penal, que é a lei que define os crimes e as penas no Brasil. A votação foi simbólica, ou seja, não houve registro do voto de cada deputado. Foram aprovadas uma subemenda substitutiva e a redação final. Agora o texto vai ao Senado Federal."
    },
    "glossario": [
     {
-     "termo": "requerimento de urgência",
-     "explicacao": "Pedido para que a proposta seja votada mais rápido, sem seguir todas as etapas normais.",
+     "termo": "Código Penal",
+     "explicacao": "Lei que define os crimes e as penas no Brasil.",
      "fonte": "ia"
     },
     {
      "termo": "subemenda substitutiva",
-     "explicacao": "Texto novo que troca parte da proposta original por outra redação.",
+     "explicacao": "Texto novo que troca a parte de outro texto em discussão.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
     },
     {
      "termo": "Redação final",
@@ -4564,19 +4656,9 @@
      "termo": "Relator",
      "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
     }
    ],
-   "hash": "9347f93c669f74679b62076dd9757b11"
+   "hash": "9de545a79f0b3373f08bb63ed03eccf0"
   },
   {
    "id": "camara:2578689",
@@ -4809,16 +4891,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2331,
-      "ano": 2022
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
     "titulo": "Streaming terá cota de conteúdo nacional e taxa para o cinema",
@@ -4872,7 +4944,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "59240b1b415b23b010e460e6a074606b"
+   "hash": "59240b1b415b23b010e460e6a074606b",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2331,
+      "ano": 2022
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174274",
@@ -4903,16 +4985,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3984,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e as Leis nºs 8.069…",
    "texto": {
     "titulo": "Penas para crimes sexuais contra crianças e adolescentes ficam mais duras",
@@ -4946,7 +5018,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7179aa353d4f093ccfb77bb09feb1bd1"
+   "hash": "7179aa353d4f093ccfb77bb09feb1bd1",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3984,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175107",
@@ -4977,16 +5059,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2143,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 9.456, de 25 de abril de 1997, para aumentar o prazo de vigência do…",
    "texto": {
     "titulo": "Proteção de novas variedades de plantas poderá durar mais tempo",
@@ -5025,7 +5097,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e1615fd8cdaae0fac1c71a35b676f3d6"
+   "hash": "e1615fd8cdaae0fac1c71a35b676f3d6",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2143,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2310535",
@@ -5362,10 +5444,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
     "titulo": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios",
@@ -5399,7 +5477,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "25b3090faf838abe8b619fb584b7fabc"
+   "hash": "25b3090faf838abe8b619fb584b7fabc",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:171596",
@@ -5440,21 +5522,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2307,
-      "ano": 2007
-     },
-     {
-      "sigla": "PL",
-      "numero": 5807,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
     "titulo": "Falsificar bebidas e suplementos pode virar crime hediondo, com pena maior",
@@ -5513,7 +5580,22 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9446f5b175dcf4b3480f96c3f980f57a"
+   "hash": "9446f5b175dcf4b3480f96c3f980f57a",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2307,
+      "ano": 2007
+     },
+     {
+      "sigla": "PL",
+      "numero": 5807,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173510",
@@ -5544,16 +5626,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1383,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para incluir os motéis no Cadastro de…",
    "texto": {
     "titulo": "Motéis entram no cadastro de prestadores de serviços turísticos",
@@ -5587,7 +5659,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "018ff68e6f0007e2ec95e2e3ab5edca7"
+   "hash": "018ff68e6f0007e2ec95e2e3ab5edca7",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1383,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173897",
@@ -5623,16 +5705,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1134,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
    "texto": {
     "titulo": "Motoristas profissionais terão novas regras de segurança e saúde nos veículos",
@@ -5676,7 +5748,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "631c850dfb4a558e4da5c32b70633aca"
+   "hash": "631c850dfb4a558e4da5c32b70633aca",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1134,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:110593",
@@ -10862,21 +10944,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PDL",
-      "numero": 274,
-      "ano": 2026
-     },
-     {
-      "sigla": "PDC",
-      "numero": 274,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de…",
    "texto": {
     "titulo": "Medidas de proteção a mulheres poderão valer em países do Mercosul",
@@ -10895,7 +10962,22 @@
      "fonte": "ia"
     }
    ],
-   "hash": "5a8a9dd8531e33668064657845407c1f"
+   "hash": "5a8a9dd8531e33668064657845407c1f",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDL",
+      "numero": 274,
+      "ano": 2026
+     },
+     {
+      "sigla": "PDC",
+      "numero": 274,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2215994",
@@ -11821,10 +11903,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo no valor de até EUR 200.000.000,00 (duzentos milhões de euros)…",
    "texto": {
     "titulo": "Governo pode fazer empréstimo de 200 milhões de euros com banco alemão",
@@ -11868,7 +11946,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "05e373b5fba190d278be5d49d4098832"
+   "hash": "05e373b5fba190d278be5d49d4098832",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176799",
@@ -11904,10 +11986,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a República Federativa do Brasil a celebrar Acordo de Reescalonamento de Dívida com a República de Gana…",
    "texto": {
     "titulo": "Brasil poderá renegociar dívida de Gana de US$ 74,8 milhões",
@@ -11946,7 +12024,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "85edc1715180496dd5649ea83982070e"
+   "hash": "85edc1715180496dd5649ea83982070e",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176801",
@@ -11982,10 +12064,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza o Estado de Goiás a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
     "titulo": "Goiás poderá tomar US$ 90,4 milhões em empréstimo do BID",
@@ -12029,7 +12107,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f99a876c9c7fa6cb8bc877035df72522"
+   "hash": "f99a876c9c7fa6cb8bc877035df72522",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176807",
@@ -12065,10 +12147,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor…",
    "texto": {
     "titulo": "Maranhão poderá pegar empréstimo de US$ 52,9 milhões no BID",
@@ -12107,7 +12185,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "fc1a39546581c9d32a91f70b851f8e04"
+   "hash": "fc1a39546581c9d32a91f70b851f8e04",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176876",
@@ -12143,10 +12225,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) e o redutor a ser…",
    "texto": {
     "titulo": "Contratos públicos de 2027 terão imposto menor sobre bens e serviços",
@@ -12190,7 +12268,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e51310c07e292bee3d41093e3195bbe5"
+   "hash": "e51310c07e292bee3d41093e3195bbe5",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176797",
@@ -12226,10 +12308,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a Caixa Econômica Federal a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
     "titulo": "Caixa pode tomar US$ 500 milhões do Banco Mundial para investimentos sustentáveis",
@@ -12273,7 +12351,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ffc1d42fbbf14e450f34ff2a25b6b2bb"
+   "hash": "ffc1d42fbbf14e450f34ff2a25b6b2bb",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176800",
@@ -12309,10 +12391,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor de…",
    "texto": {
     "titulo": "Brasil garante empréstimo de 257 milhões de euros para a Região Sul",
@@ -12356,7 +12434,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b466348f30b4216207871dcf9723c742"
+   "hash": "b466348f30b4216207871dcf9723c742",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176802",
@@ -12392,10 +12474,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor…",
    "texto": {
     "titulo": "Joinville poderá tomar empréstimo de US$ 99,2 milhões do BID para educação",
@@ -12439,7 +12517,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "bb0e19774aab215f6dd93284c9d03bb6"
+   "hash": "bb0e19774aab215f6dd93284c9d03bb6",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176803",
@@ -12475,10 +12557,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza o Estado do Amazonas, a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
     "titulo": "Amazonas poderá tomar empréstimo de US$ 585 milhões no exterior",
@@ -12517,7 +12595,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0bd068da1b2915a806a2d80747e05351"
+   "hash": "0bd068da1b2915a806a2d80747e05351",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176805",
@@ -12553,10 +12635,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo, no valor de US$ 120.000.000,00 (cento e vinte milhões de dólares…",
    "texto": {
     "titulo": "Florianópolis poderá contratar empréstimo de US$ 120 milhões no BID",
@@ -12600,7 +12678,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2e9255cfa1646122a44a539580832d66"
+   "hash": "2e9255cfa1646122a44a539580832d66",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176806",
@@ -12636,10 +12718,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor…",
    "texto": {
     "titulo": "Piauí poderá tomar empréstimo de US$ 53 milhões do BID com garantia da União",
@@ -12683,7 +12761,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9a42685223f8a1cc9c1552d8fa002366"
+   "hash": "9a42685223f8a1cc9c1552d8fa002366",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176808",
@@ -12719,10 +12801,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos…",
    "texto": {
     "titulo": "Camaragibe (PE) poderá tomar empréstimo de US$ 50 milhões",
@@ -12766,7 +12844,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5e9197e0e67fd07bc0f09556e0fab4d3"
+   "hash": "5e9197e0e67fd07bc0f09556e0fab4d3",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176809",
@@ -12802,10 +12884,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de EUR 100.000.000,00 (cem milhões de euros), com…",
    "texto": {
     "titulo": "Curitiba poderá tomar empréstimo de 100 milhões de euros para mobilidade sustentável",
@@ -12849,7 +12927,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4e6bec021ebae99a7993bffbc25a84a8"
+   "hash": "4e6bec021ebae99a7993bffbc25a84a8",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176810",
@@ -12885,10 +12967,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo, com a garantia da República Federativa do Brasil no valor de…",
    "texto": {
     "titulo": "Niterói poderá contratar empréstimo de US$ 117,1 milhões com garantia da União",
@@ -12937,7 +13015,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "13438334b16bc853c48bea985ae70a93"
+   "hash": "13438334b16bc853c48bea985ae70a93",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176706",
