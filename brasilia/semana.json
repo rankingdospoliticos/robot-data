@@ -1,13 +1,12 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-12T03:39:29.538Z",
+ "geradoEm": "2026-12-12T10:24:09.150Z",
  "fontes": {
   "camara": "ok",
-  "senado": "falhou",
+  "senado": "ok",
   "stf": "falhou"
  },
  "fontesSemRespostaDesde": {
-  "senado": "2026-12-12T03:39:29.538Z",
   "stf": "2026-12-07T02:59:59.000Z"
  },
  "modelo": "claude-haiku-5-5",
@@ -76,6 +75,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PEC",
+      "numero": 26,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
     "titulo": "Gastos do governo podem ser contidos quando a dívida pública crescer",
@@ -144,17 +153,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a1335c9e08fedf191cac0f8df7380c42",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PEC",
-      "numero": 26,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": true
-   }
+   "hash": "a1335c9e08fedf191cac0f8df7380c42"
   },
   {
    "id": "camara:2119881",
@@ -522,29 +521,29 @@
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais passarão a pagar nova contribuição sobre serviços digitais",
-    "abertura": "Empresas de grande porte da economia digital vão pagar a CIDE-Digital, nova contribuição sobre a exploração da atenção digital, a intermediação de bens e serviços e o uso econômico de dados. A Câmara aprovou o texto, que agora segue para sanção.",
-    "detalhes": "O texto também trata de perdas com créditos não pagos, citando o art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. Em 9 de dezembro de 2026, o texto foi aprovado em votação nominal, com 361 votos a favor, 122 contra e 2 abstenções. No dia seguinte, a Câmara aprovou seis emendas do Senado, rejeitou três e aprovou a redação final."
+    "titulo": "Grandes empresas da internet passam a pagar nova contribuição sobre serviços digitais",
+    "abertura": "Grandes empresas digitais passam a pagar uma contribuição sobre exploração de atenção, intermediação de bens e serviços e uso econômico de dados. A Câmara aprovou o texto por 361 votos a 122 e aceitou mudanças feitas pelo Senado.",
+    "detalhes": "A medida cria a Contribuição de Intervenção no Domínio Econômico, chamada CIDE-Digital, cobrada de agentes econômicos de grande porte da economia digital. O texto também trata de diferenças temporárias oriundas de perdas com créditos inadimplidos, previstas no art. 6º da Lei 14.467, de 2022, e altera a legislação tributária. A votação principal foi nominal, com 361 votos sim, 122 não e 2 abstenções, após aprovação de urgência por 318 a 153 e rejeição de emendas ao substitutivo do relator da Comissão de Comunicação. Depois, a Câmara aprovou seis emendas do Senado, rejeitou três e aprovou a redação final."
    },
    "glossario": [
     {
-     "termo": "CIDE-Digital",
-     "explicacao": "Contribuição nova, criada pelo texto, paga por empresas grandes da economia digital.",
+     "termo": "Contribuição de Intervenção no Domínio Econômico",
+     "explicacao": "É um tipo de imposto criado pelo governo para atuar em setores da economia. Ela tem um fim específico.",
      "fonte": "ia"
     },
     {
-     "termo": "atenção digital",
-     "explicacao": "Uso do tempo e da atenção das pessoas em plataformas e serviços online.",
+     "termo": "diferenças temporárias",
+     "explicacao": "São valores de imposto que mudam de um ano para outro. Essa mudança acontece por causa de regras contábeis.",
      "fonte": "ia"
     },
     {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
+     "termo": "créditos inadimplidos",
+     "explicacao": "São dívidas que clientes deixaram de pagar.",
+     "fonte": "ia"
     },
     {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -553,23 +552,23 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     },
     {
@@ -581,14 +580,9 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
     }
    ],
-   "hash": "fefd46013d95b9178767ef467e970d67"
+   "hash": "ffeac65f4c909eb02b7660e9d8d94547"
   },
   {
    "id": "senado:176914",
@@ -647,6 +641,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6155,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
     "titulo": "Grandes empresas digitais poderão pagar nova contribuição ao governo federal",
@@ -700,17 +704,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "85da8018ea17a0721dbc15ed7ffdf7af",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6155,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "85da8018ea17a0721dbc15ed7ffdf7af"
   },
   {
    "id": "senado:175516",
@@ -749,6 +743,16 @@
      }
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 80,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da…",
    "texto": {
     "titulo": "Navios no Norte e Nordeste seguem sem taxa extra sobre o frete",
@@ -792,17 +796,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3dcf20969611b2c264a945004adbd838",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 80,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "3dcf20969611b2c264a945004adbd838"
   },
   {
    "id": "senado:176006",
@@ -813,7 +807,7 @@
    "ano": 2026,
    "identificacao": "MPV 1398/2026",
    "tipo": "Medida Provisória",
-   "apelido": "Crédito Extraordinário - Ações de proteção e defesa civil para a população atingida por desastres climáticos em todo paí",
+   "apelido": "Crédito Extraordinário - Ações de proteção e defesa civil para a população atingida por desastres climáticos em todo país.",
    "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00, para o fim que especifica.",
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176006",
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2c9576ed-917e-4792-a2d8-5b250281e75a",
@@ -828,6 +822,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00",
    "texto": {
     "titulo": "Defesa civil ganha R$ 300 milhões extras para vítimas de desastres climáticos",
@@ -856,11 +854,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1e0c97731656ca48e7f6bd6fb216f9af",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "1e0c97731656ca48e7f6bd6fb216f9af"
   },
   {
    "id": "camara:2476909",
@@ -1162,6 +1156,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2331,
+      "ano": 2022
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
     "titulo": "Streaming terá cota de conteúdo nacional e taxa para o cinema",
@@ -1215,17 +1219,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "59240b1b415b23b010e460e6a074606b",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2331,
-      "ano": 2022
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "59240b1b415b23b010e460e6a074606b"
   },
   {
    "id": "senado:174274",
@@ -1256,6 +1250,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3984,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e as Leis nºs 8.069…",
    "texto": {
     "titulo": "Penas para crimes sexuais contra crianças e adolescentes ficam mais duras",
@@ -1289,17 +1293,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7179aa353d4f093ccfb77bb09feb1bd1",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3984,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "7179aa353d4f093ccfb77bb09feb1bd1"
   },
   {
    "id": "senado:175107",
@@ -1330,6 +1324,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2143,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 9.456, de 25 de abril de 1997, para aumentar o prazo de vigência do…",
    "texto": {
     "titulo": "Proteção de novas variedades de plantas poderá durar mais tempo",
@@ -1368,17 +1372,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e1615fd8cdaae0fac1c71a35b676f3d6",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2143,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "e1615fd8cdaae0fac1c71a35b676f3d6"
   },
   {
    "id": "camara:2310535",
@@ -1715,6 +1709,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
     "titulo": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios",
@@ -1748,11 +1746,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "25b3090faf838abe8b619fb584b7fabc",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "25b3090faf838abe8b619fb584b7fabc"
   },
   {
    "id": "senado:171596",
@@ -1793,6 +1787,21 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2307,
+      "ano": 2007
+     },
+     {
+      "sigla": "PL",
+      "numero": 5807,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
     "titulo": "Falsificar bebidas e suplementos pode virar crime hediondo, com pena maior",
@@ -1851,22 +1860,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9446f5b175dcf4b3480f96c3f980f57a",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2307,
-      "ano": 2007
-     },
-     {
-      "sigla": "PL",
-      "numero": 5807,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "9446f5b175dcf4b3480f96c3f980f57a"
   },
   {
    "id": "senado:173510",
@@ -1897,6 +1891,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1383,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para incluir os motéis no Cadastro de…",
    "texto": {
     "titulo": "Motéis entram no cadastro de prestadores de serviços turísticos",
@@ -1930,17 +1934,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "018ff68e6f0007e2ec95e2e3ab5edca7",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1383,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "018ff68e6f0007e2ec95e2e3ab5edca7"
   },
   {
    "id": "senado:173897",
@@ -1976,6 +1970,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1134,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
    "texto": {
     "titulo": "Motoristas profissionais terão novas regras de segurança e saúde nos veículos",
@@ -2019,17 +2023,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "631c850dfb4a558e4da5c32b70633aca",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1134,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "631c850dfb4a558e4da5c32b70633aca"
   },
   {
    "id": "senado:176199",
@@ -2356,6 +2350,21 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDL",
+      "numero": 274,
+      "ano": 2026
+     },
+     {
+      "sigla": "PDC",
+      "numero": 274,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de…",
    "texto": {
     "titulo": "Medidas de proteção a mulheres poderão valer em países do Mercosul",
@@ -2374,22 +2383,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "5a8a9dd8531e33668064657845407c1f",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PDL",
-      "numero": 274,
-      "ano": 2026
-     },
-     {
-      "sigla": "PDC",
-      "numero": 274,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "5a8a9dd8531e33668064657845407c1f"
   },
   {
    "id": "camara:2215994",
@@ -2558,6 +2552,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo no valor de até EUR 200.000.000,00 (duzentos milhões de euros)…",
    "texto": {
     "titulo": "Governo pode fazer empréstimo de 200 milhões de euros com banco alemão",
@@ -2601,11 +2599,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "05e373b5fba190d278be5d49d4098832",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "05e373b5fba190d278be5d49d4098832"
   },
   {
    "id": "senado:176799",
@@ -2641,6 +2635,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a República Federativa do Brasil a celebrar Acordo de Reescalonamento de Dívida com a República de Gana…",
    "texto": {
     "titulo": "Brasil poderá renegociar dívida de Gana de US$ 74,8 milhões",
@@ -2679,11 +2677,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "85edc1715180496dd5649ea83982070e",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "85edc1715180496dd5649ea83982070e"
   },
   {
    "id": "senado:176801",
@@ -2719,6 +2713,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza o Estado de Goiás a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
     "titulo": "Goiás poderá tomar US$ 90,4 milhões em empréstimo do BID",
@@ -2762,11 +2760,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f99a876c9c7fa6cb8bc877035df72522",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "f99a876c9c7fa6cb8bc877035df72522"
   },
   {
    "id": "senado:176807",
@@ -2802,6 +2796,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor…",
    "texto": {
     "titulo": "Maranhão poderá pegar empréstimo de US$ 52,9 milhões no BID",
@@ -2840,11 +2838,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "fc1a39546581c9d32a91f70b851f8e04",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "fc1a39546581c9d32a91f70b851f8e04"
   },
   {
    "id": "senado:176876",
@@ -2880,6 +2874,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) e o redutor a ser…",
    "texto": {
     "titulo": "Contratos públicos de 2027 terão imposto menor sobre bens e serviços",
@@ -2923,11 +2921,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e51310c07e292bee3d41093e3195bbe5",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "e51310c07e292bee3d41093e3195bbe5"
   },
   {
    "id": "senado:176797",
@@ -2963,6 +2957,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a Caixa Econômica Federal a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
     "titulo": "Caixa pode tomar US$ 500 milhões do Banco Mundial para investimentos sustentáveis",
@@ -3006,11 +3004,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ffc1d42fbbf14e450f34ff2a25b6b2bb",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "ffc1d42fbbf14e450f34ff2a25b6b2bb"
   },
   {
    "id": "senado:176800",
@@ -3046,6 +3040,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor de…",
    "texto": {
     "titulo": "Brasil garante empréstimo de 257 milhões de euros para a Região Sul",
@@ -3089,11 +3087,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b466348f30b4216207871dcf9723c742",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "b466348f30b4216207871dcf9723c742"
   },
   {
    "id": "senado:176802",
@@ -3129,6 +3123,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo com a garantia da República Federativa do Brasil no valor…",
    "texto": {
     "titulo": "Joinville poderá tomar empréstimo de US$ 99,2 milhões do BID para educação",
@@ -3172,11 +3170,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "bb0e19774aab215f6dd93284c9d03bb6",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "bb0e19774aab215f6dd93284c9d03bb6"
   },
   {
    "id": "senado:176803",
@@ -3212,6 +3206,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza o Estado do Amazonas, a contratar operação de crédito externo, com garantia da República Federativa do Brasil…",
    "texto": {
     "titulo": "Amazonas poderá tomar empréstimo de US$ 585 milhões no exterior",
@@ -3250,11 +3248,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0bd068da1b2915a806a2d80747e05351",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "0bd068da1b2915a806a2d80747e05351"
   },
   {
    "id": "senado:176805",
@@ -3290,6 +3284,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo, no valor de US$ 120.000.000,00 (cento e vinte milhões de dólares…",
    "texto": {
     "titulo": "Florianópolis poderá contratar empréstimo de US$ 120 milhões no BID",
@@ -3333,11 +3331,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2e9255cfa1646122a44a539580832d66",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "2e9255cfa1646122a44a539580832d66"
   },
   {
    "id": "senado:176806",
@@ -3373,6 +3367,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor…",
    "texto": {
     "titulo": "Piauí poderá tomar empréstimo de US$ 53 milhões do BID com garantia da União",
@@ -3416,11 +3414,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9a42685223f8a1cc9c1552d8fa002366",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "9a42685223f8a1cc9c1552d8fa002366"
   },
   {
    "id": "senado:176808",
@@ -3456,6 +3450,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos…",
    "texto": {
     "titulo": "Camaragibe (PE) poderá tomar empréstimo de US$ 50 milhões",
@@ -3499,11 +3497,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5e9197e0e67fd07bc0f09556e0fab4d3",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "5e9197e0e67fd07bc0f09556e0fab4d3"
   },
   {
    "id": "senado:176809",
@@ -3539,6 +3533,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza a contratação de operação de crédito externo, no valor de EUR 100.000.000,00 (cem milhões de euros), com…",
    "texto": {
     "titulo": "Curitiba poderá tomar empréstimo de 100 milhões de euros para mobilidade sustentável",
@@ -3582,11 +3580,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4e6bec021ebae99a7993bffbc25a84a8",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "4e6bec021ebae99a7993bffbc25a84a8"
   },
   {
    "id": "senado:176810",
@@ -3622,6 +3616,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Autoriza contratação de operação de crédito externo, com a garantia da República Federativa do Brasil no valor de…",
    "texto": {
     "titulo": "Niterói poderá contratar empréstimo de US$ 117,1 milhões com garantia da União",
@@ -3670,11 +3668,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "13438334b16bc853c48bea985ae70a93",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "13438334b16bc853c48bea985ae70a93"
   }
  ],
  "stf": [
