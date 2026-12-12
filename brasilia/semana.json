@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-12T10:24:09.150Z",
+ "geradoEm": "2026-12-12T17:03:37.845Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -653,29 +653,39 @@
    },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais poderão pagar nova contribuição ao governo federal",
-    "abertura": "Empresas digitais de grande porte passariam a pagar nova contribuição sobre exploração de dados, atenção digital e intermediação de vendas. O Senado aprovou a medida, que segue agora para a Câmara dos Deputados.",
-    "detalhes": "A nova contribuição de intervenção no domínio econômico atinge grandes agentes da economia digital que oferecem esses serviços. O texto também mexe em regras do Imposto de Renda e da CSLL. Na votação final, o placar foi de 47 votos a favor e 25 contra, com emendas de redação. Depois da Câmara, o texto segue para a análise final da outra Casa."
+    "titulo": "Grandes empresas digitais passariam a pagar nova contribuição sobre dados e atenção",
+    "abertura": "Grandes empresas da economia digital passariam a pagar uma nova contribuição sobre serviços digitais, como exploração da atenção e de dados. O Senado aprovou o texto com emendas e ele segue no processo legislativo.",
+    "detalhes": "O texto cria a Contribuição de Intervenção no Domínio Econômico para quem explora atenção digital, faz intermediação digital ou explora dados de forma econômica. Ele também trata das perdas com créditos inadimplidos, prevista no art. 6º da Lei nº 14.467, de 2022, e altera a legislação tributária. No Senado, a urgência foi aprovada e depois o projeto foi aprovado com as Emendas nºs 23 a 31. Na votação nominal, o placar foi de 47 votos sim, 25 não e 0 abstenções."
    },
    "glossario": [
     {
-     "termo": "atenção digital",
-     "explicacao": "Uso do tempo e do interesse das pessoas em plataformas e aplicativos online.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "contribuição de intervenção no domínio econômico",
-     "explicacao": "Tributo federal cobrado para regular ou atuar em certos setores da economia.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "emendas de redação",
-     "explicacao": "Ajustes no texto que mudam a forma das palavras, sem mudar o conteúdo da regra.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Contribuição de Intervenção no Domínio Econômico",
+     "explicacao": "Tributo que o governo federal cobra para atuar em áreas da economia. Não é imposto comum.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "intermediação digital",
+     "explicacao": "Serviço que conecta compradores e vendedores ou usuários e conteúdos pela internet.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "créditos inadimplidos",
+     "explicacao": "Valores que devedores não pagaram no prazo combinado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
@@ -689,11 +699,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
@@ -704,7 +709,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "85da8018ea17a0721dbc15ed7ffdf7af"
+   "hash": "c6eed34ac2c73c6561ec0f184c72126a"
   },
   {
    "id": "senado:175516",
@@ -1168,14 +1173,14 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Streaming terá cota de conteúdo nacional e taxa para o cinema",
-    "abertura": "Serviços de streaming passam a ter cota de conteúdo nacional e a pagar contribuição ao cinema. O Senado aprovou o texto da Câmara dos Deputados, e a proposta segue para sanção do presidente.",
-    "detalhes": "A lei altera a Medida Provisória 2.228-1 e as Leis 11.437 e 12.485, e trata de quem paga a contribuição ao cinema, chamada Condecine. A votação foi simbólica, sem registro do voto de cada senador. O Senado aprovou também a urgência e a redação final, e o texto vai à sanção."
+    "titulo": "Plataformas de streaming passam a pagar contribuição ao cinema nacional",
+    "abertura": "Serviços de streaming passam a pagar a Condecine, contribuição usada para desenvolver o cinema brasileiro. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "A lei inclui o streaming audiovisual na cobrança da Condecine e define a alíquota e a base de cálculo da contribuição. Ela também altera a Medida Provisória 2.228-1, de 2001, e as Leis 11.437, de 2006, e 12.485, de 2011. A votação foi simbólica, sem registro de voto de cada senador. Em 9 de dezembro de 2026, o Senado aprovou a urgência, o texto da Câmara e a redação final."
    },
    "glossario": [
     {
-     "termo": "cota de conteúdo nacional",
-     "explicacao": "Parte do catálogo que precisa ser de produção brasileira.",
+     "termo": "Condecine",
+     "explicacao": "Contribuição paga para desenvolver o cinema brasileiro.",
      "fonte": "ia"
     },
     {
@@ -1184,14 +1189,19 @@
      "fonte": "curado"
     },
     {
+     "termo": "alíquota",
+     "explicacao": "Percentual aplicado sobre um valor para calcular quanto se paga de imposto ou contribuição.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "base de cálculo",
+     "explicacao": "Valor sobre o qual a alíquota é aplicada para saber quanto se deve pagar.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Medida provisória",
      "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Condecine",
-     "explicacao": "Contribuição paga para financiar o cinema e o audiovisual brasileiro.",
-     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -1219,7 +1229,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "59240b1b415b23b010e460e6a074606b"
+   "hash": "94416294fa80b931aa873ac7adf905c5"
   },
   {
    "id": "senado:174274",
@@ -1715,9 +1725,9 @@
    },
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
-    "titulo": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios",
-    "abertura": "Operadoras de telefonia devem fornecer informações e ajudar a bloquear comunicações por celular dentro de presídios. O Senado aprovou o texto da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "O texto altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos, o Código Penal e a Lei nº 10.792. Ele também cria regras sobre investimento de União, estados e Distrito Federal em presídios, e aumenta a pena para crime de milícia e para agente público que descumprir seus deveres. A votação foi simbólica, em 8 de dezembro de 2026, com aprovação da redação final no mesmo dia."
+    "titulo": "Operadoras de telefonia deverão ajudar a bloquear telefones em presídios",
+    "abertura": "As operadoras de telefonia deverão facilitar o bloqueio de comunicações por telefone dentro dos presídios. O Senado aprovou o texto vindo da Câmara dos Deputados, com supressões e ajustes de redação, e a matéria vai à sanção.",
+    "detalhes": "A proposta altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos, o Código Penal e uma lei de 2003 sobre comunicação nos estabelecimentos prisionais. Ela também trata de regras de punição ligadas ao acesso de presos a telefones. O texto foi aprovado por votação simbólica, sem registro do voto de cada senador, em 8 de dezembro de 2026, e a redação final também foi aprovada na mesma data. Agora, segue para sanção."
    },
    "glossario": [
     {
@@ -1726,9 +1736,19 @@
      "fonte": "curado"
     },
     {
-     "termo": "milícia",
-     "explicacao": "Grupo armado e organizado que atua de forma ilegal, muitas vezes ligado a agentes públicos.",
+     "termo": "Lei de Execução Penal",
+     "explicacao": "Lei que define como funcionam as penas e a rotina dentro das prisões.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Lei dos Crimes Hediondos",
+     "explicacao": "Lei que trata de crimes considerados graves, com punições mais duras.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Redação final",
@@ -1746,7 +1766,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "25b3090faf838abe8b619fb584b7fabc"
+   "hash": "6b8dead4d67069e207598b1420334656"
   },
   {
    "id": "senado:171596",
@@ -1804,24 +1824,24 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
-    "titulo": "Falsificar bebidas e suplementos pode virar crime hediondo, com pena maior",
-    "abertura": "A falsificação qualificada de alimentos, bebidas ou suplementos entraria na lista de crime hediondo. O Senado aprovou a medida, que agora segue para a Câmara dos Deputados.",
-    "detalhes": "O texto cria o crime de guardar embalagens e equipamentos para falsificar alimentos, bebidas ou suplementos. Ele também inclui bebidas e suplementos no artigo 272 do Código Penal e cria uma qualificadora para casos de morte ou de lesão corporal grave ou gravíssima. Por fim, põe a forma qualificada desse crime na Lei dos Crimes Hediondos (Lei nº 8.072). A Casa aprovou um substitutivo (Emenda nº 12) e a Emenda nº 9, ambos por votação simbólica, sem registro de votos de cada senador. A discussão foi encerrada sem novas emendas e a matéria segue para a Câmara dos Deputados."
+    "titulo": "Ter embalagens para falsificar bebidas e suplementos passa a ser crime",
+    "abertura": "Quem tiver embalagens para falsificar bebidas ou suplementos alimentares poderá responder por crime. O Senado aprovou a mudança por votação simbólica, e o texto segue para a Câmara dos Deputados.",
+    "detalhes": "A mudança altera o Código Penal e inclui bebidas e suplementos alimentares no crime de falsificação de produtos. Se a falsificação causar morte ou lesão corporal grave ou gravíssima, a pena fica mais alta. O crime também entra na Lei dos Crimes Hediondos. Outras leis sobre resíduos sólidos, combustíveis e política energética também são alteradas. A votação foi simbólica, sem registro do voto de cada senador, e o Senado adotou um substitutivo, que é um texto novo que troca o original."
    },
    "glossario": [
     {
-     "termo": "crime hediondo",
-     "explicacao": "Crime grave, com regras mais duras de punição, como prisão mais longa e não aceitação de fiança.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Código Penal",
+     "explicacao": "Conjunto de leis que define os crimes e as penas no Brasil.",
      "fonte": "ia"
     },
     {
-     "termo": "qualificadora",
-     "explicacao": "Circunstância que aumenta a pena de um crime, por exemplo quando alguém morre.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "lesão corporal grave ou gravíssima",
-     "explicacao": "Ferimento que deixa sequelas sérias, como perda de função do corpo, ou que coloca a vida em risco.",
+     "termo": "crimes hediondos",
+     "explicacao": "Crimes considerados muito graves, que recebem regras mais duras na lei.",
      "fonte": "ia"
     },
     {
@@ -1832,11 +1852,6 @@
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -1860,7 +1875,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9446f5b175dcf4b3480f96c3f980f57a"
+   "hash": "7745b9c1bb94d06438c92e72b85c9aca"
   },
   {
    "id": "senado:173510",

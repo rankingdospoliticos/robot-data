@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-12T10:24:16.337Z",
+ "geradoEm": "2026-12-12T17:03:44.492Z",
  "periodo": {
   "inicio": "2026-11-12",
   "fim": "2026-12-12"
@@ -8,11 +8,11 @@
  "leitura": {
   "camara": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-12T10:24:16.337Z"
+   "lidoEm": "2026-12-12T17:03:44.492Z"
   },
   "senado": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-12T10:24:16.337Z"
+   "lidoEm": "2026-12-12T17:03:44.492Z"
   }
  },
  "eventos": [
@@ -2329,6 +2329,23 @@
    "visto": "2026-12-11T18:26:36.525Z"
   },
   {
+   "id": "camara:2480023:pauta:85689",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 4895,
+   "ano": 2024,
+   "identificacao": "PL 4895/2024",
+   "idCamara": 2480023,
+   "codigoSenado": null,
+   "data": "2026-12-15",
+   "hora": "14:00",
+   "tipo": "pauta",
+   "descricao": "Na pauta da reunião: Reunião Deliberativa (CPOVOS) de 15/12/2026 às 14:00, item 1. Regime: Ordinário (Art. 151, III, RICD).",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2480023",
+   "tema": "economia",
+   "visto": "2026-12-12T17:03:44.492Z"
+  },
+  {
    "id": "camara:2485259:pauta:83379",
    "casa": "Câmara",
    "sigla": "PL",
@@ -2344,6 +2361,40 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485259",
    "tema": "seguranca",
    "visto": "2026-12-11T18:26:36.525Z"
+  },
+  {
+   "id": "camara:2538271:pauta:85689",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 3564,
+   "ano": 2025,
+   "identificacao": "PL 3564/2025",
+   "idCamara": 2538271,
+   "codigoSenado": null,
+   "data": "2026-12-15",
+   "hora": "14:00",
+   "tipo": "pauta",
+   "descricao": "Na pauta da reunião: Reunião Deliberativa (CPOVOS) de 15/12/2026 às 14:00, item 2. Regime: Ordinário (Art. 151, III, RICD).",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538271",
+   "tema": "geral",
+   "visto": "2026-12-12T17:03:44.492Z"
+  },
+  {
+   "id": "camara:2538272:pauta:85689",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 3565,
+   "ano": 2025,
+   "identificacao": "PL 3565/2025",
+   "idCamara": 2538272,
+   "codigoSenado": null,
+   "data": "2026-12-15",
+   "hora": "14:00",
+   "tipo": "pauta",
+   "descricao": "Na pauta da reunião: Reunião Deliberativa (CPOVOS) de 15/12/2026 às 14:00, item 3. Regime: Ordinário (Art. 151, III, RICD).",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538272",
+   "tema": "ambiente",
+   "visto": "2026-12-12T17:03:44.492Z"
   },
   {
    "id": "camara:2581122:pauta:83379",
@@ -2633,6 +2684,23 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624778",
    "tema": "seguranca",
    "visto": "2026-12-11T18:26:36.525Z"
+  },
+  {
+   "id": "camara:2625687:pauta:85689",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 2462,
+   "ano": 2026,
+   "identificacao": "PL 2462/2026",
+   "idCamara": 2625687,
+   "codigoSenado": null,
+   "data": "2026-12-15",
+   "hora": "14:00",
+   "tipo": "pauta",
+   "descricao": "Na pauta da reunião: Reunião Deliberativa (CPOVOS) de 15/12/2026 às 14:00, item 4. Regime: Ordinário (Art. 151, III, RICD).",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625687",
+   "tema": "direitos",
+   "visto": "2026-12-12T17:03:44.492Z"
   },
   {
    "id": "camara:2626483:pauta:83379",
