@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-12T11:28:07.771Z",
+ "geradoEm": "2026-12-13T01:31:20.771Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -7086,6 +7086,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 2462/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPOVOS",
+   "relator": {
+    "chave": "camara:204495",
+    "nome": "Airton Faleiro",
+    "partido": "PT",
+    "uf": "PA"
+   },
+   "reuniao": "2026-12-15"
+  },
   "PL 2493/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "PLEN",
@@ -7471,6 +7482,28 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 3564/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPOVOS",
+   "relator": {
+    "chave": "camara:220539",
+    "nome": "Defensor Stélio Dener",
+    "partido": "UNIÃO",
+    "uf": "RR"
+   },
+   "reuniao": "2026-12-15"
+  },
+  "PL 3565/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPOVOS",
+   "relator": {
+    "chave": "camara:220539",
+    "nome": "Defensor Stélio Dener",
+    "partido": "UNIÃO",
+    "uf": "RR"
+   },
+   "reuniao": "2026-12-15"
+  },
   "PL 3643/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CSPCCO",
@@ -7809,6 +7842,17 @@
     "nome": "Antônia Lúcia",
     "partido": "MDB",
     "uf": "AC"
+   },
+   "reuniao": "2026-12-15"
+  },
+  "PL 4895/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CPOVOS",
+   "relator": {
+    "chave": "camara:220573",
+    "nome": "Dorinaldo Malafaia",
+    "partido": "PDT",
+    "uf": "AP"
    },
    "reuniao": "2026-12-15"
   },
@@ -8454,7 +8498,7 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-12T11:28:07.771Z",
+   "camara": "2026-12-13T01:31:20.771Z",
    "senado": "2026-12-12T11:28:07.771Z"
   }
  }
