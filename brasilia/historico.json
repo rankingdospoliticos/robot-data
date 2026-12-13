@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-12T17:03:37.845Z",
+ "geradoEm": "2026-12-13T16:15:37.540Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-13",
-  "fim": "2026-12-12"
+  "inicio": "2026-09-14",
+  "fim": "2026-12-13"
  },
  "pautas": [
   {
@@ -1628,30 +1628,25 @@
    },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais passariam a pagar nova contribuição sobre dados e atenção",
-    "abertura": "Grandes empresas da economia digital passariam a pagar uma nova contribuição sobre serviços digitais, como exploração da atenção e de dados. O Senado aprovou o texto com emendas e ele segue no processo legislativo.",
-    "detalhes": "O texto cria a Contribuição de Intervenção no Domínio Econômico para quem explora atenção digital, faz intermediação digital ou explora dados de forma econômica. Ele também trata das perdas com créditos inadimplidos, prevista no art. 6º da Lei nº 14.467, de 2022, e altera a legislação tributária. No Senado, a urgência foi aprovada e depois o projeto foi aprovado com as Emendas nºs 23 a 31. Na votação nominal, o placar foi de 47 votos sim, 25 não e 0 abstenções."
+    "titulo": "Grandes empresas digitais passam a pagar nova contribuição sobre serviços online",
+    "abertura": "Grandes empresas digitais passam a pagar uma nova contribuição, a CIDE-Digital, sobre serviços como exploração de dados e atenção digital. O Senado aprovou a medida, e o texto segue para a Câmara dos Deputados.",
+    "detalhes": "A contribuição vale para empresas de grande porte da economia digital que exploram atenção digital, intermediam bens, serviços ou conteúdos, ou exploram dados economicamente. O texto também trata de perdas com créditos inadimplidos, previstas na Lei nº 14.467, de 2022, e altera a legislação tributária. Houve votação simbólica do pedido de urgência e votação nominal, com 47 votos sim e 25 votos não. O texto foi aprovado com as Emendas nºs 23 a 31, de redação, e os destaques foram ressalvados."
    },
    "glossario": [
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Contribuição de Intervenção no Domínio Econômico",
-     "explicacao": "Tributo que o governo federal cobra para atuar em áreas da economia. Não é imposto comum.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "intermediação digital",
-     "explicacao": "Serviço que conecta compradores e vendedores ou usuários e conteúdos pela internet.",
+     "termo": "CIDE-Digital",
+     "explicacao": "Nova contribuição cobrada de grandes empresas da internet sobre seus serviços digitais.",
      "fonte": "ia"
     },
     {
      "termo": "créditos inadimplidos",
-     "explicacao": "Valores que devedores não pagaram no prazo combinado.",
+     "explicacao": "Valores que devedores deixaram de pagar e que as empresas registram como perda.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -1661,6 +1656,11 @@
     {
      "termo": "Votação nominal",
      "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -1684,7 +1684,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c6eed34ac2c73c6561ec0f184c72126a"
+   "hash": "85da8018ea17a0721dbc15ed7ffdf7af"
   },
   {
    "id": "camara:2458742",
@@ -4902,14 +4902,14 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Plataformas de streaming passam a pagar contribuição ao cinema nacional",
-    "abertura": "Serviços de streaming passam a pagar a Condecine, contribuição usada para desenvolver o cinema brasileiro. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "A lei inclui o streaming audiovisual na cobrança da Condecine e define a alíquota e a base de cálculo da contribuição. Ela também altera a Medida Provisória 2.228-1, de 2001, e as Leis 11.437, de 2006, e 12.485, de 2011. A votação foi simbólica, sem registro de voto de cada senador. Em 9 de dezembro de 2026, o Senado aprovou a urgência, o texto da Câmara e a redação final."
+    "titulo": "Serviços de streaming passam a pagar contribuição para o cinema brasileiro",
+    "abertura": "Serviços de streaming passam a ser cobrados pela Condecine, contribuição para o desenvolvimento da indústria do cinema nacional. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "O texto inclui o streaming entre as atividades que pagam a Condecine e define alíquota, contribuinte e base de cálculo. Também altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e as Leis nºs 11.437, de 28 de dezembro de 2006, e 12.485, de 12 de setembro de 2011. A votação foi simbólica, sem registro de voto de cada senador, e a redação final foi aprovada no mesmo dia. Como o Senado aprovou o substitutivo da Câmara dos Deputados, a matéria vai à sanção."
    },
    "glossario": [
     {
      "termo": "Condecine",
-     "explicacao": "Contribuição paga para desenvolver o cinema brasileiro.",
+     "explicacao": "Contribuição que financia a produção de filmes e obras audiovisuais brasileiras.",
      "fonte": "ia"
     },
     {
@@ -4918,23 +4918,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "alíquota",
-     "explicacao": "Percentual aplicado sobre um valor para calcular quanto se paga de imposto ou contribuição.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "base de cálculo",
-     "explicacao": "Valor sobre o qual a alíquota é aplicada para saber quanto se deve pagar.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Medida provisória",
      "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -4953,12 +4938,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "94416294fa80b931aa873ac7adf905c5"
+   "hash": "59240b1b415b23b010e460e6a074606b"
   },
   {
    "id": "senado:174274",
@@ -5454,9 +5444,9 @@
    },
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
-    "titulo": "Operadoras de telefonia deverão ajudar a bloquear telefones em presídios",
-    "abertura": "As operadoras de telefonia deverão facilitar o bloqueio de comunicações por telefone dentro dos presídios. O Senado aprovou o texto vindo da Câmara dos Deputados, com supressões e ajustes de redação, e a matéria vai à sanção.",
-    "detalhes": "A proposta altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos, o Código Penal e uma lei de 2003 sobre comunicação nos estabelecimentos prisionais. Ela também trata de regras de punição ligadas ao acesso de presos a telefones. O texto foi aprovado por votação simbólica, sem registro do voto de cada senador, em 8 de dezembro de 2026, e a redação final também foi aprovada na mesma data. Agora, segue para sanção."
+    "titulo": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios",
+    "abertura": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios. O Senado aprovou o texto da Câmara dos Deputados, que agora vai à sanção.",
+    "detalhes": "A mudança altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos e o Código Penal. O texto também trata de milícia e cria regras para agentes públicos que facilitem a entrada de telefone em penitenciárias. A votação foi simbólica, sem registro de voto de cada senador e sem placar. O Senado aprovou o substitutivo da Câmara, com supressões e ajustes de redação, e depois a redação final."
    },
    "glossario": [
     {
@@ -5465,18 +5455,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Lei de Execução Penal",
-     "explicacao": "Lei que define como funcionam as penas e a rotina dentro das prisões.",
+     "termo": "crimes hediondos",
+     "explicacao": "Crimes considerados muito graves pela lei, com regras de pena mais duras.",
      "fonte": "ia"
     },
     {
-     "termo": "Lei dos Crimes Hediondos",
-     "explicacao": "Lei que trata de crimes considerados graves, com punições mais duras.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -5485,17 +5470,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "6b8dead4d67069e207598b1420334656"
+   "hash": "25b3090faf838abe8b619fb584b7fabc"
   },
   {
    "id": "senado:171596",
@@ -5553,29 +5533,24 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
-    "titulo": "Ter embalagens para falsificar bebidas e suplementos passa a ser crime",
-    "abertura": "Quem tiver embalagens para falsificar bebidas ou suplementos alimentares poderá responder por crime. O Senado aprovou a mudança por votação simbólica, e o texto segue para a Câmara dos Deputados.",
-    "detalhes": "A mudança altera o Código Penal e inclui bebidas e suplementos alimentares no crime de falsificação de produtos. Se a falsificação causar morte ou lesão corporal grave ou gravíssima, a pena fica mais alta. O crime também entra na Lei dos Crimes Hediondos. Outras leis sobre resíduos sólidos, combustíveis e política energética também são alteradas. A votação foi simbólica, sem registro do voto de cada senador, e o Senado adotou um substitutivo, que é um texto novo que troca o original."
+    "titulo": "Posse de embalagens para falsificar alimentos e bebidas poderá virar crime",
+    "abertura": "Quem tiver embalagens ou artefatos para falsificar alimentos, bebidas ou suplementos poderá responder por crime. O Senado aprovou a medida com um substitutivo e enviou o assunto à Câmara dos Deputados.",
+    "detalhes": "A proposta altera o Código Penal (Decreto-Lei nº 2.848) para criar o crime de posse desses materiais e incluir bebidas e suplementos alimentares no crime de falsificação de produtos. Prevê uma qualificadora se a falsificação causar morte ou lesão corporal grave ou gravíssima. Também inclui essa forma qualificada na Lei dos Crimes Hediondos (Lei nº 8.072). A votação foi simbólica, sem registro de voto de cada senador, após aprovação de urgência e do substitutivo. O texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
-     "termo": "Código Penal",
-     "explicacao": "Conjunto de leis que define os crimes e as penas no Brasil.",
+     "termo": "qualificadora",
+     "explicacao": "Regra que aumenta a pena de um crime quando há um resultado mais grave, como morte.",
      "fonte": "ia"
     },
     {
-     "termo": "crimes hediondos",
-     "explicacao": "Crimes considerados muito graves, que recebem regras mais duras na lei.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -5597,14 +5572,9 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
     }
    ],
-   "hash": "7745b9c1bb94d06438c92e72b85c9aca"
+   "hash": "9446f5b175dcf4b3480f96c3f980f57a"
   },
   {
    "id": "senado:173510",
@@ -15637,7 +15607,7 @@
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-12"
+  "fim": "2026-12-13"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
