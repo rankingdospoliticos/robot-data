@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-12T03:21:07.977Z",
+ "geradoEm": "2026-12-13T01:59:33.491Z",
  "periodo": {
   "inicio": "2026-10-14",
   "fim": "2026-12-12"
@@ -1345,6 +1345,96 @@
    },
    "tipo": "Breves comunicações",
    "resumo": "O Deputado relatou o caso de Carolina da Cunha Pereira França Magalhães, que inicialmente foi tratado como suicídio em Belo Horizonte (MG), mas depois teve a investigação reaberta e passou a ser apontado como homicídio triplamente qualificado, com motivo torpe, sentimento de posse, recurso que…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178946:2026-12-08T17:16",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "17:16",
+   "parlamentar": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada parabenizou a equipe da Taquigrafia pelo lançamento de um manual de padronização de textos, destacando sua importância para garantir uma redação mínima e padronizada na elaboração de leis e demais documentos da Casa Legislativa. Recordou, ainda, que, quando exerceu a função de…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-08T17:12",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "17:12",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado manifestou apoio à elevação da tributação para bancos e para contribuintes do agronegócio com rendimentos superiores a seiscentos mil reais anuais, bem como à redução de emendas e dos valores do Fundo Partidário e do Fundo Eleitoral. Contudo, criticou a reunião dessas medidas em uma única…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220694:2026-12-08T17:12",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "17:12",
+   "parlamentar": {
+    "chave": "camara:220694",
+    "nome": "Ricardo Maia",
+    "partido": "MDB",
+    "uf": "BA"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado manifestou pesar pelo falecimento de Antônio Rodrigues, feirante do Município de Ribeira do Pombal (BA), destacando o legado de trabalho que construiu ao lado do sócio Vandinho, também já falecido, e a continuidade desse legado por meio de seus filhos, nas áreas de saúde e materiais de…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-08T17:08",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "17:08",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "A Deputada anunciou sessão solene para o dia seguinte em celebração ao Dia Internacional contra a Corrupção, em que seria homenageado o ex-Senador Álvaro Dias, autor da Proposta de Emenda à Constituição (PEC) nº 333, de 2017, que propõe o fim do foro privilegiado, tema que considera abandonado há…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=9%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160640:2026-12-08T17:04",
+   "casa": "Câmara",
+   "data": "2026-12-08",
+   "hora": "17:04",
+   "parlamentar": {
+    "chave": "camara:160640",
+    "nome": "Eros Biondini",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado manifestou expectativa com a votação sobre a dosimetria da pena no Supremo Tribunal Federal, expressando esperança de que os presos do 8 de Janeiro possam ser libertados e passar o Natal com suas famílias. Informou, ainda, ter protocolado no Ministério da Justiça solicitação para que…",
    "temas": [
     "seguranca"
    ],
@@ -18084,7 +18174,7 @@
   }
  ],
  "leitura": {
-  "camara": "2026-12-12T03:21:07.977Z",
+  "camara": "2026-12-13T01:59:33.491Z",
   "senado": "2026-12-05T04:19:45.295Z"
  }
 }
