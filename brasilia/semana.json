@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-13T16:15:37.540Z",
+ "geradoEm": "2026-12-14T17:44:02.154Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-12-06",
-  "fim": "2026-12-13"
+  "inicio": "2026-12-07",
+  "fim": "2026-12-14"
  },
  "pautas": [
   {
@@ -87,44 +87,29 @@
    },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
-    "titulo": "Gastos do governo podem ser contidos quando a dívida pública crescer",
-    "abertura": "Quando a dívida pública crescer, gastos do governo poderão ser contidos, pela chamada PEC do ajuste fiscal. O Senado aprovou a proposta em segundo turno e ela segue para a Câmara dos Deputados.",
-    "detalhes": "A PEC também cria o Conselho Federal de Governança Fiscal e um Fundo de Investimentos Estruturantes, além de tratar de precatórios de elevado valor e de transparência de remunerações. Cria ainda contribuição sobre serviços digitais prestados por empresas de grande porte e define critérios para benefícios da seguridade social, como o BPC. No primeiro turno, a Emenda nº 4 foi aprovada por 68 votos a 7; no segundo, a proposta teve 66 votos a 8, em votação nominal. A redação final foi aprovada de forma simbólica, e o texto segue para a Câmara dos Deputados."
+    "titulo": "Ajuste fiscal: gastos da União poderão ser contidos se a dívida pública crescer",
+    "abertura": "Se a dívida pública crescer, a União poderá conter despesas por meio de um mecanismo próprio. O Senado aprovou a medida em dois turnos, e ela vai à Câmara dos Deputados.",
+    "detalhes": "A medida também cria uma câmara de conciliação para precatórios de elevado valor. Ela prevê ainda contribuição sobre serviços digitais de empresas de grande porte, um Fundo de Investimentos Estruturantes, o Conselho Federal de Governança Fiscal e critérios para benefícios da seguridade social. Em votação nominal, o Senado aprovou a emenda substitutiva por 68 a 7 e a proposta em segundo turno por 66 a 8; a redação final foi aprovada de forma simbólica."
    },
    "glossario": [
     {
-     "termo": "Proposta de emenda à Constituição",
-     "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Fundo de Investimentos Estruturantes",
-     "explicacao": "Fundo criado para reunir recursos destinados a investimentos de grande porte.",
-     "fonte": "ia"
-    },
-    {
      "termo": "precatórios",
-     "explicacao": "Dívidas que o governo deve após decisões definitivas da Justiça, pagas em ordem de fila.",
+     "explicacao": "Dívidas que o governo paga depois que a Justiça decide, sem recurso, que ele deve pagar.",
      "fonte": "ia"
     },
     {
      "termo": "seguridade social",
-     "explicacao": "Conjunto de direitos na área de saúde, previdência e assistência social.",
+     "explicacao": "Conjunto de direitos como aposentadoria, saúde e assistência para quem precisa.",
      "fonte": "ia"
-    },
-    {
-     "termo": "BPC",
-     "explicacao": "Benefício de Prestação Continuada, pago pela assistência social a pessoas de baixa renda.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
     },
     {
      "termo": "Votação nominal",
      "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -143,8 +128,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -153,7 +138,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a1335c9e08fedf191cac0f8df7380c42"
+   "hash": "e0b7a90123595c19781eb54b278382b5"
   },
   {
    "id": "camara:2119881",
@@ -833,19 +818,19 @@
    },
    "tituloEmenta": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 300.000.000,00",
    "texto": {
-    "titulo": "Defesa civil ganha R$ 300 milhões extras para vítimas de desastres climáticos",
-    "abertura": "O dinheiro será usado em ações de proteção e defesa civil para quem foi atingido por desastres climáticos em todo o país. O Senado aprovou a medida provisória, que segue para promulgação.",
-    "detalhes": "A medida abre crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional. Foi aprovada por votação simbólica, sem registro de voto de cada senador e sem placar. A medida segue para promulgação."
+    "titulo": "Governo recebe R$ 300 milhões para defesa civil contra desastres climáticos",
+    "abertura": "O governo federal recebe R$ 300 milhões extras para ações de defesa civil em todo o país, para quem foi atingido por desastres climáticos. O Senado aprovou a medida, que já virou norma e segue para promulgação.",
+    "detalhes": "A Medida Provisória 1398/2026 abre um crédito extraordinário de R$ 300 milhões em favor do Ministério da Integração e do Desenvolvimento Regional. A medida foi aprovada em 8 de dezembro de 2026, por votação simbólica, sem registro do voto de cada senador. Agora ela vai à promulgação."
    },
    "glossario": [
     {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
     },
     {
-     "termo": "Promulgação",
-     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
     },
     {
@@ -859,7 +844,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1e0c97731656ca48e7f6bd6fb216f9af"
+   "hash": "cc2fe0e2b16da445b4229adfd7c711da"
   },
   {
    "id": "camara:2476909",
@@ -1173,14 +1158,14 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Serviços de streaming passam a pagar contribuição para o cinema brasileiro",
-    "abertura": "Serviços de streaming passam a ser cobrados pela Condecine, contribuição para o desenvolvimento da indústria do cinema nacional. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "O texto inclui o streaming entre as atividades que pagam a Condecine e define alíquota, contribuinte e base de cálculo. Também altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e as Leis nºs 11.437, de 28 de dezembro de 2006, e 12.485, de 12 de setembro de 2011. A votação foi simbólica, sem registro de voto de cada senador, e a redação final foi aprovada no mesmo dia. Como o Senado aprovou o substitutivo da Câmara dos Deputados, a matéria vai à sanção."
+    "titulo": "Streaming terá contribuição para o cinema e cota de filmes nacionais",
+    "abertura": "Serviços de streaming passam a ter a Condecine, contribuição para o desenvolvimento da indústria cinematográfica nacional. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "A decisão trata de serviços de streaming audiovisual e altera a Medida Provisória nº 2.228-1, de 2001, e as Leis nº 11.437, de 2006, e nº 12.485, de 2011. A votação foi simbólica, sem registro de voto de cada senador. Antes, o Senado aprovou a urgência e a redação final, e agora o texto segue para a sanção."
    },
    "glossario": [
     {
      "termo": "Condecine",
-     "explicacao": "Contribuição que financia a produção de filmes e obras audiovisuais brasileiras.",
+     "explicacao": "Contribuição paga para financiar o cinema e o audiovisual brasileiros.",
      "fonte": "ia"
     },
     {
@@ -1191,6 +1176,11 @@
     {
      "termo": "Medida provisória",
      "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -1209,17 +1199,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "59240b1b415b23b010e460e6a074606b"
+   "hash": "2f1f94d4540b3602691a5a4106495b16"
   },
   {
    "id": "senado:174274",
@@ -1715,9 +1700,9 @@
    },
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
-    "titulo": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios",
-    "abertura": "Operadoras de telefonia devem ajudar a bloquear celulares em presídios. O Senado aprovou o texto da Câmara dos Deputados, que agora vai à sanção.",
-    "detalhes": "A mudança altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos e o Código Penal. O texto também trata de milícia e cria regras para agentes públicos que facilitem a entrada de telefone em penitenciárias. A votação foi simbólica, sem registro de voto de cada senador e sem placar. O Senado aprovou o substitutivo da Câmara, com supressões e ajustes de redação, e depois a redação final."
+    "titulo": "Celular em presídio: quem facilitar a entrada pode pegar pena maior",
+    "abertura": "Quem ajudar a levar telefone para dentro de presídio pode pegar pena maior. O Senado aprovou o texto vindo da Câmara, e a matéria vai à sanção.",
+    "detalhes": "A mudança altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos e o Código Penal. Empresas de telefonia passam a ter deveres para fornecer informações e facilitar o bloqueio de comunicações nos presídios. A votação foi simbólica, sem registro do voto de cada senador, e a redação final foi aprovada no mesmo dia."
    },
    "glossario": [
     {
@@ -1726,18 +1711,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "crimes hediondos",
-     "explicacao": "Crimes considerados muito graves pela lei, com regras de pena mais duras.",
+     "termo": "Lei dos Crimes Hediondos",
+     "explicacao": "Lei que define crimes considerados mais graves, com regras de pena mais dura.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1746,7 +1731,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "25b3090faf838abe8b619fb584b7fabc"
+   "hash": "863d21845688f56a45e117a17b85f16b"
   },
   {
    "id": "senado:171596",
@@ -1804,24 +1789,24 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
-    "titulo": "Posse de embalagens para falsificar alimentos e bebidas poderá virar crime",
-    "abertura": "Quem tiver embalagens ou artefatos para falsificar alimentos, bebidas ou suplementos poderá responder por crime. O Senado aprovou a medida com um substitutivo e enviou o assunto à Câmara dos Deputados.",
-    "detalhes": "A proposta altera o Código Penal (Decreto-Lei nº 2.848) para criar o crime de posse desses materiais e incluir bebidas e suplementos alimentares no crime de falsificação de produtos. Prevê uma qualificadora se a falsificação causar morte ou lesão corporal grave ou gravíssima. Também inclui essa forma qualificada na Lei dos Crimes Hediondos (Lei nº 8.072). A votação foi simbólica, sem registro de voto de cada senador, após aprovação de urgência e do substitutivo. O texto segue para a Câmara dos Deputados."
+    "titulo": "Falsificar alimentos, bebidas e suplementos pode virar crime hediondo",
+    "abertura": "Falsificar alimentos, bebidas ou suplementos pode passar a ser crime hediondo, com pena mais dura e nova regra para embalagens falsas. O Senado aprovou a mudança, que segue para a Câmara dos Deputados.",
+    "detalhes": "A proposta muda o Código Penal, que é o Decreto-Lei nº 2.848, de 1940. Bebidas e suplementos passam a fazer parte do crime de falsificação do artigo 272, e a pena sobe se a falsificação causar morte ou lesão corporal grave ou gravíssima. O crime também entra na Lei dos Crimes Hediondos, a Lei nº 8.072, de 1990. A votação foi simbólica, sem registro do voto de cada senador. O Senado aprovou a urgência e um substitutivo, que é um texto novo que substitui o original, além da emenda nº 9. O texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "qualificadora",
-     "explicacao": "Regra que aumenta a pena de um crime quando há um resultado mais grave, como morte.",
+     "termo": "crime hediondo",
+     "explicacao": "Crime grave, com regras mais duras para punir e para cumprir a pena.",
      "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1845,7 +1830,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9446f5b175dcf4b3480f96c3f980f57a"
+   "hash": "b9d10a960c88fb5f633447af3d4c4722"
   },
   {
    "id": "senado:173510",
@@ -2352,11 +2337,16 @@
    },
    "tituloEmenta": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de…",
    "texto": {
-    "titulo": "Medidas de proteção a mulheres poderão valer em países do Mercosul",
-    "abertura": "Medidas protetivas dadas a mulheres vítimas de violência de gênero em um país poderão ser reconhecidas nos demais países do Mercosul e associados. O Senado aprovou o acordo, que segue para promulgação.",
-    "detalhes": "O acordo foi assinado em Assunção, em 20 de julho de 2022, e trata do reconhecimento mútuo dessas medidas entre Estados Partes do Mercosul e Estados Associados. A votação foi simbólica, sem registro de voto de cada parlamentar. Segue para promulgação."
+    "titulo": "Medidas de proteção a mulheres poderão valer em países do Mercosul e associados",
+    "abertura": "Uma medida de proteção dada a mulher em situação de violência de gênero poderá ser reconhecida em outros países do Mercosul e associados. O Senado aprovou o acordo, e o próximo passo é a promulgação.",
+    "detalhes": "O acordo trata do reconhecimento mútuo de medidas de proteção às mulheres em situação de violência de gênero entre países do Mercosul e associados, assinado em Assunção, em 20 de julho de 2022. A votação foi simbólica, sem registro do voto de cada senador, e o resultado foi aprovado. Como o texto já foi transformado em norma, a decisão segue para a promulgação."
    },
    "glossario": [
+    {
+     "termo": "Mercosul",
+     "explicacao": "Bloco econômico formado por países da América do Sul.",
+     "fonte": "ia"
+    },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
@@ -2364,11 +2354,11 @@
     },
     {
      "termo": "reconhecimento mútuo",
-     "explicacao": "Acordo em que um país aceita a proteção dada por outro país, e vice-versa.",
+     "explicacao": "Acordo em que cada país aceita a decisão de proteção tomada pelo outro.",
      "fonte": "ia"
     }
    ],
-   "hash": "5a8a9dd8531e33668064657845407c1f"
+   "hash": "6d155c9a4ac964f0fc4831c3eea8b0b1"
   },
   {
    "id": "camara:2215994",
