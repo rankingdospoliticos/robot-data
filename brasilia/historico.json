@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-15T07:50:36.689Z",
+ "geradoEm": "2026-12-15T21:53:36.405Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -87,34 +87,24 @@
    },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
-    "titulo": "Ajuste fiscal: gastos da União poderão ser contidos se a dívida pública crescer",
-    "abertura": "Se a dívida pública crescer, a União poderá conter despesas por meio de um mecanismo próprio. O Senado aprovou a medida em dois turnos, e ela vai à Câmara dos Deputados.",
-    "detalhes": "A medida também cria uma câmara de conciliação para precatórios de elevado valor. Ela prevê ainda contribuição sobre serviços digitais de empresas de grande porte, um Fundo de Investimentos Estruturantes, o Conselho Federal de Governança Fiscal e critérios para benefícios da seguridade social. Em votação nominal, o Senado aprovou a emenda substitutiva por 68 a 7 e a proposta em segundo turno por 66 a 8; a redação final foi aprovada de forma simbólica."
+    "titulo": "Ajuste fiscal cria trava para gastos quando a dívida pública crescer",
+    "abertura": "Quando a dívida pública crescer, um mecanismo de contenção de despesas poderá ser acionado. O Senado aprovou a mudança em segundo turno, por 66 votos sim e 8 não, e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A mudança altera a Constituição e cria o Conselho Federal de Governança Fiscal. Também institui a contribuição de intervenção no domínio econômico sobre serviços digitais prestados por empresas de grande porte. Além disso, cria um Fundo de Investimentos Estruturantes e esclarece critérios para benefícios da seguridade social, como o Benefício de Prestação Continuada (BPC). Em primeiro turno, a emenda substitutiva teve 68 votos sim e 7 não; em segundo turno, 66 sim e 8 não."
    },
    "glossario": [
     {
-     "termo": "precatórios",
-     "explicacao": "Dívidas que o governo paga depois que a Justiça decide, sem recurso, que ele deve pagar.",
+     "termo": "contribuição de intervenção no domínio econômico",
+     "explicacao": "Tributo federal cobrado para atuar em um setor da economia.",
      "fonte": "ia"
     },
     {
-     "termo": "seguridade social",
-     "explicacao": "Conjunto de direitos como aposentadoria, saúde e assistência para quem precisa.",
+     "termo": "Benefício de Prestação Continuada (BPC)",
+     "explicacao": "Benefício pago a pessoas idosas ou com deficiência e renda familiar baixa.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
     },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -136,9 +126,14 @@
      "termo": "Prejudicada",
      "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "e0b7a90123595c19781eb54b278382b5"
+   "hash": "e6ef8f89fc9e33c39a5a4a36e8c05ff6"
   },
   {
    "id": "senado:172997",
@@ -1613,20 +1608,25 @@
    },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais passam a pagar nova contribuição sobre serviços online",
-    "abertura": "Grandes empresas digitais passam a pagar uma nova contribuição, a CIDE-Digital, sobre serviços como exploração de dados e atenção digital. O Senado aprovou a medida, e o texto segue para a Câmara dos Deputados.",
-    "detalhes": "A contribuição vale para empresas de grande porte da economia digital que exploram atenção digital, intermediam bens, serviços ou conteúdos, ou exploram dados economicamente. O texto também trata de perdas com créditos inadimplidos, previstas na Lei nº 14.467, de 2022, e altera a legislação tributária. Houve votação simbólica do pedido de urgência e votação nominal, com 47 votos sim e 25 votos não. O texto foi aprovado com as Emendas nºs 23 a 31, de redação, e os destaques foram ressalvados."
+    "titulo": "Grandes empresas digitais vão pagar nova contribuição sobre atividades na internet",
+    "abertura": "Empresas de grande porte da economia digital passarão a pagar uma nova contribuição sobre atividades como publicidade e intermediação de vendas na internet. O Senado aprovou a medida, que segue agora para a Câmara dos Deputados.",
+    "detalhes": "A medida cria uma Contribuição de Intervenção no Domínio Econômico que incide sobre empresas de grande porte da economia digital que exploram atenção digital, intermediam bens, serviços ou conteúdos ou exploram dados. O texto também trata de perdas com créditos inadimplidos previstas no art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. Foi aprovado por 47 votos sim e 25 não, em votação nominal, após votações simbólicas sobre a urgência e as emendas. O próximo passo é a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "CIDE-Digital",
-     "explicacao": "Nova contribuição cobrada de grandes empresas da internet sobre seus serviços digitais.",
+     "termo": "Contribuição de Intervenção no Domínio Econômico",
+     "explicacao": "Tributo federal cobrado para financiar uma área específica da economia.",
      "fonte": "ia"
     },
     {
      "termo": "créditos inadimplidos",
-     "explicacao": "Valores que devedores deixaram de pagar e que as empresas registram como perda.",
+     "explicacao": "Valores que devedores não pagaram no prazo combinado.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
     },
     {
      "termo": "Votação simbólica",
@@ -1636,11 +1636,6 @@
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
@@ -1669,7 +1664,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "85da8018ea17a0721dbc15ed7ffdf7af"
+   "hash": "0a1cba7d76f6e16c17385b3af70f7979"
   },
   {
    "id": "camara:2458742",
@@ -4576,6 +4571,105 @@
    "hash": "87d7d2e2201f7c3d87c00584e9c618fe"
   },
   {
+   "id": "senado:175223",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 1361,
+   "ano": 2025,
+   "identificacao": "PL 1361/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da reciclagem e ampliar o limite de dedução do imposto sobre a renda devido por pessoas jurídicas.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175223",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9bc5521a-e57d-43bb-8642-e0194349f827",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com a Emenda nº 1, de redação.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 26, de 2026, da Comissão de Meio Ambiente, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto, com a Emenda nº 1, de redação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 277, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1361,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria…",
+   "texto": {
+    "titulo": "Indústria da reciclagem terá incentivos fiscais sem prazo final",
+    "abertura": "Empresas da indústria da reciclagem terão incentivos fiscais sem prazo final e mais dedução do Imposto de Renda. O Senado aprovou a medida, que segue para sanção.",
+    "detalhes": "A medida altera a Lei nº 14.260, de 8 de dezembro de 2021. Ela torna permanentes os incentivos à indústria da reciclagem e amplia o limite de dedução do Imposto de Renda devido por pessoas jurídicas. A votação foi simbólica, sem registro de voto por parlamentar. Houve a Emenda nº 1, de redação, e a redação final foi aprovada. Depois, a matéria vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Benefício fiscal",
+     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "dedução do Imposto de Renda",
+     "explicacao": "Valor que a empresa pode abater do imposto que deve pagar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "pessoas jurídicas",
+     "explicacao": "Empresas e outras organizações que têm existência legal própria.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "b44ba3d0994817aaa66a4fbb91ddfe33"
+  },
+  {
    "id": "camara:2153731",
    "casa": "Câmara",
    "data": "2026-12-14",
@@ -4645,33 +4739,28 @@
    ],
    "tituloEmenta": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em…",
    "texto": {
-    "titulo": "Profissionais do SUS terão regras para ações de educação em saúde",
-    "abertura": "Ações de educação em saúde feitas por profissionais do SUS passam a ter regras próprias na lei da saúde. A Câmara dos Deputados aprovou a redação final, e a proposta segue para o Senado Federal.",
-    "detalhes": "A proposta altera a Lei nº 8.080, de 1990, que trata do Sistema Único de Saúde. Os temas ligados ao texto incluem atenção primária, prevenção de doenças e saúde da família. A Câmara aprovou a redação final por votação simbólica, sem registro de voto de cada deputado. Agora o texto vai ao Senado Federal como PL 565-B/2020."
+    "titulo": "Novas regras para educação em saúde feita por profissionais do SUS",
+    "abertura": "Os profissionais do SUS terão novas regras para fazer ações de educação em saúde. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado.",
+    "detalhes": "O texto altera a Lei nº 8.080, de 1990, que é a Lei Orgânica da Saúde. Ele trata das ações de educação em saúde feitas pelos profissionais do SUS, ligadas à prevenção de doenças e à família. A votação foi simbólica, ou seja, não houve registro do voto de cada deputado. Agora a proposta aguarda apreciação pelo Senado Federal."
    },
    "glossario": [
+    {
+     "termo": "SUS",
+     "explicacao": "Sistema público de saúde do Brasil, que atende a população.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Lei Orgânica da Saúde",
+     "explicacao": "Lei nº 8.080, de 1990, que organiza o SUS e as ações de saúde no país.",
+     "fonte": "ia"
+    },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
-    },
-    {
-     "termo": "atenção primária",
-     "explicacao": "Primeiro nível de atendimento do SUS, mais perto da casa das pessoas.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
     }
    ],
-   "hash": "7c998dd2da17b8c66b01fa8411469379"
+   "hash": "98ded4232b4c42117a27d2cb7bacb14d"
   },
   {
    "id": "camara:2412504",
@@ -4699,23 +4788,23 @@
    ],
    "tituloEmenta": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual",
    "texto": {
-    "titulo": "Obras poderão ser adaptadas para pessoas com deficiência intelectual",
-    "abertura": "Obras literárias, de arte e científicas poderão ser reproduzidas em formato adaptado, com linguagem simples, para pessoas com deficiência intelectual. A Câmara dos Deputados aprovou o texto final por votação simbólica, e a proposta segue para o Senado Federal.",
-    "detalhes": "A votação foi simbólica, sem registro de voto de cada parlamentar e sem placar. O que foi aprovado é a redação final, a versão final do texto antes de seguir para a outra Casa. A proposta trata da autorização para disponibilizar e utilizar obras adaptadas. A situação atual é aguardando envio ao Senado Federal."
+    "titulo": "Obras poderão ser reproduzidas em linguagem simples para pessoas com deficiência intelectual",
+    "abertura": "Livros, obras de arte e obras científicas poderão ser reproduzidos de forma adaptada para pessoas com deficiência intelectual. A Câmara dos Deputados fechou a redação final, e o texto segue para o Senado Federal.",
+    "detalhes": "A proposta trata da autorização para reproduzir e disponibilizar obras em linguagem simples, com adaptação ao público com deficiência intelectual. A votação foi simbólica, ou seja, não houve registro de voto de cada deputado nem placar. A Câmara aprovou a redação final com base no artigo 198, parágrafo 5º, do Regimento Interno. Agora o texto aguarda apreciação do Senado Federal."
    },
    "glossario": [
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
+    },
+    {
+     "termo": "linguagem simples",
+     "explicacao": "Forma de escrever com frases curtas e palavras do dia a dia, para facilitar a leitura.",
+     "fonte": "ia"
     }
    ],
-   "hash": "c10d3c3a79a033c638316642a09ba738"
+   "hash": "34355842a0324cfa1d60cc9084efa7a8"
   },
   {
    "id": "camara:2476576",
@@ -4743,9 +4832,9 @@
    ],
    "tituloEmenta": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código…",
    "texto": {
-    "titulo": "Crime eleitoral cometido por organização criminosa pode ter pena maior",
-    "abertura": "Quem cometer crime eleitoral por meio de associação ou organização criminosa poderá receber pena maior. A Câmara dos Deputados aprovou a redação final, e o texto segue para o Senado Federal.",
-    "detalhes": "A proposta acrescenta o § 1º ao artigo 299 do Código Eleitoral, lei de 1965. O novo trecho prevê aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas. A votação foi simbólica, sem registro do voto de cada parlamentar. Depois da redação final, o texto segue para o Senado Federal."
+    "titulo": "Crimes eleitorais cometidos por organizações criminosas terão pena maior",
+    "abertura": "Crimes eleitorais feitos por meio de associações ou organizações criminosas podem ter pena maior. A Câmara dos Deputados aprovou a redação final, e o texto segue para o Senado Federal.",
+    "detalhes": "A proposta acrescenta um parágrafo ao artigo 299 do Código Eleitoral, de 1965. Ele prevê aumento de pena quando o crime usa associações ou organizações criminosas. A votação foi simbólica, sem registro do voto de cada deputado. Agora o texto aguarda apreciação do Senado Federal."
    },
    "glossario": [
     {
@@ -4755,11 +4844,11 @@
     },
     {
      "termo": "Código Eleitoral",
-     "explicacao": "Lei de 1965 que reúne as regras das eleições no Brasil.",
+     "explicacao": "Lei de 1965 que organiza as regras das eleições no Brasil.",
      "fonte": "ia"
     }
    ],
-   "hash": "09e5a6f8648fb779b8fbbea65ac0eaf5"
+   "hash": "32bb7da65ab6c94b6567f2ba1741a1d3"
   },
   {
    "id": "camara:2602370",
@@ -4787,14 +4876,14 @@
    ],
    "tituloEmenta": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei nº 10.741…",
    "texto": {
-    "titulo": "Quem fizer interdição abusiva de idoso pode perder herança",
-    "abertura": "Quem pedir interdição abusiva de idoso poderá perder o direito à herança. A Câmara dos Deputados aprovou a redação final, e o texto segue para o Senado Federal.",
-    "detalhes": "O texto altera o Código Civil e o Estatuto da Pessoa Idosa. Prevê a exclusão da sucessão por indignidade, que tira o direito de herdar, e o aumento da pena para apropriação indébita de bens. A votação foi simbólica, sem registro do voto de cada deputado. Depois da redação final, a proposta segue para o Senado Federal."
+    "titulo": "Interdição abusiva de idoso pode levar à perda de herança e a pena maior",
+    "abertura": "Quem fizer interdição abusiva de um idoso pode perder o direito à herança e pegar pena maior. A Câmara dos Deputados aprovou a redação final, e a decisão segue agora para o Senado Federal.",
+    "detalhes": "O texto altera o Código Civil (Lei 10.406, de 2002) e o Estatuto da Pessoa Idosa (Lei 10.741, de 2003). Ele trata da exclusão da herança por indignidade, de abuso de direito, de desvio de poder, de apropriação indébita e do aumento da pena. A redação final foi aprovada em votação simbólica, sem registro do voto de cada deputado e sem placar. Agora o assunto aguarda análise do Senado Federal."
    },
    "glossario": [
     {
-     "termo": "interdição abusiva",
-     "explicacao": "Pedido de interdição feito sem motivo justo, para tirar de alguém o controle dos próprios bens.",
+     "termo": "interdição",
+     "explicacao": "Decisão da Justiça que tira de uma pessoa a capacidade de cuidar da própria vida e dos próprios bens.",
      "fonte": "ia"
     },
     {
@@ -4803,17 +4892,22 @@
      "fonte": "curado"
     },
     {
-     "termo": "sucessão por indignidade",
-     "explicacao": "Perda do direito de herdar por ter cometido falta grave contra quem deixou os bens.",
+     "termo": "exclusão da herança por indignidade",
+     "explicacao": "Perda do direito a herdar bens de alguém por causa de atos graves contra essa pessoa.",
      "fonte": "ia"
     },
     {
      "termo": "apropriação indébita",
-     "explicacao": "Ficar com bem de outra pessoa que estava sob sua guarda.",
+     "explicacao": "Ficar com bem de outra pessoa que estava sob sua guarda, sem direito a ele.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     }
    ],
-   "hash": "a572659ddb6d1dcade913395cc022d9d"
+   "hash": "14efcfc5876799912e0358d3500eeb15"
   },
   {
    "id": "camara:2476909",
@@ -4995,28 +5089,33 @@
    "tituloEmenta": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de…",
    "texto": {
     "titulo": "Copa do Mundo Feminina de 2027 ganha isenção de impostos sobre importações",
-    "abertura": "Importações ligadas à Copa do Mundo Feminina de 2027 podem ficar isentas de impostos federais. A Câmara dos Deputados aprovou o texto, que segue para o Senado Federal.",
-    "detalhes": "A proposta trata de medidas tributárias e aduaneiras para o evento. Ela cita impostos como o Imposto de Importação, o IPI e a Cofins-Importação. A votação foi simbólica, ou seja, não há registro do voto de cada parlamentar. A Câmara aprovou um substitutivo da Comissão de Finanças e Tributação e depois a redação final."
+    "abertura": "Prevê isenção tributária para bens importados ligados à Copa do Mundo Feminina de 2027, no Brasil. A Câmara dos Deputados aprovou a medida, que agora segue para o Senado Federal analisar.",
+    "detalhes": "A medida trata de impostos federais sobre importação, como Imposto de Importação, IPI, Cofins-Importação e PIS-Pasep-Importação, e de regras aduaneiras para o evento. Também cita o Regime Aduaneiro Especial de Admissão Temporária. A votação foi simbólica, ou seja, não há registro de voto de cada parlamentar nem placar. Depois, a Redação Final também foi aprovada, e a proposta segue para o Senado Federal."
    },
    "glossario": [
     {
-     "termo": "IPI",
-     "explicacao": "Imposto federal sobre produtos industrializados.",
+     "termo": "Imposto de Importação",
+     "explicacao": "Imposto pago sobre produtos que entram no país vindos do exterior.",
      "fonte": "ia"
     },
     {
      "termo": "Cofins-Importação",
-     "explicacao": "Contribuição federal cobrada sobre produtos e serviços que vêm do exterior.",
+     "explicacao": "Contribuição federal cobrada sobre produtos e serviços trazidos do exterior.",
      "fonte": "ia"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
+     "termo": "Regime Aduaneiro Especial de Admissão Temporária",
+     "explicacao": "Regra que permite trazer bens do exterior por um tempo, sem pagar certos impostos, com volta ao país de origem depois.",
+     "fonte": "ia"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -5030,7 +5129,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "21b0975b556bead0d076056b5e30c0e2"
+   "hash": "db47e2a890f98b9f6906c21c3b2dac70"
   },
   {
    "id": "camara:2655695",
@@ -5058,20 +5157,20 @@
    ],
    "tituloEmenta": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e…",
    "texto": {
-    "titulo": "Estados e DF ganham mais prazo para gastar verba de internet escolar",
-    "abertura": "Os Estados e o Distrito Federal terão mais tempo para usar os recursos de internet recebidos da União para escolas públicas. A Câmara dos Deputados aprovou a mudança em votação simbólica, sem registro de voto de cada deputado.",
-    "detalhes": "A mudança altera a Lei 14.172, de 2021, que trata do acesso à internet para escolas, alunos e professores da rede pública durante a calamidade pública causada pela covid-19. O novo prazo vale para aplicar o dinheiro e, se for o caso, devolvê-lo. A votação foi simbólica: não há placar nem registro do voto de cada parlamentar. O texto ainda está em fase de publicação na Casa."
+    "titulo": "Estados ganham mais tempo para usar verba federal de internet nas escolas",
+    "abertura": "Estados e o Distrito Federal terão mais prazo para aplicar recursos federais de internet nas escolas públicas, e também para devolver o que sobrar. A Câmara aprovou a mudança, e o próximo passo é o Senado.",
+    "detalhes": "A mudança altera a Lei nº 14.172, de 10 de junho de 2021. Essa lei trata de recursos da União para dar acesso à internet, com fins educacionais, a escolas, alunos e professores da rede pública, por causa da calamidade pública da covid-19. A Câmara aprovou o texto em 9 de dezembro de 2026, por votação simbólica, sem registro do voto de cada deputado. Agora a proposta segue para o Senado."
    },
    "glossario": [
+    {
+     "termo": "calamidade pública",
+     "explicacao": "Situação de emergência grave reconhecida oficialmente pelo governo, que permite medidas especiais.",
+     "fonte": "ia"
+    },
     {
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
-    },
-    {
-     "termo": "calamidade pública",
-     "explicacao": "Situação oficial de grave emergência que exige ações especiais do governo.",
-     "fonte": "ia"
     },
     {
      "termo": "Projeto de lei",
@@ -5079,7 +5178,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d4d64085f511776558c3ee7b5e0b5c81"
+   "hash": "bbacfa8c740cdeded2b489fba3227a2d"
   },
   {
    "id": "senado:171663",
@@ -5127,29 +5226,24 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Serviços de streaming terão de pagar contribuição e oferecer conteúdo nacional",
-    "abertura": "Serviços de streaming terão de pagar a Condecine e oferecer cota de conteúdo nacional. O Senado aprovou o texto vindo da Câmara, que segue para sanção.",
-    "detalhes": "O texto altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e as Leis nºs 11.437, de 28 de dezembro de 2006, e 12.485, de 12 de setembro de 2011. A votação foi simbólica, sem registro de voto de cada senador. No dia 9 de dezembro de 2026, o Senado aprovou o substitutivo da Câmara dos Deputados e a redação final, depois de aprovar o pedido de urgência. A matéria vai à sanção."
+    "titulo": "Streaming ganha regras de contribuição para o cinema e cota de filmes nacionais",
+    "abertura": "Serviços de streaming passam a ter regras de contribuição para o cinema nacional e cotas de conteúdo brasileiro. O Senado aprovou a proposta vinda da Câmara dos Deputados, e ela segue para sanção.",
+    "detalhes": "A lei trata da Condecine, contribuição que financia a indústria cinematográfica nacional, e de como essa receita é destinada e aplicada. Também altera a Medida Provisória nº 2.228-1, de 2001, e as Leis nºs 11.437, de 2006, e 12.485, de 2011. A votação foi simbólica, sem registro do voto de cada senador, e a redação final também foi aprovada assim. O próximo passo é a sanção."
    },
    "glossario": [
-    {
-     "termo": "Condecine",
-     "explicacao": "Contribuição paga para financiar o cinema e o audiovisual brasileiros.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
-     "fonte": "curado"
+     "termo": "Condecine",
+     "explicacao": "Contribuição paga para financiar a produção de cinema e audiovisual no Brasil.",
+     "fonte": "ia"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
     },
     {
@@ -5158,8 +5252,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -5168,12 +5262,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "59240b1b415b23b010e460e6a074606b"
+   "hash": "208cccef1180c4263366d0d69f17db12"
   },
   {
    "id": "senado:174274",
@@ -5216,24 +5315,24 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e as Leis nºs 8.069…",
    "texto": {
-    "titulo": "Penas para crimes sexuais contra crianças podem ficar mais altas",
-    "abertura": "Crimes sexuais, inclusive contra crianças e adolescentes, podem passar a ter penas mais altas. O Senado aprovou o texto e ele seguirá para a Câmara dos Deputados.",
-    "detalhes": "O texto altera o Código Penal, o Estatuto da Criança e do Adolescente, a Lei de Execução Penal, o Código Civil, a Lei de Diretrizes e Bases da Educação Nacional e a Lei 14.432. Também trata da perda do poder familiar em casos de violência doméstica com morte, e prevê temas sobre violência sexual nas escolas. A votação foi simbólica, sem registro de voto de cada senador, com as Emendas nºs 1 a 4 aprovadas e os artigos 5º e 10 retirados. A redação final também foi aprovada, em 9 de dezembro de 2026."
+    "titulo": "Penas para crimes sexuais podem subir, e Câmara decide depois",
+    "abertura": "As penas para crimes sexuais podem subir, e condenados podem perder o poder familiar em alguns casos. O Plenário do Senado aprovou o projeto com quatro emendas e o enviou à Câmara dos Deputados.",
+    "detalhes": "A proposta altera o Código Penal, o Estatuto da Criança e do Adolescente, a Lei de Execução Penal, o Código Civil, a Lei de Diretrizes e Bases da Educação Nacional e a Lei nº 14.432. Ela também inclui no calendário a campanha Maio Laranja, contra crimes sexuais. A votação foi simbólica, sem registro de voto de cada senador. Os artigos 5º e 10 foram retirados do texto, e a Emenda nº 5 ficou prejudicada. Depois de aprovada a redação final, o projeto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "poder familiar",
-     "explicacao": "Conjunto de direitos e deveres dos pais sobre os filhos menores. Pode ser retirado pela Justiça em certos casos.",
+     "explicacao": "Conjunto de direitos e deveres dos pais em relação aos filhos menores.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -5242,12 +5341,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "9555e8d12ea6218dd97ef6b6ab83bff5"
+   "hash": "63a5fb1f63764e74518fa80ea2fc70fb"
   },
   {
    "id": "senado:175107",
@@ -5443,14 +5547,34 @@
    ],
    "tituloEmenta": "Institui a Política de Convivência com a Seca Nordestina",
    "texto": {
-    "titulo": "Cria política com água, energia solar e proteção da Caatinga no Semiárido",
-    "abertura": "A nova política garante água a famílias do Semiárido, financia placas solares e protege a Caatinga. A Câmara dos Deputados aprovou o texto, que ainda aguarda novo encaminhamento na própria Casa.",
-    "detalhes": "A Câmara aprovou um substitutivo, que é uma versão nova do texto original. Ele cria o Programa de Segurança Hídrica do Semiárido, para levar água a famílias da zona rural e da zona urbana, e o Programa Semiárido Produtor de Energia, que financia a instalação de placas solares. Também cria o Programa de Preservação, Regeneração e Uso Sustentável da Caatinga. A votação foi simbólica, sem registro do voto de cada deputado, e a redação final também foi aprovada dessa forma."
+    "titulo": "Semiárido terá programas de água, energia solar e proteção da Caatinga",
+    "abertura": "Cria a Política de Convivência com a Seca Nordestina, com programas para levar água às famílias e financiar placas solares. A Câmara dos Deputados aprovou o texto por votação simbólica e ele segue para o Senado Federal.",
+    "detalhes": "O texto prevê fomento ao desenvolvimento sustentável no semiárido, monitoramento hidrometeorológico e um Zoneamento Ecológico-Econômico. Também cria um Plano de Contingência para reduzir os efeitos da seca. A aprovação foi feita por votação simbólica, sem registro do voto de cada deputado. Quem votou foi o plenário, com base em um substitutivo do relator da Comissão de Constituição e Justiça e de Cidadania. Depois, a redação final também foi aprovada, e a proposta vai ao Senado Federal."
    },
    "glossario": [
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Zoneamento Ecológico-Econômico",
+     "explicacao": "Mapa que divide o território por tipo de uso e proteção ambiental, para orientar ocupação e produção.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -5462,14 +5586,9 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
     }
    ],
-   "hash": "ffb08b251b728cde7f46dfd8f5decb95"
+   "hash": "96cbfcc6a077439dd46fbfcd75f25b70"
   },
   {
    "id": "camara:2476625",
@@ -5502,11 +5621,26 @@
    ],
    "tituloEmenta": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor…",
    "texto": {
-    "titulo": "Consumidor poderá cancelar na hora contratos com renovação automática",
-    "abertura": "Quem tem contrato com renovação automática poderá cancelá-lo na hora. A Câmara aprovou a mudança por votação simbólica, e a redação final também foi aprovada.",
-    "detalhes": "A mudança altera o Código de Defesa do Consumidor, Lei nº 8.078, de 1990. Ela cria a opção de cancelamento imediato em contratos de adesão com renovação automática. Em 8 de dezembro de 2026, a Câmara aprovou uma subemenda substitutiva, adotada pelo relator da Comissão de Defesa do Consumidor, e também a redação final, assinada pelo deputado Kim Kataguiri. As duas votações foram simbólicas, sem registro de voto de cada deputado. O texto ainda não virou lei."
+    "titulo": "Câmara define regra para cancelar contratos com renovação automática na hora",
+    "abertura": "Consumidor poderá cancelar na hora contratos que se renovam sozinhos. Os deputados aprovaram o texto, que agora segue para o Senado Federal.",
+    "detalhes": "A mudança altera o Código de Defesa do Consumidor, Lei nº 8.078, de 1990. O relator da Comissão de Defesa do Consumidor apresentou um substitutivo, que foi aprovado em votação simbólica, sem registro do voto de cada deputado. Depois, a redação final foi aprovada também de forma simbólica, com assinatura do relator, deputado Kim Kataguiri (Missão/SP). A próxima etapa é a análise pelo Senado Federal."
    },
    "glossario": [
+    {
+     "termo": "Código de Defesa do Consumidor",
+     "explicacao": "Lei de 1990 que protege quem compra produtos e contrata serviços.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
     {
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
@@ -5515,21 +5649,6 @@
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "contratos de adesão",
-     "explicacao": "Contratos em que uma das partes apenas aceita regras já prontas, sem negociar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "subemenda substitutiva",
-     "explicacao": "Texto novo que troca a parte principal de uma proposta em discussão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -5543,7 +5662,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "03d40784562cdaefda56881aeab4aae4"
+   "hash": "c9f899a958980182c4ea6b902b409714"
   },
   {
    "id": "camara:582806",
@@ -5581,20 +5700,35 @@
    ],
    "tituloEmenta": "Acrescenta art. 47-A à Lei nº 8.080, de 19 de setembro de 1990, para determinar a criação do…",
    "texto": {
-    "titulo": "SUS deverá ter cartão de identificação para cada usuário",
-    "abertura": "O SUS deverá criar um cartão de identificação para seus usuários. A Câmara dos Deputados aprovou o texto por votação simbólica, e ele ainda aguarda encaminhamento.",
-    "detalhes": "O texto acrescenta o artigo 47-A à Lei nº 8.080, de 1990, conhecida como Lei Orgânica da Saúde. Ele trata de identificação, dados e atendimento do paciente em todo o território nacional. A votação não teve placar, pois foi simbólica. Os deputados rejeitaram as emendas de plenário e aprovaram a redação final, assinada pela relatora, deputada Adriana Ventura (Novo/SP)."
+    "titulo": "Governo deverá criar cartão de identificação para usuários do SUS",
+    "abertura": "Governo deverá criar um cartão de identificação para quem usa o Sistema Único de Saúde (SUS), usado no atendimento. A Câmara dos Deputados aprovou a medida e a enviou ao Senado Federal.",
+    "detalhes": "A mudança acrescenta o artigo 47-A à Lei nº 8.080, de 1990, conhecida como Lei Orgânica da Saúde. Os deputados aprovaram um substitutivo da Comissão de Saúde por votação simbólica, sem registro de voto de cada parlamentar, e rejeitaram as emendas de Plenário. Depois, a redação final foi aprovada, com a deputada Adriana Ventura como relatora. Agora a medida segue para o Senado Federal."
    },
    "glossario": [
+    {
+     "termo": "Lei Orgânica da Saúde",
+     "explicacao": "Lei de 1990 que organiza o Sistema Único de Saúde (SUS).",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
     {
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
-     "termo": "emendas de plenário",
-     "explicacao": "Sugestões de mudança apresentadas diretamente no plenário, durante a votação.",
-     "fonte": "ia"
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
     },
     {
      "termo": "Redação final",
@@ -5607,27 +5741,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
     }
    ],
-   "hash": "b9509799356d6613d81ae5afef4ecff8"
+   "hash": "c9fb1612297b6527fd8cd6c3a7627976"
   },
   {
    "id": "senado:155313",
@@ -5665,23 +5784,28 @@
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
     "titulo": "Operadoras de telefonia terão de ajudar a bloquear celulares em presídios",
-    "abertura": "Operadoras de telefonia deverão facilitar o bloqueio de sinal de celulares em presídios, segundo o texto aprovado. O Senado aprovou o texto vindo da Câmara, e ele segue para sanção.",
-    "detalhes": "A proposta muda regras de comunicação nos presídios. Ela altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos e o Código Penal. A votação foi simbólica, sem registro do voto de cada senador. Depois, a redação final também foi aprovada, e o texto vai à sanção."
+    "abertura": "Operadoras de telefonia passam a ter deveres para ajudar a bloquear celulares em presídios. O Senado aprovou o substitutivo da Câmara dos Deputados, com cortes e ajustes de redação, e o texto vai à sanção.",
+    "detalhes": "O texto altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos e o Código Penal. Também trata de aumento de pena e de regras para o livramento condicional. A votação foi simbólica, sem placar nominal, com aprovação do substitutivo e da redação final no mesmo dia, 8 de dezembro de 2026. Depois, o texto segue para sanção."
    },
    "glossario": [
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
+     "termo": "livramento condicional",
+     "explicacao": "Saída antecipada da prisão, com regras e vigilância, para quem cumpre parte da pena.",
+     "fonte": "ia"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -5690,7 +5814,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "25b3090faf838abe8b619fb584b7fabc"
+   "hash": "f30f9343a98407e022e2ef8b65855760"
   },
   {
    "id": "senado:171596",
@@ -5748,24 +5872,29 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
-    "titulo": "Posse de embalagens para falsificar alimentos e bebidas pode virar crime hediondo",
-    "abertura": "Ter embalagens para falsificar alimentos, bebidas ou suplementos passaria a ser crime, com pena mais alta. O Senado aprovou a medida e ela segue para a Câmara dos Deputados.",
-    "detalhes": "A mudança altera o Código Penal e cria o crime de ter embalagens ou equipamentos para falsificar produtos, com o artigo 272 ampliado a bebidas e suplementos. Se a falsificação causar morte ou lesão corporal grave, a pena fica maior, por meio de uma qualificadora. A Lei dos Crimes Hediondos também passa a incluir essa falsificação, e as Leis 8.176, 12.305 e 9.478 também mudam. A votação foi simbólica, sem registro do voto de cada senador, com urgência aprovada e um substitutivo, que segue para a Câmara."
+    "titulo": "Falsificar alimentos, bebidas e suplementos pode virar crime hediondo",
+    "abertura": "Falsificar alimentos, bebidas ou suplementos pode passar a ser crime hediondo quando houver morte ou lesão grave. O Senado aprovou o texto com um substitutivo, e ele segue para a Câmara dos Deputados.",
+    "detalhes": "O texto cria o crime de posse de artefatos e embalagens para falsificação de alimentos, bebidas ou suplementos. Inclui bebidas e suplementos no artigo 272 do Código Penal e cria uma qualificadora para casos de morte ou lesão corporal grave ou gravíssima. Também inclui essa falsificação na Lei dos Crimes Hediondos e altera as Leis 8.176/1991, 12.305/2010 e 9.478/1997. A votação foi simbólica, sem placar: foram aprovados a urgência, o Substitutivo (Emenda nº 12) e a Emenda nº 9, e o Substitutivo foi adotado sem novas emendas."
    },
    "glossario": [
     {
+     "termo": "crime hediondo",
+     "explicacao": "É um tipo de crime considerado muito grave pela lei, com regras de punição mais rígidas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
      "termo": "qualificadora",
-     "explicacao": "Parte da lei que aumenta a pena quando o crime causa um resultado grave, como a morte.",
+     "explicacao": "É uma circunstância que aumenta a pena de um crime quando ele causa um resultado mais grave, como a morte.",
      "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -5789,7 +5918,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f92346ce2764ad6e2da1661907fa0a5c"
+   "hash": "d7a608d95875723f66e188dc0412b954"
   },
   {
    "id": "senado:173510",
@@ -11042,19 +11171,19 @@
    ],
    "tituloEmenta": "Dispõe sobre a Campanha Nacional Pró Ensino de Educação Financeira nas escolas do ensino fundamental e do ensino…",
    "texto": {
-    "titulo": "Escolas poderão ganhar selo de educação financeira em todo o país",
-    "abertura": "Escolas de ensino fundamental e médio poderão receber o Selo “Escola Amiga da Educação Financeira” e aderir a uma campanha nacional sobre o tema. A Câmara rejeitou mudanças feitas pelo Senado, e o texto segue para sanção.",
-    "detalhes": "A lei cria a Campanha Nacional Pró-Ensino da Educação Financeira e um programa de formação para professores das escolas públicas. O selo vale para escolas públicas e privadas, e a concessão cabe ao Ministério da Educação. A votação foi simbólica, sem registro do voto de cada parlamentar. Os deputados rejeitaram a emenda do Senado, e a proposta vai à sanção do presidente."
+    "titulo": "Escolas de todo o país terão campanha de educação financeira",
+    "abertura": "Escolas públicas e privadas do ensino fundamental e médio passarão a ter a Campanha Nacional Pró Ensino de Educação Financeira. A Câmara rejeitou uma emenda do Senado, e o caso segue para sanção.",
+    "detalhes": "A lei cria a campanha nacional para ensinar educação financeira nas escolas de ensino fundamental e médio, públicas e privadas. Ela também cria o selo \"Escola Amiga da Educação Financeira\" e prevê formação de professores para as escolas públicas. A votação foi simbólica, sem registro do voto de cada deputado. Os deputados rejeitaram a emenda do Senado, e a Casa comunicou o envio à sanção."
    },
    "glossario": [
     {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
@@ -11063,7 +11192,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5cae16d51edaf0a8f6dcdebec4018fad"
+   "hash": "fae23203695038afb0454794bb5ac0d2"
   },
   {
    "id": "senado:176152",

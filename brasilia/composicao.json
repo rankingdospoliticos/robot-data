@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-11T03:42:27.659Z",
+ "geradoEm": "2026-12-15T21:53:36.407Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -3174,7 +3174,7 @@
   ]
  },
  "senado": {
-  "total": 80,
+  "total": 81,
   "partidos": [
    {
     "sigla": "PL",
@@ -3194,7 +3194,7 @@
    },
    {
     "sigla": "PP",
-    "n": 7
+    "n": 8
    },
    {
     "sigla": "PSB",
@@ -3235,7 +3235,7 @@
   ],
   "fonte": "Senado Federal — Dados Abertos",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "lidoEm": "2026-12-11T03:42:29.652Z",
+  "lidoEm": "2026-12-15T21:53:38.971Z",
   "membros": [
    {
     "id": "senado:5672",
@@ -3410,6 +3410,12 @@
     "nome": "Flávio Bolsonaro",
     "partido": "PL",
     "uf": "RJ"
+   },
+   {
+    "id": "senado:5900",
+    "nome": "Gil Paraibano",
+    "partido": "PP",
+    "uf": "PI"
    },
    {
     "id": "senado:6008",
