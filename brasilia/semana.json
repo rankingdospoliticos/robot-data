@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-14T17:44:02.154Z",
+ "geradoEm": "2026-12-15T07:50:36.689Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-12-07",
-  "fim": "2026-12-14"
+  "inicio": "2026-12-08",
+  "fim": "2026-12-15"
  },
  "pautas": [
   {
@@ -847,6 +847,246 @@
    "hash": "cc2fe0e2b16da445b4229adfd7c711da"
   },
   {
+   "id": "camara:2153731",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PL",
+   "numero": 8754,
+   "ano": 2017,
+   "identificacao": "PL 8754/2017",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Dispõe sobre o uso e a proteção do emblema da cruz vermelha, do crescente vermelho e do cristal vermelho, em conformidade com o direito internacional humanitário.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2153731",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1604384",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Dispõe sobre o uso e a proteção do emblema da cruz vermelha, do crescente vermelho e do cristal…",
+   "texto": {
+    "titulo": "Novas regras protegem o emblema da Cruz Vermelha e punem uso indevido",
+    "abertura": "Quem usar indevidamente o emblema da Cruz Vermelha, do Crescente Vermelho ou do Cristal Vermelho poderá ser punido. A Câmara dos Deputados concluiu a votação e o próximo passo é o Senado Federal.",
+    "detalhes": "A lei trata do uso e da proteção desses símbolos, em linha com o direito internacional humanitário. O texto também fala em autorização de uso e em identificação de equipes de saúde, unidades e meios de transporte. A votação foi simbólica, sem registro de voto de cada deputado, e foi aprovada a redação final. A matéria segue agora para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "direito internacional humanitário",
+     "explicacao": "Conjunto de regras entre países que busca limitar o sofrimento em guerras e proteger quem não participa dos combates.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "f50b05bf130e958283fe28c46888c4f4"
+  },
+  {
+   "id": "camara:2238560",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PL",
+   "numero": 565,
+   "ano": 2020,
+   "identificacao": "PL 565/2020",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238560",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1864114",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em…",
+   "texto": {
+    "titulo": "Profissionais do SUS terão regras para ações de educação em saúde",
+    "abertura": "Ações de educação em saúde feitas por profissionais do SUS passam a ter regras próprias na lei da saúde. A Câmara dos Deputados aprovou a redação final, e a proposta segue para o Senado Federal.",
+    "detalhes": "A proposta altera a Lei nº 8.080, de 1990, que trata do Sistema Único de Saúde. Os temas ligados ao texto incluem atenção primária, prevenção de doenças e saúde da família. A Câmara aprovou a redação final por votação simbólica, sem registro de voto de cada deputado. Agora o texto vai ao Senado Federal como PL 565-B/2020."
+   },
+   "glossario": [
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "atenção primária",
+     "explicacao": "Primeiro nível de atendimento do SUS, mais perto da casa das pessoas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "7c998dd2da17b8c66b01fa8411469379"
+  },
+  {
+   "id": "camara:2412504",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PL",
+   "numero": 5974,
+   "ano": 2023,
+   "identificacao": "PL 5974/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412504",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2374424",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual",
+   "texto": {
+    "titulo": "Obras poderão ser adaptadas para pessoas com deficiência intelectual",
+    "abertura": "Obras literárias, de arte e científicas poderão ser reproduzidas em formato adaptado, com linguagem simples, para pessoas com deficiência intelectual. A Câmara dos Deputados aprovou o texto final por votação simbólica, e a proposta segue para o Senado Federal.",
+    "detalhes": "A votação foi simbólica, sem registro de voto de cada parlamentar e sem placar. O que foi aprovado é a redação final, a versão final do texto antes de seguir para a outra Casa. A proposta trata da autorização para disponibilizar e utilizar obras adaptadas. A situação atual é aguardando envio ao Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "c10d3c3a79a033c638316642a09ba738"
+  },
+  {
+   "id": "camara:2476576",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PL",
+   "numero": 4724,
+   "ano": 2024,
+   "identificacao": "PL 4724/2024",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476576",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2835327",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código…",
+   "texto": {
+    "titulo": "Crime eleitoral cometido por organização criminosa pode ter pena maior",
+    "abertura": "Quem cometer crime eleitoral por meio de associação ou organização criminosa poderá receber pena maior. A Câmara dos Deputados aprovou a redação final, e o texto segue para o Senado Federal.",
+    "detalhes": "A proposta acrescenta o § 1º ao artigo 299 do Código Eleitoral, lei de 1965. O novo trecho prevê aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas. A votação foi simbólica, sem registro do voto de cada parlamentar. Depois da redação final, o texto segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Código Eleitoral",
+     "explicacao": "Lei de 1965 que reúne as regras das eleições no Brasil.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "09e5a6f8648fb779b8fbbea65ac0eaf5"
+  },
+  {
+   "id": "camara:2602370",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PL",
+   "numero": 464,
+   "ano": 2026,
+   "identificacao": "PL 464/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei  nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa) para dispor sobre a responsabilização por interdição abusiva",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602370",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081501",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei nº 10.741…",
+   "texto": {
+    "titulo": "Quem fizer interdição abusiva de idoso pode perder herança",
+    "abertura": "Quem pedir interdição abusiva de idoso poderá perder o direito à herança. A Câmara dos Deputados aprovou a redação final, e o texto segue para o Senado Federal.",
+    "detalhes": "O texto altera o Código Civil e o Estatuto da Pessoa Idosa. Prevê a exclusão da sucessão por indignidade, que tira o direito de herdar, e o aumento da pena para apropriação indébita de bens. A votação foi simbólica, sem registro do voto de cada deputado. Depois da redação final, a proposta segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "interdição abusiva",
+     "explicacao": "Pedido de interdição feito sem motivo justo, para tirar de alguém o controle dos próprios bens.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sucessão por indignidade",
+     "explicacao": "Perda do direito de herdar por ter cometido falta grave contra quem deixou os bens.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "apropriação indébita",
+     "explicacao": "Ficar com bem de outra pessoa que estava sob sua guarda.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "a572659ddb6d1dcade913395cc022d9d"
+  },
+  {
    "id": "camara:2476909",
    "casa": "Câmara",
    "data": "2026-12-09",
@@ -1158,9 +1398,9 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Streaming terá contribuição para o cinema e cota de filmes nacionais",
-    "abertura": "Serviços de streaming passam a ter a Condecine, contribuição para o desenvolvimento da indústria cinematográfica nacional. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "A decisão trata de serviços de streaming audiovisual e altera a Medida Provisória nº 2.228-1, de 2001, e as Leis nº 11.437, de 2006, e nº 12.485, de 2011. A votação foi simbólica, sem registro de voto de cada senador. Antes, o Senado aprovou a urgência e a redação final, e agora o texto segue para a sanção."
+    "titulo": "Serviços de streaming terão de pagar contribuição e oferecer conteúdo nacional",
+    "abertura": "Serviços de streaming terão de pagar a Condecine e oferecer cota de conteúdo nacional. O Senado aprovou o texto vindo da Câmara, que segue para sanção.",
+    "detalhes": "O texto altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e as Leis nºs 11.437, de 28 de dezembro de 2006, e 12.485, de 12 de setembro de 2011. A votação foi simbólica, sem registro de voto de cada senador. No dia 9 de dezembro de 2026, o Senado aprovou o substitutivo da Câmara dos Deputados e a redação final, depois de aprovar o pedido de urgência. A matéria vai à sanção."
    },
    "glossario": [
     {
@@ -1179,8 +1419,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -1189,8 +1429,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -1204,7 +1444,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2f1f94d4540b3602691a5a4106495b16"
+   "hash": "59240b1b415b23b010e460e6a074606b"
   },
   {
    "id": "senado:174274",
@@ -1247,14 +1487,14 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e as Leis nºs 8.069…",
    "texto": {
-    "titulo": "Penas para crimes sexuais contra crianças e adolescentes ficam mais duras",
-    "abertura": "O Senado aprovou mudanças no Código Penal e em outras leis para endurecer punições de crimes sexuais. A proposta segue para a Câmara dos Deputados.",
-    "detalhes": "O texto altera o Código Penal, o Estatuto da Criança e do Adolescente, a Lei de Execução Penal, o Código Civil e a Lei de Diretrizes e Bases da Educação. A votação foi simbólica, sem registro de voto de cada senador. O Senado aprovou o projeto com as Emendas nºs 1 a 4 e retirou os artigos 5º e 10. Depois, aprovou a redação final. Agora, o texto vai à Câmara dos Deputados."
+    "titulo": "Penas para crimes sexuais contra crianças podem ficar mais altas",
+    "abertura": "Crimes sexuais, inclusive contra crianças e adolescentes, podem passar a ter penas mais altas. O Senado aprovou o texto e ele seguirá para a Câmara dos Deputados.",
+    "detalhes": "O texto altera o Código Penal, o Estatuto da Criança e do Adolescente, a Lei de Execução Penal, o Código Civil, a Lei de Diretrizes e Bases da Educação Nacional e a Lei 14.432. Também trata da perda do poder familiar em casos de violência doméstica com morte, e prevê temas sobre violência sexual nas escolas. A votação foi simbólica, sem registro de voto de cada senador, com as Emendas nºs 1 a 4 aprovadas e os artigos 5º e 10 retirados. A redação final também foi aprovada, em 9 de dezembro de 2026."
    },
    "glossario": [
     {
-     "termo": "Código Penal",
-     "explicacao": "Lei que define os crimes e as penas no Brasil.",
+     "termo": "poder familiar",
+     "explicacao": "Conjunto de direitos e deveres dos pais sobre os filhos menores. Pode ser retirado pela Justiça em certos casos.",
      "fonte": "ia"
     },
     {
@@ -1278,7 +1518,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7179aa353d4f093ccfb77bb09feb1bd1"
+   "hash": "9555e8d12ea6218dd97ef6b6ab83bff5"
   },
   {
    "id": "senado:175107",
@@ -1534,30 +1774,10 @@
    "tituloEmenta": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor…",
    "texto": {
     "titulo": "Consumidor poderá cancelar na hora contratos com renovação automática",
-    "abertura": "Quem tem contrato com renovação automática poderá cancelá-lo de imediato. A Câmara dos Deputados aprovou a mudança no Plenário.",
-    "detalhes": "A mudança altera o Código de Defesa do Consumidor, de 1990. Ela trata dos contratos de adesão com renovação automática e dá ao consumidor a opção de cancelar na hora. Os deputados aprovaram a subemenda substitutiva do relator da Comissão de Defesa do Consumidor, por votação simbólica, sem registro de voto de cada parlamentar. Depois, a Redação Final, assinada pelo relator, Dep. Kim Kataguiri (Missão/SP), também foi aprovada, da mesma forma."
+    "abertura": "Quem tem contrato com renovação automática poderá cancelá-lo na hora. A Câmara aprovou a mudança por votação simbólica, e a redação final também foi aprovada.",
+    "detalhes": "A mudança altera o Código de Defesa do Consumidor, Lei nº 8.078, de 1990. Ela cria a opção de cancelamento imediato em contratos de adesão com renovação automática. Em 8 de dezembro de 2026, a Câmara aprovou uma subemenda substitutiva, adotada pelo relator da Comissão de Defesa do Consumidor, e também a redação final, assinada pelo deputado Kim Kataguiri. As duas votações foram simbólicas, sem registro de voto de cada deputado. O texto ainda não virou lei."
    },
    "glossario": [
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "contratos de adesão",
-     "explicacao": "São contratos com regras já prontas, que o consumidor aceita sem poder negociar cada cláusula.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "subemenda substitutiva",
-     "explicacao": "É um texto novo que troca, no todo ou em parte, o texto original de um projeto.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
     {
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
@@ -1566,6 +1786,21 @@
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "contratos de adesão",
+     "explicacao": "Contratos em que uma das partes apenas aceita regras já prontas, sem negociar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "subemenda substitutiva",
+     "explicacao": "Texto novo que troca a parte principal de uma proposta em discussão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -1579,7 +1814,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ffa43ce80dc2cb419368d60938ce5dcb"
+   "hash": "03d40784562cdaefda56881aeab4aae4"
   },
   {
    "id": "camara:582806",
@@ -1700,20 +1935,15 @@
    },
    "tituloEmenta": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16…",
    "texto": {
-    "titulo": "Celular em presídio: quem facilitar a entrada pode pegar pena maior",
-    "abertura": "Quem ajudar a levar telefone para dentro de presídio pode pegar pena maior. O Senado aprovou o texto vindo da Câmara, e a matéria vai à sanção.",
-    "detalhes": "A mudança altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos e o Código Penal. Empresas de telefonia passam a ter deveres para fornecer informações e facilitar o bloqueio de comunicações nos presídios. A votação foi simbólica, sem registro do voto de cada senador, e a redação final foi aprovada no mesmo dia."
+    "titulo": "Operadoras de telefonia terão de ajudar a bloquear celulares em presídios",
+    "abertura": "Operadoras de telefonia deverão facilitar o bloqueio de sinal de celulares em presídios, segundo o texto aprovado. O Senado aprovou o texto vindo da Câmara, e ele segue para sanção.",
+    "detalhes": "A proposta muda regras de comunicação nos presídios. Ela altera a Lei de Execução Penal, a Lei Geral de Telecomunicações, a Lei dos Crimes Hediondos e o Código Penal. A votação foi simbólica, sem registro do voto de cada senador. Depois, a redação final também foi aprovada, e o texto vai à sanção."
    },
    "glossario": [
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Lei dos Crimes Hediondos",
-     "explicacao": "Lei que define crimes considerados mais graves, com regras de pena mais dura.",
-     "fonte": "ia"
     },
     {
      "termo": "Redação final",
@@ -1731,7 +1961,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "863d21845688f56a45e117a17b85f16b"
+   "hash": "25b3090faf838abe8b619fb584b7fabc"
   },
   {
    "id": "senado:171596",
@@ -1789,14 +2019,14 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de…",
    "texto": {
-    "titulo": "Falsificar alimentos, bebidas e suplementos pode virar crime hediondo",
-    "abertura": "Falsificar alimentos, bebidas ou suplementos pode passar a ser crime hediondo, com pena mais dura e nova regra para embalagens falsas. O Senado aprovou a mudança, que segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta muda o Código Penal, que é o Decreto-Lei nº 2.848, de 1940. Bebidas e suplementos passam a fazer parte do crime de falsificação do artigo 272, e a pena sobe se a falsificação causar morte ou lesão corporal grave ou gravíssima. O crime também entra na Lei dos Crimes Hediondos, a Lei nº 8.072, de 1990. A votação foi simbólica, sem registro do voto de cada senador. O Senado aprovou a urgência e um substitutivo, que é um texto novo que substitui o original, além da emenda nº 9. O texto segue para a Câmara dos Deputados."
+    "titulo": "Posse de embalagens para falsificar alimentos e bebidas pode virar crime hediondo",
+    "abertura": "Ter embalagens para falsificar alimentos, bebidas ou suplementos passaria a ser crime, com pena mais alta. O Senado aprovou a medida e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A mudança altera o Código Penal e cria o crime de ter embalagens ou equipamentos para falsificar produtos, com o artigo 272 ampliado a bebidas e suplementos. Se a falsificação causar morte ou lesão corporal grave, a pena fica maior, por meio de uma qualificadora. A Lei dos Crimes Hediondos também passa a incluir essa falsificação, e as Leis 8.176, 12.305 e 9.478 também mudam. A votação foi simbólica, sem registro do voto de cada senador, com urgência aprovada e um substitutivo, que segue para a Câmara."
    },
    "glossario": [
     {
-     "termo": "crime hediondo",
-     "explicacao": "Crime grave, com regras mais duras para punir e para cumprir a pena.",
+     "termo": "qualificadora",
+     "explicacao": "Parte da lei que aumenta a pena quando o crime causa um resultado grave, como a morte.",
      "fonte": "ia"
     },
     {
@@ -1830,7 +2060,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b9d10a960c88fb5f633447af3d4c4722"
+   "hash": "f92346ce2764ad6e2da1661907fa0a5c"
   },
   {
    "id": "senado:173510",
@@ -2169,6 +2399,198 @@
    "hash": "e4643deb8004247e8d6f225926d4a12c"
   },
   {
+   "id": "camara:2589379",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PDL",
+   "numero": 1029,
+   "ano": 2025,
+   "identificacao": "PDL 1029/2025",
+   "tipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+   "apelido": null,
+   "ementa": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo da República Federativa do Brasil e o Governo da República Francesa, assinado em Brasília, em 28 de março de 2024.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589379",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3054706",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Projeto de Decreto Legislativo nº 1.029, de 2025.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 1.029, de 2025.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Aprova o texto do Acordo de Segurança Relativo à Troca de Informações Classificadas e Protegidas entre o Governo…",
+   "texto": {
+    "titulo": "Brasil e França podem trocar informações confidenciais por novo acordo de segurança",
+    "abertura": "Os governos do Brasil e da França podem trocar informações classificadas e protegidas entre si. A Câmara dos Deputados aprovou o acordo, que agora segue ao Senado Federal.",
+    "detalhes": "O acordo foi assinado em Brasília e trata da troca de informações classificadas e protegidas entre os dois governos. A Câmara aprovou o texto em votação simbólica, sem registro do voto de cada deputado. A Câmara também aprovou a redação final. A matéria vai ao Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "informações classificadas",
+     "explicacao": "Informações do governo com acesso restrito, por causa do seu grau de sigilo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de decreto legislativo",
+     "explicacao": "Trata de assuntos que só o Congresso decide, como aprovar tratados internacionais ou sustar atos do governo. Não passa pela sanção do presidente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "e649a60da8ddfa8cfc08b47784a6b519"
+  },
+  {
+   "id": "camara:2612008",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PDL",
+   "numero": 157,
+   "ano": 2026,
+   "identificacao": "PDL 157/2026",
+   "tipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+   "apelido": null,
+   "ementa": "Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República da Finlândia sobre Troca e Proteção Mútua de Informações Classificadas, assinado em Brasília, em 24 de julho de 2024, e sua Emenda por Troca de Notas, realizada entre novembro de 2024 e abril de 2025.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612008",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3104914",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Projeto de Decreto Legislativo nº 157, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 157, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Aprova o texto do Acordo entre o Governo da República Federativa do Brasil e o Governo da República…",
+   "texto": {
+    "titulo": "Brasil e Finlândia passam a trocar informações sigilosas com regras comuns",
+    "abertura": "Brasil e Finlândia passam a trocar informações sigilosas e a protegê-las com regras comuns. A Câmara dos Deputados aprovou o acordo, que agora vai ao Senado Federal.",
+    "detalhes": "O acordo trata de informações classificadas, ou seja, dados que um governo protege do acesso público. Ele foi assinado em Brasília, em 24 de julho de 2024. Há também uma emenda, feita por troca de notas entre novembro de 2024 e abril de 2025. A votação foi simbólica, sem registro do voto de cada deputado."
+   },
+   "glossario": [
+    {
+     "termo": "informações classificadas",
+     "explicacao": "Dados que um governo decide manter em sigilo para proteger a segurança ou os interesses do Estado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "troca de notas",
+     "explicacao": "Forma de alterar um acordo internacional por meio de cartas oficiais trocadas entre os dois governos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Projeto de decreto legislativo",
+     "explicacao": "Trata de assuntos que só o Congresso decide, como aprovar tratados internacionais ou sustar atos do governo. Não passa pela sanção do presidente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "9d216493dc8bcc0a675b1a0a168b9299"
+  },
+  {
+   "id": "camara:2615671",
+   "casa": "Câmara",
+   "data": "2026-12-14",
+   "sigla": "PDL",
+   "numero": 244,
+   "ano": 2026,
+   "identificacao": "PDL 244/2026",
+   "tipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+   "apelido": null,
+   "ementa": "Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre Troca e Proteção Mútua de Informações Classificadas, assinado no Rio de Janeiro, em 1º de abril de 2025.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615671",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112576",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Projeto de Decreto Legislativo nº 244, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 244, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-14",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre…",
+   "texto": {
+    "titulo": "Brasil e Mauritânia poderão trocar informações sigilosas com regras de proteção comuns",
+    "abertura": "Brasil e Mauritânia poderão trocar informações secretas e terão que proteger o que receberem um do outro. A Câmara dos Deputados aprovou o acordo, e o próximo passo é o Senado Federal.",
+    "detalhes": "O acordo foi assinado no Rio de Janeiro, em 1º de abril de 2025, e trata de informações classificadas, que são dados do governo com acesso restrito. A votação na Câmara foi simbólica, sem registro do voto de cada deputado. Houve duas votações, uma sobre o acordo e outra sobre a redação final, ambas em 14 de dezembro de 2026. O acordo segue agora para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "informações classificadas",
+     "explicacao": "Dados do governo que são sigilosos e só podem ser vistos por quem tem permissão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de decreto legislativo",
+     "explicacao": "Trata de assuntos que só o Congresso decide, como aprovar tratados internacionais ou sustar atos do governo. Não passa pela sanção do presidente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "48027e4bbae8860c02cdcbd69d839cda"
+  },
+  {
    "id": "camara:2164910",
    "casa": "Câmara",
    "data": "2026-12-09",
@@ -2386,25 +2808,25 @@
    ],
    "tituloEmenta": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe…",
    "texto": {
-    "titulo": "Vítimas de queimaduras poderão ter tratamento pelo SUS e transporte gratuito",
-    "abertura": "Pessoas vitimadas por queimaduras poderão ter tratamento multidisciplinar pelo SUS e transporte público gratuito. Os deputados rejeitaram o substitutivo do Senado, e o texto segue para sanção.",
-    "detalhes": "A lei trata da atenção e dos direitos de quem sofreu queimaduras. Os temas incluem benefício fiscal e a inserção ou reinserção no mercado de trabalho. A votação foi simbólica, sem registro do voto de cada deputado. Agora o texto aguarda sanção do presidente."
+    "titulo": "Câmara rejeita versão do Senado sobre direitos de vítimas de queimaduras",
+    "abertura": "Os deputados rejeitaram a versão do Senado para a lei sobre atenção e direitos de quem sofreu queimaduras. A votação foi simbólica, sem registro de voto de cada deputado, e a proposta ainda aguarda o próximo passo.",
+    "detalhes": "A proposta original, de 2019, trata de atenção e direitos das pessoas vitimadas por queimaduras. Os temas citados incluem tratamento multidisciplinar pelo SUS, transporte público gratuito, benefício fiscal e reinserção no mercado de trabalho. A votação foi simbólica, sem placar. Depois da rejeição, a proposta segue para publicação."
    },
    "glossario": [
     {
-     "termo": "substitutivo do Senado",
-     "explicacao": "É uma versão do texto feita pelos senadores para substituir a versão da Câmara.",
+     "termo": "SUS",
+     "explicacao": "Sistema Único de Saúde, o sistema público de saúde do Brasil.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
     },
     {
      "termo": "Benefício fiscal",
      "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
      "fonte": "curado"
+    },
+    {
+     "termo": "reinserção no mercado de trabalho",
+     "explicacao": "Volta da pessoa ao trabalho remunerado depois de um período afastada.",
+     "fonte": "ia"
     },
     {
      "termo": "Substitutivo",
@@ -2417,7 +2839,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "50aaf4dc6a67c2c98d0272849c77a194"
+   "hash": "c11cbb438d1feedc25f848f07b45ccee"
   },
   {
    "id": "camara:2620905",
