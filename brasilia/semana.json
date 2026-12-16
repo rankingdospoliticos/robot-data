@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-16T13:37:58.949Z",
+ "geradoEm": "2026-12-16T20:01:44.476Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -87,40 +87,20 @@
    },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
-    "titulo": "Ajuste fiscal prevê contenção de gastos quando a dívida pública crescer",
-    "abertura": "Um mecanismo pode conter despesas quando a dívida pública crescer. O Senado aprovou a medida, que agora segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta também cria contribuição de intervenção no domínio econômico sobre serviços digitais prestados por empresas de grande porte, um Fundo de Investimentos Estruturantes e o Conselho Federal de Governança Fiscal. Ela trata ainda de transparência remuneratória, de conciliação prévia para precatórios de elevado valor e de critérios para benefícios da seguridade social. A votação foi nominal: 68 votos sim e 7 não no primeiro turno, e 66 sim e 8 não no segundo. A redação final foi aprovada por votação simbólica."
+    "titulo": "Ajuste fiscal prevê limite de gastos quando a dívida pública crescer",
+    "abertura": "Um mecanismo de contenção de despesas será acionado quando a dívida pública crescer. O Senado aprovou a medida, que segue agora para a Câmara dos Deputados.",
+    "detalhes": "A medida também cria uma contribuição de intervenção no domínio econômico sobre serviços digitais de empresas de grande porte, o Conselho Federal de Governança Fiscal e o Fundo de Investimentos Estruturantes. Ela ainda muda regras para precatórios de elevado valor, a divulgação da remuneração de agentes públicos e os critérios para benefícios da seguridade social. A primeira votação foi nominal, com 68 votos a 7, e a segunda, com 66 a 8. A matéria vai à Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "dívida pública",
-     "explicacao": "Total que o governo deve a bancos, investidores e outros credores.",
-     "fonte": "ia"
-    },
-    {
      "termo": "contribuição de intervenção no domínio econômico",
-     "explicacao": "Tributo federal cobrado para financiar ou regular uma atividade econômica.",
+     "explicacao": "Tributo que o governo cria para atuar em uma área da economia.",
      "fonte": "ia"
     },
     {
      "termo": "precatórios",
-     "explicacao": "Dívidas do governo que devem ser pagas após decisão final da Justiça.",
+     "explicacao": "Dívidas do governo com pessoas que ganharam processo na Justiça e ainda não receberam.",
      "fonte": "ia"
-    },
-    {
-     "termo": "seguridade social",
-     "explicacao": "Conjunto de direitos como aposentadoria, saúde e assistência social.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
     },
     {
      "termo": "Parecer",
@@ -146,9 +126,14 @@
      "termo": "Prejudicada",
      "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "e0b7a90123595c19781eb54b278382b5"
+   "hash": "dbd111bd74120077133afada23d00973"
   },
   {
    "id": "camara:2119881",
@@ -556,25 +541,20 @@
    ],
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
-    "titulo": "Desenrola Brasil 3.0 cria renegociação de dívidas para pessoas físicas inadimplentes",
-    "abertura": "Pessoas físicas inadimplentes, com dívidas em atraso, poderão renegociar essas dívidas pelo Desenrola Brasil 3.0. A Câmara dos Deputados aprovou a regra por 365 votos a 105, com 1 abstenção, e ela segue para o Senado Federal.",
-    "detalhes": "A medida cria a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes e prevê medidas de crédito responsável. Ela também altera a Lei nº 14.690, de 3 de outubro de 2023, e muda o prazo do Desenrola Adimplentes, programa para tomadores de crédito adimplentes. A votação foi nominal, com 365 sim, 105 não e 1 abstenção, ressalvados os destaques. Quatro emendas foram rejeitadas, o texto foi mantido e a redação final foi aprovada."
+    "titulo": "Desenrola Brasil 3.0 permite renegociar dívidas atrasadas de pessoas físicas",
+    "abertura": "Pessoas físicas com dívidas atrasadas poderão renegociar essas dívidas pela nova modalidade Desenrola Brasil 3.0. A Câmara dos Deputados aprovou a medida por 365 votos a 105, e ela segue para o Senado Federal.",
+    "detalhes": "Esta medida provisória altera a Lei nº 14.690, de 3 de outubro de 2023, para criar o Desenrola Brasil 3.0. Ela também muda o prazo do Desenrola Adimplentes, criado pela Medida Provisória nº 1.373, de 29 de junho de 2026. Na votação final, os deputados aprovaram a medida por 365 votos a 105, com 1 abstenção, e rejeitaram as emendas 18, 19, 20 e 22. A redação final foi aprovada, e a medida segue para o Senado Federal."
    },
    "glossario": [
     {
-     "termo": "inadimplentes",
-     "explicacao": "Pessoas que estão com dívidas em atraso.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "renegociação",
-     "explicacao": "Novo acordo para pagar uma dívida em condições diferentes.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Desenrola Adimplentes",
+     "explicacao": "Programa para quem paga as dívidas em dia. A decisão muda o prazo dele.",
+     "fonte": "ia"
     },
     {
      "termo": "Emenda",
@@ -587,13 +567,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "termo": "Projeto de lei de conversão",
+     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei de conversão",
-     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
      "fonte": "curado"
     },
     {
@@ -627,7 +607,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "90157d76effb529973b4affd858da4a2"
+   "hash": "2e595f8d38d9437a890e053ff9f8132f"
   },
   {
    "id": "senado:158351",
@@ -688,24 +668,19 @@
    },
    "tituloEmenta": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
    "texto": {
-    "titulo": "Discriminar investigados e réus pode virar crime",
-    "abertura": "Discriminar pessoas que respondem a investigação ou processo pode virar crime. O Senado aprovou a medida, e ela segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta cria crimes de discriminação contra pessoas expostas politicamente, contra pessoas investigadas e contra réus em processo judicial. Também altera a Lei 13.506, de 2017, para definir o que bancos devem fazer quando recusam abrir ou manter uma conta ou negam crédito. Os senadores aprovaram um substitutivo, que é um texto novo que troca a proposta original. A votação nominal teve 42 votos sim, 30 não e nenhuma abstenção."
+    "titulo": "Negar conta ou crédito a investigados e réus poderá virar crime",
+    "abertura": "Discriminar investigados, réus e pessoas expostas politicamente poderá passar a ser crime. O Senado aprovou a proposta por 42 votos a 30, e ela segue para a Câmara dos Deputados.",
+    "detalhes": "O texto cria crimes de discriminação contra pessoas expostas politicamente e contra quem responde a investigação ou a processo judicial. Ele também altera a Lei nº 13.506, de 2017, e define como os bancos devem agir quando negam abrir ou manter conta, ou recusam crédito. Os senadores aprovaram um substitutivo, que é um texto novo no lugar do original. A votação foi nominal, com 42 votos sim, 30 não e nenhuma abstenção."
    },
    "glossario": [
     {
      "termo": "pessoas expostas politicamente",
-     "explicacao": "Pessoas que ocupam ou ocuparam cargos públicos de destaque, como ministros e parlamentares.",
+     "explicacao": "Termo usado para citar pessoas que ocupam cargos públicos de destaque.",
      "fonte": "ia"
     },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
@@ -729,7 +704,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b9a208348168a7c2156539442572a114"
+   "hash": "8785410a5072e819668438614327f5fb"
   },
   {
    "id": "camara:2662639",
@@ -890,29 +865,29 @@
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas da internet passam a pagar nova contribuição sobre serviços digitais",
-    "abertura": "Grandes empresas digitais passam a pagar uma contribuição sobre exploração de atenção, intermediação de bens e serviços e uso econômico de dados. A Câmara aprovou o texto por 361 votos a 122 e aceitou mudanças feitas pelo Senado.",
-    "detalhes": "A medida cria a Contribuição de Intervenção no Domínio Econômico, chamada CIDE-Digital, cobrada de agentes econômicos de grande porte da economia digital. O texto também trata de diferenças temporárias oriundas de perdas com créditos inadimplidos, previstas no art. 6º da Lei 14.467, de 2022, e altera a legislação tributária. A votação principal foi nominal, com 361 votos sim, 122 não e 2 abstenções, após aprovação de urgência por 318 a 153 e rejeição de emendas ao substitutivo do relator da Comissão de Comunicação. Depois, a Câmara aprovou seis emendas do Senado, rejeitou três e aprovou a redação final."
+    "titulo": "Grandes empresas digitais passam a pagar nova contribuição federal",
+    "abertura": "Empresas de grande porte da economia digital passam a pagar uma nova contribuição, a CIDE-Digital. A Câmara aprovou por 361 votos a 122; depois de mudanças do Senado, o texto virou a Lei Ordinária 15588/2026.",
+    "detalhes": "A Contribuição de Intervenção no Domínio Econômico alcança empresas de grande porte que exploram atenção digital, intermediam bens, serviços ou conteúdos, ou exploram dados economicamente. O texto também trata de diferenças temporárias de perdas com créditos inadimplidos, previstas na Lei 14.467/2022, e altera a legislação tributária. Na Câmara, a votação do substitutivo foi nominal, com 361 votos sim, 122 não e 2 abstenções. A Câmara aprovou seis emendas do Senado e rejeitou três; o texto virou a Lei Ordinária 15588/2026, publicada no Diário Oficial em 16/12/2026."
    },
    "glossario": [
     {
-     "termo": "Contribuição de Intervenção no Domínio Econômico",
-     "explicacao": "É um tipo de imposto criado pelo governo para atuar em setores da economia. Ela tem um fim específico.",
+     "termo": "CIDE-Digital",
+     "explicacao": "Nome curto da nova contribuição federal que grandes empresas da economia digital devem pagar.",
      "fonte": "ia"
     },
     {
      "termo": "diferenças temporárias",
-     "explicacao": "São valores de imposto que mudam de um ano para outro. Essa mudança acontece por causa de regras contábeis.",
+     "explicacao": "Diferença entre o lucro contábil e o lucro usado para calcular imposto, que muda de um ano para outro.",
      "fonte": "ia"
     },
     {
      "termo": "créditos inadimplidos",
-     "explicacao": "São dívidas que clientes deixaram de pagar.",
+     "explicacao": "Valores que devedores deveriam pagar e não pagaram.",
      "fonte": "ia"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -921,23 +896,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     },
     {
      "termo": "Relator",
      "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     },
     {
@@ -949,9 +914,19 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "ffeac65f4c909eb02b7660e9d8d94547"
+   "hash": "26e1f1628f6b98a5dddc1b60388530c2"
   },
   {
    "id": "senado:176914",
@@ -1022,39 +997,24 @@
    },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Empresas digitais de grande porte podem passar a pagar nova contribuição",
-    "abertura": "Grandes empresas da economia digital passam a pagar nova contribuição, a CIDE-Digital, sobre serviços digitais e uso de dados. O Senado Federal aprovou o texto em 10 de dezembro de 2026, e ele segue para a Câmara dos Deputados.",
-    "detalhes": "A contribuição vale para empresas de grande porte que exploram a atenção digital, intermediam bens, serviços ou conteúdos, ou exploram dados econômicos. O texto também trata das perdas com créditos inadimplidos, citando o art. 6º da Lei nº 14.467, de 2022, e altera a legislação tributária. A parte principal foi aprovada por votação nominal, com 47 votos sim e 25 não, com emendas de redação. Os destaques foram ressalvados, e a redação final foi aprovada em seguida. O projeto segue para a Câmara dos Deputados."
+    "titulo": "Grandes empresas digitais devem pagar nova contribuição sobre seus serviços",
+    "abertura": "Grandes empresas da economia digital devem pagar nova contribuição sobre serviços como exploração de dados e intermediação de vendas. O Senado aprovou a proposta, que agora segue para a Câmara dos Deputados.",
+    "detalhes": "A nova cobrança é a Contribuição de Intervenção no Domínio Econômico, chamada CIDE-Digital. O texto também trata de perdas com créditos não pagos, altera regras do Imposto de Renda e aumenta a alíquota da CSLL para instituições financeiras. A votação final foi nominal, com 47 votos sim e 25 não, depois de urgência e de emendas aprovadas por votação simbólica. A proposta segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "CIDE-Digital",
-     "explicacao": "Contribuição que o texto cria para grandes empresas da economia digital.",
+     "explicacao": "Contribuição nova que as grandes empresas da economia digital pagariam ao governo federal sobre seus serviços.",
      "fonte": "ia"
     },
     {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Dívidas que clientes deixaram de pagar e que a empresa não recebeu.",
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido, tributo pago por empresas sobre o lucro.",
      "fonte": "ia"
     },
     {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "emendas de redação",
-     "explicacao": "Mudanças que só ajustam a escrita do texto, sem mudar o sentido.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -1063,22 +1023,32 @@
      "fonte": "curado"
     },
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     },
     {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "c67f83361d863ea959c74e27af9aef65"
+   "hash": "7bb032d6369a246c2d74511aa74030a1"
   },
   {
    "id": "camara:2636164",
@@ -1260,6 +1230,100 @@
    "hash": "3dcf20969611b2c264a945004adbd838"
   },
   {
+   "id": "senado:174073",
+   "casa": "Senado",
+   "data": "2026-12-16",
+   "sigla": "PL",
+   "numero": 1874,
+   "ano": 2022,
+   "identificacao": "PL 1874/2022",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade na gestão corporativa, a produção e o consumo sustentáveis, e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174073",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b5124994-26cb-4e56-88e2-7eca2bc57abe",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o substitutivo da Câmara dos Deputados, na forma proposta pelo Relator.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-16",
+     "descricao": "Requerimento nº 52, de 2026, da Comissão de Constituição, Justiça e Cidadania, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-16",
+     "descricao": "Aprovado o substitutivo da Câmara dos Deputados, na forma proposta pelo Relator.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-16",
+     "descricao": "Parecer nº 297, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1874,
+      "ano": 2022
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade…",
+   "texto": {
+    "titulo": "Política nacional manda empresas reduzir resíduos e reaproveitar materiais",
+    "abertura": "Cria regras para empresas reduzirem resíduos e reaproveitarem materiais, dentro da Política Nacional de Economia Circular. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "A lei institui a Política Nacional de Economia Circular, com incentivos para produção e consumo sustentáveis e regras de responsabilidade na gestão das empresas. O texto também altera leis sobre sociedades anônimas, licitações e compras públicas, além do Fundo Nacional sobre Mudança do Clima e do Fundo Amazônia. A votação foi simbólica, sem registro do voto de cada senador. Antes, o Senado aprovou a urgência e a redação final."
+   },
+   "glossario": [
+    {
+     "termo": "economia circular",
+     "explicacao": "Modelo em que materiais são reaproveitados e reciclados, em vez de virar lixo logo após o uso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "382b482b75afb6b47bd96eada5f14dfe"
+  },
+  {
    "id": "camara:2224115",
    "casa": "Câmara",
    "data": "2026-12-15",
@@ -1295,30 +1359,20 @@
    ],
    "tituloEmenta": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o…",
    "texto": {
-    "titulo": "Estados e Distrito Federal poderão fiscalizar produtos e serviços de metrologia",
-    "abertura": "A proposta transfere aos Estados e ao Distrito Federal a execução de atividades de fiscalização de produtos e serviços de metrologia. A Câmara dos Deputados aprovou o texto por votação simbólica, e ele segue para o Senado Federal.",
-    "detalhes": "O texto altera a Lei nº 9.933, de 20 de dezembro de 1999, e revoga um dispositivo da Lei nº 5.966, de 1973. A votação foi simbólica, sem registro do voto de cada parlamentar. Foram aprovadas a subemenda substitutiva do relator da Comissão de Finanças e Tributação, com um destaque ressalvado, e a redação final. Depois, a matéria vai ao Senado Federal."
+    "titulo": "Estados e Distrito Federal poderão assumir fiscalização de produtos e serviços",
+    "abertura": "Estados e o Distrito Federal poderão assumir a fiscalização de produtos e serviços de metrologia, que hoje cabem ao governo federal. A Câmara dos Deputados aprovou a mudança, que segue para o Senado Federal.",
+    "detalhes": "A mudança altera a Lei nº 9.933, de 20 de dezembro de 1999, e retira um trecho da Lei nº 5.966, de 1973. Os deputados aprovaram uma subemenda substitutiva da Comissão de Finanças e Tributação, com um destaque ressalvado, e depois a redação final. A votação foi simbólica, sem registro do voto de cada parlamentar. Próximo passo: o texto será enviado ao Senado Federal."
    },
    "glossario": [
     {
      "termo": "metrologia",
-     "explicacao": "Ciência que trata de medidas e de sua exatidão, como peso, tamanho e volume.",
+     "explicacao": "Área que mede coisas e confere se as medidas estão corretas.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
     },
     {
      "termo": "subemenda substitutiva",
-     "explicacao": "Texto novo que troca parte da proposta original, aprovado antes da votação final.",
+     "explicacao": "Mudança que troca o conteúdo de outra proposta em votação.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
     },
     {
      "termo": "Destaque",
@@ -1339,9 +1393,14 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
     }
    ],
-   "hash": "8237b4f99c127d03241b59b0aef8fd40"
+   "hash": "f2a0a821504153070c739f65ff271fa3"
   },
   {
    "id": "camara:2360367",
@@ -1448,34 +1507,39 @@
    ],
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº…",
    "texto": {
-    "titulo": "Reincidentes em crimes patrimoniais violentos têm saída da prisão mais difícil",
-    "abertura": "Quem é reincidente e comete crime contra o patrimônio com violência ou grave ameaça passa a ter mais dificuldade para obter progressão de regime e livramento condicional. A Câmara aprovou a mudança, que agora segue para o Senado Federal.",
-    "detalhes": "A mudança altera o Código Penal e a Lei de Execução Penal. Ela endurece os requisitos para reincidentes em crimes contra o patrimônio praticados com violência ou grave ameaça à pessoa. A votação foi simbólica, sem registro do voto de cada parlamentar. Foram aprovadas a subemenda substitutiva, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania, e a redação final. O texto segue ao Senado Federal."
+    "titulo": "Reincidentes em crimes patrimoniais com violência terão regras mais duras para deixar a prisão",
+    "abertura": "Reincidentes em crimes patrimoniais com violência terão regras mais duras para deixar a prisão. A Câmara dos Deputados aprovou a mudança por votação simbólica, e ela segue para o Senado Federal.",
+    "detalhes": "A mudança altera o Código Penal e a Lei de Execução Penal. Ela trata de progressão de regime e de livramento condicional. Os deputados aprovaram a subemenda substitutiva em 15/12/2026, por votação simbólica, sem placar. Depois, aprovaram a redação final no mesmo dia, e o texto agora segue para o Senado Federal."
    },
    "glossario": [
     {
-     "termo": "reincidente",
-     "explicacao": "Pessoa que comete novo crime depois de já ter sido condenada por outro.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Código Penal",
+     "explicacao": "Lei que define os crimes e as penas no Brasil.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Lei de Execução Penal",
+     "explicacao": "Lei que organiza como a pena é cumprida, dentro e fora da prisão.",
      "fonte": "ia"
     },
     {
      "termo": "progressão de regime",
-     "explicacao": "Passagem do preso para um regime menos rigoroso, depois de cumprir parte da pena.",
+     "explicacao": "Passagem do preso para um regime menos fechado, como o semiaberto, depois de cumprir parte da pena.",
      "fonte": "ia"
     },
     {
      "termo": "livramento condicional",
-     "explicacao": "Saída antecipada da prisão, com regras a cumprir fora dela.",
+     "explicacao": "Liberdade antecipada do preso, com regras a cumprir fora da prisão.",
      "fonte": "ia"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -1487,9 +1551,14 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
     }
    ],
-   "hash": "62bb47b22a26d5b1d087cc741759c8ff"
+   "hash": "1ead83c72a0d48eb17f196d925822575"
   },
   {
    "id": "camara:2577143",
@@ -1828,19 +1897,29 @@
    },
    "tituloEmenta": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro",
    "texto": {
-    "titulo": "Novas regras para empresas que registram e processam operações do mercado financeiro",
-    "abertura": "Empresas que registram, processam e fazem a liquidação de operações do mercado financeiro passam a ter regras próprias, sob o Banco Central e a CVM. O Senado aprovou a medida, que agora segue para sanção.",
-    "detalhes": "O projeto cria regras para as instituições operadoras de infraestruturas do mercado financeiro no Sistema de Pagamentos Brasileiro. Ele também altera outras leis e revoga a Lei nº 10.214, de 2001, além de trechos de outras quatro leis. A votação foi simbólica, sem registro de voto de cada senador. Foram aprovadas as Emendas nºs 1 e 8, de redação, e a Emenda nº 2, na forma da Subemenda nº 1, de redação, seguidas de redação final."
+    "titulo": "Empresas de pagamentos financeiros passam a seguir novas regras de controle",
+    "abertura": "Empresas que processam pagamentos e negócios financeiros passam a seguir novas regras de controle de riscos. O Senado aprovou a medida, e ela segue para sanção do presidente.",
+    "detalhes": "A lei trata das instituições que operam a infraestrutura do mercado financeiro dentro do Sistema de Pagamentos Brasileiro. Ela altera a Lei nº 6.385, de 1976, que trata da CVM, e a Lei nº 11.101, de 2005, e revoga a Lei nº 10.214, de 2001. A votação foi simbólica, sem registro de voto de cada senador e sem placar. Os senadores aprovaram pedidos de urgência, duas emendas de redação e uma subemenda, e depois aprovaram a redação final. A matéria vai à sanção."
    },
    "glossario": [
     {
-     "termo": "liquidação",
-     "explicacao": "É o momento em que uma operação financeira é concluída e o dinheiro ou os títulos são pagos e entregues.",
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "infraestrutura do mercado financeiro",
+     "explicacao": "Conjunto de empresas que processam, registram e guardam operações financeiras.",
      "fonte": "ia"
     },
     {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "termo": "Sistema de Pagamentos Brasileiro",
+     "explicacao": "Conjunto de regras e sistemas que permitem a transferência de dinheiro entre bancos e empresas no país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
@@ -1859,17 +1938,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "7c6b250ec4f9af47908126af5a1fc022"
+   "hash": "a76888c863c62c1587a4f2224f4c6c2d"
   },
   {
    "id": "senado:169660",
@@ -2159,14 +2233,24 @@
    },
    "tituloEmenta": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira",
    "texto": {
-    "titulo": "Contratos públicos poderão exigir bens fabricados no Brasil",
-    "abertura": "Compras e contratos do governo poderão exigir produtos fabricados no Brasil, em licitações e em parcerias público-privadas. O Senado aprovou a medida, que agora vai à sanção.",
-    "detalhes": "A lei muda a Lei de Licitações e Contratos Administrativos (Lei nº 14.133), a regra de concessões (Lei nº 8.987) e a de parcerias público-privadas (Lei nº 11.079), e revoga um trecho da Lei nº 14.195. Ela também cria diretrizes para a política industrial, tecnológica, de inovação e de comércio exterior. A votação foi simbólica, sem registro do voto de cada senador, e teve emendas de redação e ajustes do relator. Depois, a redação final também foi aprovada por votação simbólica, e o texto segue para sanção."
+    "titulo": "Contratos públicos poderão exigir produtos fabricados no Brasil",
+    "abertura": "Contratos de concessão, parcerias público-privadas e licitações poderão exigir ou dar preferência a produtos fabricados no Brasil. O Senado aprovou a matéria em 15 de dezembro de 2026, e ela segue para sanção.",
+    "detalhes": "A lei trata de política industrial, tecnologia, inovação e comércio exterior. Ela altera a Lei nº 15.122, de 2025, a Lei de Licitações e Contratos (Lei nº 14.133, de 2021), a Lei nº 8.987, de 1995, e a Lei nº 11.079, de 2004, e revoga um trecho da Lei nº 14.195, de 2021. A votação foi simbólica, sem registro do voto de cada senador, com as Emendas nºs 1 e 4 a 12 e ajustes de redação feitos pelo relator em Plenário."
    },
    "glossario": [
     {
+     "termo": "concessão",
+     "explicacao": "Autorização para uma empresa explorar um serviço público por prazo determinado.",
+     "fonte": "ia"
+    },
+    {
      "termo": "parcerias público-privadas",
-     "explicacao": "Contratos em que o governo e empresas privadas dividem a execução de obras ou serviços públicos.",
+     "explicacao": "Contratos em que o governo e empresas privadas dividem a execução de um serviço ou obra pública.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "licitações",
+     "explicacao": "Processo em que o governo escolhe, entre vários interessados, quem vai fornecer bens ou serviços.",
      "fonte": "ia"
     },
     {
@@ -2185,16 +2269,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Plenário",
      "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
      "fonte": "curado"
@@ -2203,9 +2277,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "b60dae2da51ec417baf557205f99d782"
+   "hash": "e96b4aaf6135c9c882621ea07fba815f"
   },
   {
    "id": "senado:176660",
@@ -2247,7 +2326,13 @@
     }
    ],
    "ligacao": {
-    "naCamara": [],
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6047,
+      "ano": 2026
+     }
+    ],
     "senadoIniciou": true
    },
    "tituloEmenta": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município…",
@@ -2469,14 +2554,19 @@
    ],
    "tituloEmenta": "Dispõe sobre o uso e a proteção do emblema da cruz vermelha, do crescente vermelho e do cristal…",
    "texto": {
-    "titulo": "Novas regras protegem o emblema da Cruz Vermelha e punem uso indevido",
-    "abertura": "Quem usar indevidamente o emblema da Cruz Vermelha, do Crescente Vermelho ou do Cristal Vermelho poderá ser punido. A Câmara dos Deputados concluiu a votação e o próximo passo é o Senado Federal.",
-    "detalhes": "A lei trata do uso e da proteção desses símbolos, em linha com o direito internacional humanitário. O texto também fala em autorização de uso e em identificação de equipes de saúde, unidades e meios de transporte. A votação foi simbólica, sem registro de voto de cada deputado, e foi aprovada a redação final. A matéria segue agora para o Senado Federal."
+    "titulo": "Regras definem quem pode usar a Cruz Vermelha e punem uso indevido",
+    "abertura": "A proposta define quem pode usar o emblema da Cruz Vermelha, do Crescente Vermelho e do Cristal Vermelho, e prevê punição para uso indevido. A Câmara dos Deputados concluiu a votação, e o texto segue para o Senado Federal.",
+    "detalhes": "O texto diz quais equipes de saúde, unidades, meios de transporte e instalações sanitárias podem exibir o emblema, e também trata do uso pelas Forças Armadas em tempo de paz e em conflito. A votação foi simbólica, sem registro do voto de cada deputado. A Câmara aprovou a redação final em 14 de dezembro de 2026. Depois, o texto vai ao Senado Federal."
    },
    "glossario": [
     {
-     "termo": "direito internacional humanitário",
-     "explicacao": "Conjunto de regras entre países que busca limitar o sofrimento em guerras e proteger quem não participa dos combates.",
+     "termo": "Crescente Vermelho",
+     "explicacao": "Emblema de proteção usado por equipes de socorro em países de maioria muçulmana.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Cristal Vermelho",
+     "explicacao": "Um dos emblemas de proteção reconhecidos internacionalmente, usado por equipes de socorro.",
      "fonte": "ia"
     },
     {
@@ -2485,7 +2575,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f50b05bf130e958283fe28c46888c4f4"
+   "hash": "bdababcbaf61a1fdc60ec8bccbcd1214"
   },
   {
    "id": "camara:2238560",
@@ -2788,30 +2878,20 @@
    ],
    "tituloEmenta": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde…",
    "texto": {
-    "titulo": "Exames de laboratório do SUS podem ganhar política nacional própria",
-    "abertura": "Postos de saúde e laboratórios do SUS poderão seguir diretrizes nacionais para coletar e analisar exames. A Câmara dos Deputados aprovou o texto em votação simbólica, sem registro de voto de cada deputado.",
-    "detalhes": "A proposta cria a Política Nacional de Diagnóstico Laboratorial e define como ela será colocada em prática no Sistema Único de Saúde. O texto aprovado é o substitutivo do relator da Comissão de Saúde, com a ressalva de um destaque. A redação final também foi aprovada em votação simbólica, sem placar. Hoje, a proposta aguarda encaminhamento."
+    "titulo": "Exames de laboratório no SUS podem ganhar política nacional própria",
+    "abertura": "A proposta cria a Política Nacional de Diagnóstico Laboratorial para organizar os exames do SUS. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado Federal.",
+    "detalhes": "A política traz diretrizes para ser colocada em prática no Sistema Único de Saúde (SUS). O texto prevê integrar serviços de saúde, laboratórios de análises clínicas e postos de saúde, inclusive a coleta de amostras. A votação foi simbólica, sem registro de voto de cada parlamentar. O texto principal foi aprovado, um destaque ficou de fora da votação geral e a redação final também foi aprovada. A situação atual é aguardando apreciação pelo Senado Federal."
    },
    "glossario": [
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Política Nacional de Diagnóstico Laboratorial",
-     "explicacao": "Conjunto de regras nacionais para organizar os exames feitos em laboratórios.",
+     "explicacao": "Conjunto de regras para exames feitos em laboratório, usados para descobrir doenças.",
      "fonte": "ia"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
+     "termo": "análises clínicas",
+     "explicacao": "Exames feitos em amostras do corpo, como sangue e urina.",
+     "fonte": "ia"
     },
     {
      "termo": "Destaque",
@@ -2824,12 +2904,22 @@
      "fonte": "curado"
     },
     {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
     }
    ],
-   "hash": "1889df95ccca1146776acb1c8d895f55"
+   "hash": "46724b176a8308cee9368073b0e9384e"
   },
   {
    "id": "camara:2650051",
@@ -3000,20 +3090,15 @@
    },
    "tituloEmenta": "Dispõe sobre os serviços de streaming audiovisual",
    "texto": {
-    "titulo": "Serviços de streaming passam a pagar contribuição para o cinema nacional",
-    "abertura": "Serviços de streaming passam a pagar a Condecine, contribuição para o cinema brasileiro, e devem seguir regras de cota de conteúdo nacional. O Senado aprovou o substitutivo da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "A lei trata dos serviços de streaming audiovisual e altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e as Leis nºs 11.437, de 28 de dezembro de 2006, e 12.485, de 12 de setembro de 2011. A votação foi simbólica, sem registro de voto de cada senador, em 9 de dezembro de 2026, depois de o Senado aprovar pedido de urgência. A redação final também foi aprovada, e agora a lei segue para sanção."
+    "titulo": "Streaming passa a pagar Condecine, contribuição para o cinema nacional",
+    "abertura": "Serviços de streaming passam a pagar a Condecine, contribuição para o desenvolvimento da indústria cinematográfica nacional. O Senado aprovou a versão da Câmara dos Deputados, e a decisão segue para sanção.",
+    "detalhes": "A lei altera a Medida Provisória 2.228-1, de 2001, e as Leis 11.437, de 2006, e 12.485, de 2011. Também trata de cotas de conteúdo nacional e das regras da Ancine, a agência nacional do cinema. A votação foi na forma simbólica, sem registro de voto de cada senador. Antes, o Senado aprovou pedido de urgência, e depois aprovou a redação final. A matéria vai à sanção."
    },
    "glossario": [
     {
      "termo": "Condecine",
-     "explicacao": "Contribuição paga ao governo para financiar a produção de filmes e obras audiovisuais no Brasil.",
+     "explicacao": "Contribuição paga para financiar a produção de filmes e programas audiovisuais no Brasil.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
     },
     {
      "termo": "Sanção",
@@ -3026,6 +3111,16 @@
      "fonte": "curado"
     },
     {
+     "termo": "Ancine",
+     "explicacao": "Agência Nacional do Cinema, órgão que regula e fiscaliza o setor audiovisual.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "forma simbólica",
+     "explicacao": "Votação sem registro do voto de cada parlamentar, feita por aclamação.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
@@ -3033,6 +3128,11 @@
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -3046,7 +3146,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "517cbfba3bd09550c0481364be25a69a"
+   "hash": "2eae1dac5672f19ca465e5e247dbd1d5"
   },
   {
    "id": "senado:174274",
@@ -3089,34 +3189,24 @@
    },
    "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e as Leis nºs 8.069…",
    "texto": {
-    "titulo": "Penas para crimes sexuais podem aumentar; decisão segue para a Câmara",
-    "abertura": "Penas para crimes sexuais podem aumentar. O Senado aprovou a proposta com emendas e a enviou à Câmara dos Deputados.",
-    "detalhes": "O projeto altera o Código Penal, o Estatuto da Criança e do Adolescente, a Lei de Execução Penal, o Código Civil e a Lei de Diretrizes e Bases da Educação. Entre os pontos, pais e mães poderiam perder o poder familiar em casos de homicídio ou feminicídio contra cônjuge ou companheiro. Na votação, o Senado aprovou o projeto com as emendas 1 a 4 e retirou os artigos 5º e 10, por votação simbólica, sem placar. Depois, aprovou a redação final no mesmo dia, e o tema agora segue para a Câmara dos Deputados."
+    "titulo": "Condenados por crimes graves contra filhos podem perder o poder familiar",
+    "abertura": "Pais e mães condenados por crimes graves contra filhos ou cônjuges podem perder o poder familiar, que é a autoridade legal sobre eles. O Senado aprovou o texto, que agora segue para a Câmara dos Deputados.",
+    "detalhes": "O texto altera o Código Penal, o Código Civil, o Estatuto da Criança e do Adolescente, a Lei de Execução Penal e a Lei de Diretrizes e Bases da Educação. Ele também prevê aumento de penas para crimes sexuais contra crianças e adolescentes, inclusão do tema da violência sexual na educação básica e exclusão de visita íntima para presos condenados por estupro. A votação foi simbólica, sem registro do voto de cada senador. Foram aprovadas as Emendas nºs 1 a 4, e os artigos 5º e 10 foram retirados do texto."
    },
    "glossario": [
     {
+     "termo": "poder familiar",
+     "explicacao": "É o conjunto de direitos e deveres que pais e mães têm sobre os filhos menores, como cuidar, educar e representar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "visita íntima",
+     "explicacao": "É a visita de um companheiro ou cônjuge ao preso, em local reservado, previsto na lei de execução penal.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "poder familiar",
-     "explicacao": "Conjunto de direitos e deveres dos pais sobre os filhos menores, como cuidar, educar e representar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "feminicídio",
-     "explicacao": "Homicídio de mulher cometido por motivo de gênero, geralmente em casos de violência doméstica.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -3128,9 +3218,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "9555e8d12ea6218dd97ef6b6ab83bff5"
+   "hash": "20f7f2bf20d5d9a3a2d5dd8c23d31478"
   },
   {
    "id": "senado:175107",
@@ -3345,9 +3440,9 @@
    },
    "tituloEmenta": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal…",
    "texto": {
-    "titulo": "Brasil poderá tomar US$ 278 milhões do BID para modernizar a Fazenda",
-    "abertura": "Brasil poderá tomar US$ 278 milhões do Banco Interamericano de Desenvolvimento (BID) para modernizar a gestão fiscal do Ministério da Fazenda. O Senado deu a autorização, e o próximo passo é a promulgação.",
-    "detalhes": "A autorização é para uma operação de crédito externo, ou seja, dinheiro emprestado de fora do país. Os recursos vão ao programa PROFISCO-III, do Ministério da Fazenda. O pedido foi feito com base no artigo 52, incisos V e VII, da Constituição. A votação foi simbólica, sem registro de voto de cada senador. Os líderes pediram urgência pelo Requerimento nº 922, de 2026, e a redação final foi aprovada pelo Parecer nº 292, de 2026. A matéria segue para a promulgação."
+    "titulo": "Brasil toma US$ 278 milhões do BID para modernizar a gestão fiscal",
+    "abertura": "O Brasil poderá contratar empréstimo de US$ 278 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado autorizou a operação, que financia o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda, e a matéria vai à promulgação.",
+    "detalhes": "Trata-se de operação de crédito externo, com recursos do BID, para o PROFISCO-III. A autorização segue o artigo 52, incisos V e VII, da Constituição. A votação foi simbólica, sem registro de voto de cada senador. A urgência e a redação final também foram aprovadas da mesma forma."
    },
    "glossario": [
     {
@@ -3357,17 +3452,12 @@
     },
     {
      "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo tomado de uma instituição de fora do país.",
+     "explicacao": "Empréstimo tomado de banco ou organismo de outro país.",
      "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     },
     {
@@ -3379,9 +3469,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
     }
    ],
-   "hash": "8eb363b3026e3d13dcaa9f0e7bab8c83"
+   "hash": "9a42197bb79762b7e93114f5743cf79c"
   },
   {
    "id": "camara:2589379",
@@ -4047,9 +4142,9 @@
    },
    "tituloEmenta": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da…",
    "texto": {
-    "titulo": "Senado confirma atos anteriores e define regras da Advocacia do Senado",
-    "abertura": "Senado confirma atos anteriores e define regras da sua Advocacia. O Plenário aprovou a medida e ela segue para promulgação.",
-    "detalhes": "A medida confirma atos que o Senado já praticou no exercício de uma de suas atribuições previstas no inciso XIII do art. 52 da Constituição. Ela também trata da organização da Advocacia do Senado. A urgência foi aprovada por votação simbólica, sem registro do voto de cada senador. O texto foi aprovado da mesma forma, assim como a redação final. Depois disso, a matéria vai à promulgação."
+    "titulo": "Senado define regras da sua Advocacia, que defende a Casa na Justiça",
+    "abertura": "O Plenário do Senado aprovou a medida, que confirma atos já praticados e organiza a Advocacia da Casa. Ela segue para promulgação.",
+    "detalhes": "A medida ratifica atos do Senado previstos no inciso XIII do artigo 52 da Constituição. Ela também trata de quadro de pessoal, cargos, remuneração, saúde suplementar e licitação. A votação foi simbólica, sem registro de voto de cada senador, e antes houve aprovação de pedido de urgência e da redação final. Depois, a matéria vai à promulgação."
    },
    "glossario": [
     {
@@ -4063,18 +4158,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "Advocacia do Senado",
-     "explicacao": "Órgão jurídico que atua em nome do Senado.",
+     "termo": "ratifica",
+     "explicacao": "Confirma atos que já foram feitos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "saúde suplementar",
+     "explicacao": "Planos de saúde privados oferecidos como benefício a servidores.",
      "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -4093,7 +4188,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0552bb8769c894e1c6324b197ac14c43"
+   "hash": "b7a23775fda79e68b9136f59555e417c"
   },
   {
    "id": "senado:176798",
