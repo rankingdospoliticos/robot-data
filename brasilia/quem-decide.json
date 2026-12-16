@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-16T04:31:30.622Z",
+ "geradoEm": "2026-12-16T19:37:38.863Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -1901,7 +1901,6 @@
     "uf": "CE"
    },
    "titulares": [
-    "senado:1173",
     "senado:345",
     "senado:475",
     "senado:4770",
@@ -1913,6 +1912,7 @@
     "senado:5783",
     "senado:5899",
     "senado:5973",
+    "senado:5976",
     "senado:5982",
     "senado:6009",
     "senado:631",
@@ -6316,60 +6316,16 @@
   }
  ],
  "relatores": {
-  "PDL 1011/2021 Senado": {
+  "PDL 151/2024 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
-    "chave": "senado:5936",
-    "nome": "Carlos Portinho",
-    "partido": "PL",
-    "uf": "RJ"
+    "chave": "senado:4639",
+    "nome": "Beto Faro",
+    "partido": "PT",
+    "uf": "PA"
    },
-   "desde": "2026-09-03"
-  },
-  "PDL 1169/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
-   },
-   "desde": "2026-11-09"
-  },
-  "PDL 1170/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
-   },
-   "desde": "2026-11-09"
-  },
-  "PDL 1172/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
-   },
-   "desde": "2026-11-09"
-  },
-  "PDL 1173/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
-   },
-   "desde": "2026-11-09"
+   "desde": "2025-11-05"
   },
   "PDL 179/2025 Câmara": {
    "casa": "Câmara",
@@ -6381,17 +6337,6 @@
     "uf": "PE"
    },
    "reuniao": "2026-12-16"
-  },
-  "PDL 215/2024 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:6010",
-    "nome": "Ivete da Silveira",
-    "partido": "MDB",
-    "uf": "SC"
-   },
-   "desde": "2025-10-01"
   },
   "PDL 281/2024 Senado": {
    "casa": "Senado",
@@ -6437,17 +6382,6 @@
    },
    "reuniao": "2026-12-16"
   },
-  "PDL 364/2023 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:4639",
-    "nome": "Beto Faro",
-    "partido": "PT",
-    "uf": "PA"
-   },
-   "desde": "2025-11-10"
-  },
   "PDL 390/2021 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
@@ -6459,36 +6393,80 @@
    },
    "desde": "2025-09-23"
   },
-  "PDL 401/2024 Senado": {
+  "PDL 398/2024 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
-    "chave": "senado:6010",
-    "nome": "Ivete da Silveira",
-    "partido": "MDB",
-    "uf": "SC"
+    "chave": "senado:4639",
+    "nome": "Beto Faro",
+    "partido": "PT",
+    "uf": "PA"
    },
-   "desde": "2025-10-01"
+   "desde": "2025-10-13"
   },
-  "PDL 403/2025 Senado": {
+  "PDL 450/2025 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
    },
-   "desde": "2026-06-02"
+   "desde": "2026-07-16"
+  },
+  "PDL 456/2022 Senado": {
+   "casa": "Senado",
+   "orgao": "CCT",
+   "relator": {
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
+   },
+   "desde": "2025-11-06"
+  },
+  "PDL 49/2024 Senado": {
+   "casa": "Senado",
+   "orgao": "CCT",
+   "relator": {
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
+   },
+   "desde": "2025-11-06"
+  },
+  "PDL 514/2023 Senado": {
+   "casa": "Senado",
+   "orgao": "CCT",
+   "relator": {
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
+   },
+   "desde": "2025-11-24"
+  },
+  "PDL 552/2024 Senado": {
+   "casa": "Senado",
+   "orgao": "CCT",
+   "relator": {
+    "chave": "senado:4639",
+    "nome": "Beto Faro",
+    "partido": "PT",
+    "uf": "PA"
+   },
+   "desde": "2025-10-16"
   },
   "PDL 558/2026 Câmara": {
    "casa": "Câmara",
-   "orgao": "CFT",
+   "orgao": "CCJC",
    "relator": {
-    "chave": "camara:188097",
-    "nome": "Merlong Solano",
-    "partido": "PT",
-    "uf": "PI"
+    "chave": "camara:143632",
+    "nome": "Domingos Neto",
+    "partido": "PSD",
+    "uf": "CE"
    },
    "reuniao": "2026-12-16"
   },
@@ -6503,7 +6481,18 @@
    },
    "reuniao": "2026-12-16"
   },
-  "PDL 568/2024 Senado": {
+  "PDL 575/2025 Senado": {
+   "casa": "Senado",
+   "orgao": "CCT",
+   "relator": {
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
+   },
+   "desde": "2026-07-16"
+  },
+  "PDL 598/2025 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
@@ -6512,29 +6501,18 @@
     "partido": "PSB",
     "uf": "PR"
    },
-   "desde": "2025-10-02"
+   "desde": "2026-11-09"
   },
-  "PDL 622/2024 Senado": {
+  "PDL 60/2024 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
    },
-   "desde": "2025-10-02"
-  },
-  "PDL 624/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:6338",
-    "nome": "Teresa Leitão",
-    "partido": "PT",
-    "uf": "PE"
-   },
-   "desde": "2026-06-02"
+   "desde": "2025-11-06"
   },
   "PDL 632/2025 Senado": {
    "casa": "Senado",
@@ -6558,51 +6536,62 @@
    },
    "desde": "2026-07-16"
   },
-  "PDL 764/2025 Senado": {
+  "PDL 712/2025 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
    },
-   "desde": "2026-11-09"
+   "desde": "2026-07-16"
   },
-  "PDL 794/2025 Senado": {
+  "PDL 775/2025 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
    },
-   "desde": "2026-11-09"
+   "desde": "2026-07-16"
   },
-  "PDL 874/2025 Senado": {
+  "PDL 825/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:204557",
+    "nome": "Sidney Leite",
+    "partido": "PSD",
+    "uf": "AM"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PDL 86/2024 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
+    "chave": "senado:5998",
+    "nome": "Daniella Ribeiro",
+    "partido": "PP",
+    "uf": "PB"
    },
-   "desde": "2026-11-09"
+   "desde": "2025-11-06"
   },
-  "PDL 884/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
+  "PDL 963/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
    "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
    },
-   "desde": "2026-11-09"
+   "reuniao": "2026-12-16"
   },
-  "PDL 888/2025 Senado": {
+  "PDL 969/2025 Senado": {
    "casa": "Senado",
    "orgao": "CCT",
    "relator": {
@@ -6734,6 +6723,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 1252/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:204541",
+    "nome": "Eduardo Bismarck",
+    "partido": "PV",
+    "uf": "CE"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 1276/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CME",
@@ -6764,6 +6764,17 @@
     "nome": "Dr. Luiz Ovando",
     "partido": "PP",
     "uf": "MS"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 1381/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:178866",
+    "nome": "Luizianne Lins",
+    "partido": "REDE",
+    "uf": "CE"
    },
    "reuniao": "2026-12-16"
   },
@@ -6808,6 +6819,28 @@
     "nome": "Ricardo Ayres",
     "partido": "REPUBLICANOS",
     "uf": "TO"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 145/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:220543",
+    "nome": "Ricardo Ayres",
+    "partido": "REPUBLICANOS",
+    "uf": "TO"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 1452/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:178860",
+    "nome": "Paulo Azi",
+    "partido": "UNIÃO",
+    "uf": "BA"
    },
    "reuniao": "2026-12-16"
   },
@@ -7009,6 +7042,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 1893/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:133439",
+    "nome": "André Figueiredo",
+    "partido": "PDT",
+    "uf": "CE"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 1895/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CMADS",
@@ -7028,6 +7072,17 @@
     "nome": "Mário Negromonte Jr.",
     "partido": "PSB",
     "uf": "BA"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 1922/2022 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:178873",
+    "nome": "Helder Salomão",
+    "partido": "PT",
+    "uf": "ES"
    },
    "reuniao": "2026-12-16"
   },
@@ -7152,6 +7207,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 2231/2022 Senado": {
+   "casa": "Senado",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "senado:5422",
+    "nome": "Marcos Rogério",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "desde": "2026-12-16"
+  },
   "PL 2276/2011 Câmara": {
    "casa": "Câmara",
    "orgao": "CDC",
@@ -7229,6 +7295,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 2366/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:178989",
+    "nome": "Renata Abreu",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 2381/2024 Câmara": {
    "casa": "Câmara",
    "orgao": "CDC",
@@ -7281,6 +7358,17 @@
     "nome": "Rubens Otoni",
     "partido": "PT",
     "uf": "GO"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 2427/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:62881",
+    "nome": "Danilo Forte",
+    "partido": "PP",
+    "uf": "CE"
    },
    "reuniao": "2026-12-16"
   },
@@ -7350,6 +7438,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 2616/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 264/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CVT",
@@ -7371,17 +7470,6 @@
     "uf": "RJ"
    },
    "reuniao": "2026-12-16"
-  },
-  "PL 2722/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CTFC",
-   "relator": {
-    "chave": "senado:5793",
-    "nome": "Dr. Hiran",
-    "partido": "PP",
-    "uf": "RR"
-   },
-   "desde": "2025-12-16"
   },
   "PL 2732/2026 Câmara": {
    "casa": "Câmara",
@@ -7427,6 +7515,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 2791/2022 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 2796/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CSPCCO",
@@ -7448,6 +7547,17 @@
     "uf": "TO"
    },
    "desde": "2026-04-22"
+  },
+  "PL 2831/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "reuniao": "2026-12-16"
   },
   "PL 2858/2026 Câmara": {
    "casa": "Câmara",
@@ -7526,6 +7636,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 294/2015 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:73701",
+    "nome": "Benedita da Silva",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 2966/2026 Câmara": {
    "casa": "Câmara",
    "orgao": "CSPCCO",
@@ -7581,6 +7702,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 3024/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:141531",
+    "nome": "Rodrigo de Castro",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 3030/2023 Câmara": {
    "casa": "Câmara",
    "orgao": "CDC",
@@ -7600,6 +7732,17 @@
     "nome": "Clodoaldo Magalhães",
     "partido": "PV",
     "uf": "PE"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 3107/2023 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:73486",
+    "nome": "Pompeo de Mattos",
+    "partido": "PDT",
+    "uf": "RS"
    },
    "reuniao": "2026-12-16"
   },
@@ -7635,6 +7778,17 @@
     "uf": "RR"
    },
    "desde": "2025-03-19"
+  },
+  "PL 3229/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:141531",
+    "nome": "Rodrigo de Castro",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-16"
   },
   "PL 3232/2026 Câmara": {
    "casa": "Câmara",
@@ -7713,27 +7867,16 @@
    },
    "reuniao": "2026-12-16"
   },
-  "PL 3519/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
+  "PL 3492/2019 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
    "relator": {
-    "chave": "senado:4642",
-    "nome": "Efraim Filho",
-    "partido": "PL",
-    "uf": "PB"
+    "chave": "camara:204395",
+    "nome": "Pedro Lupion",
+    "partido": "REPUBLICANOS",
+    "uf": "PR"
    },
-   "desde": "2026-06-09"
-  },
-  "PL 3520/2019 Senado": {
-   "casa": "Senado",
-   "orgao": "CTFC",
-   "relator": {
-    "chave": "senado:4770",
-    "nome": "Izalci Lucas",
-    "partido": "PL",
-    "uf": "DF"
-   },
-   "desde": "2024-07-23"
+   "reuniao": "2026-12-16"
   },
   "PL 3523/2026 Câmara": {
    "casa": "Câmara",
@@ -7900,6 +8043,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 3716/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:62881",
+    "nome": "Danilo Forte",
+    "partido": "PP",
+    "uf": "CE"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 3721/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CVT",
@@ -7955,6 +8109,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 3983/2019 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:220543",
+    "nome": "Ricardo Ayres",
+    "partido": "REPUBLICANOS",
+    "uf": "TO"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 4001/2024 Câmara": {
    "casa": "Câmara",
    "orgao": "CDC",
@@ -7976,17 +8141,6 @@
     "uf": "PE"
    },
    "reuniao": "2026-12-16"
-  },
-  "PL 4064/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CE",
-   "relator": {
-    "chave": "senado:6009",
-    "nome": "Astronauta Marcos Pontes",
-    "partido": "PL",
-    "uf": "SP"
-   },
-   "desde": "2026-05-14"
   },
   "PL 4084/2025 Câmara": {
    "casa": "Câmara",
@@ -8053,6 +8207,17 @@
     "uf": "SP"
    },
    "desde": "2026-03-12"
+  },
+  "PL 4227/2019 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "reuniao": "2026-12-16"
   },
   "PL 4257/2024 Câmara": {
    "casa": "Câmara",
@@ -8197,6 +8362,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 4675/2025 Senado": {
+   "casa": "Senado",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "senado:5748",
+    "nome": "Veneziano Vital do Rêgo",
+    "partido": "MDB",
+    "uf": "PB"
+   },
+   "desde": "2026-12-16"
+  },
   "PL 4730/2024 Câmara": {
    "casa": "Câmara",
    "orgao": "CVT",
@@ -8285,6 +8461,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 4902/2019 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:220588",
+    "nome": "Roberto Duarte",
+    "partido": "REPUBLICANOS",
+    "uf": "AC"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 4981/2023 Câmara": {
    "casa": "Câmara",
    "orgao": "CVT",
@@ -8315,6 +8502,17 @@
     "nome": "Nilto Tatto",
     "partido": "PT",
     "uf": "SP"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 508/2023 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
    },
    "reuniao": "2026-12-16"
   },
@@ -8351,6 +8549,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 5229/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 5234/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CDC",
@@ -8383,28 +8592,6 @@
     "uf": "PE"
    },
    "reuniao": "2026-12-16"
-  },
-  "PL 5333/2023 Senado": {
-   "casa": "Senado",
-   "orgao": "CCT",
-   "relator": {
-    "chave": "senado:345",
-    "nome": "Flávio Arns",
-    "partido": "PSB",
-    "uf": "PR"
-   },
-   "desde": "2026-11-24"
-  },
-  "PL 5391/2025 Senado": {
-   "casa": "Senado",
-   "orgao": "CE",
-   "relator": {
-    "chave": "senado:4811",
-    "nome": "Laércio Oliveira",
-    "partido": "PP",
-    "uf": "SE"
-   },
-   "desde": "2026-05-14"
   },
   "PL 5391/2026 Câmara": {
    "casa": "Câmara",
@@ -8450,6 +8637,17 @@
    },
    "desde": "2026-12-14"
   },
+  "PL 5623/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CSPCCO",
+   "relator": {
+    "chave": "camara:220673",
+    "nome": "Delegado Caveira",
+    "partido": "PL",
+    "uf": "PA"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 5688/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CSAUDE",
@@ -8469,6 +8667,17 @@
     "nome": "Dr. Luiz Ovando",
     "partido": "PP",
     "uf": "MS"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 573/2024 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:204494",
+    "nome": "Fred Costa",
+    "partido": "PRD",
+    "uf": "MG"
    },
    "reuniao": "2026-12-16"
   },
@@ -8725,6 +8934,17 @@
    },
    "desde": "2026-12-14"
   },
+  "PL 6147/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:74044",
+    "nome": "Wilson Santiago",
+    "partido": "REPUBLICANOS",
+    "uf": "PB"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 619/2019 Câmara": {
    "casa": "Câmara",
    "orgao": "CDC",
@@ -8791,6 +9011,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 6461/2019 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:160598",
+    "nome": "Flávia Morais",
+    "partido": "MDB",
+    "uf": "GO"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 6465/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CVT",
@@ -8821,6 +9052,17 @@
     "nome": "Gustavo Gayer",
     "partido": "PL",
     "uf": "GO"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 657/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
    },
    "reuniao": "2026-12-16"
   },
@@ -8978,6 +9220,28 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 7687/2017 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:220606",
+    "nome": "Reimont",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PL 77/2021 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:204535",
+    "nome": "Sâmia Bomfim",
+    "partido": "PSOL",
+    "uf": "SP"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 7733/2017 Câmara": {
    "casa": "Câmara",
    "orgao": "CDC",
@@ -9077,6 +9341,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 896/2023 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:204534",
+    "nome": "Tabata Amaral",
+    "partido": "PSB",
+    "uf": "SP"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 8990/2017 Câmara": {
    "casa": "Câmara",
    "orgao": "CSAUDE",
@@ -9132,6 +9407,17 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PL 9593/2018 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CCJC",
+   "relator": {
+    "chave": "camara:220543",
+    "nome": "Ricardo Ayres",
+    "partido": "REPUBLICANOS",
+    "uf": "TO"
+   },
+   "reuniao": "2026-12-16"
+  },
   "PL 984/2025 Senado": {
    "casa": "Senado",
    "orgao": "CDH",
@@ -9176,6 +9462,50 @@
    },
    "reuniao": "2026-12-16"
   },
+  "PLP 131/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:220648",
+    "nome": "Marangoni",
+    "partido": "PODE",
+    "uf": "SP"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PLP 226/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:220571",
+    "nome": "Daniel Agrobom",
+    "partido": "PSD",
+    "uf": "GO"
+   },
+   "reuniao": "2026-12-16"
+  },
+  "PLP 342/2026 Senado": {
+   "casa": "Senado",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "senado:1173",
+    "nome": "Wellington Fagundes",
+    "partido": "PL",
+    "uf": "MT"
+   },
+   "desde": "2026-12-15"
+  },
+  "PLP 45/2026 Senado": {
+   "casa": "Senado",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "senado:6335",
+    "nome": "Damares Alves",
+    "partido": "REPUBLICANOS",
+    "uf": "DF"
+   },
+   "desde": "2026-12-16"
+  },
   "PLP 98/2025 Câmara": {
    "casa": "Câmara",
    "orgao": "CFT",
@@ -9195,15 +9525,15 @@
   },
   "comissoes": {
    "camara": "2026-12-04T15:58:01.179Z",
-   "senado": "2026-12-10T00:20:25.159Z"
+   "senado": "2026-12-16T19:37:38.863Z"
   },
   "frentes": {
    "camara": "2026-12-10T00:20:25.159Z",
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-16T04:31:30.622Z",
-   "senado": "2026-12-16T04:31:30.622Z"
+   "camara": "2026-12-16T19:37:38.863Z",
+   "senado": "2026-12-16T19:37:38.863Z"
   }
  }
 }
