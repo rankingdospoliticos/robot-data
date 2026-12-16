@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-15T21:53:36.405Z",
+ "geradoEm": "2026-12-16T04:50:22.599Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-16",
-  "fim": "2026-12-15"
+  "inicio": "2026-09-17",
+  "fim": "2026-12-16"
  },
  "pautas": [
   {
@@ -590,6 +590,126 @@
     ],
     "senadoIniciou": true
    }
+  },
+  {
+   "id": "camara:2660024",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "PLP",
+   "numero": 321,
+   "ano": 2026,
+   "identificacao": "PLP 321/2026",
+   "tipo": "Projeto de Lei Complementar",
+   "apelido": null,
+   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660024",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205402",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466.",
+   "destino": null,
+   "placar": {
+    "sim": 361,
+    "nao": 105,
+    "abstencao": 0
+   },
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466.",
+     "placar": {
+      "sim": 361,
+      "nao": 105,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428.",
+     "placar": {
+      "sim": 102,
+      "nao": 326,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitada a Emenda de Plenário n. 8. Sim: 115; Não: 161; Total: 276.",
+     "placar": {
+      "sim": 115,
+      "nao": 161,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Arnaldo Jardim (CIDADANIA/SP).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens…",
+   "texto": {
+    "titulo": "Compras de resíduos sólidos de coletores geram mais crédito de imposto",
+    "abertura": "Quem compra resíduos sólidos de coletores incentivados passa a ter mais crédito presumido de imposto. A Câmara dos Deputados aprovou a medida, que segue agora para o Senado Federal.",
+    "detalhes": "A medida aumenta o crédito presumido nas compras de resíduos sólidos de coletores incentivados, e altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que criou o Imposto sobre Bens e Serviços e a Contribuição Social sobre Bens e Serviços. O texto aprovado também cria o diferimento desses impostos no fornecimento de resíduos sólidos e nos serviços feitos por coletores para contribuintes do regime regular. A votação principal foi nominal, com 361 votos sim e 105 não; as emendas de Plenário foram rejeitadas, e a redação final foi aprovada de forma simbólica, sem registro de voto de cada deputado."
+   },
+   "glossario": [
+    {
+     "termo": "crédito presumido",
+     "explicacao": "Desconto no imposto a pagar, calculado por estimativa prevista em lei e não pelo valor exato gasto.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Lei complementar",
+     "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "diferimento",
+     "explicacao": "Adiamento do pagamento do imposto para uma etapa posterior.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "regime regular",
+     "explicacao": "Forma comum de cobrança de imposto, que vale para empresas sem regras especiais.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei complementar",
+     "explicacao": "Proposta de lei complementar, o tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Precisa do voto de mais da metade de todos os membros da Casa: 257 deputados ou 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "d4a77e04f6b30c000d4be5dafe1c455b"
   },
   {
    "id": "camara:2341099",
@@ -1316,6 +1436,260 @@
     ],
     "senadoIniciou": false
    }
+  },
+  {
+   "id": "camara:2647154",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "MPV",
+   "numero": 1393,
+   "ano": 2026,
+   "identificacao": "MPV 1393/2026",
+   "tipo": "Medida Provisória",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647154",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182103",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+   "destino": null,
+   "placar": {
+    "sim": 365,
+    "nao": 105,
+    "abstencao": 1
+   },
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitado o Requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+     "placar": {
+      "sim": 365,
+      "nao": 105,
+      "abstencao": 1
+     }
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitada a Emenda n. 19.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Mantido o texto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitada a Emenda n. 18.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitada a Emenda n. 20.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Rejeitada a Emenda n. 22.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
+   "texto": {
+    "titulo": "Desenrola Brasil 3.0 cria renegociação de dívidas para pessoas físicas inadimplentes",
+    "abertura": "Pessoas físicas inadimplentes, com dívidas em atraso, poderão renegociar essas dívidas pelo Desenrola Brasil 3.0. A Câmara dos Deputados aprovou a regra por 365 votos a 105, com 1 abstenção, e ela segue para o Senado Federal.",
+    "detalhes": "A medida cria a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes e prevê medidas de crédito responsável. Ela também altera a Lei nº 14.690, de 3 de outubro de 2023, e muda o prazo do Desenrola Adimplentes, programa para tomadores de crédito adimplentes. A votação foi nominal, com 365 sim, 105 não e 1 abstenção, ressalvados os destaques. Quatro emendas foram rejeitadas, o texto foi mantido e a redação final foi aprovada."
+   },
+   "glossario": [
+    {
+     "termo": "inadimplentes",
+     "explicacao": "Pessoas que estão com dívidas em atraso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "renegociação",
+     "explicacao": "Novo acordo para pagar uma dívida em condições diferentes.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei de conversão",
+     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Comissão mista",
+     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Pressupostos constitucionais",
+     "explicacao": "Os dois requisitos que a Constituição exige de uma medida provisória: relevância e urgência. Sem eles, a medida nem é analisada.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "90157d76effb529973b4affd858da4a2"
+  },
+  {
+   "id": "senado:158351",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 2720,
+   "ano": 2023,
+   "identificacao": "PL 2720/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3cae81d7-f67c-46c4-8ed5-c9976b85b23b",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Emenda nº 8 (Substitutivo), com adequação redacional, ficam prejudicados o projeto e as demais emendas.",
+   "destino": "Destino: à Câmara dos Deputados.",
+   "placar": {
+    "sim": 42,
+    "nao": 30,
+    "abstencao": 0
+   },
+   "etapas": [
+    {
+     "data": "2026-12-08",
+     "descricao": "Requerimento nº 847, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Emenda nº 8 (Substitutivo), com adequação redacional, ficam prejudicados o projeto e as demais emendas.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Emenda nº 8 (Substitutivo), com adequação redacional, ficam prejudicados o projeto e as demais emendas.",
+     "placar": {
+      "sim": 42,
+      "nao": 30,
+      "abstencao": 0
+     }
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Encerrada a discussão, sem emendas, o Substitutivo é dado como definitivamente adotado, sem votação.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2720,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
+   "texto": {
+    "titulo": "Discriminar investigados e réus pode virar crime",
+    "abertura": "Discriminar pessoas que respondem a investigação ou processo pode virar crime. O Senado aprovou a medida, e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A proposta cria crimes de discriminação contra pessoas expostas politicamente, contra pessoas investigadas e contra réus em processo judicial. Também altera a Lei 13.506, de 2017, para definir o que bancos devem fazer quando recusam abrir ou manter uma conta ou negam crédito. Os senadores aprovaram um substitutivo, que é um texto novo que troca a proposta original. A votação nominal teve 42 votos sim, 30 não e nenhuma abstenção."
+   },
+   "glossario": [
+    {
+     "termo": "pessoas expostas politicamente",
+     "explicacao": "Pessoas que ocupam ou ocuparam cargos públicos de destaque, como ministros e parlamentares.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Prejudicada",
+     "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "b9a208348168a7c2156539442572a114"
   },
   {
    "id": "camara:2662639",
@@ -4571,6 +4945,776 @@
    "hash": "87d7d2e2201f7c3d87c00584e9c618fe"
   },
   {
+   "id": "camara:2224115",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 5389,
+   "ano": 2019,
+   "identificacao": "PL 5389/2019",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2224115",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1817521",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.389, de 2019, adotada pelo relator da Comissão de Finanças e Tributação, ressalvado o destaque.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.389, de 2019, adotada pelo relator da Comissão de Finanças e Tributação, ressalvado o destaque.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Mantido o texto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Luiz Gastão (PSD/CE).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o…",
+   "texto": {
+    "titulo": "Estados e Distrito Federal poderão fiscalizar produtos e serviços de metrologia",
+    "abertura": "A proposta transfere aos Estados e ao Distrito Federal a execução de atividades de fiscalização de produtos e serviços de metrologia. A Câmara dos Deputados aprovou o texto por votação simbólica, e ele segue para o Senado Federal.",
+    "detalhes": "O texto altera a Lei nº 9.933, de 20 de dezembro de 1999, e revoga um dispositivo da Lei nº 5.966, de 1973. A votação foi simbólica, sem registro do voto de cada parlamentar. Foram aprovadas a subemenda substitutiva do relator da Comissão de Finanças e Tributação, com um destaque ressalvado, e a redação final. Depois, a matéria vai ao Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "metrologia",
+     "explicacao": "Ciência que trata de medidas e de sua exatidão, como peso, tamanho e volume.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "subemenda substitutiva",
+     "explicacao": "Texto novo que troca parte da proposta original, aprovado antes da votação final.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "8237b4f99c127d03241b59b0aef8fd40"
+  },
+  {
+   "id": "camara:2360367",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 2374,
+   "ano": 2023,
+   "identificacao": "PL 2374/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360367",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2268837",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.374, de 2023, adotada pelo relator da Comissão de Educação.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.374, de 2023, adotada pelo relator da Comissão de Educação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Prof. Reginaldo Veras (PV-DF).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25…",
+   "texto": {
+    "titulo": "Escolas comunitárias poderão receber verba federal direta da merenda e do PDDE",
+    "abertura": "Escolas comunitárias poderão receber repasse direto de verbas do PNAE e do PDDE. A Câmara dos Deputados aprovou a mudança, que segue para o Senado Federal.",
+    "detalhes": "O texto altera a Lei nº 11.947, de 2009, e a Lei nº 14.113, de 2020. A votação foi simbólica, sem registro de voto de cada deputado. Os deputados aprovaram uma subemenda substitutiva do relator da Comissão de Educação e a redação final. O texto segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "PNAE",
+     "explicacao": "Programa Nacional de Alimentação Escolar, que trata da merenda das escolas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "PDDE",
+     "explicacao": "Programa Dinheiro Direto na Escola, que envia recursos às escolas para despesas do dia a dia.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "subemenda substitutiva",
+     "explicacao": "Texto novo que troca o conteúdo de outro texto em discussão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "c852d37cd712a8227bdee99dd83942e8"
+  },
+  {
+   "id": "camara:2515664",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 2500,
+   "ano": 2025,
+   "identificacao": "PL 2500/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515664",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916635",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.500, de 2025, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.500, de 2025, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Alberto Fraga (PL/DF).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº…",
+   "texto": {
+    "titulo": "Reincidentes em crimes patrimoniais violentos têm saída da prisão mais difícil",
+    "abertura": "Quem é reincidente e comete crime contra o patrimônio com violência ou grave ameaça passa a ter mais dificuldade para obter progressão de regime e livramento condicional. A Câmara aprovou a mudança, que agora segue para o Senado Federal.",
+    "detalhes": "A mudança altera o Código Penal e a Lei de Execução Penal. Ela endurece os requisitos para reincidentes em crimes contra o patrimônio praticados com violência ou grave ameaça à pessoa. A votação foi simbólica, sem registro do voto de cada parlamentar. Foram aprovadas a subemenda substitutiva, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania, e a redação final. O texto segue ao Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "reincidente",
+     "explicacao": "Pessoa que comete novo crime depois de já ter sido condenada por outro.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "progressão de regime",
+     "explicacao": "Passagem do preso para um regime menos rigoroso, depois de cumprir parte da pena.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "livramento condicional",
+     "explicacao": "Saída antecipada da prisão, com regras a cumprir fora dela.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "62bb47b22a26d5b1d087cc741759c8ff"
+  },
+  {
+   "id": "camara:2577143",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 5430,
+   "ano": 2025,
+   "identificacao": "PL 5430/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2577143",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3031186",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.430, de 2025, adotada pela relatora da Comissão de Saúde.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.430, de 2025, adotada pela relatora da Comissão de Saúde.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil",
+   "texto": {
+    "titulo": "Campanha Setembro Dourado quer conscientizar sobre câncer infantojuvenil",
+    "abertura": "A Câmara aprovou a criação da campanha Setembro Dourado, para conscientizar a população sobre o câncer infantojuvenil. A proposta segue agora para o Senado Federal.",
+    "detalhes": "O texto institui a campanha, que tem como foco informar a população sobre o câncer infantojuvenil. A votação foi simbólica, sem registro de voto de cada parlamentar. Primeiro foi aprovada a subemenda substitutiva, depois a redação final, assinada pela relatora, deputada Laura Carneiro (PSD-RJ). Outro projeto, de número 5.328, de 2026, estava ligado a este e foi separado após a aprovação."
+   },
+   "glossario": [
+    {
+     "termo": "subemenda substitutiva",
+     "explicacao": "Texto novo que troca o conteúdo de outro texto em análise.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "eab793f02bea713a42a1f4171f91cdb6"
+  },
+  {
+   "id": "camara:2626137",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 2493,
+   "ano": 2026,
+   "identificacao": "PL 2493/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626137",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132976",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 2.493, de 2026, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.493, de 2026, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+   "texto": {
+    "titulo": "Induzir ou ajudar alguém ao suicídio em violência doméstica vira crime",
+    "abertura": "Induzir, instigar ou ajudar alguém a se matar, em casos de violência doméstica, passa a ser crime. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado Federal.",
+    "detalhes": "A mudança altera o Código Penal, de 1940, e o Código de Processo Penal, de 1941. Os deputados aprovaram um substitutivo, texto que troca o original, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania. A votação foi simbólica, sem registro do voto de cada parlamentar, e a redação final também foi aprovada em 15 de dezembro de 2026. A matéria vai agora ao Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "Código Penal",
+     "explicacao": "Lei que define os crimes e as penas no Brasil.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Código de Processo Penal",
+     "explicacao": "Lei que organiza como um processo criminal deve andar na Justiça.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "33bc78727065fec430505e73f0b9805c"
+  },
+  {
+   "id": "camara:2647400",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 5538,
+   "ano": 2026,
+   "identificacao": "PL 5538/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647400",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183407",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Substitutivo ao Projeto de Lei nº 5.538, de 2026, adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.538, de 2026, adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Duarte Jr. (AVANTE/MA).",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho…",
+   "texto": {
+    "titulo": "Novas regras de trabalho e saúde mental para autistas adultos e adolescentes",
+    "abertura": "A Câmara dos Deputados aprovou novas regras para inclusão no trabalho, cuidado com a saúde mental e prevenção do suicídio de autistas. A proposta segue agora para o Senado Federal.",
+    "detalhes": "A mudança altera a Lei 12.764, de 2012, conhecida como Lei Berenice Piana. O texto aprovado é um substitutivo, versão nova que troca a original, adotada pela Comissão de Defesa dos Direitos das Pessoas com Deficiência. A votação foi simbólica: não há registro de voto de cada deputado nem placar. Os deputados também aprovaram a redação final, em 15/12/2026, e o texto segue para o Senado Federal."
+   },
+   "glossario": [
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "a841276f64e458d0104f2a49c8d35dab"
+  },
+  {
+   "id": "senado:166179",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 4932,
+   "ano": 2023,
+   "identificacao": "PL 4932/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de recursos entre usuários e prestadoras de serviços de ativos virtuais por meio de contas de depósito ou de pagamento individualizadas, e para determinar a segregação patrimonial entre prestadoras de serviços de ativos virtuais e seus usuários; e altera a Lei nº 13.506, de 13 de novembro de 2017, para proibir a oferta ou a admissão a negociação ou registro de derivativos por prestadoras de serviços de ativos virtuais sem autorização da Comissão de Valores Mobiliários.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166179",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/37c70706-a70f-47fd-9a0e-6c06ac9cfee3",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com a Emenda nº 2, de redação.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 914, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto, com a Emenda nº 2, de redação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 295, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4932,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de…",
+   "texto": {
+    "titulo": "Empresas de ativos virtuais terão de separar o dinheiro dos clientes",
+    "abertura": "As empresas que guardam ativos virtuais de clientes deverão movimentar esses valores por contas individuais, separadas do patrimônio da própria empresa. O Senado aprovou a medida, que agora segue para sanção.",
+    "detalhes": "A medida altera a Lei nº 14.478, de 21 de dezembro de 2022, e a Lei nº 13.506, de 13 de novembro de 2017. Ela também proíbe essas empresas de oferecer derivativos sem autorização da Comissão de Valores Mobiliários. A aprovação foi simbólica, sem registro do voto de cada senador. Uma emenda de redação foi aprovada, e a redação final também foi aprovada."
+   },
+   "glossario": [
+    {
+     "termo": "ativos virtuais",
+     "explicacao": "Bens que existem só em meio digital, como criptomoedas, e são guardados ou trocados por meio de empresas especializadas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "derivativos",
+     "explicacao": "Contratos financeiros cujo valor depende do preço de outro bem, como uma moeda ou um índice.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Comissão de Valores Mobiliários",
+     "explicacao": "Órgão do governo que fiscaliza o mercado de ações e outros investimentos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "5f66d880879b8c9d341af4cd894c6b42"
+  },
+  {
+   "id": "senado:166290",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 2926,
+   "ano": 2023,
+   "identificacao": "PL 2926/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro; altera o Decreto-Lei nº 73, de 21 de novembro de 1966, e as Leis nºs 6.385, de 7 de dezembro de 1976, 11.101, de 9 de fevereiro de 2005, e 12.865, de 9 de outubro de 2013; e revoga a Lei nº 10.214, de 27 de março de 2001, e dispositivos das Leis nºs 4.595, de 31 de dezembro de 1964, 12.810, de 15 de maio de 2013, 13.506, de 13 de novembro de 2017, e 13.986, de 7 de abril de 2020.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166290",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d1cf41a8-4380-41f0-b3f1-800de71c3951",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 1 e 8, de redação, e com a Emenda nº 2, na forma da Subemenda nº 1, de redação.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimentos nºs 149, de 2025, e 54, de 2026, das Comissões de Assuntos Econômicos e de Constituição, Justiça e Cidadania, respectivamente, que solicitam urgência para a matéria: Aprovados os requerimentos.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto, com as Emendas nºs 1 e 8, de redação, e com a Emenda nº 2, na forma da Subemenda nº 1, de redação.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 286, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2926,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro",
+   "texto": {
+    "titulo": "Empresas que operam pagamentos e negociações do mercado financeiro passam a ter regras novas",
+    "abertura": "Empresas que operam a infraestrutura do mercado financeiro passam a seguir regras novas, com a supervisão do Banco Central e da CVM. O Senado aprovou o texto, que agora vai à sanção.",
+    "detalhes": "O texto trata das instituições que operam a infraestrutura do mercado financeiro dentro do Sistema de Pagamentos Brasileiro. Ele altera outras leis, como a Lei nº 6.385, de 1976, e revoga a Lei nº 10.214, de 2001. A aprovação foi simbólica, sem registro de voto de cada senador. Foram aceitas as Emendas nºs 1 e 8, de redação, e a Emenda nº 2, na forma da Subemenda nº 1, de redação. A redação final também foi aprovada e a matéria segue para a sanção."
+   },
+   "glossario": [
+    {
+     "termo": "CVM",
+     "explicacao": "Comissão de Valores Mobiliários, órgão que fiscaliza o mercado de ações e outros títulos financeiros.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Sistema de Pagamentos Brasileiro",
+     "explicacao": "Conjunto de regras e sistemas que permitem a transferência de dinheiro entre bancos e instituições financeiras no país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "a76888c863c62c1587a4f2224f4c6c2d"
+  },
+  {
+   "id": "senado:169660",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 3543,
+   "ano": 2025,
+   "identificacao": "PL 3543/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), e 13.812, de 16 de março de 2019, para estabelecer a obrigatoriedade de alerta imediato em caso de desaparecimento de criança, de adolescente, de pessoa idosa e de pessoa com deficiência, denominado Alerta Pri.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169660",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/554d5248-07cd-4fc1-a57c-9ff3d83dc4f8",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 22, de 2026, da Comissão de Segurança Pública, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 9348,
+      "ano": 2017
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 10.741…",
+   "texto": {
+    "titulo": "Alerta imediato será obrigatório se criança, idoso ou pessoa com deficiência desaparecer",
+    "abertura": "Em caso de desaparecimento de criança, adolescente, pessoa idosa ou pessoa com deficiência, o alerta imediato passa a ser obrigatório, com o nome Alerta Pri. O Senado aprovou a medida, que agora segue para sanção.",
+    "detalhes": "A regra altera o Estatuto da Criança e do Adolescente, o Estatuto da Pessoa Idosa, o Estatuto da Pessoa com Deficiência e a Lei 13.812, de 2019. Empresas de telefonia e de celular também aparecem na regra, com envio de notificação à população. A votação foi simbólica, sem registro do voto de cada parlamentar, e antes houve aprovação de pedido de urgência. A matéria foi aprovada em 15 de dezembro de 2026 e vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "pedido de urgência",
+     "explicacao": "Pedido para que uma proposta seja analisada antes da fila normal de votações.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "3c994a809b5dd2c2ffb728b715feb3e8"
+  },
+  {
+   "id": "senado:173350",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 3630,
+   "ano": 2025,
+   "identificacao": "PL 3630/2025",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o tratamento e a divulgação de dados pessoais, inclusive por meio de imagens e áudios, quando a captação ocorrer em situação de flagrante de crime em estabelecimento comercial.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173350",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5c551c9d-d54b-4c46-961c-bca8072362d7",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com a Emenda nº 1, na forma da Subemenda nº 1, e a Emenda nº 3.",
+   "destino": "Destino: à Câmara dos Deputados.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 55, de 2026, da Comissão de Constituição, Justiça e Cidadania, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto, com a Emenda nº 1, na forma da Subemenda nº 1, e a Emenda nº 3.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 278, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3630,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais)…",
+   "texto": {
+    "titulo": "Lojas poderão divulgar imagens e áudios de flagrantes de crime",
+    "abertura": "Lojas poderão tratar e divulgar imagens e áudios de quem é flagrado em crime no comércio. O Senado aprovou a medida, que segue agora para a Câmara dos Deputados.",
+    "detalhes": "O texto altera a Lei nº 13.709, de 2018, conhecida como Lei Geral de Proteção de Dados Pessoais. A mudança vale para captações feitas em flagrante de crime em estabelecimento comercial. A votação foi simbólica, sem registro do voto de cada senador. O plenário aprovou a urgência, a Emenda nº 1 com a Subemenda nº 1, a Emenda nº 3 e a redação final."
+   },
+   "glossario": [
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "9c290ff0aa4f8f3a6663b3866cba9c85"
+  },
+  {
    "id": "senado:175223",
    "casa": "Senado",
    "data": "2026-12-15",
@@ -4616,39 +5760,34 @@
    },
    "tituloEmenta": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria…",
    "texto": {
-    "titulo": "Indústria da reciclagem terá incentivos fiscais sem prazo final",
-    "abertura": "Empresas da indústria da reciclagem terão incentivos fiscais sem prazo final e mais dedução do Imposto de Renda. O Senado aprovou a medida, que segue para sanção.",
-    "detalhes": "A medida altera a Lei nº 14.260, de 8 de dezembro de 2021. Ela torna permanentes os incentivos à indústria da reciclagem e amplia o limite de dedução do Imposto de Renda devido por pessoas jurídicas. A votação foi simbólica, sem registro de voto por parlamentar. Houve a Emenda nº 1, de redação, e a redação final foi aprovada. Depois, a matéria vai à sanção."
+    "titulo": "Empresas ganham mais dedução do Imposto de Renda e incentivo à reciclagem",
+    "abertura": "Empresas podem deduzir mais do Imposto de Renda devido, e os incentivos à reciclagem viram permanentes. O Senado aprovou a decisão, que agora vai à sanção.",
+    "detalhes": "O texto altera a Lei nº 14.260, de 8 de dezembro de 2021, e amplia o limite de dedução do Imposto de Renda devido por pessoas jurídicas. Também torna permanentes os incentivos à indústria da reciclagem. A votação foi simbólica, sem registro do voto de cada senador, e houve uma emenda de redação, seguida da redação final. Depois, segue para sanção."
    },
    "glossario": [
-    {
-     "termo": "Benefício fiscal",
-     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "dedução do Imposto de Renda",
-     "explicacao": "Valor que a empresa pode abater do imposto que deve pagar.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "pessoas jurídicas",
-     "explicacao": "Empresas e outras organizações que têm existência legal própria.",
+     "termo": "dedução",
+     "explicacao": "Valor que a empresa pode abater do imposto que deve pagar.",
      "fonte": "ia"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
+     "termo": "emenda de redação",
+     "explicacao": "Mudança só na forma de escrever o texto, sem mudar o sentido.",
+     "fonte": "ia"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -4667,7 +5806,337 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b44ba3d0994817aaa66a4fbb91ddfe33"
+   "hash": "164360d1ab804529dc9c7e6ff62595f9"
+  },
+  {
+   "id": "senado:175231",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 4133,
+   "ano": 2023,
+   "identificacao": "PL 4133/2023",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira; altera as Leis nºs 15.122, de 11 de abril de 2025, 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), 8.987, de 13 de fevereiro de 1995, e 11.079, de 30 de dezembro de 2004; e revoga dispositivo da Lei nº 14.195, de 26 de agosto de 2021.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175231",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b30df02b-dd10-4b4a-bb52-77a43a8d8d9c",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 1 e 4 a 12, de redação, e com as adequações redacionais apresentadas pelo Relator em Plenário.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto, com as Emendas nºs 1 e 4 a 12, de redação, e com as adequações redacionais apresentadas pelo Relator em Plenário.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 279, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4133,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira",
+   "texto": {
+    "titulo": "Licitações e contratos do governo poderão exigir produtos fabricados no Brasil",
+    "abertura": "Editais de licitação e de parcerias público-privadas poderão exigir bens e serviços fabricados no Brasil. O Senado aprovou o texto por votação simbólica e ele vai à sanção.",
+    "detalhes": "A mudança altera a Lei de Licitações (14.133), a lei das parcerias público-privadas (11.079) e a lei das concessões (8.987). Também altera a Lei 15.122 e revoga um trecho da Lei 14.195. Não houve registro de voto de cada senador, porque a votação simbólica dispensa o placar. Os senadores aprovaram emendas de redação e ajustes do relator, e a redação final também foi aprovada."
+   },
+   "glossario": [
+    {
+     "termo": "parcerias público-privadas",
+     "explicacao": "Contratos de longo prazo em que empresas privadas fazem obras ou prestam serviços públicos e recebem pagamento do governo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "emendas de redação",
+     "explicacao": "Mudanças só na forma do texto, sem alterar o que a lei faz.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "1f6312da2145e550080afc0d462ca116"
+  },
+  {
+   "id": "senado:176660",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 6047,
+   "ano": 2026,
+   "identificacao": "PL 6047/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176660",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/35215a7c-98a9-459c-a30b-604d04911585",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o Projeto de Lei nº 6.047, de 2026.",
+   "destino": "O Projeto de Lei nº 6.047, de 2026, vai à Câmara dos Deputados.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 829, de 2026, do Senador Camilo Santana, que solicita a tramitação conjunta do Projeto de Lei nº 6.047, de 2026, com o Projeto de Lei nº 1.878, de 2021, por tratarem de matéria correlata: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 830, de 2026, de 2026, de Líder, que solicita urgência para as matérias: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o Projeto de Lei nº 6.047, de 2026.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 281, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": true
+   },
+   "tituloEmenta": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município…",
+   "texto": {
+    "titulo": "Açude de Crateús (CE) passa a se chamar Lago Senador Eunício Oliveira",
+    "abertura": "O reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, em Crateús (CE), passa a se chamar Lago Senador Eunício Oliveira. O Senado aprovou a mudança, e o texto segue para a Câmara dos Deputados.",
+    "detalhes": "A lei dá novo nome ao reservatório do Açude Público Fronteiras, em Crateús, no Ceará. A votação foi simbólica, sem registro de voto de cada senador. Os senadores também aprovaram a tramitação conjunta com o Projeto de Lei nº 1.878, de 2021, por tratarem de assunto parecido, e um pedido de urgência. Depois, o texto final foi aprovado e vai à Câmara dos Deputados."
+   },
+   "glossario": [
+    {
+     "termo": "Tramitação conjunta",
+     "explicacao": "Quando projetos sobre o mesmo assunto passam a ser analisados juntos, como se fossem um só.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "91632f9b43892b2b83f3929b2143bcc6"
+  },
+  {
+   "id": "senado:176737",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 3402,
+   "ano": 2026,
+   "identificacao": "PL 3402/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES).",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176737",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6cd2bd34-00a4-433b-8545-25a11ff0c391",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 843, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3402,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento…",
+   "texto": {
+    "titulo": "Mudam regras de financiamento à inovação com dinheiro de fundo de trabalhadores",
+    "abertura": "O Senado aprovou mudanças nas regras de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador repassados ao Banco Nacional de Desenvolvimento Econômico e Social. A matéria vai à sanção.",
+    "detalhes": "A decisão altera a Lei nº 13.483, de 21 de setembro de 2017, que trata desses repasses. Antes, o Senado aprovou um requerimento de urgência. Depois, aprovou o texto por votação simbólica, sem registro de voto de cada senador e sem placar. Agora, o texto segue para sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Fundo de Amparo ao Trabalhador",
+     "explicacao": "Fundo federal que reúne recursos para programas voltados a trabalhadores.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "requerimento de urgência",
+     "explicacao": "Pedido para que uma matéria seja votada antes da fila normal.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "eae070bf49f53ba8acebeaac9e3acb5b"
+  },
+  {
+   "id": "senado:176988",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PL",
+   "numero": 5742,
+   "ano": 2026,
+   "identificacao": "PL 5742/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176988",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f674248c-a0c5-495e-a078-7b65952a8467",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 912, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5742,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de…",
+   "texto": {
+    "titulo": "Copa Feminina de 2027 terá regras especiais de impostos e alfândega",
+    "abertura": "A Copa do Mundo Feminina de 2027, no Brasil, terá regras próprias de impostos e de alfândega. O Senado aprovou o texto, que segue para sanção do presidente.",
+    "detalhes": "A proposta trata de medidas tributárias e aduaneiras para a Copa do Mundo Feminina da FIFA 2027 no Brasil. Antes da votação final, o Senado aprovou um requerimento de urgência, também por votação simbólica. Na votação simbólica não há registro do voto de cada senador. A matéria segue agora para sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "aduaneiras",
+     "explicacao": "Relativas à alfândega, ou seja, à entrada e à saída de mercadorias do país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "8778794dc1c2d4752bbde7153d801b57"
   },
   {
    "id": "camara:2153731",
@@ -10875,6 +12344,84 @@
    "hash": "30a5d8bd4567733c01cb4e29125fd8f3"
   },
   {
+   "id": "senado:176959",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "MSF",
+   "numero": 74,
+   "ano": 2026,
+   "identificacao": "MSF 74/2026",
+   "tipo": "Mensagem (SF)",
+   "apelido": null,
+   "ementa": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal, autorização para contratação de operação de crédito externo no valor de US$ 278.000.000,00 (duzentos e setenta e oito milhões de dólares dos Estados Unidos da América), entre a República Federativa do Brasil, de interesse do Ministério da Fazenda, e o Banco Interamericano de Desenvolvimento - BID, cujos recursos destinam-se ao financiamento do \"Programa de Modernização da Gestão Fiscal do Ministério da Fazenda - PROFISCO-III - MF\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176959",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e185f4c1-b762-4bf1-b3b6-d27cd2663960",
+   "resultado": "aprovado",
+   "resultadoTexto": "Parecer nº 292, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 922, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 292, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal…",
+   "texto": {
+    "titulo": "Brasil poderá tomar US$ 278 milhões do BID para modernizar a Fazenda",
+    "abertura": "Brasil poderá tomar US$ 278 milhões do Banco Interamericano de Desenvolvimento (BID) para modernizar a gestão fiscal do Ministério da Fazenda. O Senado deu a autorização, e o próximo passo é a promulgação.",
+    "detalhes": "A autorização é para uma operação de crédito externo, ou seja, dinheiro emprestado de fora do país. Os recursos vão ao programa PROFISCO-III, do Ministério da Fazenda. O pedido foi feito com base no artigo 52, incisos V e VII, da Constituição. A votação foi simbólica, sem registro de voto de cada senador. Os líderes pediram urgência pelo Requerimento nº 922, de 2026, e a redação final foi aprovada pelo Parecer nº 292, de 2026. A matéria segue para a promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "operação de crédito externo",
+     "explicacao": "Empréstimo tomado de uma instituição de fora do país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "8eb363b3026e3d13dcaa9f0e7bab8c83"
+  },
+  {
    "id": "camara:2589379",
    "casa": "Câmara",
    "data": "2026-12-14",
@@ -11284,24 +12831,14 @@
    ],
    "tituloEmenta": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe…",
    "texto": {
-    "titulo": "Câmara rejeita versão do Senado sobre direitos de vítimas de queimaduras",
-    "abertura": "Os deputados rejeitaram a versão do Senado para a lei sobre atenção e direitos de quem sofreu queimaduras. A votação foi simbólica, sem registro de voto de cada deputado, e a proposta ainda aguarda o próximo passo.",
-    "detalhes": "A proposta original, de 2019, trata de atenção e direitos das pessoas vitimadas por queimaduras. Os temas citados incluem tratamento multidisciplinar pelo SUS, transporte público gratuito, benefício fiscal e reinserção no mercado de trabalho. A votação foi simbólica, sem placar. Depois da rejeição, a proposta segue para publicação."
+    "titulo": "Vítimas de queimaduras poderão ter tratamento multidisciplinar pelo SUS",
+    "abertura": "O texto prevê tratamento multidisciplinar pelo SUS para vítimas de queimaduras e apoio para voltar ao mercado de trabalho. A Câmara rejeitou o substitutivo do Senado, e o texto aguarda sanção.",
+    "detalhes": "O texto agora trata da atenção e dos direitos de pessoas vitimadas por queimaduras. Também aparecem temas como benefício fiscal e transporte público gratuito. A votação foi simbólica, sem registro do voto de cada deputado. O substitutivo era a versão do Senado, e a Câmara não aceitou essa versão."
    },
    "glossario": [
     {
-     "termo": "SUS",
-     "explicacao": "Sistema Único de Saúde, o sistema público de saúde do Brasil.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Benefício fiscal",
-     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "reinserção no mercado de trabalho",
-     "explicacao": "Volta da pessoa ao trabalho remunerado depois de um período afastada.",
+     "termo": "tratamento multidisciplinar",
+     "explicacao": "Atendimento feito por vários tipos de profissionais de saúde juntos.",
      "fonte": "ia"
     },
     {
@@ -11310,12 +12847,22 @@
      "fonte": "curado"
     },
     {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Benefício fiscal",
+     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     }
    ],
-   "hash": "c11cbb438d1feedc25f848f07b45ccee"
+   "hash": "9ee051950370a9768dfa89bdd1de2501"
   },
   {
    "id": "camara:2516578",
@@ -12147,6 +13694,260 @@
     }
    ],
    "hash": "4ac350781074443a4039ddb8082ddaf8"
+  },
+  {
+   "id": "senado:166499",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PRS",
+   "numero": 67,
+   "ano": 2024,
+   "identificacao": "PRS 67/2024",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Dispõe sobre a realização periódica das pesquisas de amplo interesse público do Senado Federal.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166499",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ebe21608-41f7-4ae7-8449-be5b24f2ccf4",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 1 e 2.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 883, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto, com as Emendas nºs 1 e 2.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 290, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Dispõe sobre a realização periódica das pesquisas de amplo interesse público do Senado Federal",
+   "texto": {
+    "titulo": "Senado deverá fazer pesquisas periódicas sobre violência contra a mulher e fome",
+    "abertura": "O Senado deverá realizar pesquisas periódicas de interesse público sobre violência doméstica contra a mulher, insegurança alimentar e fome. O Plenário aprovou o texto com as Emendas nºs 1 e 2, e ele vai à promulgação.",
+    "detalhes": "A resolução trata da realização periódica das pesquisas de amplo interesse público do Senado, com temas como violência doméstica contra a mulher, insegurança alimentar e fome. A votação foi simbólica, sem registro de voto de cada senador e sem placar. Houve três votações: um requerimento de urgência, a aprovação do texto com emendas e a redação final. Depois, o texto segue para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "0561ede325bddd33bdbfaef04b0cb50e"
+  },
+  {
+   "id": "senado:176205",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PRS",
+   "numero": 56,
+   "ano": 2026,
+   "identificacao": "PRS 56/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Cria, no âmbito do Senado Federal, o Observatório do Desenvolvimento Nacional, destinado ao acompanhamento de objetivos estratégicos, indicadores-chave nacionais e metas do planejamento do desenvolvimento nacional.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176205",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e503e56e-cf1d-4d15-8acd-6aa9705e55cf",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 1 a 3.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 56, de 2026, da Comissão de Constituição, Justiça e Cidadania, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto, com as Emendas nºs 1 a 3.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 288, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Cria, no âmbito do Senado Federal, o Observatório do Desenvolvimento Nacional, destinado ao acompanhamento de objetivos estratégicos, indicadores-chave…",
+   "texto": {
+    "titulo": "Senado cria observatório para acompanhar metas do desenvolvimento nacional",
+    "abertura": "O Senado passa a ter o Observatório do Desenvolvimento Nacional, que acompanha objetivos estratégicos, indicadores-chave e metas do planejamento do desenvolvimento nacional. Os senadores aprovaram a criação, e a decisão segue para promulgação.",
+    "detalhes": "A resolução cria o observatório dentro do Senado para acompanhar esses objetivos, indicadores e metas. Em 15 de dezembro de 2026, os senadores aprovaram pedido de urgência e, depois, o projeto com as Emendas nºs 1 a 3. A votação foi simbólica, sem registro de voto de cada senador, e a redação final também foi aprovada. O próximo passo é a promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "indicadores-chave",
+     "explicacao": "Números que mostram se uma meta está sendo cumprida.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "d455c4aec14f0c8d1211d7446f62cf88"
+  },
+  {
+   "id": "senado:177038",
+   "casa": "Senado",
+   "data": "2026-12-15",
+   "sigla": "PRS",
+   "numero": 79,
+   "ano": 2026,
+   "identificacao": "PRS 79/2026",
+   "tipo": "Projeto de Resolução do Senado",
+   "apelido": null,
+   "ementa": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da Constituição Federal e dispõe sobre a Advocacia do Senado Federal.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177038",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/213a4c19-74f9-42e0-8ea4-94ae735df461",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-15",
+     "descricao": "Requerimento nº 923, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-15",
+     "descricao": "Parecer nº 293, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da…",
+   "texto": {
+    "titulo": "Senado confirma atos anteriores e define regras da Advocacia do Senado",
+    "abertura": "Senado confirma atos anteriores e define regras da sua Advocacia. O Plenário aprovou a medida e ela segue para promulgação.",
+    "detalhes": "A medida confirma atos que o Senado já praticou no exercício de uma de suas atribuições previstas no inciso XIII do art. 52 da Constituição. Ela também trata da organização da Advocacia do Senado. A urgência foi aprovada por votação simbólica, sem registro do voto de cada senador. O texto foi aprovado da mesma forma, assim como a redação final. Depois disso, a matéria vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Advocacia do Senado",
+     "explicacao": "Órgão jurídico que atua em nome do Senado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "0552bb8769c894e1c6324b197ac14c43"
   },
   {
    "id": "senado:176798",
@@ -15844,43 +17645,11 @@
    ],
    "hash": "6504d4da65354321ffed847c02e5870c",
    "tema": "seguranca"
-  },
-  {
-   "id": "stf:166193",
-   "data": "2026-09-16",
-   "situacao": "decidido",
-   "processo": "ADIs 7587",
-   "tituloOficial": "STF valida limite mensal para compensação de créditos tributários federais",
-   "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-limite-mensal-para-compensacao-de-creditos-tributarios-federais/",
-   "texto": {
-    "titulo": "STF mantém limite mensal para usar créditos tributários reconhecidos pela Justiça",
-    "abertura": "Quem tem crédito de impostos reconhecido pela Justiça só poderá usá-lo para pagar tributos federais aos poucos, com limite por mês. O Supremo manteve as regras da Lei 14.873/2024 sobre o tema.",
-    "detalhes": "O Ministério da Fazenda fixa o limite mensal conforme o valor total do crédito. A compensação não pode passar de 60 meses e vale só para créditos acima de R$ 10 milhões. Os ministros decidiram por unanimidade, na sessão virtual encerrada em 14 de setembro. Para o relator, Cristiano Zanin, a regra não tira o direito ao crédito. Ela apenas define quando ele pode ser usado."
-   },
-   "glossario": [
-    {
-     "termo": "compensação",
-     "explicacao": "Uso de um crédito para abater o valor de impostos que a pessoa deve.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "sessão virtual",
-     "explicacao": "Julgamento feito pelo sistema online do STF, sem reunião presencial dos ministros.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "83bf192681990ab1231214338517995e",
-   "tema": "contas"
   }
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-15"
+  "fim": "2026-12-16"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
