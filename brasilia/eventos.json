@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-16T04:50:25.215Z",
+ "geradoEm": "2026-12-16T13:38:07.081Z",
  "periodo": {
   "inicio": "2026-11-16",
   "fim": "2026-12-16"
@@ -8,11 +8,11 @@
  "leitura": {
   "camara": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-16T04:50:25.215Z"
+   "lidoEm": "2026-12-16T13:38:07.081Z"
   },
   "senado": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-16T04:50:25.215Z"
+   "lidoEm": "2026-12-16T13:38:07.081Z"
   }
  },
  "eventos": [
@@ -2278,6 +2278,23 @@
    "visto": "2026-12-15T21:53:39.474Z"
   },
   {
+   "id": "camara:2402684:t30",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 5401,
+   "ano": 2023,
+   "identificacao": "PL 5401/2023",
+   "idCamara": 2402684,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:19",
+   "tipo": "parecer",
+   "descricao": "Parecer do Relator, Dep. Fernando Monteiro (PSD-PE), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária; e, no mérito, pela aprovação, com substitutivo.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402684",
+   "tema": "geral",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2110687:pauta:85694",
    "casa": "Câmara",
    "sigla": "PL",
@@ -2414,6 +2431,23 @@
    "visto": "2026-12-11T18:26:36.525Z"
   },
   {
+   "id": "camara:2200816:t48",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 2760,
+   "ano": 2019,
+   "identificacao": "PL 2760/2019",
+   "idCamara": 2200816,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2200816",
+   "tema": "estado",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2219030:pauta:85712",
    "casa": "Câmara",
    "sigla": "PL",
@@ -2465,6 +2499,23 @@
    "visto": "2026-12-11T18:26:36.525Z"
   },
   {
+   "id": "camara:2239534:t29",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 725,
+   "ano": 2020,
+   "identificacao": "PL 725/2020",
+   "idCamara": 2239534,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2239534",
+   "tema": "geral",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2242233:pauta:85722",
    "casa": "Câmara",
    "sigla": "PL",
@@ -2499,6 +2550,23 @@
    "visto": "2026-12-11T18:26:36.525Z"
   },
   {
+   "id": "camara:2244158:t63",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 1634,
+   "ano": 2020,
+   "identificacao": "PL 1634/2020",
+   "idCamara": 2244158,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2244158",
+   "tema": "estado",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2259740:pauta:85694",
    "casa": "Câmara",
    "sigla": "PDL",
@@ -2514,6 +2582,23 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259740",
    "tema": "cidades",
    "visto": "2026-12-15T21:53:39.474Z"
+  },
+  {
+   "id": "camara:2259740:t32",
+   "casa": "Câmara",
+   "sigla": "PDL",
+   "numero": 362,
+   "ano": 2020,
+   "identificacao": "PDL 362/2020",
+   "idCamara": 2259740,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259740",
+   "tema": "cidades",
+   "visto": "2026-12-16T13:38:07.081Z"
   },
   {
    "id": "camara:2268723:pauta:85712",
@@ -2941,6 +3026,23 @@
    "visto": "2026-12-15T21:53:39.474Z"
   },
   {
+   "id": "camara:2416196:t23",
+   "casa": "Câmara",
+   "sigla": "PDL",
+   "numero": 560,
+   "ano": 2023,
+   "identificacao": "PDL 560/2023",
+   "idCamara": 2416196,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416196",
+   "tema": "cidades",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2418077:pauta:85729",
    "casa": "Câmara",
    "sigla": "PL",
@@ -3109,6 +3211,23 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441093",
    "tema": "cidades",
    "visto": "2026-12-11T18:26:36.525Z"
+  },
+  {
+   "id": "camara:2441093:t25",
+   "casa": "Câmara",
+   "sigla": "PDL",
+   "numero": 304,
+   "ano": 2024,
+   "identificacao": "PDL 304/2024",
+   "idCamara": 2441093,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer, apresentou voto em separado o Deputado Zé Trovão.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441093",
+   "tema": "cidades",
+   "visto": "2026-12-16T13:38:07.081Z"
   },
   {
    "id": "camara:2441626:pauta:85729",
@@ -3281,6 +3400,23 @@
    "visto": "2026-12-11T22:17:20.092Z"
   },
   {
+   "id": "camara:2473161:t22",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 4816,
+   "ano": 2019,
+   "identificacao": "PL 4816/2019",
+   "idCamara": 2473161,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473161",
+   "tema": "estado",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2476597:pauta:85729",
    "casa": "Câmara",
    "sigla": "PL",
@@ -3400,6 +3536,23 @@
    "visto": "2026-12-11T22:17:20.092Z"
   },
   {
+   "id": "camara:2482690:t24",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 221,
+   "ano": 2025,
+   "identificacao": "PL 221/2025",
+   "idCamara": 2482690,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482690",
+   "tema": "agro",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2483442:pauta:85722",
    "casa": "Câmara",
    "sigla": "PL",
@@ -3466,6 +3619,23 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487065",
    "tema": "ambiente",
    "visto": "2026-12-11T22:17:20.092Z"
+  },
+  {
+   "id": "camara:2487065:t35",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 1000,
+   "ano": 2025,
+   "identificacao": "PL 1000/2025",
+   "idCamara": 2487065,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487065",
+   "tema": "ambiente",
+   "visto": "2026-12-16T13:38:07.081Z"
   },
   {
    "id": "camara:2487173:pauta:85722",
@@ -3840,6 +4010,23 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551682",
    "tema": "geral",
    "visto": "2026-12-11T22:17:20.092Z"
+  },
+  {
+   "id": "camara:2551682:t30",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 4187,
+   "ano": 2025,
+   "identificacao": "PL 4187/2025",
+   "idCamara": 2551682,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2551682",
+   "tema": "geral",
+   "visto": "2026-12-16T13:38:07.081Z"
   },
   {
    "id": "camara:2555393:pauta:85722",
@@ -4469,6 +4656,23 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617372",
    "tema": "ambiente",
    "visto": "2026-12-11T22:17:20.092Z"
+  },
+  {
+   "id": "camara:2617372:t22",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 1895,
+   "ano": 2026,
+   "identificacao": "PL 1895/2026",
+   "idCamara": 2617372,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "tipo": "votacao_comissao",
+   "descricao": "Aprovado o Parecer.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617372",
+   "tema": "ambiente",
+   "visto": "2026-12-16T13:38:07.081Z"
   },
   {
    "id": "camara:2623312:pauta:85694",
@@ -5525,6 +5729,23 @@
    "visto": "2026-12-15T07:50:38.679Z"
   },
   {
+   "id": "camara:2599784:t25",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 7175,
+   "ano": 2025,
+   "identificacao": "PL 7175/2025",
+   "idCamara": 2599784,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "09:55",
+   "tipo": "parecer",
+   "descricao": "Parecer da Relatora, Dep. Célia Xakriabá (PSOL-MG), pela aprovação, com substitutivo.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599784",
+   "tema": "ambiente",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
    "id": "camara:2093567:pauta:85707",
    "casa": "Câmara",
    "sigla": "PL",
@@ -6016,6 +6237,91 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629285",
    "tema": "saude",
    "visto": "2026-12-14T17:44:09.687Z"
+  },
+  {
+   "id": "camara:2487308:t39",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 1051,
+   "ano": 2025,
+   "identificacao": "PL 1051/2025",
+   "idCamara": 2487308,
+   "codigoSenado": null,
+   "data": "2026-12-16",
+   "hora": "09:09",
+   "tipo": "parecer",
+   "descricao": "Parecer do Relator, Dep. Vitor Lippi (PSD-SP), pela aprovação do PL 1051/25, com substitutivo, e pela rejeição do PL 2448/26, apensado.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487308",
+   "tema": "geral",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
+   "id": "senado:155307:s77:2026-12-16:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 4606,
+   "ano": 2019,
+   "identificacao": "PL 4606/2019",
+   "idCamara": null,
+   "codigoSenado": 155307,
+   "data": "2026-12-16",
+   "hora": null,
+   "tipo": "veto",
+   "descricao": "Vetada.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155307",
+   "tema": "direitos",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
+   "id": "senado:171599:s92:2026-12-16:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 5809,
+   "ano": 2025,
+   "identificacao": "PL 5809/2025",
+   "idCamara": null,
+   "codigoSenado": 171599,
+   "data": "2026-12-16",
+   "hora": null,
+   "tipo": "sancionada",
+   "descricao": "Transformada em norma jurídica com veto parcial.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171599",
+   "tema": "seguranca",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
+   "id": "senado:172921:s78:2026-12-16:1998",
+   "casa": "Senado",
+   "sigla": "PLP",
+   "numero": 45,
+   "ano": 2026,
+   "identificacao": "PLP 45/2026",
+   "idCamara": null,
+   "codigoSenado": 172921,
+   "data": "2026-12-16",
+   "hora": null,
+   "tipo": "pauta",
+   "descricao": "Incluída em ordem do dia. Plenário do Senado Federal.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921",
+   "tema": "contas",
+   "visto": "2026-12-16T13:38:07.081Z"
+  },
+  {
+   "id": "senado:176914:s64:2026-12-16:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6155,
+   "ano": 2026,
+   "identificacao": "PL 6155/2026",
+   "idCamara": null,
+   "codigoSenado": 176914,
+   "data": "2026-12-16",
+   "hora": null,
+   "tipo": "sancionada",
+   "descricao": "Transformada em norma jurídica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
+   "tema": "contas",
+   "visto": "2026-12-16T13:38:07.081Z"
   },
   {
    "id": "camara:2665915:t1",
