@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-15T21:53:36.407Z",
+ "geradoEm": "2026-12-17T21:27:33.878Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -10,7 +10,7 @@
    },
    {
     "sigla": "PT",
-    "n": 66
+    "n": 67
    },
    {
     "sigla": "UNIÃO",
@@ -34,7 +34,7 @@
    },
    {
     "sigla": "PODE",
-    "n": 28
+    "n": 29
    },
    {
     "sigla": "PSB",
@@ -54,19 +54,19 @@
    },
    {
     "sigla": "PDT",
-    "n": 9
+    "n": 8
    },
    {
     "sigla": "PV",
     "n": 6
    },
    {
-    "sigla": "AVANTE",
+    "sigla": "NOVO",
     "n": 5
    },
    {
-    "sigla": "NOVO",
-    "n": 5
+    "sigla": "AVANTE",
+    "n": 4
    },
    {
     "sigla": "SOLIDARIEDADE",
@@ -91,7 +91,7 @@
   ],
   "fonte": "Câmara dos Deputados — Dados Abertos",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados",
-  "lidoEm": "2026-12-11T03:42:29.431Z",
+  "lidoEm": "2026-12-17T21:27:36.443Z",
   "membros": [
    {
     "id": "camara:204379",
@@ -978,7 +978,7 @@
    {
     "id": "camara:220573",
     "nome": "Dorinaldo Malafaia",
-    "partido": "PDT",
+    "partido": "PT",
     "uf": "AP"
    },
    {
@@ -2316,7 +2316,7 @@
    {
     "id": "camara:220703",
     "nome": "Neto Carletto",
-    "partido": "AVANTE",
+    "partido": "PODE",
     "uf": "BA"
    },
    {

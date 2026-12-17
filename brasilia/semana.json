@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-17T16:48:33.163Z",
+ "geradoEm": "2026-12-17T21:27:33.871Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -87,29 +87,34 @@
    },
    "tituloEmenta": "Altera a Constituição Federal para dispor sobre transparência remuneratória",
    "texto": {
-    "titulo": "Ajuste fiscal cria trava para gastos quando dívida pública crescer",
-    "abertura": "O ajuste fiscal cria um mecanismo para conter despesas quando a dívida pública crescer. O Senado aprovou a proposta em segundo turno, por 66 votos a 8, e ela segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta também cria a contribuição de intervenção no domínio econômico sobre serviços digitais de empresas de grande porte, o Fundo de Investimentos Estruturantes e o Conselho Federal de Governança Fiscal. Ela muda regras para precatórios de valor elevado, com conciliação prévia, e explicita critérios para benefícios da seguridade social. O Senado aprovou um calendário especial por 52 votos a 23, em 9 de dezembro. No dia 10, aprovou a Emenda nº 4 por 68 votos a 7 e, em segundo turno, a proposta por 66 a 8; a redação final foi aprovada de forma simbólica, sem registro de voto de cada parlamentar."
+    "titulo": "Ajuste fiscal: gastos públicos poderão ser contidos quando a dívida crescer",
+    "abertura": "Os gastos do governo poderão ser contidos quando a dívida pública crescer. O Senado aprovou a medida em segundo turno, e a decisão segue para a Câmara dos Deputados.",
+    "detalhes": "A decisão também cria o Conselho Federal de Governança Fiscal e uma contribuição sobre serviços digitais prestados por empresas de grande porte. Na primeira votação, o plenário aprovou a Emenda nº 4, um substitutivo, por 68 votos a 7. No segundo turno, o placar foi de 66 votos a 8. A redação final foi aprovada sem registro de votos individuais."
    },
    "glossario": [
     {
      "termo": "segundo turno",
-     "explicacao": "Nova votação obrigatória para mudar a Constituição.",
+     "explicacao": "Nova votação exigida para mudanças na Constituição, feita depois da primeira.",
      "fonte": "ia"
     },
     {
-     "termo": "precatórios",
-     "explicacao": "Dívidas que o governo paga após decisão final da Justiça.",
+     "termo": "Conselho Federal de Governança Fiscal",
+     "explicacao": "Órgão novo que acompanha as contas públicas do país.",
      "fonte": "ia"
     },
     {
-     "termo": "calendário especial",
-     "explicacao": "Pedido para votar a proposta com prazos mais curtos.",
-     "fonte": "ia"
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
     },
     {
@@ -128,17 +133,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Prejudicada",
      "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
      "fonte": "curado"
     }
    ],
-   "hash": "e0b7a90123595c19781eb54b278382b5"
+   "hash": "d60ce4e11c4eb4c92b22639bcff84677"
   },
   {
    "id": "camara:2119881",
@@ -598,14 +598,14 @@
    },
    "tituloEmenta": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no…",
    "texto": {
-    "titulo": "Empresas que compram resíduos para reciclagem ganham mais crédito de impostos",
-    "abertura": "Empresas que compram resíduos de coletores incentivados terão crédito presumido maior de impostos. O Senado aprovou a mudança por 61 votos a 8, e a matéria vai à sanção.",
-    "detalhes": "A mudança altera a Lei Complementar 214, de 2025. Ela eleva o crédito presumido nas compras de resíduos sólidos de coletores incentivados. Também cria o diferimento dos impostos no fornecimento de resíduos e nos serviços feitos por esses coletores. A votação foi nominal, com 61 votos sim, 8 não e nenhuma abstenção, e foi aprovada a Emenda nº 3, de redação."
+    "titulo": "Empresas que compram resíduos sólidos de coletores ganham mais crédito de impostos",
+    "abertura": "Empresas que compram resíduos sólidos de coletores incentivados terão mais crédito presumido de impostos. O Senado aprovou o texto, que segue para sanção.",
+    "detalhes": "O texto altera a Lei Complementar 214, de 2025, para elevar o crédito presumido nas compras de resíduos sólidos de coletores incentivados e instituir diferimento dos impostos na venda desses resíduos e de serviços prestados por eles. A medida também trata de receitas de Parcerias para o Desenvolvimento Produtivo no Sistema Único de Saúde, de recursos de fomento cultural e da Copa do Mundo Feminina FIFA 2027, e exclui incentivos à cultura e ao esporte da redução prevista na Lei Complementar 224, de 2025. A votação foi nominal, com 61 votos sim, 8 não e nenhuma abstenção, e a Emenda nº 3, de redação, foi aprovada. A redação final também foi aprovada, e a matéria segue para sanção."
    },
    "glossario": [
     {
      "termo": "crédito presumido",
-     "explicacao": "Desconto de imposto calculado por um valor fixado em lei. A empresa não precisa comprovar cada gasto.",
+     "explicacao": "Desconto no imposto que a lei calcula por um valor fixo ou percentual, sem depender da nota de cada compra.",
      "fonte": "ia"
     },
     {
@@ -614,23 +614,28 @@
      "fonte": "curado"
     },
     {
+     "termo": "Lei Complementar 214",
+     "explicacao": "Lei que criou o novo imposto sobre bens e serviços e a contribuição sobre bens e serviços.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "diferimento",
+     "explicacao": "Adiamento do pagamento do imposto para uma etapa posterior.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Lei complementar",
      "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
      "fonte": "curado"
     },
     {
-     "termo": "resíduos sólidos",
-     "explicacao": "Lixo e sobras de materiais que podem ser reaproveitados ou reciclados.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "diferimento",
-     "explicacao": "Adiamento do pagamento de imposto para um momento posterior.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -647,14 +652,9 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "28720c7b8aeb1ac418e1878fe7ab4662"
+   "hash": "ab00f95e86a1163a05e672a34849e26d"
   },
   {
    "id": "camara:2660024",
@@ -713,20 +713,20 @@
    ],
    "tituloEmenta": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens…",
    "texto": {
-    "titulo": "Compra de resíduos recicláveis ganha mais crédito de impostos",
-    "abertura": "A mudança aumenta o crédito presumido de IBS e CBS para quem compra resíduos sólidos de coletores incentivados. A Câmara dos Deputados aprovou a mudança por 361 votos a 105, e ela segue para o Senado Federal.",
-    "detalhes": "A mudança altera a Lei Complementar n° 214, de 16 de janeiro de 2025, e eleva o crédito presumido nas compras de resíduos sólidos de coletores incentivados. Também cria o diferimento do IBS e da CBS na venda de resíduos sólidos e nos serviços ligados a eles para empresas do regime regular. Na votação principal, o placar foi de 361 votos sim e 105 não, em votação nominal. As emendas de Plenário foram rejeitadas, e a redação final foi aprovada de forma simbólica. Agora, a mudança aguarda apreciação do Senado Federal."
+    "titulo": "Empresas que compram resíduos sólidos de coletores recebem mais crédito de impostos",
+    "abertura": "A Câmara aprovou aumento do crédito presumido para empresas que compram resíduos sólidos de coletores incentivados. O texto já foi enviado à sanção.",
+    "detalhes": "O texto altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que criou os impostos sobre bens e serviços. Ele também permite adiar o pagamento desses impostos na venda de resíduos sólidos e nos serviços prestados por eles a empresas do regime regular. A votação do texto principal foi nominal, com 361 votos sim e 105 não. Duas emendas de Plenário foram rejeitadas, com 102 votos sim e 326 não, e 115 sim e 161 não. A redação final foi aprovada por votação simbólica e segue para sanção."
    },
    "glossario": [
     {
      "termo": "crédito presumido",
-     "explicacao": "Desconto de imposto calculado por uma regra fixa, e não pelo valor exato pago em impostos.",
+     "explicacao": "Desconto fixo que a empresa usa para pagar menos imposto, calculado por regra definida em lei.",
      "fonte": "ia"
     },
     {
-     "termo": "coletores incentivados",
-     "explicacao": "Empresas que recolhem resíduos para reciclagem e recebem benefícios do governo.",
-     "fonte": "ia"
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
     },
     {
      "termo": "Lei complementar",
@@ -734,19 +734,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "diferimento",
-     "explicacao": "Adiamento do momento em que o imposto precisa ser pago.",
-     "fonte": "ia"
-    },
-    {
      "termo": "regime regular",
-     "explicacao": "Forma comum de pagar impostos, com regras gerais, em vez de regras especiais.",
+     "explicacao": "Forma comum de pagar impostos, sem as regras especiais de outros regimes.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
     },
     {
      "termo": "Emenda",
@@ -761,6 +751,11 @@
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -784,7 +779,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c69ce59f14f487e72fd362c0bf572f3d"
+   "hash": "1facaf702c5e2aa93d924ceb3837bd84"
   },
   {
    "id": "camara:2341099",
@@ -1819,24 +1814,24 @@
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais passam a pagar nova contribuição, a CIDE-Digital",
-    "abertura": "Empresas de grande porte da economia digital passam a pagar a CIDE-Digital, sobre atenção digital, intermediação e dados. A Câmara aprovou e, após emendas do Senado, virou a Lei Ordinária 15588/2026.",
-    "detalhes": "A lei cria a CIDE-Digital, cobrada de agentes econômicos de grande porte que prestam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados. O texto também trata de diferenças temporárias ligadas a perdas com créditos inadimplidos, previstas no art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. Na Câmara, o substitutivo passou por votação nominal: 361 sim, 122 não e 2 abstenções. Em 10 de dezembro, a Câmara aprovou seis emendas do Senado e rejeitou três; a Lei Ordinária 15588/2026 foi publicada no Diário Oficial da União em 16/12/2026, com retificação em 17/12/2026."
+    "titulo": "Grandes empresas digitais passam a pagar nova contribuição sobre seus serviços",
+    "abertura": "Empresas de grande porte da economia digital passam a pagar a Contribuição de Intervenção no Domínio Econômico. O Congresso aprovou o texto, e ele já virou norma.",
+    "detalhes": "A contribuição vale para quem oferece exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos, ou exploração econômica de dados. O texto também trata das diferenças temporárias ligadas a perdas com créditos inadimplidos, previstas na Lei 14.467, de 2022. Na Câmara, o substitutivo do relator foi aprovado por votação nominal, com 361 sim, 122 não e 2 abstenções. Emendas do Senado foram analisadas em 10 de dezembro, e a redação final foi aprovada."
    },
    "glossario": [
     {
-     "termo": "CIDE-Digital",
-     "explicacao": "Contribuição de Intervenção no Domínio Econômico aplicada à economia digital. É um tributo pago por empresas de grande porte.",
+     "termo": "Contribuição de Intervenção no Domínio Econômico",
+     "explicacao": "Tributo que o governo cobra para intervir em setores da economia. Quem paga é definido na lei.",
      "fonte": "ia"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
+     "termo": "atenção digital",
+     "explicacao": "Uso comercial do tempo e da atenção dos usuários em plataformas digitais.",
+     "fonte": "ia"
     },
     {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Valores que devedores deixam de pagar. Empresas podem registrar perdas com eles.",
+     "termo": "diferenças temporárias",
+     "explicacao": "Valores de impostos que são pagos em outro momento, por causa de perdas com dívidas que não foram pagas.",
      "fonte": "ia"
     },
     {
@@ -1845,18 +1840,28 @@
      "fonte": "curado"
     },
     {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Votação nominal",
      "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     },
     {
@@ -1868,14 +1873,9 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "ac60877e87cb7dd16f2341d8b4c05945"
+   "hash": "b45843da33cb0e85ff64fd32b7f0ef67"
   },
   {
    "id": "senado:176914",
@@ -1946,24 +1946,44 @@
    },
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas digitais poderão pagar nova contribuição federal sobre seus serviços",
-    "abertura": "Empresas digitais de grande porte passariam a pagar uma contribuição sobre a exploração da atenção digital, a intermediação digital de bens e a exploração de dados. O Senado decidiu, e a proposta segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta cria a CIDE-Digital, uma contribuição federal devida por agentes econômicos de grande porte da economia digital. Ela também trata das diferenças temporárias causadas por perdas com créditos inadimplidos, conforme o art. 6º da Lei nº 14.467, de 2022, e altera a legislação tributária. O Senado aprovou o texto em votação nominal, com 47 votos sim, 25 não e nenhuma abstenção, com as Emendas nºs 23 a 31 de redação e os destaques ressalvados. Depois, a proposta segue para a Câmara dos Deputados."
+    "titulo": "Grandes empresas digitais pagariam nova contribuição, a CIDE-Digital",
+    "abertura": "Grandes empresas da economia digital pagariam uma nova contribuição, a CIDE-Digital, sobre exploração da atenção digital, intermediação de bens e serviços e uso de dados. O Senado aprovou o texto por 47 votos a 25, e ele segue para a Câmara dos Deputados.",
+    "detalhes": "A medida criaria a CIDE-Digital, paga por empresas de grande porte da economia digital. O texto também trata de perdas com créditos não pagos, citando a Lei 14.467, de 2022, e altera regras de tributos como a CSLL e o Imposto Seletivo. Antes da votação principal, a urgência foi aprovada em votação simbólica, sem registro de cada voto. O texto principal teve 47 votos a favor e 25 contra, com emendas de redação; a redação final também foi aprovada. Agora o texto vai à Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "CIDE-Digital",
-     "explicacao": "Contribuição federal criada para empresas de grande porte da economia digital.",
+     "explicacao": "Contribuição criada para cobrar empresas digitais de grande porte.",
      "fonte": "ia"
     },
     {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Dívidas que os clientes deixaram de pagar.",
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido, paga pelas empresas sobre o lucro.",
      "fonte": "ia"
     },
     {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "termo": "Imposto Seletivo",
+     "explicacao": "Imposto extra sobre produtos como cigarro, bebida alcoólica e veículos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "emendas de redação",
+     "explicacao": "Mudanças só na forma do texto, sem mexer no conteúdo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -1982,22 +2002,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "6e000bce117bd9d9bcefba72b1d12ec4"
+   "hash": "dae0b889d49939f8a16126436be9e954"
   },
   {
    "id": "camara:2562481",
@@ -2366,9 +2376,9 @@
    },
    "tituloEmenta": "Dispõe sobre a interoperabilidade de dados em saúde no âmbito do Sistema Único de Saúde (SUS), da Rede…",
    "texto": {
-    "titulo": "Dados de saúde dos pacientes passam a circular entre serviços do SUS",
-    "abertura": "Hospitais, postos e laboratórios do SUS passam a trocar dados de saúde entre si, pelo mesmo sistema. O Senado aprovou o texto da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "A proposta trata da interoperabilidade de dados em saúde no Sistema Único de Saúde. Ela também cita a Rede Nacional de Dados em Saúde e as Plataformas SUS Digital. Os senadores pediram urgência por requerimento, aprovado de forma simbólica, sem registro de voto de cada parlamentar. Depois, o substitutivo da Câmara foi aprovado também de forma simbólica. O próximo passo é a sanção."
+    "titulo": "Sistemas do SUS passam a trocar dados de saúde; venda é proibida",
+    "abertura": "Sistemas do SUS passam a trocar dados de saúde entre si. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "A lei trata da interoperabilidade de dados em saúde no SUS, na Rede Nacional de Dados em Saúde e nas plataformas SUS Digital. Ela define regras de acesso e sigilo, proíbe a comercialização de dados pessoais e dá à Autoridade Nacional de Proteção de Dados (ANPD) o papel de fiscalização. O Senado aprovou antes um requerimento de urgência e depois o substitutivo da Câmara dos Deputados, ambos por votação simbólica, sem placar. A matéria agora vai à sanção."
    },
    "glossario": [
     {
@@ -2377,19 +2387,19 @@
      "fonte": "curado"
     },
     {
-     "termo": "interoperabilidade de dados",
+     "termo": "interoperabilidade",
      "explicacao": "Capacidade de sistemas diferentes trocarem informações entre si.",
      "fonte": "ia"
     },
     {
      "termo": "Rede Nacional de Dados em Saúde",
-     "explicacao": "Rede federal que reúne dados de saúde para uso entre serviços públicos.",
+     "explicacao": "Base nacional que reúne dados de saúde para uso no sistema público.",
      "fonte": "ia"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
+     "termo": "Autoridade Nacional de Proteção de Dados (ANPD)",
+     "explicacao": "Órgão federal que cuida de fiscalizar o uso de dados pessoais.",
+     "fonte": "ia"
     },
     {
      "termo": "Requerimento",
@@ -2397,12 +2407,22 @@
      "fonte": "curado"
     },
     {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     }
    ],
-   "hash": "6d969edcc621d546d8d33e4e996fed3a"
+   "hash": "cfbdb32cd9ecabc8895a9955cfada339"
   },
   {
    "id": "senado:177004",
@@ -2453,19 +2473,24 @@
    },
    "tituloEmenta": "Institui a Política Nacional de Bioeconomia",
    "texto": {
-    "titulo": "Brasil passa a ter Política Nacional de Bioeconomia",
-    "abertura": "O Brasil passa a ter uma Política Nacional de Bioeconomia. O Senado aprovou a matéria por 53 votos a 0 e ela vai à sanção.",
-    "detalhes": "A lei também altera a Lei de Licitações e Contratos Administrativos (Lei nº 14.133, de 1º de abril de 2021), além de outras leis citadas na ementa. Antes da votação final, os senadores aprovaram um pedido de urgência por votação simbólica, sem registro do voto de cada um. Na votação final, a votação foi nominal: 53 sim, 0 não e 0 abstenções. Agora, a matéria segue para sanção."
+    "titulo": "Brasil ganha Política Nacional de Bioeconomia e muda regras de compras públicas",
+    "abertura": "O país passa a ter uma Política Nacional de Bioeconomia, com objetivos, diretrizes e instrumentos próprios. O Senado aprovou a matéria por 53 votos a zero, e ela vai à sanção.",
+    "detalhes": "O texto altera a Lei de Licitações e Contratos Administrativos para incluir critérios de preferência por bens e serviços da bioeconomia. Também mexe nos fundos constitucionais de financiamento do Norte, do Nordeste e do Centro-Oeste, além dos planos regionais da Sudam, Sudene e Sudeco. Na votação, o pedido de urgência foi aprovado de forma simbólica. Depois, o projeto foi aprovado em votação nominal, com 53 votos sim, nenhum não e nenhuma abstenção."
    },
    "glossario": [
+    {
+     "termo": "bioeconomia",
+     "explicacao": "Uso de recursos da natureza, como plantas e animais, para produzir bens e serviços de forma sustentável.",
+     "fonte": "ia"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "Lei de Licitações e Contratos Administrativos",
-     "explicacao": "É a lei que define como o governo compra produtos e serviços e contrata empresas.",
+     "termo": "fundos constitucionais de financiamento",
+     "explicacao": "Fundos federais que emprestam dinheiro a empresas e produtores das regiões Norte, Nordeste e Centro-Oeste.",
      "fonte": "ia"
     },
     {
@@ -2474,8 +2499,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
@@ -2484,7 +2509,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9f3426f3c85ea9f7e057b061778a6352"
+   "hash": "06e599875dc578f726dccabd684c94ad"
   },
   {
    "id": "camara:2138680",
@@ -2871,39 +2896,14 @@
    ],
    "tituloEmenta": "Cria e regulamenta a profissão de Brigadista Florestal",
    "texto": {
-    "titulo": "Brigadista florestal vira profissão regulamentada, com regras para combate a incêndios",
-    "abertura": "Quem combate incêndios em florestas passará a ter a profissão de brigadista florestal regulada em lei. A Câmara dos Deputados aprovou o texto, que segue agora para o Senado Federal.",
-    "detalhes": "O texto cria a profissão e define regras para quem atua como brigadista florestal. A votação foi simbólica, sem registro de voto de cada deputado. Uma emenda de Plenário foi rejeitada, e a redação final foi aprovada. Os destaques ficaram de fora desta aprovação e o texto segue para o Senado."
+    "titulo": "Brigadistas florestais passam a ter profissão própria para combater incêndios",
+    "abertura": "Brigadistas florestais passariam a ter profissão reconhecida em lei, com regras para o combate a incêndios em florestas. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado Federal.",
+    "detalhes": "O texto cria a profissão e define as regras para quem trabalha no combate a incêndios florestais. A votação foi simbólica, sem registro do voto de cada deputado: o substitutivo do relator da Comissão de Trabalho foi aprovado, e uma emenda de Plenário foi rejeitada. A aprovação ressalvou os destaques, e a redação final foi assinada pelo relator, deputado Airton Faleiro (PT-PA)."
    },
    "glossario": [
     {
-     "termo": "brigadista florestal",
-     "explicacao": "Pessoa que trabalha para prevenir e combater incêndios em florestas e áreas de mata.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "emenda de Plenário",
-     "explicacao": "Sugestão de mudança apresentada no plenário, onde todos os deputados votam o texto.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     },
     {
@@ -2920,9 +2920,24 @@
      "termo": "Plenário",
      "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
     }
    ],
-   "hash": "5e7c87a90c670101fed414ca6b950cd1"
+   "hash": "dc5dc1a9dd02b27ca4789fa1cdd51439"
   },
   {
    "id": "camara:2485273",
@@ -3509,29 +3524,19 @@
    ],
    "tituloEmenta": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação…",
    "texto": {
-    "titulo": "Registro de imóveis ganha regras para funcionar no meio digital",
-    "abertura": "Registros de direitos sobre imóveis passam a ter regras para o meio digital. A Câmara dos Deputados aprovou um substitutivo do relator da CCJ, e a proposta ainda aguarda publicação e deliberação.",
-    "detalhes": "A proposta altera a Lei dos Registros Públicos, de 1973, para tratar do registro digital de direitos sobre imóveis no Sistema de Registro Eletrônico de Imóveis (SREI). Na votação, os deputados rejeitaram quatro requerimentos e aprovaram o substitutivo em votação simbólica, sem registro de voto de cada parlamentar. Também rejeitaram as emendas de Plenário, a Emenda nº 1 e mantiveram o texto, com os destaques ressalvados. O próximo passo é a publicação e a deliberação final."
+    "titulo": "Registro de imóveis ganha regras para representação digital de direitos",
+    "abertura": "Muda as regras do registro de imóveis para permitir a representação digital de direitos sobre imóveis. O Plenário da Câmara dos Deputados aprovou um substitutivo, em votação simbólica, e manteve o texto.",
+    "detalhes": "A mudança altera a Lei nº 6.015, de 1973, conhecida como Lei dos Registros Públicos. Ela trata do registro digital de direitos no Sistema de Registro Eletrônico de Imóveis, com efeitos sobre a matrícula e a averbação. Os deputados rejeitaram os requerimentos apresentados, as emendas de plenário e a Emenda nº 1. A situação atual aparece como aguardando deliberação, com parecer e emendas publicados em 17/12/2026."
    },
    "glossario": [
     {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Sistema de Registro Eletrônico de Imóveis",
-     "explicacao": "Sistema que permite registrar e consultar direitos sobre imóveis pela internet.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     },
     {
@@ -3540,27 +3545,52 @@
      "fonte": "curado"
     },
     {
+     "termo": "Sistema de Registro Eletrônico de Imóveis",
+     "explicacao": "Plataforma digital onde os cartórios de imóveis registram e consultam direitos sobre casas, terrenos e outros bens.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "matrícula",
+     "explicacao": "Ficha oficial de cada imóvel no cartório, com a história de seus donos e direitos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "averbação",
+     "explicacao": "Anotação feita na matrícula de um imóvel para registrar uma mudança posterior, como uma alteração de dados ou de direitos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     },
     {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
     }
    ],
-   "hash": "2e92926e65ff412f7019f72a318c5af2"
+   "hash": "e61a875f065a8ecc42cb18a244a3b23b"
   },
   {
    "id": "camara:2652176",
@@ -4483,24 +4513,19 @@
    },
    "tituloEmenta": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade…",
    "texto": {
-    "titulo": "País ganha política nacional para reduzir resíduos e reaproveitar materiais",
-    "abertura": "A proposta cria a Política Nacional de Economia Circular, com regras para reduzir resíduos, reaproveitar materiais e estimular produção e consumo sustentáveis. O Senado aprovou o texto vindo da Câmara dos Deputados, e o caso segue para sanção do presidente.",
-    "detalhes": "O texto também trata da responsabilidade de empresas na gestão, com mecanismos de estímulo e instrumentos para esse fim. Ele prevê fomento e cooperação entre universidades, centros de pesquisa e setor produtivo, e altera a lei da CIDE para destinar recursos a programa nacional. A votação foi simbólica, sem registro de voto de cada senador: primeiro o pedido de urgência, depois o substitutivo da Câmara na forma do relator e, por fim, a redação final. A matéria vai à sanção."
+    "titulo": "Política Nacional de Economia Circular deve reduzir resíduos e estimular reciclagem",
+    "abertura": "Cria uma política nacional para reduzir resíduos, reciclar mais e estimular o consumo sustentável. O Senado aprovou o texto, que agora segue para sanção.",
+    "detalhes": "O texto cria a Política Nacional de Economia Circular e altera leis federais, entre elas as que tratam da CIDE e das sociedades anônimas. A votação foi simbólica, sem registro de voto de cada senador: primeiro, um pedido de urgência; depois, a aprovação do substitutivo da Câmara dos Deputados, na forma proposta pelo relator; por fim, a redação final. Como a matéria foi aprovada, o próximo passo é a sanção."
    },
    "glossario": [
-    {
-     "termo": "Economia Circular",
-     "explicacao": "Modelo em que produtos e materiais são usados de novo, em vez de virar lixo logo após o consumo.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "CIDE",
-     "explicacao": "Contribuição cobrada sobre algumas atividades econômicas, com destino definido por lei.",
+     "termo": "economia circular",
+     "explicacao": "Modelo em que produtos e materiais são reaproveitados, reciclados ou reutilizados, para gerar menos lixo.",
      "fonte": "ia"
     },
     {
@@ -4534,7 +4559,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0a9f711fa9dac1a401eed33959f77e04"
+   "hash": "05baa062b65f22bef88b8c480ada14b8"
   },
   {
    "id": "senado:174161",
@@ -5692,29 +5717,29 @@
    ],
    "tituloEmenta": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil",
    "texto": {
-    "titulo": "Setembro passa a ter campanha sobre câncer infantojuvenil",
-    "abertura": "A Câmara decidiu criar a campanha Setembro Dourado para informar a população sobre o câncer infantojuvenil. Os deputados aprovaram o texto de forma simbólica, e ele segue para o próximo passo de tramitação.",
-    "detalhes": "O texto cria a campanha Setembro Dourado, com o objetivo de conscientizar a população sobre o câncer infantojuvenil. Os deputados aprovaram uma subemenda substitutiva, adotada pela relatora da Comissão de Saúde, sem registro de voto de cada parlamentar. Depois, aprovaram a redação final, também de forma simbólica. A proposta segue agora para o próximo passo de tramitação."
+    "titulo": "Campanha Setembro Dourado é criada para alertar sobre câncer infantil",
+    "abertura": "Fica criada a campanha Setembro Dourado, que busca conscientizar a população sobre o câncer infantojuvenil. A Câmara dos Deputados aprovou a proposta em votação simbólica, sem registro de voto de cada deputado, e agora ela segue para o Senado Federal.",
+    "detalhes": "A campanha tem caráter educativo e o mês de setembro faz parte do seu nome. Foram duas votações simbólicas, sem placar: a primeira aprovou uma subemenda substitutiva da Comissão de Saúde, e a segunda aprovou a redação final, assinada pela relatora, deputada Laura Carneiro. A proposta aguarda agora a análise do Senado Federal."
    },
    "glossario": [
     {
-     "termo": "câncer infantojuvenil",
-     "explicacao": "Doença que atinge crianças e adolescentes.",
-     "fonte": "ia"
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "subemenda substitutiva",
-     "explicacao": "Texto novo que troca o conteúdo da proposta original por outro.",
+     "explicacao": "Texto novo que troca o conteúdo de uma proposta, feito como alteração de uma emenda.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -5728,7 +5753,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7e0679901e1e9d70a81bba014c974332"
+   "hash": "8b9dcf65c84faeaa5d1981286305e424"
   },
   {
    "id": "camara:2626137",
@@ -6003,29 +6028,29 @@
    },
    "tituloEmenta": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro",
    "texto": {
-    "titulo": "Empresas que processam pagamentos e operações financeiras passam a ter novas regras",
-    "abertura": "Essas empresas passam a seguir regras específicas no Sistema de Pagamentos Brasileiro, como controle de riscos e plano de recuperação. O Senado aprovou o texto, que segue para sanção.",
-    "detalhes": "O texto trata das instituições que operam infraestruturas do mercado financeiro dentro do Sistema de Pagamentos Brasileiro. Ele também altera o Decreto-Lei nº 73 e as Leis nºs 6.385 e 11.101, e revoga a Lei nº 10.214. A votação foi simbólica, sem registro do voto de cada senador. Depois da aprovação, a matéria vai à sanção."
+    "titulo": "Empresas de pagamentos e mercado financeiro ganham novas regras",
+    "abertura": "Empresas que operam a infraestrutura de pagamentos e do mercado financeiro passam a seguir novas regras. O Senado aprovou a proposta, que agora vai à sanção do presidente da República.",
+    "detalhes": "A lei organiza quem opera a infraestrutura do mercado financeiro no Sistema de Pagamentos Brasileiro e altera o Decreto-Lei nº 73, de 1966, e as Leis nºs 6.385, de 1976, 11.101, de 2005, e 12.865, de 2013. Ela revoga a Lei nº 10.214, de 2001, e trechos das Leis nºs 4.595, de 1964, 12.810, de 2013, 13.506, de 2017, e 13.986, de 2020. A votação foi simbólica, sem registro do voto de cada senador. Depois da aprovação das emendas e da redação final, a matéria vai à sanção."
    },
    "glossario": [
-    {
-     "termo": "Sistema de Pagamentos Brasileiro",
-     "explicacao": "Conjunto de regras e sistemas que processam pagamentos e transferências entre bancos e outras instituições financeiras.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "plano de recuperação",
-     "explicacao": "Plano preparado por uma empresa para voltar a ficar saudável após dificuldades financeiras graves.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
+     "termo": "Sistema de Pagamentos Brasileiro",
+     "explicacao": "Conjunto de regras e sistemas que permitem transferir dinheiro entre bancos e empresas do país.",
+     "fonte": "ia"
+    },
+    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -6042,14 +6067,9 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "7c6b250ec4f9af47908126af5a1fc022"
+   "hash": "a76888c863c62c1587a4f2224f4c6c2d"
   },
   {
    "id": "senado:169660",
@@ -6349,24 +6369,29 @@
    },
    "tituloEmenta": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira",
    "texto": {
-    "titulo": "Compras do governo passam a preferir produtos fabricados no Brasil",
-    "abertura": "Empresas que vendem ao governo poderão ter margem de preferência para bens e serviços fabricados no Brasil. O Senado aprovou o texto, que agora vai à sanção do presidente da República.",
-    "detalhes": "O texto altera a Lei de Licitações (Lei nº 14.133, de 2021), a lei de concessões e a lei das parcerias público-privadas (PPP). Em editais e contratos, pode exigir bens e serviços de fabricação nacional e de empresas brasileiras de capital nacional, com margem de preferência. A votação foi simbólica, sem registro do voto de cada senador, com as Emendas nºs 1 e 4 a 12, de redação. Depois da aprovação, a matéria vai à sanção."
+    "titulo": "Compras e parcerias do governo poderão exigir produtos fabricados no Brasil",
+    "abertura": "Órgãos públicos poderão exigir bens e serviços fabricados no país em licitações e parcerias com empresas privadas, segundo o texto aprovado. O Senado aprovou a medida, que agora segue para sanção.",
+    "detalhes": "A lei trata de política industrial, tecnologia, inovação e comércio exterior e altera a Lei de Licitações (nº 14.133, de 2021), as regras de concessões (Lei nº 8.987, de 1995) e de parcerias público-privadas (Lei nº 11.079, de 2004). Também altera a Lei nº 15.122, de 2025, e revoga um dispositivo da Lei nº 14.195, de 2021. A votação foi simbólica, sem registro do voto de cada senador, com as Emendas nºs 1 e 4 a 12 e ajustes do relator; depois, a redação final foi aprovada. O texto segue para sanção."
    },
    "glossario": [
-    {
-     "termo": "margem de preferência",
-     "explicacao": "Vantagem de preço dada a produtos nacionais em compras do governo.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "parcerias público-privadas (PPP)",
-     "explicacao": "Contratos em que o governo e empresas privadas dividem a execução de obras ou serviços públicos.",
+     "termo": "política industrial",
+     "explicacao": "Conjunto de ações do governo para estimular a produção da indústria.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "comércio exterior",
+     "explicacao": "Compra e venda de produtos e serviços com outros países.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "parcerias público-privadas",
+     "explicacao": "Contratos em que uma empresa privada faz obras ou serviços públicos e recebe pagamento do governo ao longo do tempo.",
      "fonte": "ia"
     },
     {
@@ -6380,6 +6405,11 @@
      "fonte": "curado"
     },
     {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Plenário",
      "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
      "fonte": "curado"
@@ -6388,14 +6418,9 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "b60dae2da51ec417baf557205f99d782"
+   "hash": "1f6312da2145e550080afc0d462ca116"
   },
   {
    "id": "senado:176660",
@@ -6606,9 +6631,9 @@
    },
    "tituloEmenta": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de…",
    "texto": {
-    "titulo": "Copa Feminina de 2027 terá regras especiais de impostos e alfândega",
-    "abertura": "A Copa do Mundo Feminina de 2027, no Brasil, terá regras próprias de impostos e de alfândega. O Senado aprovou o texto, que segue para sanção do presidente.",
-    "detalhes": "A proposta trata de medidas tributárias e aduaneiras para a Copa do Mundo Feminina da FIFA 2027 no Brasil. Antes da votação final, o Senado aprovou um requerimento de urgência, também por votação simbólica. Na votação simbólica não há registro do voto de cada senador. A matéria segue agora para sanção."
+    "titulo": "Copa Feminina de 2027 terá isenção de impostos e regras de importação",
+    "abertura": "Impostos ligados à Copa passam a ser isentos ou suspensos, e as regras de importação mudam para o evento. O Senado aprovou a medida, que agora vai à sanção.",
+    "detalhes": "A medida trata de isenção fiscal e de regime aduaneiro para a Copa do Mundo Feminina da FIFA de 2027, no Brasil. Os benefícios alcançam a FIFA, empresas subsidiárias, confederações, associações, prestadores de serviço contratados e pessoas físicas. Também há desoneração tributária para a importação de bens e mercadorias. A votação foi simbólica, sem registro de voto de cada parlamentar, depois de o Senado aprovar a urgência."
    },
    "glossario": [
     {
@@ -6617,14 +6642,19 @@
      "fonte": "curado"
     },
     {
-     "termo": "aduaneiras",
-     "explicacao": "Relativas à alfândega, ou seja, à entrada e à saída de mercadorias do país.",
+     "termo": "isenção fiscal",
+     "explicacao": "Situação em que o governo deixa de cobrar um imposto de alguém.",
      "fonte": "ia"
     },
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
+     "termo": "regime aduaneiro",
+     "explicacao": "Conjunto de regras para trazer mercadorias do exterior para o Brasil.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "desoneração tributária",
+     "explicacao": "Redução ou retirada de impostos sobre algo.",
+     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -6632,12 +6662,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     }
    ],
-   "hash": "8778794dc1c2d4752bbde7153d801b57"
+   "hash": "1654db9de6fdc03bcb358a3796074529"
   },
   {
    "id": "camara:2153731",
@@ -8112,11 +8142,16 @@
    },
    "tituloEmenta": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da…",
    "texto": {
-    "titulo": "Senado define regras da sua Advocacia, que defende a Casa na Justiça",
-    "abertura": "O Plenário do Senado aprovou a medida, que confirma atos já praticados e organiza a Advocacia da Casa. Ela segue para promulgação.",
-    "detalhes": "A medida ratifica atos do Senado previstos no inciso XIII do artigo 52 da Constituição. Ela também trata de quadro de pessoal, cargos, remuneração, saúde suplementar e licitação. A votação foi simbólica, sem registro de voto de cada senador, e antes houve aprovação de pedido de urgência e da redação final. Depois, a matéria vai à promulgação."
+    "titulo": "Senado define regras da própria Advocacia e ratifica atos já praticados",
+    "abertura": "Define como funciona a Advocacia do Senado, que cuida da representação judicial e da consultoria jurídica da Casa. O Plenário do Senado aprovou a matéria e ela vai à promulgação.",
+    "detalhes": "A decisão ratifica atos já praticados pelo Senado com base no inciso XIII do artigo 52 da Constituição. Ela também trata da competência, da composição e do funcionamento da Advocacia, além de quadro de pessoal, cargos públicos e remuneração. A urgência foi aprovada por requerimento, e o projeto foi aprovado por votação simbólica, sem registro de voto de cada senador. A redação final também foi aprovada, e a matéria segue para promulgação."
    },
    "glossario": [
+    {
+     "termo": "Advocacia do Senado",
+     "explicacao": "Órgão que faz a defesa judicial e as consultas jurídicas do Senado.",
+     "fonte": "ia"
+    },
     {
      "termo": "Plenário",
      "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
@@ -8128,23 +8163,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "ratifica",
-     "explicacao": "Confirma atos que já foram feitos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "saúde suplementar",
-     "explicacao": "Planos de saúde privados oferecidos como benefício a servidores.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -8153,12 +8173,22 @@
      "fonte": "curado"
     },
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "b7a23775fda79e68b9136f59555e417c"
+   "hash": "9c9121114a7ba599893af0a32863ed08"
   }
  ],
  "stf": [],
