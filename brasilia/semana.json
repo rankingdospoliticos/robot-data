@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-17T08:43:17.795Z",
+ "geradoEm": "2026-12-17T16:48:33.163Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -1270,29 +1270,34 @@
    ],
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
-    "titulo": "Pessoas com dívidas atrasadas poderão renegociar pelo Desenrola Brasil 3.0",
-    "abertura": "Pessoas com dívidas atrasadas poderão renegociar pelo Desenrola Brasil 3.0, criado por medida provisória. A Câmara aprovou a medida por 365 votos a 105, e ela segue para sanção.",
-    "detalhes": "A medida altera a Lei nº 14.690, de 3 de outubro de 2023, e cria a modalidade emergencial de renegociação de dívidas de pessoas físicas. Ela também altera a Medida Provisória nº 1.373, de 29 de junho de 2026, e dá novo prazo ao Desenrola Adimplentes, programa para quem paga as contas em dia. A votação foi nominal, com 365 sim, 105 não e 1 abstenção. Foram rejeitadas emendas, e o texto segue para sanção."
+    "titulo": "Pessoas com dívidas atrasadas podem renegociar com o Desenrola Brasil 3.0",
+    "abertura": "Pessoas físicas com dívidas atrasadas podem renegociar pelo Desenrola Brasil 3.0, nova modalidade criada pela medida. A Câmara dos Deputados aprovou a medida, que agora segue para a sanção do presidente.",
+    "detalhes": "A medida altera a Lei nº 14.690, de 2023, para criar a renegociação para pessoas inadimplentes. Ela também dá novo prazo ao Desenrola Adimplentes, previsto na medida provisória nº 1.373, de 2026. Na Câmara, a votação foi nominal: 365 sim, 105 não e 1 abstenção. Emendas foram rejeitadas e a redação final foi aprovada; agora a situação é aguardando remessa à sanção."
    },
    "glossario": [
-    {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
-     "fonte": "curado"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "Desenrola Adimplentes",
-     "explicacao": "Programa para pessoas que estão com as contas em dia. Ele recebe um novo prazo.",
+     "termo": "inadimplentes",
+     "explicacao": "Pessoas que não pagaram uma dívida no prazo.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -1334,14 +1339,9 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "e8ed289cfe1e8d091eb5a7fa4c2093c0"
+   "hash": "ee011f0465d3a794312c3ceb568f0861"
   },
   {
    "id": "camara:749470",
@@ -1819,30 +1819,15 @@
    ],
    "tituloEmenta": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital…",
    "texto": {
-    "titulo": "Grandes empresas da economia digital passam a pagar nova contribuição",
-    "abertura": "Empresas de grande porte da economia digital passam a pagar uma nova contribuição, a CIDE-Digital. A Câmara aprovou a medida por 361 votos a 122, e ela virou a Lei Ordinária 15588/2026.",
-    "detalhes": "A lei cria a CIDE-Digital, cobrada de empresas de grande porte que exploram atenção digital, intermediam bens ou serviços ou exploram dados, com base no art. 149, caput e § 5º, da Constituição Federal. Também trata das diferenças temporárias ligadas a perdas com créditos inadimplidos, prevista no art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. No dia 9 de dezembro de 2026, o texto foi aprovado por votação nominal, com 361 sim, 122 não e 2 abstenções; no dia 10, a Câmara aceitou seis emendas do Senado e rejeitou três. A redação final foi aprovada e a lei foi publicada no Diário Oficial da União em 16/12/2026."
+    "titulo": "Grandes empresas digitais passam a pagar nova contribuição, a CIDE-Digital",
+    "abertura": "Empresas de grande porte da economia digital passam a pagar a CIDE-Digital, sobre atenção digital, intermediação e dados. A Câmara aprovou e, após emendas do Senado, virou a Lei Ordinária 15588/2026.",
+    "detalhes": "A lei cria a CIDE-Digital, cobrada de agentes econômicos de grande porte que prestam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados. O texto também trata de diferenças temporárias ligadas a perdas com créditos inadimplidos, previstas no art. 6º da Lei nº 14.467, de 16 de novembro de 2022, e altera a legislação tributária. Na Câmara, o substitutivo passou por votação nominal: 361 sim, 122 não e 2 abstenções. Em 10 de dezembro, a Câmara aprovou seis emendas do Senado e rejeitou três; a Lei Ordinária 15588/2026 foi publicada no Diário Oficial da União em 16/12/2026, com retificação em 17/12/2026."
    },
    "glossario": [
     {
      "termo": "CIDE-Digital",
-     "explicacao": "Contribuição criada para cobrar de grandes empresas digitais. É um tipo de tributo.",
+     "explicacao": "Contribuição de Intervenção no Domínio Econômico aplicada à economia digital. É um tributo pago por empresas de grande porte.",
      "fonte": "ia"
-    },
-    {
-     "termo": "diferenças temporárias",
-     "explicacao": "Valores que pesam nos impostos em anos diferentes, por causa de perdas contábeis.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "créditos inadimplidos",
-     "explicacao": "Dinheiro que clientes deviam e não pagaram.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
     },
     {
      "termo": "Emenda",
@@ -1850,13 +1835,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
+     "termo": "créditos inadimplidos",
+     "explicacao": "Valores que devedores deixam de pagar. Empresas podem registrar perdas com eles.",
+     "fonte": "ia"
     },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
@@ -1878,9 +1868,14 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "c89494aeed34a449c4aad060488d1b6a"
+   "hash": "ac60877e87cb7dd16f2341d8b4c05945"
   },
   {
    "id": "senado:176914",
@@ -2253,7 +2248,7 @@
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d8b27a9f-8d35-40cd-be64-d60c5730b945",
    "resultado": "aprovado",
    "resultadoTexto": "Aprovado o projeto de lei de conversão, ficam prejudicadas a medida provisória e as demais emendas apresentadas, ressalvado o destaque.",
-   "destino": null,
+   "destino": "Destino: à Câmara dos Deputados.",
    "placar": null,
    "etapas": [
     {
@@ -2278,25 +2273,25 @@
    },
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
-    "titulo": "Pessoas com dívidas em atraso ganham nova renegociação pelo Desenrola Brasil 3.0",
-    "abertura": "Pessoas físicas e microempreendedores individuais inadimplentes poderão renegociar suas dívidas no Desenrola Brasil 3.0. O Senado aprovou a mudança, e o texto segue no processo legislativo.",
-    "detalhes": "A medida provisória virou um projeto de lei de conversão, que altera a Lei nº 14.690, de 2023. O texto também aumenta as multas para aumento de preço sem justa causa de combustíveis, aprimora o Minha Casa, Minha Vida e prorroga por cinco anos o prazo do Auxílio Gás do Povo. A votação foi simbólica, sem registro do voto de cada senador. Os trechos destacados foram rejeitados, e a redação final foi aprovada."
+    "titulo": "Desenrola Brasil 3.0 permite renegociar dívidas de pessoas físicas e microempreendedores inadimplentes",
+    "abertura": "Pessoas físicas e microempreendedores individuais com dívidas em atraso poderão renegociar essas dívidas pelo Desenrola Brasil 3.0. O Senado aprovou a medida, que segue para a Câmara dos Deputados.",
+    "detalhes": "A medida altera a Lei 14.690 e a Medida Provisória 1.373 e prevê medidas de promoção do crédito responsável. Ela também aumenta as multas para alta de preço sem justa causa na venda de combustíveis, amplia prazos de dívidas do FCVS e prorroga por cinco anos o Auxílio Gás do Povo. Os benefícios do INSS ficam fora da portabilidade automática de salários. A votação foi simbólica, sem registro de voto de cada senador, e os trechos destacados foram rejeitados."
    },
    "glossario": [
-    {
-     "termo": "inadimplentes",
-     "explicacao": "Pessoas ou empresas que estão com contas atrasadas.",
-     "fonte": "ia"
-    },
     {
      "termo": "Medida provisória",
      "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei de conversão",
-     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
-     "fonte": "curado"
+     "termo": "FCVS",
+     "explicacao": "Fundo ligado a dívidas de financiamentos habitacionais.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "portabilidade automática de salários",
+     "explicacao": "Regra que leva o salário automaticamente para outro banco.",
+     "fonte": "ia"
     },
     {
      "termo": "Destaque",
@@ -2304,13 +2299,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "termo": "Projeto de lei de conversão",
+     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
      "fonte": "curado"
     },
     {
@@ -2324,12 +2314,22 @@
      "fonte": "curado"
     },
     {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "62437a761c211daa67139fbb3cb34809"
+   "hash": "39b04fa5f8aeeb6413edab4dc048d87c"
   },
   {
    "id": "senado:176994",
@@ -3509,9 +3509,9 @@
    ],
    "tituloEmenta": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação…",
    "texto": {
-    "titulo": "Direitos sobre imóveis poderão ter registro digital no sistema eletrônico de imóveis",
-    "abertura": "Os direitos sobre imóveis poderão ser registrados em formato digital no sistema eletrônico de registro de imóveis. Os deputados aprovaram um substitutivo, mas a votação ainda não terminou.",
-    "detalhes": "A proposta altera a Lei dos Registros Públicos, de 1973. O plenário aprovou um substitutivo do relator da Comissão de Constituição e Justiça, por votação simbólica, sem registro do voto de cada deputado. As emendas de plenário e a Emenda nº 1 foram rejeitadas, e o texto foi mantido. Os destaques ainda não foram votados, e a votação ficou adiada porque a sessão terminou."
+    "titulo": "Registro de imóveis ganha regras para funcionar no meio digital",
+    "abertura": "Registros de direitos sobre imóveis passam a ter regras para o meio digital. A Câmara dos Deputados aprovou um substitutivo do relator da CCJ, e a proposta ainda aguarda publicação e deliberação.",
+    "detalhes": "A proposta altera a Lei dos Registros Públicos, de 1973, para tratar do registro digital de direitos sobre imóveis no Sistema de Registro Eletrônico de Imóveis (SREI). Na votação, os deputados rejeitaram quatro requerimentos e aprovaram o substitutivo em votação simbólica, sem registro de voto de cada parlamentar. Também rejeitaram as emendas de Plenário, a Emenda nº 1 e mantiveram o texto, com os destaques ressalvados. O próximo passo é a publicação e a deliberação final."
    },
    "glossario": [
     {
@@ -3520,18 +3520,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "Lei dos Registros Públicos",
-     "explicacao": "Lei de 1973 que organiza o registro de imóveis, pessoas e documentos em cartórios.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Sistema de Registro Eletrônico de Imóveis",
+     "explicacao": "Sistema que permite registrar e consultar direitos sobre imóveis pela internet.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     },
     {
@@ -3545,6 +3545,11 @@
      "fonte": "curado"
     },
     {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Destaque",
      "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
      "fonte": "curado"
@@ -3553,14 +3558,9 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
     }
    ],
-   "hash": "4a166369aeef2a7a7d93431c97ba0e08"
+   "hash": "2e92926e65ff412f7019f72a318c5af2"
   },
   {
    "id": "camara:2652176",
@@ -3766,20 +3766,20 @@
    ],
    "tituloEmenta": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da…",
    "texto": {
-    "titulo": "Servidores da Defensoria Pública da União recebem reajuste salarial",
-    "abertura": "Servidores da Defensoria Pública da União terão aumento na remuneração e a Câmara aprovou a mudança. A proposta ainda precisa ser analisada pelo Senado Federal.",
-    "detalhes": "O texto altera regras da Lei nº 14.377, de 2022, que trata da remuneração desses servidores. A proposta também cria cargos em comissão no quadro de pessoal da Defensoria. A Câmara aprovou primeiro a urgência, por unanimidade, e depois o texto, em votação simbólica, sem registro de voto de cada parlamentar. Depois, foi aprovada a Redação Final, assinada pelo relator, Deputado Defensor Stélio Dener. O próximo passo é o Senado Federal."
+    "titulo": "Servidores da Defensoria Pública da União têm reajuste salarial pendente no Senado",
+    "abertura": "Servidores da Defensoria Pública da União terão reajuste salarial, e o texto também cria cargos em comissão. A Câmara aprovou a medida, que agora segue para o Senado.",
+    "detalhes": "A mudança altera regras de salário do Plano de Carreiras e Cargos da Defensoria Pública da União, previsto na Lei nº 14.377, de 2022. Antes, a Câmara aprovou um requerimento de urgência por unanimidade. Depois, aprovou a proposta por votação simbólica, sem registro de voto de cada deputado. A redação final também foi aprovada por votação simbólica, com assinatura do relator, Dep. Defensor Stélio Dener (UNIÃO-RR)."
    },
    "glossario": [
     {
      "termo": "cargos em comissão",
-     "explicacao": "São cargos de confiança, ocupados sem concurso público.",
+     "explicacao": "Cargos de confiança, preenchidos por indicação, e não por concurso público.",
      "fonte": "ia"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
+     "termo": "requerimento de urgência",
+     "explicacao": "Pedido para que a proposta seja votada logo, sem seguir todas as etapas normais.",
+     "fonte": "ia"
     },
     {
      "termo": "Votação simbólica",
@@ -3805,9 +3805,14 @@
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
     }
    ],
-   "hash": "f2566a450d3b2d45629d7789a4078fa2"
+   "hash": "94e3c46f8f9bf77aab3d981a1603bc01"
   },
   {
    "id": "camara:2666639",
@@ -4975,7 +4980,7 @@
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b0163396-211b-4e12-aa4a-f8e4c0076e76",
    "resultado": "aprovado",
    "resultadoTexto": "Aprovado o projeto, com as Emendas nºs 1 a 3.",
-   "destino": null,
+   "destino": "Destino: à Câmara dos Deputados.",
    "placar": null,
    "etapas": [
     {
@@ -5011,9 +5016,9 @@
    },
    "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
    "texto": {
-    "titulo": "Tratores e máquinas agrícolas ganham novas regras para circular em rodovias",
-    "abertura": "Tratores e máquinas agrícolas passam a ter regras próprias para circular em vias públicas e rodovias. O Senado aprovou o texto com as Emendas nºs 1 a 3.",
-    "detalhes": "A proposta altera o Código de Trânsito Brasileiro, que é a Lei nº 9.503, de 1997, e trata da emissão da Carteira Nacional de Habilitação. Ela também mexe no regulamento de 1932 para definir quais atividades são privativas do leiloeiro. A votação foi simbólica, sem registro de voto de cada senador. Foram aprovados o requerimento de urgência, o texto com as emendas e a redação final."
+    "titulo": "Tratores agrícolas terão novas regras para circular em estradas e vias públicas",
+    "abertura": "Tratores e máquinas agrícolas terão novas regras para circular em vias públicas. O Senado aprovou a proposta com três emendas, e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A proposta também trata da emissão da Carteira Nacional de Habilitação e das atividades privativas dos leiloeiros. A votação foi simbólica, sem registro de voto de cada senador. Antes, o Plenário aprovou pedido de urgência e, depois, a redação final."
    },
    "glossario": [
     {
@@ -5022,18 +5027,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Carteira Nacional de Habilitação",
-     "explicacao": "Documento que permite dirigir veículos no Brasil. É conhecido como CNH.",
+     "termo": "atividades privativas",
+     "explicacao": "Tarefas que só podem ser feitas por um grupo específico de profissionais.",
      "fonte": "ia"
     },
     {
-     "termo": "leiloeiro",
-     "explicacao": "Profissional que conduz leilões, ou seja, vendas em que o bem vai para quem oferecer mais.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
      "fonte": "curado"
     },
     {
@@ -5047,12 +5047,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "2e1d6ef63e282edf17de08034bfdb547"
+   "hash": "44bbfe1b388d490819f83de140969e2a"
   },
   {
    "id": "senado:176752",
@@ -5354,6 +5359,85 @@
     }
    ],
    "hash": "6d09194f126b2c9e5a8daeed65dffdf8"
+  },
+  {
+   "id": "senado:177154",
+   "casa": "Senado",
+   "data": "2026-12-16",
+   "sigla": "PL",
+   "numero": 5808,
+   "ano": 2026,
+   "identificacao": "PL 5808/2026",
+   "tipo": "Projeto de Lei",
+   "apelido": null,
+   "ementa": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177154",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f2e517c2-d6fd-4b96-abb4-ae859ab9e54e",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto.",
+   "destino": "A matéria vai à sanção.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-16",
+     "descricao": "Requerimento nº 961, de 2026, de Líderes, que solicita urgência para a matéria: Aprovado o requerimento.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-16",
+     "descricao": "Aprovado o projeto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5808,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o…",
+   "texto": {
+    "titulo": "Muda carreira de servidores do Tribunal de Contas da União",
+    "abertura": "A carreira dos servidores do Tribunal de Contas da União passa por mudanças no quadro de pessoal e no plano de carreira. O Senado aprovou a medida, que agora vai à sanção.",
+    "detalhes": "A mudança altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que trata do quadro de pessoal e do plano de carreira do Tribunal de Contas da União. Antes, os senadores aprovaram a urgência do texto por votação simbólica, em 16 de dezembro de 2026. Depois, o projeto foi aprovado também por votação simbólica, sem registro do voto de cada senador. A matéria segue agora para sanção."
+   },
+   "glossario": [
+    {
+     "termo": "quadro de pessoal",
+     "explicacao": "Lista de cargos e vagas que um órgão público pode ter.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "plano de carreira",
+     "explicacao": "Regras que definem como um servidor sobe de nível e de cargo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "c0ba9ae5a0c54c0ec287c878e14dabe3"
   },
   {
    "id": "camara:2224115",
@@ -7178,7 +7262,7 @@
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175267",
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7c53e4e8-fdb2-42e2-9f6c-e13619a8e32d",
    "resultado": "aprovado",
-   "resultadoTexto": "Parecer nº 325, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+   "resultadoTexto": "Transformada em Projeto de Resolução do Senado.",
    "destino": "A matéria vai à promulgação.",
    "placar": null,
    "etapas": [
@@ -7204,15 +7288,20 @@
    },
    "tituloEmenta": "Solicita alteração da Resolução do Senado Federal nº 20, de 16 de novembro de 2004, com vistas a…",
    "texto": {
-    "titulo": "Tesouro Nacional poderá continuar emitindo títulos da dívida pública no exterior",
-    "abertura": "O Tesouro Nacional poderá seguir emitindo títulos da dívida pública no exterior, com ampliação do valor autorizado. O Senado aprovou o pedido da Presidência da República, e o próximo passo é a promulgação.",
-    "detalhes": "O texto muda a Resolução do Senado Federal nº 20, de 16 de novembro de 2004, para permitir a continuidade do programa de emissão de títulos e de administração de passivos do Tesouro Nacional no exterior. Antes da votação, os senadores aprovaram a urgência, em votação simbólica. Depois, aprovaram o texto e a redação final, também em votação simbólica, sem registro do voto de cada senador. A matéria segue para a promulgação."
+    "titulo": "Governo pode continuar emitindo títulos da dívida pública no exterior",
+    "abertura": "O governo federal pode continuar emitindo títulos da dívida pública no exterior. O Senado aprovou o pedido da Presidência da República por votação simbólica, sem placar, e a decisão vai à promulgação.",
+    "detalhes": "A mudança dá continuidade ao programa de emissão de títulos e de administração de passivos do Tesouro Nacional no exterior. Ela altera a Resolução do Senado nº 20, de 2004. Os senadores aprovaram a urgência, depois o texto e, por fim, a redação final, todos por votação simbólica, sem registro de voto de cada senador. A matéria vai à promulgação."
    },
    "glossario": [
     {
      "termo": "títulos da dívida pública",
-     "explicacao": "São papéis que o governo vende a investidores para pegar dinheiro emprestado.",
+     "explicacao": "São papéis que o governo vende para pegar dinheiro emprestado. Quem compra recebe o valor de volta com juros.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Promulgação",
@@ -7225,27 +7314,27 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "termo": "Projeto de resolução",
+     "explicacao": "Regula assuntos internos da própria Casa, como regras de funcionamento, cargos e homenagens. Não passa pela sanção do presidente.",
      "fonte": "curado"
     },
     {
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
     }
    ],
-   "hash": "8d152b6f4e26806910530587f9490bd4"
+   "hash": "5be53439959ab85ce5e7c34daab01098"
   },
   {
    "id": "senado:176367",
