@@ -1,11 +1,1163 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-16T19:54:49.559Z",
+ "geradoEm": "2026-12-17T16:30:30.644Z",
  "periodo": {
-  "inicio": "2026-10-18",
-  "fim": "2026-12-16"
+  "inicio": "2026-10-19",
+  "fim": "2026-12-17"
  },
  "discursos": [
+  {
+   "id": "camara:204486:2026-12-11T17:48",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "17:48",
+   "parlamentar": {
+    "chave": "camara:204486",
+    "nome": "Mauro Benevides Filho",
+    "partido": "UNIÃO",
+    "uf": "CE"
+   },
+   "tipo": "Abertura",
+   "resumo": "O deputado, na Sessão Solene do Congresso Nacional destinada à promulgação da Emenda Constitucional nº 143, de 2026, oriunda da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, saudou as autoridades presentes e destacou a previsão de impacto fiscal de 1 trilhão de…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=J&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-11T12:44",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:44",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Manifestou oposição ao arrocho no arcabouço fiscal e pediu apoio ao destaque do PSOL que busca impedir o congelamento dos recursos destinados aos servidores públicos dos institutos…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T12:40",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:40",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Apontou dois problemas relacionados ao pagamento de precatórios. O primeiro seria a proibição da compensação entre créditos que o cidadão possui contra a União e débitos tributários…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T12:36",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:36",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou a votação da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Criticou a medida, definindo-a como \"austericídio\" que levaria o País à recessão. Apontou que a proposta prioriza o mercado financeiro e resultaria em congelamentos na ciência, nos…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T12:28",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:28",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu a Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Afirmou ser contra a proposta, por considerar equivocada a forma de tramitação e ruim o texto. Criticou o apensamento da proposta com a reforma previdenciária do Temer, a ausência de Comissão…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T12:24",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:24",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "A Deputada, em questão de ordem, contestou o encaminhamento da votação da Proposta de Emenda à Constituição nº 26, de 2026, afirmando que houve quebra do interstício, ausência de Comissão Especial, de análise de comissão e de possibilidade de emendamento, além de junção de matérias estranhas…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74858:2026-12-11T12:20",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:20",
+   "parlamentar": {
+    "chave": "camara:74858",
+    "nome": "Lindbergh Farias",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado criticou a Proposta de Emenda à Constituição nº 26, de 2026, em discussão, afirmando haver confusão sobre o que é ajuste fiscal e dizendo que a proposta reproduz o teto de gastos do Governo Temer, impede reajuste real de servidor público, concurso público e expansão dos institutos…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-11T12:16",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:16",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "O Deputado formulou questão de ordem com base no art. 60 da Constituição Federal, questionando se a matéria, a Proposta de Emenda à Constituição nº 26, de 2026, deveria retornar ao Senado Federal para nova deliberação, tendo em vista que o destaque apresentado pelo Deputado Dr. Luizinho teria…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T12:16",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:16",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 5º da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Criticou a tendência do Congresso e do Governo Federal de concentrar atribuições e recursos, citando a reforma tributária como exemplo. Rejeitou ainda a referência ao…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:157130:2026-12-11T12:12",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:12",
+   "parlamentar": {
+    "chave": "camara:157130",
+    "nome": "Túlio Gadêlha",
+    "partido": "PSD",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 5º da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Afirmou que a Constituição prevê que cerca de 47% da arrecadação do Imposto de Renda e do IPI pertencem a Estados e Municípios, por meio da repartição tributária, e…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220669:2026-12-11T12:12",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:12",
+   "parlamentar": {
+    "chave": "camara:220669",
+    "nome": "Lula da Fonte",
+    "partido": "PP",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 5º da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Agradeceu ao Presidente, aos Líderes e ao Deputado Rodrigo Gambale pelo acatamento de destaque para suprimir o art. 5º do texto, medida que evitaria perda de receita e…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74858:2026-12-11T12:12",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:12",
+   "parlamentar": {
+    "chave": "camara:74858",
+    "nome": "Lindbergh Farias",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 5º da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Afirmou que a Federação orientaria o voto “não”, mas alertou que a medida talvez não seja a melhor para Prefeitos e Governadores. Sustentou que a LOA foi elaborada com…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-11T12:08",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:08",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 5º da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Afirmou que o destaque em votação era o mais importante do dia, pois impacta diretamente a população dos Municípios. Ressaltou que o texto do Senado limita a garantia…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-11T12:08",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:08",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 5º da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Afirmou que, durante a campanha eleitoral, o Presidente Lula declarou que defenderia os Estados e os Municípios, mas que o Governo Federal pretendia promover o que…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-11T12:08:2",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:08",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do § 2º, do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026, que trata de ajuste fiscal. Afirmou que a Oposição tem compromisso fiscal e votaria “sim” ao texto do Senado e “não” ao destaque apresentado pela Federação do PT, PCdoB e PV. Criticou o…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T12:04",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:04",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada do NOVO a votar “sim” ao § 2º do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026,(PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, pela manutenção do limite de 1,8% para o crescimento das despesas. Explicou que o destaque…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T12:04",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:04",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada do PSOL a votar “não” ao § 2º do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, defendendo a supressão do dispositivo. Argumentou que a medida restabeleceria um teto…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204480:2026-12-11T12:04",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:04",
+   "parlamentar": {
+    "chave": "camara:204480",
+    "nome": "Rogério Correia",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do § 2º do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, pela manutenção do dispositivo. Informou que o PT orientava voto favorável ao texto apresentado pelo…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-11T12:04",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:04",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada se manifestou durante a votação do § 2º do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016. Esclareceu que a posição do PC do B não era contrária à fixação de limites para as despesas, mas à…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-11T12:00",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:00",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do § 2º do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, defendendo a manutenção do dispositivo. Justificou seu posicionamento pela necessidade de preservar…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-11T12:00",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "12:00",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado justificou o voto da Deputada Priscila Costa em votação ocorrida anteriormente. Em seguida, orientou a bancada na votação do § 2º do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, pela…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204378:2026-12-11T11:56",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:56",
+   "parlamentar": {
+    "chave": "camara:204378",
+    "nome": "Coronel Chrisóstomo",
+    "partido": "PL",
+    "uf": "RO"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou voto contrário à manutenção do art. 165-A da Constituição Federal, incluído pela Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, que trata da reforma da Previdência. Questionou o recebimento…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204486:2026-12-11T11:56",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:56",
+   "parlamentar": {
+    "chave": "camara:204486",
+    "nome": "Mauro Benevides Filho",
+    "partido": "UNIÃO",
+    "uf": "CE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado se manifestou durante a votação do art. 165-A da Constituição Federal, incluído pela Proposta de Emenda à Constituição nº 26, de 2026, a chamada PEC do Ajuste Fiscal. Esclareceu que o Fundo de Investimentos Estruturantes estaria submetido às regras fiscais e não comprometeria a apuração…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-11T11:56",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:56",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada Jandira Feghali orientou voto favorável à manutenção do art. 165-A da Constituição Federal, incluído pela Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, que trata da reforma da Previdência. Em…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-11T11:56:2",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:56",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou voto contrário ao § 2º do art. 2º da Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, argumentando que o dispositivo constitucionalizava mecanismos de contenção de gastos públicos. Além…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T11:52",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:52",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou voto contrário à manutenção do art. 165-A da Constituição Federal, incluído pela Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, que trata da reforma da Previdência. Em seguida, questionou a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T11:52",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:52",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou voto favorável ao art. 165-A da Constituição Federal, incluído pela Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, que trata da reforma da Previdência. Além disso, destacou a importância dos…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204425:2026-12-11T11:52",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:52",
+   "parlamentar": {
+    "chave": "camara:204425",
+    "nome": "Silvio Costa Filho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou voto favorável à manutenção do art. 165-A da Constituição Federal, incluído pela Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, que trata da reforma da Previdência. Também destacou os…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-11T11:48",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:48",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou favoravelmente o bloco parlamentar do Movimento Democrático Brasileiro (MDB) na votação do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-11T11:48",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:48",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou contrariamente a bancada do Partido Liberal na votação do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Defendeu a supressão do Fundo…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74858:2026-12-11T11:48",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:48",
+   "parlamentar": {
+    "chave": "camara:74858",
+    "nome": "Lindbergh Farias",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou voto favorável ao art. 165-A da Constituição Federal, incluído pela Proposta de Emenda à Constituição nº 26, de 2026, (PEC do Ajuste Fiscal), apensada à Proposta de Emenda à Constituição nº 287, de 2016, que trata da reforma da Previdência. Além disso, questionou a oposição do…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-11T11:44",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:44",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "O Deputado formulou questão de ordem contra a supressão do limite das doações empresariais a campanhas eleitorais no texto da Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Sustentou que a ampliação do financiamento…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204486:2026-12-11T11:40",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:40",
+   "parlamentar": {
+    "chave": "camara:204486",
+    "nome": "Mauro Benevides Filho",
+    "partido": "UNIÃO",
+    "uf": "CE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado, Relator da Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas, esclareceu que os aportes orçamentários ao Fundo de Investimentos Estruturantes seriam classificados como despesas primárias, sem comprometer a apuração…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T11:36",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:36",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou favoravelmente a votação do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Defendeu a manutenção do Fundo de Investimentos…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T11:32",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:32",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou contrariamente a votação do art. 165-A da Constituição Federal, com redação dada pelo art. 1º da Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Considerou desnecessária a criação do Fundo de…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T11:32",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:32",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Reclamação",
+   "resumo": "A Deputada reclamou do tratamento desigual conferido pelo Presidente da Câmara dos Deputados, Hugo Motta, às votações dos destaques à Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Criticou a concessão de 25 minutos para a…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T11:28",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:28",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou contrariamente a bancada do Partido Novo na votação da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74858:2026-12-11T11:28",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:28",
+   "parlamentar": {
+    "chave": "camara:74858",
+    "nome": "Lindbergh Farias",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado questionou a supressão do limite de doações empresariais a campanhas eleitorais no texto da Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas, por considerar que a ampliação do financiamento privado exigiria a…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:141398:2026-12-11T11:24",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:24",
+   "parlamentar": {
+    "chave": "camara:141398",
+    "nome": "Carlos Zarattini",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou favoravelmente a bancada do Partido dos Trabalhadores (PT) na votação da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-11T11:24",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:24",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado condenou o restabelecimento do financiamento empresarial de campanhas eleitorais, previsto na Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Alertou para o risco de financiamento de candidaturas por empresas de…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T11:20",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:20",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou favoravelmente a votação da expressão \"observado, quanto às doações de pessoas jurídicas, o limite global correspondente a 30% (trinta por cento) do valor total da dotação do exercício de 2026, corrigida pelo IPCA, do Fundo Especial de Financiamento de Campanha, admitidas essas…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T11:16",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:16",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Como líder",
+   "resumo": "A Deputada condenou o restabelecimento do financiamento empresarial de campanhas eleitorais, previsto na Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Alertou para a ampliação da influência do poder econômico sobre a…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204450:2026-12-11T11:12",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:12",
+   "parlamentar": {
+    "chave": "camara:204450",
+    "nome": "Doutor Luizinho",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado defendeu o restabelecimento do financiamento empresarial de campanhas eleitorais, previsto na Proposta de Emenda à Constituição nº 26, de 2026, que estabelece medidas de ajuste fiscal e contenção de despesas públicas. Destacou o apoio do Presidente Lula à medida e o compromisso dos…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204425:2026-12-11T11:08",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:08",
+   "parlamentar": {
+    "chave": "camara:204425",
+    "nome": "Silvio Costa Filho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado comentou o §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, defendendo que o financiamento privado de campanhas eleitorais no Brasil seja debatido com responsabilidade e…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-11T11:08",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:08",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada comentou o §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, afirmando ser necessário politizar o debate e criticou o que classificou como tentativa de criminalizar o financiamento…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-11T11:00",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:00",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, criticando a proposição por promover ajuste fiscal restritivo e reduzir dotações orçamentárias…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204480:2026-12-11T11:00",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:00",
+   "parlamentar": {
+    "chave": "camara:204480",
+    "nome": "Rogério Correia",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado comentou o §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, afirmando que o Partido dos Trabalhadores (PT) é contrário ao financiamento privado de campanhas eleitorais, por…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-11T11:00",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "11:00",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, questionando a posição do Partido dos Trabalhadores (PT) de se declarar contrário a um texto que…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204450:2026-12-11T10:56",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:56",
+   "parlamentar": {
+    "chave": "camara:204450",
+    "nome": "Doutor Luizinho",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, defendendo o retorno do financiamento privado como primeiro passo para a extinção gradual do…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204480:2026-12-11T10:56",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:56",
+   "parlamentar": {
+    "chave": "camara:204480",
+    "nome": "Rogério Correia",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, afirmando que a Federação Brasil da Esperança (FE Brasil) e o Partido dos Trabalhadores (PT) são…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204486:2026-12-11T10:56",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:56",
+   "parlamentar": {
+    "chave": "camara:204486",
+    "nome": "Mauro Benevides Filho",
+    "partido": "UNIÃO",
+    "uf": "CE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado explicou o §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, afirmando que o Fundo Especial de Financiamento de Campanha (FEFC) não está sendo extinto nem sujeito a liberação…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-11T10:56",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:56",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, destacando a importância de esclarecer o teor da matéria em votação e criticou posturas que…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-11T10:52",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:52",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação do §10, do Art. 17 da Constituição Federal, com redação dada pelo Art. 1° da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, afirmando que o dispositivo em deliberação é flagrantemente inconstitucional por reintroduzir o…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204486:2026-12-11T10:48",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:48",
+   "parlamentar": {
+    "chave": "camara:204486",
+    "nome": "Mauro Benevides Filho",
+    "partido": "UNIÃO",
+    "uf": "CE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado afirmou que a Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, ressaltando que o financiamento privado de campanhas eleitorais não é ilimitado, pois cada candidato possui teto legal fixado pelo Tribunal Superior Eleitoral (TSE), e explicou que a…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-11T10:44",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:44",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, ressaltando a necessidade de concluir a votação na data de hoje, após o esforço concentrado ao longo da semana para apreciar o ajuste…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-11T10:40",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:40",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 26, de 2026, que dispõe sobre o ajuste fiscal, para consolidar alterações constitucionais voltadas ao ajuste fiscal e ao corte de gastos — inclusive em diárias, passagens e outras despesas…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-11T10:36",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "10:36",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou a votação do requerimento de urgência do Projeto de Lei nº 5.294, de 2025, que institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=12%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T00:04",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "00:04",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado orientou a bancada na votação da Emenda nº 6 do Senado Federal ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal. Manifestou apoio ao destaque apresentado, argumentando que a tributação dos fundos de investimento do agronegócio e imobiliário desincentiva o aporte de…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-11T00:04",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "00:04",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da Emenda nº 6 do Senado Federal ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal. Afirmou que o agronegócio já enfrenta uma situação bastante complicada em relação ao crédito, que está apertado, e ao juro, que está muito alto, e que o…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-11T00:00",
+   "casa": "Câmara",
+   "data": "2026-12-11",
+   "hora": "00:00",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da Emenda nº 6 do Senado Federal ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal. Manifestou-se contra a tributação de fundos imobiliários e fundos do agronegócio, inserida pelo Senado no texto aprovado pela Câmara dos Deputados, que havia…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204450:2026-12-10T23:56",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:56",
+   "parlamentar": {
+    "chave": "camara:204450",
+    "nome": "Doutor Luizinho",
+    "partido": "PP",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado, pela Liderança do Progressistas (PP), elogiou o trabalho do Deputado Claudio Cajado como relator do Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal. Qualificou o relator como um dos parlamentares mais preparados da Câmara dos Deputados e do Congresso Nacional…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-10T23:56",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:56",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação das Emendas do Senado Federal nºs 1, 3 e 5, apresentadas ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal. Afirmou que a Minoria e a Oposição orientam “sim”, para rejeitar o que foi feito pela Câmara dos Deputados e manter o texto do…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74400:2026-12-10T23:56",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:56",
+   "parlamentar": {
+    "chave": "camara:74400",
+    "nome": "Paulo Pimenta",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação das Emendas do Senado Federal nºs 1, 3 e 5, apresentadas ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal, declarando que o Governo orienta \"não.\" Afirmou, ainda, que a disputa em torno do projeto opõe instituições financeiras com…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-10T23:52",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:52",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação das Emendas do Senado Federal nºs 1, 3 e 5, apresentadas ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal, orientando o voto \"sim.\" Afirmou que esse posicionamento significa priorizar o Banco do Brasil em detrimento aos bancos…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
   {
    "id": "camara:152605:2026-12-10T23:48",
    "casa": "Câmara",
@@ -18,7 +1170,7 @@
     "uf": "RJ"
    },
    "tipo": "Pela ordem",
-   "resumo": "O Deputado orientou a bancada na votação das Emendas do Senado Federal nºs 2, 4, 6, 7, 8 e 9, apresentadas ao Projeto de Lei nº 6.155, de 2026, referente à Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital). Declarou que, no conjunto das emendas com parecer pela…",
+   "resumo": "O Deputado orientou a bancada na votação das Emendas do Senado Federal nºs 2, 4, 6, 7, 8 e 9, apresentadas ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal. Declarou que, no conjunto das emendas com parecer pela aprovação, o voto é “sim” em relação à Emenda nº 6 - sobre o…",
    "temas": [
     "contas"
    ],
@@ -36,7 +1188,7 @@
     "uf": "SC"
    },
    "tipo": "Pela ordem",
-   "resumo": "O Deputado orientou a bancada na votação das Emendas do Senado Federal nºs 2, 4, 6, 7, 8 e 9, apresentadas ao Projeto de Lei nº 6.155, de 2026, referente à Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital). Declarou o voto \"não\" do Partido NOVO, justificando que…",
+   "resumo": "O Deputado orientou a bancada na votação das Emendas do Senado Federal nºs 2, 4, 6, 7, 8 e 9, apresentadas ao Projeto de Lei nº 6.155, de 2026, que propõe medidas de ajuste fiscal. Declarou o voto \"não\" do Partido NOVO, justificando que o texto do Senado Federal é, em sua opinião, melhor por…",
    "temas": [
     "contas"
    ],
@@ -307,6 +1459,276 @@
    },
    "tipo": "Pela ordem",
    "resumo": "O Deputado criticou a política fiscal do Governo Federal e cobrou responsabilidade na análise das propostas do Executivo. Em seguida, associou a PEC da Transição à flexibilização do teto de gastos e afirmou que o arcabouço fiscal havia sido descumprido mais de vinte vezes pelo Governo. Além disso…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-10T23:12",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:12",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Proposta de Emenda à Constituição (PEC) nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-10T23:12",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:12",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A deputada orientou a bancada na votação da Proposta de Emenda à Constituição (PEC) nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160604:2026-12-10T23:08",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:08",
+   "parlamentar": {
+    "chave": "camara:160604",
+    "nome": "Pedro Uczai",
+    "partido": "PT",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Proposta de Emenda à Constituição (PEC) nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160665:2026-12-10T23:08",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:08",
+   "parlamentar": {
+    "chave": "camara:160665",
+    "nome": "Augusto Coutinho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Proposta de Emenda à Constituição (PEC) nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204425:2026-12-10T23:08",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:08",
+   "parlamentar": {
+    "chave": "camara:204425",
+    "nome": "Silvio Costa Filho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Proposta de Emenda à Constituição (PEC) nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-10T23:04",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:04",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Proposta de Emenda à Constituição (PEC) nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-10T23:04",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "23:04",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Proposta de Emenda à Constituição (PEC) nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204501:2026-12-10T22:56",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:56",
+   "parlamentar": {
+    "chave": "camara:204501",
+    "nome": "Alencar Santana",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "tipo": "Como líder",
+   "resumo": "O deputado celebrou a diplomação do Presidente Lula para o quarto mandato, ressaltou a trajetória política do mandatário e destacou iniciativas como o Programa Pé-de-Meia, o fim da escala 6 por 1 e a ampliação da isenção do Imposto de Renda. Na continuidade, manifestou confiança na expansão dos…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-10T22:52",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:52",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação de preferência à proposição apensada à PEC 287/2016, a Proposta de Emenda à Constituição nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204460:2026-12-10T22:52",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:52",
+   "parlamentar": {
+    "chave": "camara:204460",
+    "nome": "Carlos Jordy",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação de preferência à proposição apensada à PEC 287/2016, a Proposta de Emenda à Constituição nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204480:2026-12-10T22:52",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:52",
+   "parlamentar": {
+    "chave": "camara:204480",
+    "nome": "Rogério Correia",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação de preferência à proposição apensada à PEC 287/2016, a Proposta de Emenda à Constituição nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160604:2026-12-10T22:48",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:48",
+   "parlamentar": {
+    "chave": "camara:160604",
+    "nome": "Pedro Uczai",
+    "partido": "PT",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação de preferência à proposição apensada à PEC 287/2016, a Proposta de Emenda à Constituição nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-10T22:48",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:48",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação de preferência à proposição apensada à PEC 287/2016, a Proposta de Emenda à Constituição nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204425:2026-12-10T22:48",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:48",
+   "parlamentar": {
+    "chave": "camara:204425",
+    "nome": "Silvio Costa Filho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação de preferência à proposição apensada à PEC 287/2016, a Proposta de Emenda à Constituição nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-10T22:48",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "22:48",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação de preferência à proposição apensada à PEC 287/2016, a Proposta de Emenda à Constituição nº 26, de 2026, que altera a Constituição Federal para dispor sobre transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a…",
    "temas": [
     "contas"
    ],
@@ -633,6 +2055,330 @@
    "resumo": "O Deputado afirmou ter se emocionado na diplomação do Presidente Lula e declarou apoio ao Governo, embora discorde do rumo adotado. Declarou que vota favoravelmente a medidas de taxação do andar de cima, como Contribuição Social sobre o Lucro Líquido (CSLL), bancos e Big Techs, mas votará contra a…",
    "temas": [
     "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204480:2026-12-10T21:04",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "21:04",
+   "parlamentar": {
+    "chave": "camara:204480",
+    "nome": "Rogério Correia",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu a Proposta de Emenda à Constituição nº 287, de 2016, que que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, e estabelece regras de transição. Além disso, criticou a alteração introduzida pelo Senado Federal que…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160674:2026-12-10T21:00",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "21:00",
+   "parlamentar": {
+    "chave": "camara:160674",
+    "nome": "Hugo Motta",
+    "partido": "REPUBLICANOS",
+    "uf": "PB"
+   },
+   "tipo": "Fala do presidente ou no exercício da presidência",
+   "resumo": "O Presidente comunicou ao Plenário o acordo construído em torno da votação da PEC 26/2026, aprovada pelo Senado Federal, que integra medidas de equilíbrio das contas públicas. Destacou que o art. 5º da proposta, ao trazer uma trava à distribuição de impostos em caso de aumento de arrecadação…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-10T20:56",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:56",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 287, de 2016, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, e estabelece regras de transição. Além disso, reiterou…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74171:2026-12-10T20:56",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:56",
+   "parlamentar": {
+    "chave": "camara:74171",
+    "nome": "Chico Alencar",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 287, de 2016, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, e estabelece regras de transição. Ademais, argumentou…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178910:2026-12-10T20:52",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:52",
+   "parlamentar": {
+    "chave": "camara:178910",
+    "nome": "Joaquim Passarinho",
+    "partido": "PL",
+    "uf": "PA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 287, de 2016, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, e estabelece regras de transição. Além disso, afirmou…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-10T20:52",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:52",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 287, de 2016, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, e estabelece regras de transição.",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204460:2026-12-10T20:52",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:52",
+   "parlamentar": {
+    "chave": "camara:204460",
+    "nome": "Carlos Jordy",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado manifestou-se contrariamente à PEC em votação, classificando-a como açodada e contrária aos ritos que garantem o direito de emendamento dos parlamentares. Criticou o que chamou de subterfúgio da Mesa ao apensá-la a uma PEC da Previdência sem correlação temática, com o objetivo de votar a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-10T20:48",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:48",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 287, de 2016, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, e estabelece regras de transição. Além disso, manifestou-se…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-10T20:44",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:44",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação do requerimento de retirada de pauta da Proposta de Emenda à Constituição nº 287, de 2016, que altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências. Além…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160674:2026-12-10T20:40",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:40",
+   "parlamentar": {
+    "chave": "camara:160674",
+    "nome": "Hugo Motta",
+    "partido": "REPUBLICANOS",
+    "uf": "PB"
+   },
+   "tipo": "Fala do presidente ou no exercício da presidência",
+   "resumo": "O Presidente comunicou ao Plenário a decisão da Presidência sobre o recebimento da Proposta de Emenda à Constituição nº 26, de 2026, oriunda do Senado Federal, e sua apensação à PEC 287/2016, esclarecendo os fundamentos regimentais da medida: a tramitação conjunta de proposições da mesma espécie é…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-10T20:40",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:40",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "O Deputado apresentou questão de ordem com base no art. 202, caput, §§ 2º e 3º, e no art. 95 do Regimento Interno, arguindo a irregularidade da apensação da PEC 26/2026 à PEC 287/2016, por estarem em fases distintas de tramitação e versarem sobre matérias sem correlação. Afirmou que a apensação…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-10T20:36",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:36",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "O Deputado apresentou questão de ordem, com base nos arts. 95 e 142 do Regimento Interno da Câmara, contestando a tramitação conjunta da PEC 26/2026. Argumentou que o parágrafo único do art. 142 veda o apensamento após o pronunciamento da primeira Comissão de mérito, ocorrido em maio de 2017, e…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204407:2026-12-10T20:36",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:36",
+   "parlamentar": {
+    "chave": "camara:204407",
+    "nome": "Fernanda Melchionna",
+    "partido": "PSOL",
+    "uf": "RS"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "A Deputada apresentou questão de ordem com base nos arts. 95 e 202, § 3º, do Regimento Interno, argumentando que o apensamento da PEC 26/2026 à PEC 287/2016 suprime o direito dos parlamentares de apresentar emendas, uma vez que a Comissão Especial correspondente já encerrou suas atividades em 2017…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220669:2026-12-10T20:28",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:28",
+   "parlamentar": {
+    "chave": "camara:220669",
+    "nome": "Lula da Fonte",
+    "partido": "PP",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado defendeu destaque para votação em separado e retirada do art. 5º da PEC 26/2026. Argumentou que o dispositivo reduz abruptamente a arrecadação do FPM e do FPE. Embora considere a PEC importante para equilibrar gastos públicos, afirmou que Municípios e Estados não podem perder receitas.",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74171:2026-12-10T20:28",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:28",
+   "parlamentar": {
+    "chave": "camara:74171",
+    "nome": "Chico Alencar",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado criticou a PEC em pauta, classificando-a como retrocesso por limitar o crescimento de investimentos a 1,8% e congelar concursos públicos e reajustes de servidores. Condenou o rito acelerado da matéria, a ausência de debates nas comissões e as negociações de bastidores. Por fim, defendeu a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-10T20:20",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:20",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado celebrou a entrega do Prêmio Lúcio Costa pela Câmara dos Deputados. Destacou a premiação da ONG Gerando Falcões, pelo programa Favela 3D, e do Instituto de Engenharia do Paraná, por inovações em mobilidade. Também comemorou o reconhecimento dos municípios maranhenses de Porto Franco (MA)…",
+   "temas": [
+    "cidades"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204387:2026-12-10T20:12",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:12",
+   "parlamentar": {
+    "chave": "camara:204387",
+    "nome": "Sargento Fahur",
+    "partido": "PL",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado relatou tratativas sobre segurança pública com o Governador eleito do Paraná, Sergio Moro. Defendeu o reforço do policiamento rodoviário com viaturas semiblindadas e agentes portando fuzis de Israel, adquiridos com suas emendas parlamentares, para coibir a criminalidade. Também cobrou a…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-10T20:08",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "20:08",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado questionou o Prefeito do Rio de Janeiro sobre a real condição financeira do Município e manifestou preocupação com trabalhadores e trabalhadoras da saúde municipal, especialmente da rede de atenção psicossocial. Relatou que trabalhadores de residências terapêuticas estariam impedidos de…",
+   "temas": [
+    "saude"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -1279,6 +3025,96 @@
    "resumo": "O Deputado manifestou apoio à indicação do Líder do MDB, Deputado Isnaldo Bulhões Jr., pelo Presidente Lula, para o cargo de Ministro da Secretaria de Relações Institucionais. Elogiou a habilidade de articulação política do Parlamentar e sua lealdade ao Governo, que contribuíram para o alinhamento…",
    "temas": [
     "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220543:2026-12-10T16:00",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "16:00",
+   "parlamentar": {
+    "chave": "camara:220543",
+    "nome": "Ricardo Ayres",
+    "partido": "REPUBLICANOS",
+    "uf": "TO"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "O Deputado registrou a sanção da Lei nº 15.559, de 30 de novembro de 2026, originada do Projeto de Lei nº 186, de 2025, de autoria da Deputada Laura Carneiro, que prevê cursos, campanhas e palestras baseados em evidências científicas para incentivar a parentalidade positiva. Informou, ainda, ter…",
+   "temas": [
+    "direitos"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220569:2026-12-10T16:00",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "16:00",
+   "parlamentar": {
+    "chave": "camara:220569",
+    "nome": "Silvye Alves",
+    "partido": "UNIÃO",
+    "uf": "GO"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "A Deputada defendeu o Projeto de Resolução nº 52, de 2026, que revoga o voto secreto no âmbito da Câmara dos Deputados, para tornar abertas e nominais todas as votações, com registro no sistema eletrônico e publicação em tempo real no Portal da Transparência. Defendeu que o sigilo no Regimento…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220588:2026-12-10T16:00",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "16:00",
+   "parlamentar": {
+    "chave": "camara:220588",
+    "nome": "Roberto Duarte",
+    "partido": "REPUBLICANOS",
+    "uf": "AC"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "O Deputado manifestou apoio à Proposta de Emenda à Constituição nº 32, de 2015, que reduz de dezoito para dezesseis anos a maioridade penal, e apresentou os fundamentos de seu voto favorável: jovens de dezesseis anos já têm direito a voto; o crime organizado recruta adolescentes por saberem que a…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220686:2026-12-10T16:00",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "16:00",
+   "parlamentar": {
+    "chave": "camara:220686",
+    "nome": "Duarte Jr.",
+    "partido": "AVANTE",
+    "uf": "MA"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "O Deputado manifestou apoio à Proposta de Emenda à Constituição nº 32, de 2015, que reduz de dezoito para dezesseis anos a maioridade penal, e apresentou os fundamentos de seu voto favorável: jovens de dezesseis anos já têm direito a voto; o crime organizado recruta adolescentes por saberem que a…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74856:2026-12-10T16:00",
+   "casa": "Câmara",
+   "data": "2026-12-10",
+   "hora": "16:00",
+   "parlamentar": {
+    "chave": "camara:74856",
+    "nome": "Laura Carneiro",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Discurso encaminhado",
+   "resumo": "A Deputada defendeu mais recursos no orçamento e sua efetiva execução para que as leis de combate à violência contra a mulher tenham efeitos concretos. Citou a Lei nº 14.541, de 2023, sobre Delegacias Especializadas de Atendimento à Mulher 24 horas, e a Lei nº 15.398, de 2026, que institui o…",
+   "temas": [
+    "direitos"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=11%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -14863,7 +16699,7 @@
   }
  ],
  "leitura": {
-  "camara": "2026-12-16T19:54:49.559Z",
+  "camara": "2026-12-17T16:30:30.644Z",
   "senado": "2026-12-05T04:19:45.295Z"
  }
 }
