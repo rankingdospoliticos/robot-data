@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-17T21:27:33.871Z",
+ "geradoEm": "2026-12-18T01:42:22.504Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -1757,6 +1757,177 @@
    }
   },
   {
+   "id": "senado:174767",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 34,
+   "ano": 2026,
+   "identificacao": "VET 34/2026",
+   "tipo": "Veto",
+   "apelido": null,
+   "ementa": "Veto total aposto ao Projeto de Lei nº 5.228, de 2019, que \"Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir o contrato de primeiro emprego, e a Lei nº 8.212, de 24 de julho de 1991 (Lei Orgânica da Seguridade Social).\"",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174767",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/820960f3-ebc4-4ac5-8357-e8f039a740af",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o veto na Câmara dos Deputados.",
+   "destino": "O Veto vai à promulgação.",
+   "placar": {
+    "sim": 145,
+    "nao": 317,
+    "abstencao": 1
+   },
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto no Senado Federal, passa-se à deliberação na Câmara dos Deputados.",
+     "placar": {
+      "sim": 17,
+      "nao": 49,
+      "abstencao": 1
+     }
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto na Câmara dos Deputados.",
+     "placar": {
+      "sim": 145,
+      "nao": 317,
+      "abstencao": 1
+     }
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 5.228, de 2019, que \"Altera a Consolidação das Leis do…",
+   "texto": {
+    "titulo": "Jovens poderão ter contrato de primeiro emprego após derrubada de veto",
+    "abertura": "Jovens poderão ter contrato de primeiro emprego. O Congresso Nacional, em sessão conjunta, rejeitou o veto total e o caso segue para promulgação.",
+    "detalhes": "A lei altera a Consolidação das Leis do Trabalho (CLT) e a Lei Orgânica da Seguridade Social (Lei 8.212, de 1991). A votação foi nominal, com registro do voto de cada parlamentar. No Senado, o placar foi de 17 sim, 49 não e 1 abstenção. Na Câmara dos Deputados, o veto foi rejeitado com 145 sim, 317 não e 1 abstenção. O veto vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "contrato de primeiro emprego",
+     "explicacao": "Contrato de trabalho para jovens que entram pela primeira vez no mercado de trabalho.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos no Congresso Nacional.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto total",
+     "explicacao": "Recusa completa do presidente a um projeto de lei aprovado pelo Congresso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "d61aa61ee918596fc6a594cd15ceb6fe"
+  },
+  {
+   "id": "senado:176760",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 58,
+   "ano": 2026,
+   "identificacao": "VET 58/2026",
+   "tipo": "Veto",
+   "apelido": null,
+   "ementa": "Veto parcial aposto ao Projeto de Lei Complementar nº 230 de 2025, que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176760",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5b17f1b7-5027-4644-b7c5-565ff4d6f97b",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitados os dispositivos no Senado Federal.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": {
+    "sim": 15,
+    "nao": 51,
+    "abstencao": 1
+   },
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitados os dispositivos na Câmara dos Deputados.",
+     "placar": {
+      "sim": 145,
+      "nao": 317,
+      "abstencao": 1
+     }
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitados os dispositivos no Senado Federal.",
+     "placar": {
+      "sim": 15,
+      "nao": 51,
+      "abstencao": 1
+     }
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 230,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei Complementar nº 230 de 2025, que \"Altera a Lei Complementar nº…",
+   "texto": {
+    "titulo": "Trechos vetados sobre o Fust voltam a valer",
+    "abertura": "Trechos vetados sobre o Fust, fundo de telecomunicações, passam a valer. Câmara e Senado rejeitaram o veto em sessão conjunta e os trechos seguem para promulgação.",
+    "detalhes": "O veto parcial foi feito ao Projeto de Lei Complementar nº 230 de 2025, que proíbe limitar o empenho e a movimentação financeira das despesas do Fust. O texto também altera a Lei nº 9.998, de 2000. Na Câmara, a votação foi nominal, com 145 sim, 317 não e 1 abstenção, e os dispositivos foram rejeitados. No Senado, o placar foi de 15 sim, 51 não e 1 abstenção, também com rejeição. Os dispositivos rejeitados vão à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Fust",
+     "explicacao": "Fundo de Universalização dos Serviços de Telecomunicações, usado para levar internet e telefonia a lugares com pouco acesso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente recusa só alguns trechos de uma lei, e não a lei inteira.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Projeto de lei complementar",
+     "explicacao": "Proposta de lei complementar, o tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Precisa do voto de mais da metade de todos os membros da Casa: 257 deputados ou 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "empenho",
+     "explicacao": "Ato que reserva dinheiro do orçamento para uma despesa específica.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "4f77371fabd0ea4f987e7ea67f6027a3"
+  },
+  {
    "id": "camara:2234260",
    "casa": "Câmara",
    "data": "2026-12-16",
@@ -1909,24 +2080,19 @@
    ],
    "tituloEmenta": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
    "texto": {
-    "titulo": "Regra que divide custo de armazenamento de energia pode deixar de valer",
-    "abertura": "Uma regra que divide o custo de armazenamento de energia elétrica pode deixar de valer. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado Federal.",
-    "detalhes": "Ele revoga um dispositivo da Lei nº 10.848, de 2004, que trata da comercialização de energia elétrica. Antes, a Câmara rejeitou dois requerimentos e aprovou uma preferência por 245 votos sim, 206 não e 2 abstenções. O projeto foi aprovado em votação simbólica, sem registro do voto de cada parlamentar. A redação final foi assinada pelo relator, Dep. Danilo Forte (PP-CE), e também aprovada em votação simbólica."
+    "titulo": "Regra sobre rateio de custos de armazenamento de energia deixa de valer",
+    "abertura": "Uma regra sobre como são divididos os custos de armazenamento de energia deixa de valer. A Câmara dos Deputados decidiu isso, e o texto segue para o Senado Federal.",
+    "detalhes": "A decisão revoga um trecho da Lei nº 10.848, de 15 de março de 2004, que trata da comercialização de energia elétrica. Antes da votação final, a Câmara aprovou uma preferência por 245 votos sim, 206 não e 2 abstenções, em votação nominal. A decisão principal foi simbólica, sem registro de voto de cada deputado. A redação final, assinada pelo relator Danilo Forte (PP-CE), também foi aprovada em votação simbólica. O próximo passo é o envio ao Senado Federal."
    },
    "glossario": [
     {
-     "termo": "dispositivo",
-     "explicacao": "Trecho específico de uma lei, como um artigo ou um parágrafo.",
+     "termo": "preferência",
+     "explicacao": "Votação que decide qual proposta será analisada antes das outras.",
      "fonte": "ia"
     },
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
@@ -1940,12 +2106,22 @@
      "fonte": "curado"
     },
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
     }
    ],
-   "hash": "d1b896545946440483848c26e8303533"
+   "hash": "8dcb4b700233e8fc453e2bc292c3d6e8"
   },
   {
    "id": "camara:2647154",
@@ -2031,19 +2207,14 @@
    ],
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
-    "titulo": "Pessoas com dívidas atrasadas podem renegociar com o Desenrola Brasil 3.0",
-    "abertura": "Pessoas físicas com dívidas atrasadas podem renegociar pelo Desenrola Brasil 3.0, nova modalidade criada pela medida. A Câmara dos Deputados aprovou a medida, que agora segue para a sanção do presidente.",
-    "detalhes": "A medida altera a Lei nº 14.690, de 2023, para criar a renegociação para pessoas inadimplentes. Ela também dá novo prazo ao Desenrola Adimplentes, previsto na medida provisória nº 1.373, de 2026. Na Câmara, a votação foi nominal: 365 sim, 105 não e 1 abstenção. Emendas foram rejeitadas e a redação final foi aprovada; agora a situação é aguardando remessa à sanção."
+    "titulo": "Pessoas com dívidas em atraso poderão renegociar pelo Desenrola Brasil 3.0",
+    "abertura": "Pessoas físicas com dívidas em atraso poderão renegociar pelo Desenrola Brasil 3.0. A Câmara dos Deputados aprovou a medida, que agora segue para publicação.",
+    "detalhes": "A medida altera a Lei nº 14.690, de 3 de outubro de 2023, para criar a modalidade Desenrola Brasil 3.0 e prever medidas de crédito responsável. Ela também muda o prazo do programa Desenrola Adimplentes, criado pela Medida Provisória nº 1.373. A Câmara aprovou o texto em votação nominal em 15/12, com 365 votos sim, 105 não e 1 abstenção. Em 16/12, a Câmara rejeitou uma emenda do Senado Federal. O texto segue para publicação."
    },
    "glossario": [
     {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "inadimplentes",
-     "explicacao": "Pessoas que não pagaram uma dívida no prazo.",
+     "termo": "Desenrola Adimplentes",
+     "explicacao": "Programa para quem paga as contas em dia, criado por medida anterior do governo.",
      "fonte": "ia"
     },
     {
@@ -2052,14 +2223,14 @@
      "fonte": "curado"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
+     "termo": "emenda do Senado Federal",
+     "explicacao": "Mudança proposta pelo Senado a um texto que a Câmara já tinha aprovado.",
+     "fonte": "ia"
     },
     {
      "termo": "Projeto de lei de conversão",
@@ -2100,9 +2271,19 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "ee011f0465d3a794312c3ceb568f0861"
+   "hash": "259f7f1ff78143241752c521c49d2caf"
   },
   {
    "id": "camara:749470",
@@ -3293,6 +3474,2200 @@
     }
    ],
    "hash": "3e49a67aa9f4ad4ecb1868f5004668bb"
+  },
+  {
+   "id": "senado:158163",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 14,
+   "ano": 2023,
+   "identificacao": "VET 14/2023",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos Deputados), que \"Institui a Lei Geral do Esporte\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158163",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/76d4408d-3cfd-4bf8-ad08-9ad6b53d0092",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 14.23.03, 14.23.05 a 14.23.51, 14.23.53, 14.23.61, 14.23.63, 14.23.64, 14.23.66, 14.23.67, 14.23.109 a 14.23.114, 14.23.116, 14.23.119 a 14.23.132, 14.23.136 a 14.23.267, 14.23.269 a 14.23.272, 14.23.278 a 14.23.281, 14.23.289 a 14.23.291, 14.23.295, 14.23.299, 14.23.314, 14.23.315, 14.23.319 a 14.23.346, 14.23.350 a 14.23.390, 14.23.393 e 14.23.396 e rejeitados os dispositivos 14.23.01, 14.23.02, 14.23.62, 14.23.133 a 14.23.135, 14.23.317 e 14.23.347 a 14.23.349.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 14.23.03, 14.23.05 a 14.23.51, 14.23.53, 14.23.61, 14.23.63, 14.23.64, 14.23.66, 14.23.67, 14.23.109 a 14.23.114, 14.23.116, 14.23.119 a 14.23.132, 14.23.136 a 14.23.267, 14.23.269 a 14.23.272, 14.23.278 a 14.23.281, 14.23.289 a 14.23.291, 14.23.295, 14.23.299, 14.23.314, 14.23.315, 14.23.319 a 14.23.346, 14.23.350 a 14.23.390, 14.23.393 e 14.23.396 e rejeitados os dispositivos 14.23.01, 14.23.02, 14.23.62, 14.23.133 a 14.23.135, 14.23.317 e 14.23.347 a 14.23.349.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos…",
+   "texto": {
+    "titulo": "Trechos vetados da Lei Geral do Esporte voltam a valer",
+    "abertura": "Trechos vetados da Lei Geral do Esporte voltam a valer, em parte, porque o Congresso Nacional, em sessão conjunta, rejeitou parte do veto. Os trechos rejeitados vão à promulgação.",
+    "detalhes": "O veto parcial atinge a Lei Geral do Esporte, que trata de temas como tributação, Bolsa Atleta e justiça desportiva. Os trechos mantidos continuam fora da lei, e os rejeitados seguem para a promulgação. A votação foi em sessão conjunta, e não há placar registrado. A situação atual é incluída em ordem do dia."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo dia e local.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente aceita parte de uma lei e recusa outra parte. Só os trechos recusados podem ser analisados de novo.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "c34fa283385e48271c2be4e617cd0fd0"
+  },
+  {
+   "id": "senado:165315",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 24,
+   "ano": 2024,
+   "identificacao": "VET 24/2024",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto total aposto ao Projeto de Lei nº 5.979 de 2019 (nº 6.974/2013, na Câmara dos Deputados) que \"Altera a Lei nº 12.761, de 27 de dezembro de 2012, para incluir os eventos esportivos entre as áreas culturais financiadas pelo vale-cultura\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165315",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6eac0c39-aadb-4c4e-8f1a-e21b87c98b49",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o veto.",
+   "destino": "O veto rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6974,
+      "ano": 2013
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 5.979 de 2019 (nº 6.974/2013, na Câmara dos Deputados) que…",
+   "texto": {
+    "titulo": "Vale-cultura passa a financiar eventos esportivos para trabalhadores",
+    "abertura": "Eventos esportivos passam a ser financiados pelo vale-cultura, benefício de trabalhadores. Em sessão conjunta, o Congresso Nacional rejeitou o veto total, e a decisão segue para promulgação.",
+    "detalhes": "A mudança altera a Lei nº 12.761, de 27 de dezembro de 2012, para incluir eventos esportivos entre as áreas culturais financiadas pelo vale-cultura. A votação foi simbólica, sem registro do voto de cada parlamentar. Como o veto foi rejeitado, o texto vai à promulgação e passa a valer como lei."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos no mesmo plenário.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto total",
+     "explicacao": "Quando o presidente recusa um projeto inteiro e devolve ao Congresso sem aprovar nenhuma parte.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "41415e60da97f3438eabce55d1be9e63"
+  },
+  {
+   "id": "senado:165364",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 26,
+   "ano": 2024,
+   "identificacao": "VET 26/2024",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Substitutivo da Câmara dos Deputados nº 6, de 2016, ao Projeto de Lei do Senado nº 135, de 2010 (PL nº 4.238/2012, na Câmara dos Deputados), que \"Institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras; altera a Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento), a Lei nº 10.446, de 8 de maio de 2002, a Lei nº 10.637, de 30 de dezembro de 2002, a Lei nº 10.833, de 29 de dezembro de 2003, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); revoga a Lei nº 7.102, de 20 de junho de 1983, a Lei nº 8.863, de 28 de março de 1994, e dispositivos da Lei nº 11.718, de 20 de junho de 2008, da Lei nº 9.017, de 30 de março de 1995, e da Medida Provisória nº 2.184-23, de 24 de agosto de 2001; e dá outras providências\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165364",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aa6c1d8b-136e-4065-9d33-517165908fd0",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 26.24.01 a 26.24.03 e 26.24.06.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 26.24.01 a 26.24.03 e 26.24.06.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Substitutivo da Câmara dos Deputados nº 6, de 2016, ao Projeto de Lei do…",
+   "texto": {
+    "titulo": "Congresso mantém parte dos vetos ao Estatuto da Segurança Privada",
+    "abertura": "Trechos vetados do Estatuto da Segurança Privada continuam fora da lei. Os trechos que o Congresso rejeitou seguem para promulgação e passam a valer.",
+    "detalhes": "O veto foi parcial, ou seja, atingiu só alguns pontos do texto. A lei trata de vigilância privada, transporte de valores, escolta e segurança de instituições financeiras. Ela também altera o Estatuto do Desarmamento e o Código Penal. O Congresso manteve os trechos listados na votação e rejeitou os demais vetos. Não há placar registrado para esta votação."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "59d65037d91b4b09bfbef48968f9b6b1"
+  },
+  {
+   "id": "senado:165525",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 29,
+   "ano": 2024,
+   "identificacao": "VET 29/2024",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 1.829 de 2019 (nº 2.724/2015, na Câmara dos Deputados), que \"Altera as Leis nºs 7.064, de 6 de dezembro de 1982, 7.565, de 19 de dezembro de 1986 (Código Brasileiro de Aeronáutica), 11.771, de 17 de setembro de 2008 (Lei Geral do Turismo), 12.462, de 4 de agosto de 2011, 13.097, de 19 de janeiro de 2015, e 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para promover a modernização do turismo; dispõe sobre a transferência de empregados da Infraero; revoga o Decreto-Lei nº 1.439, de 30 de dezembro de 1975, e a Lei nº 6.513, de 20 de dezembro de 1977, e dispositivos das Leis nºs 12.833, de 20 de junho de 2013, e 12.974, de 15 de maio de 2014\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165525",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cc45ea88-e1cf-49fd-9054-87755e37fd37",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 29.24.01 a 29.24.10.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 29.24.01 a 29.24.10.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2724,
+      "ano": 2015
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.829 de 2019 (nº 2.724/2015, na Câmara dos Deputados), que…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trechos da lei de modernização do turismo",
+    "abertura": "Os trechos vetados da lei de modernização do turismo ficam de fora. O Congresso Nacional, em sessão conjunta, decidiu manter o veto parcial.",
+    "detalhes": "A lei altera o Código Brasileiro de Aeronáutica, a Lei Geral do Turismo e o Estatuto da Pessoa com Deficiência. Ela também trata da transferência de empregados da Infraero. Na votação, o Congresso manteve os dispositivos vetados. A situação atual é: incluída em ordem do dia."
+   },
+   "glossario": [
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa do presidente a alguns trechos de uma lei aprovada pelo Congresso. O restante da lei segue.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Código Brasileiro de Aeronáutica",
+     "explicacao": "Lei que organiza a aviação civil e os aeroportos no país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Infraero",
+     "explicacao": "Empresa pública que administra aeroportos no Brasil.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "567e234ae7b04443cedae5f14ec85392"
+  },
+  {
+   "id": "senado:166457",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 39,
+   "ano": 2024,
+   "identificacao": "VET 39/2024",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 1.205, de 2024, que \"Altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), para dispor sobre os subsistemas esportivos privados, e revoga dispositivos da Lei nº 9.615, de 24 de março de 1998 (Lei Pelé)\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166457",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8aa3256e-bf85-486f-8121-626f0127e0ae",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 39.24.01.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 39.24.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.205, de 2024, que \"Altera a Lei nº 14.597, de…",
+   "texto": {
+    "titulo": "Congresso mantém trecho sobre benefício fiscal a clubes e entidades esportivas privadas",
+    "abertura": "Define critérios para conceder benefício fiscal a entidades esportivas privadas. O Congresso Nacional manteve, em sessão conjunta, o veto a um dispositivo do projeto.",
+    "detalhes": "O projeto altera a Lei Geral do Esporte para tratar dos subsistemas esportivos privados. Ele também revoga trechos da Lei Pelé. Na votação, o Congresso manteve o dispositivo que havia sido vetado pelo Presidente da República. Não há placar registrado para essa votação, e o veto segue na pauta do Congresso."
+   },
+   "glossario": [
+    {
+     "termo": "Benefício fiscal",
+     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara dos Deputados e do Senado Federal ao mesmo tempo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "subsistemas esportivos privados",
+     "explicacao": "Partes do sistema do esporte formadas por entidades que não são públicas.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "353f791012fef2a07c1cd9d6dc9dd04b"
+  },
+  {
+   "id": "senado:168728",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 13,
+   "ano": 2025,
+   "identificacao": "VET 13/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 5.307 de 2019, que \"Institui a Política Nacional de Assistência, Conscientização e Orientação sobre as Doenças Inflamatórias Intestinais - Doença de Crohn e Retocolite Ulcerativa\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/168728",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/189b8c7c-ff52-4085-be93-54e2907eb45d",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 13.25.01.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 13.25.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5307,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.307 de 2019, que \"Institui a Política Nacional de Assistência…",
+   "texto": {
+    "titulo": "Congresso mantém veto a local exclusivo para presos com doenças intestinais",
+    "abertura": "Presídios não terão de reservar local exclusivo para presos com doenças inflamatórias intestinais. Em sessão conjunta, o Congresso Nacional manteve o veto parcial ao projeto que cria a política nacional para essas doenças.",
+    "detalhes": "O veto atingiu um ponto do Projeto de Lei nº 5.307, de 2019, que institui a Política Nacional de Assistência, Conscientização e Orientação sobre as Doenças Inflamatórias Intestinais, como a Doença de Crohn e a Retocolite Ulcerativa. Em 17 de dezembro de 2026, o Congresso decidiu manter esse veto. A situação atual é: incluída em ordem do dia."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntos, em um só plenário.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa do Presidente da República a só uma parte de um projeto aprovado pelo Congresso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "ordem do dia",
+     "explicacao": "Lista de assuntos que estão prontos para serem votados.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "4253f798dbf52748978a3bbd454a915a"
+  },
+  {
+   "id": "senado:168973",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 16,
+   "ano": 2025,
+   "identificacao": "VET 16/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 3.469, de 2024, que \"Dispõe sobre medidas excepcionais para concessão de colaboração financeira à União, aos Estados e ao Distrito Federal, para apoio a ações de prevenção e combate à ocorrência de queimadas irregulares e de incêndios florestais; autoriza a participação da União no Fundo de Apoio à Infraestrutura para Recuperação e Adaptação a Eventos Climáticos Extremos; dispensa a celebração de convênio ou instrumento congênere para repasses do Fundo Nacional de Meio Ambiente aos entes subnacionais a fim de financiar projetos de prevenção, preparação e combate a incêndios florestais; dispõe sobre medidas de fortalecimento da capacidade operacional e logística de resposta a emergências; altera as Leis nºs 7.565, de 19 de dezembro de 1986, 7.797, de 10 de julho de 1989, e 7.957, de 20 de dezembro de 1989; e revoga as Medidas Provisórias nºs 1.276, de 22 de novembro de 2024, e 1.278, de 11 de dezembro de 2024\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/168973",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/618edd97-ca9f-4ff0-82d4-edff4c02dc5e",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 16.25.01",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 16.25.01",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3469,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.469, de 2024, que \"Dispõe sobre medidas excepcionais para concessão…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trecho de lei sobre incêndios florestais",
+    "abertura": "O trecho vetado da lei sobre queimadas e incêndios florestais não vira regra. O Congresso Nacional, em sessão conjunta, decidiu manter o veto.",
+    "detalhes": "A lei dá apoio financeiro da União a Estados e ao Distrito Federal para prevenir e combater queimadas irregulares e incêndios florestais. Ela também autoriza a União a participar de um fundo para recuperação e adaptação a eventos climáticos extremos. O veto foi parcial, ou seja, atingiu só um trecho da lei, e o trecho foi mantido em 17 de dezembro de 2026. Não há placar registrado para essa votação."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "É a reunião da Câmara e do Senado juntos, para decisões como análise de vetos.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "31bbf180896c942dbd897dec3721a102"
+  },
+  {
+   "id": "senado:169686",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 21,
+   "ano": 2025,
+   "identificacao": "VET 21/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei  nº 5.688, de 2023, que \"Institui a Política Nacional de Enfrentamento da Infecção por Papilomavírus Humano\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169686",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/02b0e0df-8289-4362-9527-be1e5b8670df",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 21.25.01",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 21.25.01",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5688,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.688, de 2023, que \"Institui a Política Nacional de Enfrentamento…",
+   "texto": {
+    "titulo": "Trecho vetado de política contra o HPV continua fora da lei",
+    "abertura": "O trecho vetado da lei que cria a Política Nacional de Enfrentamento da Infecção por Papilomavírus Humano continua fora do texto. O Congresso Nacional, em sessão conjunta, decidiu manter o veto.",
+    "detalhes": "A lei cria a Política Nacional de Enfrentamento da Infecção por Papilomavírus Humano, que trata do HPV. O veto foi parcial, ou seja, apenas parte do texto foi barrada pelo Presidente da República. Na votação de 17/12/2026, o Congresso manteve o trecho vetado, e não há placar registrado. O veto está incluído na ordem do dia, então ainda consta na pauta do Congresso."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "É a reunião da Câmara e do Senado juntos para decidir certos assuntos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "ordem do dia",
+     "explicacao": "É a lista de assuntos que estão prontos para serem votados em uma sessão.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "d4fb7857604ce8b28dd02dfee4a69482"
+  },
+  {
+   "id": "senado:169703",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 24,
+   "ano": 2025,
+   "identificacao": "VET 24/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 4.870, de 2024, que \"Institui a Política Nacional de Incentivo à Visitação a Unidades de Conservação; dispõe sobre a visitação a unidades de conservação; e autoriza o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) e os órgãos estaduais e municipais executores do Sistema Nacional de Unidades de Conservação (SNUC) a contratar instituição financeira oficial para criar e gerir fundo privado com o objetivo de financiar e de apoiar a visitação a unidades de conservação\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169703",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee27d219-f109-4941-a2cb-8eb4b60d6938",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 24.25.01",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 24.25.01",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4870,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 4.870, de 2024, que \"Institui a Política Nacional de Incentivo…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trecho sobre visitas a unidades de conservação",
+    "abertura": "Trecho da lei sobre visitas a unidades de conservação continua vetado. Deputados e senadores, em sessão conjunta, decidiram manter o veto parcial, e o trecho não passa a valer.",
+    "detalhes": "A lei cria a Política Nacional de Incentivo à Visitação a Unidades de Conservação e autoriza a contratação de instituição financeira oficial para criar e gerir fundo privado de apoio às visitas. O trecho vetado trata de percentual de receita e de destinação de recursos para estados e municípios. Não há placar registrado para esta votação, e não há próximo passo informado."
+   },
+   "glossario": [
+    {
+     "termo": "unidades de conservação",
+     "explicacao": "Áreas naturais protegidas pelo governo, como parques e reservas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos no mesmo dia e local.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa do presidente a só um trecho de uma lei aprovada pelo Congresso. O resto da lei segue.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "instituição financeira oficial",
+     "explicacao": "Banco controlado pelo governo, que pode administrar recursos públicos e privados.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "532f3f995201f1a919cf280d126b6a98"
+  },
+  {
+   "id": "senado:169710",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 26,
+   "ano": 2025,
+   "identificacao": "VET 26/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 2.352, de 2023, que \"Altera as Leis nºs 4.117, de 27 de agosto de 1962 (Código Brasileiro de Telecomunicações), 9.612, de 19 de fevereiro de 1998 (Lei das Rádios Comunitárias), 13.424, de 28 de março de 2017, 5.785, de 23 de junho de 1972, e 5.768, de 20 de dezembro de 1971, para estabelecer diretrizes relacionadas à autorização de modificações de características técnicas, à apresentação de documentos, aos procedimentos de renovação de outorgas e à promoção de recursos de acessibilidade, com o intuito de promover a modernização da legislação sobre serviços de radiodifusão; e revoga a Lei nº 6.606, de 7 de dezembro de 1978\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169710",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1cce7cac-c480-4187-a7ca-66ad3772145a",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 26.25.01 a 26.25.13.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 26.25.01 a 26.25.13.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2352,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.352, de 2023, que \"Altera as Leis nºs 4.117, de…",
+   "texto": {
+    "titulo": "Congresso mantém veto a regras de renovação de rádios e emissoras",
+    "abertura": "Os trechos vetados sobre renovação de outorgas de radiodifusão continuam sem valer. Em sessão conjunta, o Congresso decidiu manter o veto a esses pontos.",
+    "detalhes": "Veto parcial é quando o presidente barra só alguns trechos de uma lei. O projeto alterava o Código Brasileiro de Telecomunicações e a Lei das Rádios Comunitárias. Os trechos mantidos tratam de mudanças técnicas, apresentação de documentos, renovação de outorgas e recursos de acessibilidade. A votação foi em sessão conjunta, e não há placar registrado."
+   },
+   "glossario": [
+    {
+     "termo": "radiodifusão",
+     "explicacao": "Serviço de transmissão de rádio e televisão para o público.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "O presidente barra só alguns trechos de uma lei, e o restante continua valendo.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "d9a884fd2328df91b4be823083c68e8f"
+  },
+  {
+   "id": "senado:170498",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 30,
+   "ano": 2025,
+   "identificacao": "VET 30/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 2.641, de 2019, que \"Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para estabelecer requisitos para a compra de equipamentos destinados a procedimentos diagnósticos ou terapêuticos no âmbito do Sistema Único de Saúde (SUS)\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170498",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/087f94c0-2e84-4843-81b6-e13a1332e9dc",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 30.25.01 a 30.25.08.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 30.25.01 a 30.25.08.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.641, de 2019, que \"Altera a Lei nº 14.133, de…",
+   "texto": {
+    "titulo": "Congresso mantém veto a regras para compra de equipamentos do SUS",
+    "abertura": "Regras para compra de equipamentos de diagnóstico e tratamento do SUS continuam vetadas. Deputados e senadores, em sessão conjunta, decidiram manter o veto parcial.",
+    "detalhes": "O trecho vetado alteraria a Lei nº 14.133, de 1º de abril de 2021, a Lei de Licitações e Contratos Administrativos, para criar requisitos na compra desses equipamentos. Na votação de 17 de dezembro de 2026, os dispositivos vetados foram mantidos. O veto parcial recusa só parte do texto aprovado, e o restante segue sem essa parte."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo dia e no mesmo local.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa de só alguns trechos de uma lei aprovada pelo Congresso, e não da lei inteira.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Lei de Licitações e Contratos Administrativos",
+     "explicacao": "Lei que define como o governo compra produtos e contrata serviços.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "637996d19b809ec19cc9943669266991"
+  },
+  {
+   "id": "senado:170525",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 32,
+   "ano": 2025,
+   "identificacao": "VET 32/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 2.628, de 2022, que \"Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente)\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170525",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d8e77072-90dd-41a4-834b-639e50645840",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 32.25.01.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 32.25.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.628, de 2022, que \"Dispõe sobre a proteção de crianças…",
+   "texto": {
+    "titulo": "Trecho do Estatuto Digital da Criança continua vetado e fora da lei",
+    "abertura": "Um trecho do Estatuto Digital da Criança e do Adolescente segue vetado e fora da lei. O Congresso Nacional, em sessão conjunta, decidiu manter o veto.",
+    "detalhes": "O Estatuto trata da proteção de crianças e adolescentes em ambientes digitais. O texto também fala de multas por infração e da destinação do dinheiro ao Fundo Nacional para a Criança e o Adolescente. A decisão foi sobre um veto parcial, ou seja, o presidente vetou só parte do projeto. Na votação, o Congresso manteve o veto. Não há placar registrado para essa votação. Hoje, o caso está incluído na ordem do dia, sem destino definido."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Fundo Nacional para a Criança e o Adolescente",
+     "explicacao": "Fundo público que financia ações voltadas a crianças e adolescentes.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente recusa só uma parte de um projeto aprovado pelo Congresso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "ordem do dia",
+     "explicacao": "Lista de assuntos que o Congresso pode votar em uma sessão.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "c9b57efac52f39f834979dd4c2d14c04"
+  },
+  {
+   "id": "senado:171465",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 38,
+   "ano": 2025,
+   "identificacao": "VET 38/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei  nº 2.336, de 2023, que \"Dispõe sobre o exercício da atividade de condutor de ambulância\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171465",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bedc3d06-6eaa-44e1-bf65-33d915897d80",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitados os dispositivos 38.25.01 a 38.25.04.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitados os dispositivos 38.25.01 a 38.25.04.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2336,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.336, de 2023, que \"Dispõe sobre o exercício da atividade…",
+   "texto": {
+    "titulo": "Congresso rejeita veto e trechos sobre condutores de ambulância vão à promulgação",
+    "abertura": "Trechos vetados sobre a atividade de condutor de ambulância foram rejeitados pelo Congresso Nacional. A decisão foi tomada em sessão conjunta, e os trechos seguem para promulgação.",
+    "detalhes": "Trata de veto parcial à lei sobre o exercício da atividade de condutor de ambulância. Os trechos vetados foram rejeitados por votação simbólica, sem registro de voto de cada parlamentar. Os dispositivos rejeitados vão à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente recusa só algumas partes de uma lei e aprova o resto.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "7b95dd759b9b4132276ecf4efb0cd628"
+  },
+  {
+   "id": "senado:171667",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 40,
+   "ano": 2025,
+   "identificacao": "VET 40/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei  nº 6.256, de 2019, que \"Institui a Política Nacional de Linguagem Simples nos órgãos e entidades da administração pública direta e indireta de todos os Poderes da União, dos Estados, do Distrito Federal e dos Municípios.\"",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171667",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/24dbf86c-fc17-471a-965b-22adfef37a85",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 40.25.01 a 40.25.04.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 40.25.01 a 40.25.04.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6256,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 6.256, de 2019, que \"Institui a Política Nacional de Linguagem…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trechos da política de linguagem simples",
+    "abertura": "Trechos da Política Nacional de Linguagem Simples continuam vetados e não valem. O Congresso Nacional, em sessão conjunta, decidiu manter o veto parcial.",
+    "detalhes": "A lei criaria a Política Nacional de Linguagem Simples para órgãos e entidades da administração pública direta e indireta de todos os Poderes da União, dos Estados, do Distrito Federal e dos Municípios. A votação foi a decisão de manter o veto em parte do texto. Não há registro de placar nessa votação. A situação atual é de matéria incluída em ordem do dia."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntos para decidir certos assuntos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente rejeita só alguns trechos de uma lei aprovada, e o resto segue.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "539169e0a16ca9aa4e8677d722ef4aff"
+  },
+  {
+   "id": "senado:171828",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 43,
+   "ano": 2025,
+   "identificacao": "VET 43/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 5.696, de 2023, que \"Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), e a Lei nº 11.947, de 16 de junho de 2009, para garantir o acesso a água potável nas instituições de ensino\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171828",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c75c58cf-8a59-4563-ae52-6ac8ae3aaadb",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 43.25.01 e 43.25.02.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 43.25.01 e 43.25.02.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5696,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.696, de 2023, que \"Altera a Lei nº 9.394, de…",
+   "texto": {
+    "titulo": "Congresso mantém vetos em trechos sobre água potável nas escolas",
+    "abertura": "Trechos sobre água potável nas escolas continuam vetados. Em sessão conjunta, o Congresso manteve os dispositivos vetados no veto parcial.",
+    "detalhes": "A proposta altera a Lei de Diretrizes e Bases da Educação Nacional e a Lei nº 11.947, de 16 de junho de 2009, para garantir acesso a água potável nas instituições de ensino. Na votação de 17 de dezembro de 2026, o Congresso manteve os trechos vetados. Não há placar para essa votação. O assunto está incluído em ordem do dia, e o próximo passo ainda não aparece."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntos, no mesmo dia.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o chefe do governo aceita parte de uma lei e recusa outra parte.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "ordem do dia",
+     "explicacao": "Lista de assuntos prontos para serem votados em uma sessão.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "be1e74adb13abdb4f1cfd496a7829721"
+  },
+  {
+   "id": "senado:171829",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 44,
+   "ano": 2025,
+   "identificacao": "VET 44/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto total aposto ao Projeto de Lei nº 2.621, de 2023, que \"Altera a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para tornar obrigatória a distribuição, pelo Sistema Único de Saúde (SUS), do cordão de fita com desenhos de girassóis para a identificação de pessoas com deficiências ocultas\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171829",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/17e13709-aa3d-44f7-ba86-564bc2184908",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o veto.",
+   "destino": "O veto rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2621,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 2.621, de 2023, que \"Altera a Lei nº 13.146, de…",
+   "texto": {
+    "titulo": "SUS deverá distribuir cordão de girassol para pessoas com deficiências ocultas",
+    "abertura": "O SUS deverá distribuir o cordão com desenhos de girassóis para identificar pessoas com deficiências ocultas. O Congresso Nacional rejeitou o veto total, e a decisão vai à promulgação.",
+    "detalhes": "A mudança altera a Lei 13.146, de 2015, o Estatuto da Pessoa com Deficiência. Ela torna obrigatória a distribuição, pelo Sistema Único de Saúde, do cordão de fita com desenhos de girassóis. A votação foi simbólica, sem registro de voto de cada parlamentar. Com o veto rejeitado, a decisão segue para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "veto total",
+     "explicacao": "Recusa do governo a uma lei inteira. O Congresso pode rejeitar essa recusa.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "49e98b08208e02f7a51e4bd7c7ef7b2f"
+  },
+  {
+   "id": "senado:172248",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 45,
+   "ano": 2025,
+   "identificacao": "VET 45/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 4.750, de 2025, que \"Altera a Lei nº 11.416, de 15 de dezembro de 2006, que dispõe sobre as carreiras dos servidores do Poder Judiciário da União\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172248",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3de0519d-d6fa-4797-9a54-39585b76c38c",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitados os dispositivos 45.25.01 e 45.25.02.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitados os dispositivos 45.25.01 e 45.25.02.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4750,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 4.750, de 2025, que \"Altera a Lei nº 11.416, de…",
+   "texto": {
+    "titulo": "Congresso derruba parte de veto sobre salários de servidores do Judiciário federal",
+    "abertura": "Congresso Nacional derrubou trechos vetados sobre salários de servidores do Judiciário da União. Os dois trechos derrubados vão à promulgação, etapa em que a lei é oficializada.",
+    "detalhes": "A decisão altera a Lei 11.416, de 2006, que trata das carreiras dos servidores do Poder Judiciário da União. Ela veio do Projeto de Lei 4.750, de 2025, que o presidente vetou em parte. A votação ocorreu em sessão conjunta, em 17 de dezembro de 2026, de forma simbólica, sem registro do voto de cada parlamentar. Depois disso, os trechos derrubados seguem para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos no Congresso Nacional.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "eabfaf5ba1be63c9a3b225e6ac4a333c"
+  },
+  {
+   "id": "senado:172323",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 47,
+   "ano": 2025,
+   "identificacao": "VET 47/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto total aposto ao Projeto de Lei nº 3.294, de 2021, que \"Institui o Símbolo Nacional de Acessibilidade da Pessoa com\r\nVisão Monocular e dispõe sobre sua utilização.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172323",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6c889f57-b72e-4d78-a7f7-9802971bfa52",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o veto.",
+   "destino": "O veto rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 3.294, de 2021, que \"Institui o Símbolo Nacional de Acessibilidade…",
+   "texto": {
+    "titulo": "Congresso derruba veto e cria símbolo para pessoas com visão monocular",
+    "abertura": "Pessoas com visão monocular passam a ter um símbolo nacional de acessibilidade. O Congresso Nacional rejeitou o veto total, e a lei segue para promulgação.",
+    "detalhes": "Era um veto total ao projeto de lei de 2021 que institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular. O assunto envolve o uso do símbolo em locais de acesso e circulação, além da obrigatoriedade de sua utilização. A votação foi simbólica, sem registro individual de cada parlamentar. O veto rejeitado vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "veto total",
+     "explicacao": "Quando o presidente recusa um projeto de lei inteiro, sem aprovar nenhuma parte dele.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "4cf4f1cd0c4dd64ae086966645d08457"
+  },
+  {
+   "id": "senado:172324",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 48,
+   "ano": 2025,
+   "identificacao": "VET 48/2025",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 5.948, de 2023, que \"Altera a Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento), para conceder porte de arma de fogo aos policiais legislativos das Assembleias Legislativas dos Estados e da Câmara Legislativa do Distrito Federal.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172324",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0f24baae-165b-410e-ab82-c2f87933b95f",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 48.25.01.",
+   "destino": "O dispositivo rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 48.25.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.948, de 2023, que \"Altera a Lei nº 10.826, de…",
+   "texto": null,
+   "glossario": [],
+   "hash": "d1b3fef9e98ad8c69808b39a06af4e88"
+  },
+  {
+   "id": "senado:172338",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 1,
+   "ano": 2026,
+   "identificacao": "VET 1/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto total aposto ao Projeto de Lei nº 1.469, de 2020, que \"Altera a Lei nº 14.751, de 12 de dezembro de 2023, para estabelecer, em âmbito nacional, as idades máximas para ingresso nas carreiras das polícias militares e dos corpos de bombeiros militares dos Estados e do Distrito Federal.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172338",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/31c07f23-e115-4816-97e8-27e971613467",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o veto.",
+   "destino": "O veto rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1469,
+      "ano": 2020
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 1.469, de 2020, que \"Altera a Lei nº 14.751, de…",
+   "texto": {
+    "titulo": "Idade máxima para polícia militar e bombeiros passa a valer",
+    "abertura": "Passa a valer a regra que fixa idades máximas para entrar nas polícias militares e nos corpos de bombeiros dos estados e do Distrito Federal. O Congresso Nacional rejeitou o veto, e a decisão segue para promulgação.",
+    "detalhes": "A regra altera a Lei nº 14.751, de 12 de dezembro de 2023. Ela fixa idades máximas para entrar nas polícias militares e nos corpos de bombeiros dos estados e do Distrito Federal. O projeto de lei nº 1.469, de 2020, recebeu veto total, mas o Congresso rejeitou o veto em votação simbólica, sem registro de voto de cada parlamentar. O veto rejeitado vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto total",
+     "explicacao": "Recusa integral de um projeto de lei antes de virar lei.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "8f34e4c6519f693afb19e2bebca2a28c"
+  },
+  {
+   "id": "senado:172343",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 4,
+   "ano": 2026,
+   "identificacao": "VET 4/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei 4.107, de 2019, que \"Altera a Lei nº 13.710, de 24 de agosto de 2018 (Política Nacional de Incentivo à Produção de Cacau de Qualidade), para promover a ampliação do mercado do cacau e o fomento da produtividade e da produção sustentável do cacaueiro no Brasil.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172343",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8bda9833-db8b-41d4-a459-6ed3577c6f24",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 04.26.01 a 04.26.03.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 04.26.01 a 04.26.03.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei 4.107, de 2019, que \"Altera a Lei nº 13.710, de 24…",
+   "texto": {
+    "titulo": "Congresso mantém vetos a trechos de lei sobre produção de cacau",
+    "abertura": "Trechos da política de incentivo ao cacau de qualidade continuam fora da lei. Em sessão conjunta, deputados e senadores decidiram manter os vetos parciais feitos pelo presidente.",
+    "detalhes": "O texto original altera a Lei nº 13.710, que criou a política de incentivo ao cacau de qualidade. Ele trata de ampliar o mercado do cacau, aumentar a produtividade, pesquisa, extensão rural e a criação de um fundo nacional para o setor. A votação não tem placar registrado. A decisão mantém o veto parcial, sem indicar outro passo."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos no mesmo dia.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "extensão rural",
+     "explicacao": "Serviço que leva orientação técnica a quem trabalha no campo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa do presidente a apenas alguns trechos de um projeto aprovado pelo Congresso.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "4c1db9003803d7496902fca76f4e545b"
+  },
+  {
+   "id": "senado:172686",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 10,
+   "ano": 2026,
+   "identificacao": "VET 10/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 12 de 2025 (oriundo da Medida Provisória nº 1313 de 2025), que altera a Lei nº 14.237, de 19 de novembro de 2021, para modificar a denominação do Auxílio Gás dos Brasileiros para Auxílio Gás do Povo, criar modalidades de operacionalização do auxílio e instituir o Programa Nacional de Acesso ao Cozimento Limpo; e altera as Leis nºs 8.176, de 8 de fevereiro de 1991, 9.478, de 6 de agosto de 1997, 13.203, de 8 de dezembro de 2015, 14.601, de 19 de junho de 2023, e 14.871, de 28 de maio de 2024.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172686",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/07343e6b-69d7-4fbc-86fe-a82a05555ffb",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 10.26.01 a 10.26.04.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 10.26.01 a 10.26.04.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 12 de 2025 (oriundo da Medida Provisória…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trechos do Auxílio Gás do Povo",
+    "abertura": "Trechos do Auxílio Gás do Povo seguem vetados e não entram na lei. Em sessão conjunta, deputados e senadores decidiram manter o veto a esses trechos.",
+    "detalhes": "A lei troca o nome Auxílio Gás dos Brasileiros para Auxílio Gás do Povo e cria o Programa Nacional de Acesso ao Cozimento Limpo. Foi um veto parcial, que barra só alguns trechos. Na votação, os trechos vetados foram mantidos. Não há placar registrado nessa votação."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, na mesma sessão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando uma lei é aprovada, mas o governo barra só alguns trechos dela.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "1e657a9d3168aeaaf0fd9f85c7aba87f"
+  },
+  {
+   "id": "senado:172688",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 12,
+   "ano": 2026,
+   "identificacao": "VET 12/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 6.070 de 2025, que altera a Lei nº 12.300, de 28 de julho de 2010, para modificar o Plano de Carreira dos Servidores do Senado Federal, e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172688",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/04368459-dfe9-43be-b958-38cee9f41e44",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 12.26.01, 12.26.03, 12.26.28 a 12.26.30, 12.26.32 e 12.26.34.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 12.26.01, 12.26.03, 12.26.28 a 12.26.30, 12.26.32 e 12.26.34.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 6.070 de 2025, que altera a Lei nº 12.300, de…",
+   "texto": {
+    "titulo": "Congresso mantém vetos a regras de reajuste de servidores do Senado",
+    "abertura": "Parte das regras de reajuste e gratificações dos servidores do Senado continua vetada. O Congresso Nacional, em sessão conjunta, manteve parte do veto, e os trechos rejeitados vão à promulgação.",
+    "detalhes": "O veto parcial atinge o Projeto de Lei nº 6.070 de 2025, que altera o Plano de Carreira dos servidores do Senado e a Lei nº 12.300, de 28 de julho de 2010. Em 17 de dezembro de 2026, o Congresso manteve alguns trechos do veto. Não há placar registrado nessa votação. Os trechos em que o veto não foi mantido seguem para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntas, para votar temas como vetos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "O presidente recusa só uma parte de uma lei. O restante segue normalmente.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "0261cd47ec77b5646e885290f18dd678"
+  },
+  {
+   "id": "senado:172689",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 13,
+   "ano": 2026,
+   "identificacao": "VET 13/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 2.829 de 2025, que altera dispositivos da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172689",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fa5a0da7-a152-4892-ac78-62bfc5752a7d",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 13.26.01, 13.26.05, 13.26.20 e 13.26.24.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 13.26.01, 13.26.05, 13.26.20 e 13.26.24.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2829,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.829 de 2025, que altera dispositivos da Lei nº 10.356…",
+   "texto": {
+    "titulo": "Congresso mantém veto a parte dos salários do Tribunal de Contas",
+    "abertura": "Congresso manteve o veto a parte das regras de salário dos servidores do Tribunal de Contas da União. Os demais trechos vetados tiveram o veto derrubado e seguem para promulgação.",
+    "detalhes": "O projeto altera a Lei 10.356, de 2001, que trata do quadro de pessoal e do plano de carreira do Tribunal de Contas da União. Os temas citados são reajuste, remuneração, vencimento básico, gratificação de desempenho e gratificação de controle externo. Foi uma votação de veto parcial, em sessão conjunta, e não há placar registrado. Os trechos com veto derrubado vão à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "vencimento básico",
+     "explicacao": "É a parte fixa do salário, antes de gratificações e outros adicionais.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "É quando o presidente veta só alguns trechos de uma lei, e o resto é aprovado.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "531500a0df70de5a87d717ea45f4f302"
+  },
+  {
+   "id": "senado:173477",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 17,
+   "ano": 2026,
+   "identificacao": "VET 17/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 3.879, de 2024, que \"Estabelece o reajuste dos vencimentos básicos dos cargos efetivos, dos cargos em comissão e das funções comissionadas dos servidores do Ministério Público da União e do Conselho Nacional do Ministério Público; define a Polícia Institucional do Ministério Público da União como a unidade administrativa responsável pelas atividades de segurança institucional; e altera a Lei nº 13.316, de 20 de julho de 2016, para modificar a nomenclatura dos Técnicos do Ministério Público da União que exercem as funções de segurança institucional\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173477",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b7c1ce96-5e20-4471-9046-6e2949cc3225",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitados os dispositivos 17.26.01 e 17.26.02.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitados os dispositivos 17.26.01 e 17.26.02.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3879,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.879, de 2024, que \"Estabelece o reajuste dos vencimentos básicos…",
+   "texto": {
+    "titulo": "Congresso derruba veto a trechos sobre servidores do Ministério Público da União",
+    "abertura": "Trechos vetados de lei sobre servidores do Ministério Público da União passam a valer. Em sessão conjunta, o Congresso rejeitou o veto a dois dispositivos, que seguem para promulgação.",
+    "detalhes": "A lei trata do reajuste dos vencimentos básicos de cargos efetivos, cargos em comissão e funções comissionadas do Ministério Público da União e do Conselho Nacional do Ministério Público. Ela também cria a Polícia Institucional do Ministério Público da União para a segurança institucional e muda o nome dos Técnicos que exercem essas funções, alterando a Lei nº 13.316, de 2016. A votação foi simbólica, sem registro de voto de cada parlamentar e sem placar. Os dois dispositivos rejeitados seguem para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado realizada ao mesmo tempo, no mesmo local.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "vencimentos básicos",
+     "explicacao": "Valor base do salário do servidor, sem contar gratificações e outros adicionais.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "9f7001de8da961d1786ad7bde42e2d55"
+  },
+  {
+   "id": "senado:173677",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 2,
+   "ano": 2026,
+   "identificacao": "PLN 2/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "PLDO 2027",
+   "ementa": "Dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027 e dá outras providências.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173677",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d9a2f9cf-b17e-48cc-98ab-1c87d946ef90",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027",
+   "texto": {
+    "titulo": "Congresso define regras do Orçamento de 2027 sobre meta fiscal e dívida",
+    "abertura": "A Lei de Diretrizes Orçamentárias de 2027 (PLDO 2027) fixa as regras para montar e executar o Orçamento de 2027. Câmara e Senado aprovaram o texto em sessão conjunta do Congresso Nacional.",
+    "detalhes": "O texto trata da meta fiscal, da dívida pública e das despesas com pessoal, entre outros pontos. Também fala de transferências de recursos, fiscalização, obras e transparência. A votação foi simbólica nas duas Casas, sem registro do voto de cada parlamentar. A situação atual é de projeto incluído em ordem do dia, e não há destino informado."
+   },
+   "glossario": [
+    {
+     "termo": "Lei de Diretrizes Orçamentárias",
+     "explicacao": "É a lei que define as regras para preparar e executar o orçamento do governo federal no ano seguinte.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Meta fiscal",
+     "explicacao": "Resultado que o governo se compromete a entregar nas contas do ano (economia ou limite de déficit), sem contar os juros da dívida.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "dívida pública",
+     "explicacao": "É o total que o governo deve a bancos, investidores e outros credores.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "68d9f927b39c70c01da9a21c06ac87e5"
+  },
+  {
+   "id": "senado:173741",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 5,
+   "ano": 2026,
+   "identificacao": "PLN 5/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "Agência Nacional de Águas e Saneamento Básico",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor do Ministério da Integração e do Desenvolvimento Regional, crédito suplementar no valor de R$ 3.154.928,00, para os fins que especifica (alteração proposta pela Mensagem presidencial nº 635/2026).",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173741",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/da3f39ba-7f3d-47b8-9553-acda4372e0a8",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor do Ministério da Integração e do Desenvolvimento Regional, crédito suplementar…",
+   "texto": {
+    "titulo": "Ministério da Integração ganha R$ 3,2 milhões extras no Orçamento da União",
+    "abertura": "O Ministério da Integração e do Desenvolvimento Regional ganha R$ 3,2 milhões extras no Orçamento Fiscal da União. Câmara dos Deputados e Senado Federal aprovaram a medida, e ela está incluída na Ordem do Dia.",
+    "detalhes": "É um crédito suplementar: soma dinheiro a uma verba que já existe no orçamento do ministério. A medida não diz para qual finalidade o dinheiro será usado. Câmara e Senado aprovaram por votação simbólica, sem registro de voto de cada parlamentar. A situação atual é de inclusão na Ordem do Dia."
+   },
+   "glossario": [
+    {
+     "termo": "Orçamento Fiscal da União",
+     "explicacao": "Conta anual que mostra quanto o governo federal arrecada e gasta.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Ordem do Dia",
+     "explicacao": "Lista de assuntos marcados para votação em uma sessão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "crédito suplementar",
+     "explicacao": "Dinheiro extra somado a uma verba que já existe no orçamento.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "347c1caef5c25e0803fd52a99cabf606"
+  },
+  {
+   "id": "senado:174075",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 9,
+   "ano": 2026,
+   "identificacao": "PLN 9/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "TRT Paraná e TRE Alagoas",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor das Justiças Eleitoral e do Trabalho, crédito especial no valor de R$ 4.208.728,00, para os fins que especifica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174075",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/abb5e2e4-f91e-443e-b4d8-e57642f7de92",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor das Justiças Eleitoral e do Trabalho, crédito especial no valor…",
+   "texto": {
+    "titulo": "Justiças Eleitoral e do Trabalho ganham R$ 4,2 milhões extras no Orçamento",
+    "abertura": "Justiças Eleitoral e do Trabalho ganham R$ 4,2 milhões extras no Orçamento da União. Chamado de TRT Paraná e TRE Alagoas, o crédito foi aprovado pela Câmara e pelo Senado.",
+    "detalhes": "O crédito especial é de R$ 4.208.728,00. Ele abre dinheiro no Orçamento Fiscal da União para as Justiças Eleitoral e do Trabalho. Na Câmara e no Senado a votação foi simbólica, sem registro do voto de cada parlamentar. Os dois textos foram aprovados no mesmo dia, 17/12/2026."
+   },
+   "glossario": [
+    {
+     "termo": "crédito especial",
+     "explicacao": "Autorização para gastar dinheiro que não estava previsto no orçamento do ano.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Orçamento Fiscal da União",
+     "explicacao": "Parte do orçamento do governo federal que paga as despesas dos Poderes e órgãos da União.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "3cc085945a66f97ed24d1c9c12c9d81f"
+  },
+  {
+   "id": "senado:174457",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 27,
+   "ano": 2026,
+   "identificacao": "VET 27/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 385, de 2024, que \"Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre os Conselhos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174457",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dba0c624-201c-43a8-bafe-a36ae5bb53d6",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 27.26.01 e 27.26.02.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 27.26.01 e 27.26.02.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 385,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 385, de 2024, que \"Altera a Lei nº 8.069, de…",
+   "texto": {
+    "titulo": "Trechos sobre conselhos de crianças e adolescentes continuam fora da lei",
+    "abertura": "Trechos sobre conselhos de crianças e adolescentes continuam fora da lei. O Congresso Nacional, em sessão conjunta, manteve o veto a esses trechos.",
+    "detalhes": "O Projeto de Lei 385, de 2024, altera o Estatuto da Criança e do Adolescente (Lei 8.069, de 1990) para tratar dos conselhos nacional, estaduais, distrital e municipais. Houve veto parcial ao texto, ou seja, só alguns trechos foram barrados. Na votação, os parlamentares decidiram manter os dispositivos vetados. Não há placar registrado nesta votação."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo lugar e no mesmo momento.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente recusa só alguns trechos de uma lei aprovada pelo Congresso e aceita o restante.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "dispositivos",
+     "explicacao": "Trechos separados de uma lei, como artigos ou parágrafos.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "6353642f8f1e075d44a6ef5ad463c746"
+  },
+  {
+   "id": "senado:174656",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 30,
+   "ano": 2026,
+   "identificacao": "VET 30/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.\ndispositivos 12 e 13 foram retirados",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte público coletivo urbano; e altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), a Lei nº 10.336, de 19 de dezembro de 2001, a Lei nº 10.636, de 30 de dezembro de 2002, e a Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana).\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174656",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c17e7cfc-d8b8-4d3d-be66-2059539676f2",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantidos os dispositivos 30.26.02, 30.26.04 a 30.26.11, 30.26.17 e 30.26.18.",
+   "destino": "Os dispositivos rejeitados vão à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantidos os dispositivos 30.26.02, 30.26.04 a 30.26.11, 30.26.17 e 30.26.18.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte…",
+   "texto": {
+    "titulo": "Congresso mantém vetos a trechos do marco do transporte coletivo urbano",
+    "abertura": "Trechos do marco do transporte coletivo urbano continuam vetados. Em sessão conjunta, o Congresso manteve parte dos vetos, e os trechos que rejeitou vão à promulgação.",
+    "detalhes": "O marco legal cria regras para o transporte público coletivo urbano e altera o Estatuto da Cidade e a Lei de Mobilidade Urbana. Foi um veto parcial, ou seja, barrou só parte do texto aprovado pelo Legislativo. Parte do veto foi retirada antes da votação. Não há registro de placar para essa decisão."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo local.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o governo barra só alguns trechos de uma lei aprovada, e não a lei inteira.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "98df42eabbb709f3708bafe60b3ce62a"
+  },
+  {
+   "id": "senado:175219",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 21,
+   "ano": 2026,
+   "identificacao": "PLN 21/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "Justiça do Distrito Federal e dos Territórios\nJustiça Eleitoral",
+   "ementa": "Abre ao Orçamento da Seguridade Social da União, em favor das Justiças Eleitoral e do Distrito Federal e dos Territórios, crédito especial no valor de R$ 2.284.945,00. para os fins que especifica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175219",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/45fe81e7-46ee-479b-af9a-6d68415b993b",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Abre ao Orçamento da Seguridade Social da União, em favor das Justiças Eleitoral e do Distrito Federal e…",
+   "texto": {
+    "titulo": "Justiças Eleitoral e do DF recebem R$ 2,3 milhões da Seguridade Social",
+    "abertura": "As Justiças Eleitoral e do Distrito Federal e dos Territórios recebem R$ 2,3 milhões do Orçamento da Seguridade Social da União, para os fins indicados na lei. Câmara e Senado aprovaram a medida em sessão conjunta do Congresso Nacional.",
+    "detalhes": "A medida abre um crédito especial de R$ 2,3 milhões no Orçamento da Seguridade Social da União. O dinheiro vai para as Justiças Eleitoral e do Distrito Federal e dos Territórios. A Câmara dos Deputados e o Senado Federal aprovaram o texto por votação simbólica, sem registro do voto de cada parlamentar."
+   },
+   "glossario": [
+    {
+     "termo": "Orçamento da Seguridade Social",
+     "explicacao": "Parte do orçamento federal que paga saúde, previdência e assistência social.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "crédito especial",
+     "explicacao": "Autorização para o governo gastar um valor que não estava previsto no orçamento do ano.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "892c7e39818896a031253bbf5e659221"
+  },
+  {
+   "id": "senado:175623",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 24,
+   "ano": 2026,
+   "identificacao": "PLN 24/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "PLOA 2027",
+   "ementa": "Estima a receita e fixa a despesa da União para o exercício financeiro de 2027.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175623",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aef275ba-7e57-4104-b30c-51a987ea0bb0",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Estima a receita e fixa a despesa da União para o exercício financeiro de 2027",
+   "texto": {
+    "titulo": "Governo define quanto vai arrecadar e gastar em 2027",
+    "abertura": "A União terá o limite de gastos e a previsão de arrecadação para 2027 definidos em lei. Câmara e Senado decidiram em sessão conjunta do Congresso, com votação simbólica.",
+    "detalhes": "A lei estima quanto a União vai receber e fixa quanto pode gastar em 2027. Ela cobre o orçamento fiscal, o orçamento da seguridade social e o orçamento de investimento. Nas duas Casas a votação foi simbólica, sem registro de voto de cada parlamentar e sem placar. Ambas aprovaram o texto em 17 de dezembro de 2026."
+   },
+   "glossario": [
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "orçamento fiscal",
+     "explicacao": "Parte do orçamento que reúne as contas do governo federal, como ministérios e órgãos públicos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "orçamento da seguridade social",
+     "explicacao": "Parte do orçamento que financia áreas como saúde, previdência e assistência social.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "orçamento de investimento",
+     "explicacao": "Parte do orçamento com os gastos de investimento de empresas controladas pelo governo.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "dff82c557afdd1430b739fe82b06daa6"
+  },
+  {
+   "id": "senado:175809",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 50,
+   "ano": 2026,
+   "identificacao": "VET 50/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei Complementar nº 74, de 2026, que \"Altera a Lei Complementar nº 229, de 30 de março de 2026, para incluir o regime especial de tributação para serviços de datacenter, os programas federais de financiamento de ações de apoio às pessoas com câncer e às pessoas com deficiência, bem como a desoneração do Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e da Contribuição Social sobre o Lucro Líquido (CSLL) das sociedades resseguradoras locais, entre as exceções às regras aplicáveis à concessão de benefícios tributários; e altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para desobrigar os Municípios com até 65.000 (sessenta e cinco mil) habitantes de comprovar, para fins de realização de transferências voluntárias, o pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor e a prestação de contas de recursos anteriormente dele recebidos\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175809",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/659f0be3-5a20-467e-83e4-0d78cec858a1",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o dispositivo 50.26.01.",
+   "destino": "O dispositivo rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o dispositivo 50.26.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 74,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei Complementar nº 74, de 2026, que \"Altera a Lei Complementar nº…",
+   "texto": {
+    "titulo": "Congresso derruba veto e lei sobre benefícios fiscais volta a valer",
+    "abertura": "O Congresso rejeitou o veto a um trecho de lei que trata de benefícios fiscais. Esse trecho volta a valer e segue para promulgação.",
+    "detalhes": "O veto era parcial ao Projeto de Lei Complementar nº 74, de 2026, que altera a Lei Complementar nº 229, de 2026, e a Lei de Responsabilidade Fiscal. O texto inclui regime especial de tributação para datacenter, programas para pessoas com câncer e com deficiência, e desoneração de resseguradoras locais em IRPJ e CSLL. Também dispensa municípios com até 65.000 habitantes de comprovar pagamentos e prestação de contas para receber transferências voluntárias. A votação foi simbólica, sem placar de cada parlamentar. O trecho rejeitado vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Benefício fiscal",
+     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei complementar",
+     "explicacao": "Proposta de lei complementar, o tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Precisa do voto de mais da metade de todos os membros da Casa: 257 deputados ou 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Lei complementar",
+     "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "datacenter",
+     "explicacao": "Centro com computadores que armazena e processa dados de empresas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "transferências voluntárias",
+     "explicacao": "Repasses de dinheiro que um governo faz a outro ente, sem obrigação legal.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "c27e02a6026de58888f5f5fe7cd9d0c6"
+  },
+  {
+   "id": "senado:175844",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 52,
+   "ano": 2026,
+   "identificacao": "VET 52/2026",
+   "tipo": "Veto",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.",
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 1.482, de 2019, que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal) e a Lei nº 8.176, de 8 de fevereiro de 1991, para dispor sobre os crimes de furto e roubo de petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, bem como para tipificar novos crimes contra a ordem econômica\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175844",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/74d9cf90-a7e1-41e3-87ce-9df880a4a17b",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 52.26.01.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 52.26.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1482,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.482, de 2019, que \"Altera o Decreto-Lei nº 2.848, de…",
+   "texto": null,
+   "glossario": [],
+   "hash": "fd8721ec617f358ef6fd548b3bb4932c"
+  },
+  {
+   "id": "senado:175945",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 31,
+   "ano": 2026,
+   "identificacao": "PLN 31/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "Ministérios da Agricultura, do Trabalho, da Gestão e da Inovação e das Cidades",
+   "ementa": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Agricultura e Pecuária, do Trabalho e Emprego, da Gestão e da Inovação em Serviços Públicos e das Cidades, crédito especial no valor de R$ 2.758.001,00, para os fins que especifica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175945",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8220b5e7-d8d3-48b4-9147-7b5970265e9f",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Agricultura e Pecuária…",
+   "texto": {
+    "titulo": "Ministérios da Agricultura, Trabalho, Gestão e Cidades recebem R$ 2,8 milhões extras",
+    "abertura": "Os Ministérios da Agricultura, do Trabalho, da Gestão e das Cidades recebem crédito especial de R$ 2,8 milhões do Orçamento da União. A decisão foi do Congresso Nacional, em sessão conjunta da Câmara e do Senado.",
+    "detalhes": "A lei abre crédito especial, que é dinheiro extra previsto no Orçamento para uma finalidade específica. O valor é de R$ 2,8 milhões, dividido em favor de quatro ministérios. A votação foi simbólica, ou seja, não há registro do voto de cada parlamentar. Câmara e Senado aprovaram a medida em 17 de dezembro de 2026."
+   },
+   "glossario": [
+    {
+     "termo": "crédito especial",
+     "explicacao": "Autorização para gastar dinheiro que não estava previsto no Orçamento para aquele fim.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "51e243d3748ea494eb7ffb5597c37931"
+  },
+  {
+   "id": "senado:175946",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 32,
+   "ano": 2026,
+   "identificacao": "PLN 32/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "Conselho Nacional do Ministério Público",
+   "ementa": "Abre ao Orçamento Fiscal da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar no valor de R$ 223.198,00,para reforço de dotação constante da Lei Orçamentária vigente.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175946",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/24131c4d-e30d-4bde-9af9-e7ec65b41159",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar no valor…",
+   "texto": {
+    "titulo": "Conselho Nacional do Ministério Público ganha R$ 223 mil extras no orçamento",
+    "abertura": "O Conselho Nacional do Ministério Público recebe R$ 223 mil extras por meio de crédito suplementar, para reforçar uma dotação do orçamento. A Câmara e o Senado aprovaram a medida em sessão conjunta do Congresso, por votação simbólica.",
+    "detalhes": "A medida abre, no Orçamento Fiscal da União, crédito de R$ 223.198,00 em favor do Conselho. O valor reforça uma dotação que já consta da Lei Orçamentária vigente. Como a votação foi simbólica, não há registro de voto de cada parlamentar nem placar. Até o momento, não há próximo passo registrado."
+   },
+   "glossario": [
+    {
+     "termo": "crédito suplementar",
+     "explicacao": "Dinheiro extra somado a uma verba que já existe no orçamento.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "dotação",
+     "explicacao": "Valor reservado no orçamento para um gasto específico.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Orçamento Fiscal da União",
+     "explicacao": "Parte do orçamento do governo federal que reúne as despesas e receitas dos órgãos federais.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "4123acc496e8dbdab3ad6355c8fe4781"
+  },
+  {
+   "id": "senado:175980",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "PLN",
+   "numero": 34,
+   "ano": 2026,
+   "identificacao": "PLN 34/2026",
+   "tipo": "Projeto de Lei do Congresso Nacional",
+   "apelido": "BB Ativos S.A., Transportadora Brasileira Gasoduto Bolívia-Brasil, Companhia Docas do Ceará",
+   "ementa": "Abre ao Orçamento de Investimento da União, em favor da BB Ativos S.A., Transportadora Brasileira Gasoduto Bolívia-Brasil S.A. – TBG e Companhia Docas do Ceará – CDC, crédito suplementar no valor de R$ 15.262.700,00, para reforço de dotações constantes da Lei Orçamentária vigente.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175980",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a30b2494-748a-4487-bf1a-efe2a78296a1",
+   "resultado": "aprovado",
+   "resultadoTexto": "Aprovado o projeto no Senado Federal.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto na Câmara dos Deputados.",
+     "placar": null
+    },
+    {
+     "data": "2026-12-17",
+     "descricao": "Aprovado o projeto no Senado Federal.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Abre ao Orçamento de Investimento da União, em favor da BB Ativos S.A., Transportadora Brasileira Gasoduto Bolívia-Brasil S.A…",
+   "texto": {
+    "titulo": "Empresas da União recebem R$ 15,3 milhões extras em verba de investimento",
+    "abertura": "BB Ativos, TBG e Companhia Docas do Ceará recebem crédito suplementar de R$ 15,3 milhões do Orçamento de Investimento da União. O Congresso Nacional aprovou a medida em sessão conjunta.",
+    "detalhes": "A medida reforça dotações já previstas na Lei Orçamentária em vigor. Câmara e Senado aprovaram o texto por votação simbólica, sem registro de voto de cada parlamentar. A aprovação foi registrada em 17 de dezembro de 2026."
+   },
+   "glossario": [
+    {
+     "termo": "crédito suplementar",
+     "explicacao": "Dinheiro extra que entra em um valor já reservado no orçamento.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Orçamento de Investimento da União",
+     "explicacao": "Parte do orçamento federal destinada a empresas controladas pelo governo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "dotações",
+     "explicacao": "Valores reservados no orçamento para uma finalidade específica.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "248363ef1fdf4558c17cc83e881585fb"
   },
   {
    "id": "senado:175870",
@@ -5946,6 +8321,330 @@
     }
    ],
    "hash": "87d7d2e2201f7c3d87c00584e9c618fe"
+  },
+  {
+   "id": "senado:163893",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 12,
+   "ano": 2024,
+   "identificacao": "VET 12/2024",
+   "tipo": "Veto",
+   "apelido": null,
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 2, de 2024, que \"Autoriza a concessão de quotas diferenciadas de depreciação acelerada para máquinas, equipamentos, aparelhos e instrumentos novos destinados ao ativo imobilizado e empregados em determinadas atividades econômicas\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/163893",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/34d35e08-bd65-4954-adfd-c0f399576226",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o dispositivo 12.24.01.",
+   "destino": "O dispositivo rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o dispositivo 12.24.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2, de 2024, que \"Autoriza a concessão de quotas diferenciadas…",
+   "texto": {
+    "titulo": "Congresso derruba trecho de veto: algumas empresas poderão depreciar máquinas mais rápido",
+    "abertura": "Algumas empresas poderão descontar mais rápido, no imposto de renda e na CSLL, o valor de máquinas e equipamentos novos. O Congresso Nacional, em sessão conjunta, rejeitou um trecho do veto, e esse trecho segue para promulgação.",
+    "detalhes": "O Projeto de Lei nº 2, de 2024, autoriza quotas diferenciadas de depreciação acelerada para máquinas, equipamentos, aparelhos e instrumentos novos usados em determinadas atividades econômicas. Em 17/12/2026, o Congresso rejeitou um dos trechos vetados, por votação simbólica, sem registro do voto de cada parlamentar, e não há placar. O trecho rejeitado vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "CSLL",
+     "explicacao": "Contribuição Social sobre o Lucro Líquido, tributo pago pelas empresas sobre o lucro.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "depreciação acelerada",
+     "explicacao": "Regra que permite abater o valor de um bem em menos tempo ao calcular impostos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "5f5722223510f2a889f62fd077bdbf7f"
+  },
+  {
+   "id": "senado:169771",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 27,
+   "ano": 2025,
+   "identificacao": "VET 27/2025",
+   "tipo": "Veto",
+   "apelido": null,
+   "ementa": "Veto integral aposto ao Projeto de Lei nº 1.765, de 2019, que Altera a Lei nº 11.482, de 31 de maio de 2007, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) previsto no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997; e revoga dispositivo da Lei nº 14.301, de 7 de janeiro de 2022.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169771",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3cc5400c-42c4-46d3-8697-73ac82f7398f",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o veto.",
+   "destino": "O veto rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1765,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto integral aposto ao Projeto de Lei nº 1.765, de 2019, que Altera a Lei nº 11.482, de…",
+   "texto": {
+    "titulo": "Congresso derruba veto e prorroga isenção de adicional sobre frete de navios",
+    "abertura": "A isenção do adicional sobre frete de navios fica prorrogada. O Congresso rejeitou o veto, e a decisão vai à promulgação.",
+    "detalhes": "A decisão muda o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM), previsto no art. 17 da Lei nº 9.432, de 1997. O texto altera a Lei nº 11.482, de 2007, e revoga um dispositivo da Lei nº 14.301, de 2022. A votação foi simbólica, sem registro de voto de cada parlamentar. O veto rejeitado segue para promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "não incidência",
+     "explicacao": "Regra que dispensa o pagamento de um imposto ou adicional em certos casos.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "0989a79367fc521db582b2a906deed42"
+  },
+  {
+   "id": "senado:174575",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 29,
+   "ano": 2026,
+   "identificacao": "VET 29/2026",
+   "tipo": "Veto",
+   "apelido": null,
+   "ementa": "Veto total aposto ao Projeto de Lei nº 715, de 2023, que \"Altera as Leis nºs 5.889, de 8 de junho de 1973, e 14.601, de 19 de junho de 2023, a fim de excluir a remuneração decorrente do contrato de safra do cálculo da renda familiar mensal considerada para recebimento de benefícios sociais e de dispor sobre o registro de informações relativas ao contrato de safra no Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas (eSocial).\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174575",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fac2c8bd-14bc-4875-9eb8-47d3f2bc2f41",
+   "resultado": "rejeitado",
+   "resultadoTexto": "Rejeitado o veto.",
+   "destino": "O veto rejeitado vai à promulgação.",
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Rejeitado o veto.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 715,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 715, de 2023, que \"Altera as Leis nºs 5.889, de…",
+   "texto": {
+    "titulo": "Renda de safra deixa de contar em benefícios sociais",
+    "abertura": "A renda do contrato de safra deixa de entrar no cálculo da renda familiar para benefícios sociais. O Congresso rejeitou o veto total, em sessão conjunta, e a decisão segue para promulgação.",
+    "detalhes": "A decisão altera a Lei 5.889, de 8 de junho de 1973, e a Lei 14.601, de 19 de junho de 2023. Também trata do registro dessas informações no eSocial, sistema digital das obrigações fiscais, previdenciárias e trabalhistas. A votação foi simbólica, sem registro de voto de cada parlamentar. O veto rejeitado vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "contrato de safra",
+     "explicacao": "Tipo de contrato de trabalho ligado ao período de colheita.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto total",
+     "explicacao": "Recusa completa de um projeto aprovado pelo Congresso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "eSocial",
+     "explicacao": "Sistema digital do governo federal para informar obrigações trabalhistas, previdenciárias e fiscais.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "5bd3c6ba7c626fcb69e99e5068dd275b"
+  },
+  {
+   "id": "senado:174705",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 31,
+   "ano": 2026,
+   "identificacao": "VET 31/2026",
+   "tipo": "Veto",
+   "apelido": null,
+   "ementa": "Veto parcial aposto ao Projeto de Lei nº 591, de 2026, que \"Cria, no âmbito do Conselho Nacional de Justiça, o Departamento de Monitoramento e Fiscalização das Decisões dos Sistemas Internacionais de Direitos Humanos (DDH)\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174705",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aa33bbce-2515-4bec-aadc-0cf2a91f5caa",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 31.26.01.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 31.26.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 591,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 591, de 2026, que \"Cria, no âmbito do Conselho Nacional…",
+   "texto": {
+    "titulo": "Congresso mantém veto a departamento do Conselho Nacional de Justiça",
+    "abertura": "Fica sem efeito o trecho que criaria um departamento para fiscalizar decisões dos sistemas internacionais de direitos humanos. O Congresso Nacional, em sessão conjunta, manteve o veto parcial.",
+    "detalhes": "O trecho vetado continua fora da lei. Não há registro de forma de votação nem de placar. A situação atual é de inclusão em Ordem do Dia, e não há destino informado."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo local.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente aprova uma lei, mas retira um ou mais trechos dela.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Ordem do Dia",
+     "explicacao": "Lista de assuntos que estão prontos para serem votados em plenário.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "40006193238824240965498cdd9487b4"
+  },
+  {
+   "id": "senado:176246",
+   "casa": "Congresso",
+   "data": "2026-12-17",
+   "sigla": "VET",
+   "numero": 56,
+   "ano": 2026,
+   "identificacao": "VET 56/2026",
+   "tipo": "Veto",
+   "apelido": null,
+   "ementa": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 14 de 2026 (oriundo da Medida Provisória nº 1.370 de 2026), que \"Institui o Exame Nacional de Avaliação da Formação Médica; e altera as Leis nºs 12.871, de 22 de outubro de 2013, 3.268, de 30 de setembro de 1957, 6.932, de 7 de julho de 1981, 13.959, de 18 de dezembro de 2019, e 10.861, de 14 de abril de 2004.\".",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176246",
+   "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/584848ca-1adc-453b-894f-6dfae5c69529",
+   "resultado": "aprovado",
+   "resultadoTexto": "Mantido o dispositivo 56.26.01.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-17",
+     "descricao": "Mantido o dispositivo 56.26.01.",
+     "placar": null
+    }
+   ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 14 de 2026 (oriundo da Medida Provisória…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trecho de lei que cria exame para médicos",
+    "abertura": "O trecho vetado da lei que cria exame para médicos continua fora da lei. Em sessão conjunta, o Congresso decidiu manter o veto e não derrubá-lo.",
+    "detalhes": "A lei cria o Exame Nacional de Avaliação da Formação Médica e altera as Leis nºs 12.871, 3.268, 6.932, 13.959 e 10.861. Na sessão de 17 de dezembro de 2026, o Congresso manteve um trecho do veto parcial, sem derrubá-lo. Não há placar registrado para essa votação. O assunto segue na ordem do dia, e os próximos passos não estão definidos."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntos, no mesmo dia.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente aprova a lei, mas retira alguns trechos dela.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "ordem do dia",
+     "explicacao": "Lista de assuntos que podem ser votados em uma sessão.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "fdb39d4c7822e4f26861620f1337c363"
   },
   {
    "id": "camara:2138680",
