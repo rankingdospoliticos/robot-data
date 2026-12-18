@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-18T08:35:37.623Z",
+ "geradoEm": "2026-12-18T16:28:39.320Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -588,16 +588,11 @@
    ],
    "tituloEmenta": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens…",
    "texto": {
-    "titulo": "Empresas que compram resíduos sólidos de coletores recebem mais crédito de impostos",
-    "abertura": "A Câmara aprovou aumento do crédito presumido para empresas que compram resíduos sólidos de coletores incentivados. O texto já foi enviado à sanção.",
-    "detalhes": "O texto altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que criou os impostos sobre bens e serviços. Ele também permite adiar o pagamento desses impostos na venda de resíduos sólidos e nos serviços prestados por eles a empresas do regime regular. A votação do texto principal foi nominal, com 361 votos sim e 105 não. Duas emendas de Plenário foram rejeitadas, com 102 votos sim e 326 não, e 115 sim e 161 não. A redação final foi aprovada por votação simbólica e segue para sanção."
+    "titulo": "Empresas ganham mais crédito de impostos ao comprar resíduos de coletores",
+    "abertura": "Empresas que compram resíduos de coletores incentivados ganham mais crédito de IBS e CBS. A Câmara aprovou o texto por 361 votos a 105, e ele segue para sanção.",
+    "detalhes": "A medida altera a Lei Complementar 214, de 2025, que criou o IBS e a CBS. Ela também cria o diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços feitos por coletores para empresas do regime regular. O texto principal foi aprovado por votação nominal, com 361 sim e 105 não. As emendas de Plenário foram rejeitadas, e a redação final foi aprovada de forma simbólica."
    },
    "glossario": [
-    {
-     "termo": "crédito presumido",
-     "explicacao": "Desconto fixo que a empresa usa para pagar menos imposto, calculado por regra definida em lei.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
@@ -609,28 +604,28 @@
      "fonte": "curado"
     },
     {
-     "termo": "regime regular",
-     "explicacao": "Forma comum de pagar impostos, sem as regras especiais de outros regimes.",
+     "termo": "diferimento",
+     "explicacao": "Adiamento do momento em que o imposto precisa ser pago.",
      "fonte": "ia"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "termo": "regime regular",
+     "explicacao": "Forma comum de pagar impostos, sem as regras especiais de alguns setores.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação nominal",
+     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
      "fonte": "curado"
     },
     {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
+     "termo": "emendas de Plenário",
+     "explicacao": "Sugestões de mudança apresentadas pelos deputados na votação em plenário.",
+     "fonte": "ia"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -652,9 +647,19 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
     }
    ],
-   "hash": "1facaf702c5e2aa93d924ceb3837bd84"
+   "hash": "03408f77df8c712f5b55ba1d024a1884"
   },
   {
    "id": "camara:2341099",
@@ -1086,14 +1091,14 @@
    ],
    "tituloEmenta": "Institui o Estatuto do Aprendiz",
    "texto": {
-    "titulo": "Estatuto do Aprendiz muda regras de contrato para jovens trabalhadores",
-    "abertura": "O Estatuto do Aprendiz muda as regras do contrato de aprendizagem para jovens trabalhadores. A Câmara aprovou a emenda do Senado por 243 votos a 155, e o texto segue para sanção.",
-    "detalhes": "A lei cria o Estatuto do Aprendiz e revoga a Lei da Aprendizagem. Também altera a CLT e trata de cota, jornada, FGTS, férias, vale-transporte e estabilidade para gestante. A emenda do Senado foi votada de forma nominal, com 243 sim e 155 não. A redação final foi aprovada de forma simbólica, sem registro de voto de cada deputado."
+    "titulo": "Novo Estatuto do Aprendiz muda regras de contrato para jovens",
+    "abertura": "O texto troca a Lei da Aprendizagem por um estatuto próprio e mexe nas regras do contrato de aprendizagem para jovens. A Câmara aprovou uma emenda do Senado por 243 votos a 155, e o texto segue para sanção.",
+    "detalhes": "O texto altera a CLT, a principal lei trabalhista do país, e revoga a Lei da Aprendizagem. Ele trata de contrato de aprendizagem, cota, FGTS, férias e vale-transporte. A emenda do Senado foi votada no modo nominal, com 243 votos sim e 155 não. A redação final foi aprovada de forma simbólica, com a relatoria da Dep. Flávia Morais (MDB/GO)."
    },
    "glossario": [
     {
      "termo": "contrato de aprendizagem",
-     "explicacao": "Contrato de trabalho com jovem, que combina emprego com formação profissional.",
+     "explicacao": "Contrato de trabalho para jovem que combina emprego com formação profissional.",
      "fonte": "ia"
     },
     {
@@ -1108,7 +1113,7 @@
     },
     {
      "termo": "CLT",
-     "explicacao": "Conjunto de regras que protege quem trabalha com carteira assinada.",
+     "explicacao": "Consolidação das Leis do Trabalho, a principal lei trabalhista do país.",
      "fonte": "ia"
     },
     {
@@ -1132,7 +1137,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4e5f787463d5a4eb4e12512f0f6f182c"
+   "hash": "0907f7726b39b8c8861898e510b5c89c"
   },
   {
    "id": "camara:2639692",
@@ -1184,19 +1189,29 @@
    ],
    "tituloEmenta": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004",
    "texto": {
-    "titulo": "Regra sobre rateio de custos de armazenamento de energia deixa de valer",
-    "abertura": "Uma regra sobre como são divididos os custos de armazenamento de energia deixa de valer. A Câmara dos Deputados decidiu isso, e o texto segue para o Senado Federal.",
-    "detalhes": "A decisão revoga um trecho da Lei nº 10.848, de 15 de março de 2004, que trata da comercialização de energia elétrica. Antes da votação final, a Câmara aprovou uma preferência por 245 votos sim, 206 não e 2 abstenções, em votação nominal. A decisão principal foi simbólica, sem registro de voto de cada deputado. A redação final, assinada pelo relator Danilo Forte (PP-CE), também foi aprovada em votação simbólica. O próximo passo é o envio ao Senado Federal."
+    "titulo": "Câmara decide retirar da lei de energia regra sobre custos de armazenamento",
+    "abertura": "A medida tira da Lei de Comercialização de Energia Elétrica uma regra sobre rateio de custos de armazenamento de energia. Os deputados aprovaram a mudança, que agora segue para o Senado Federal.",
+    "detalhes": "A mudança revoga um dispositivo da Lei nº 10.848, de 15 de março de 2004. Antes da votação final, dois requerimentos foram rejeitados e uma preferência foi aprovada por 245 votos a 206, com 2 abstenções. O texto foi aprovado em votação simbólica, sem registro do voto de cada deputado. A redação final foi assinada pelo relator, Dep. Danilo Forte (PP-CE), e a situação atual é aguardando apreciação pelo Senado Federal."
    },
    "glossario": [
     {
-     "termo": "preferência",
-     "explicacao": "Votação que decide qual proposta será analisada antes das outras.",
+     "termo": "Lei de Comercialização de Energia Elétrica",
+     "explicacao": "Lei de 2004 que organiza a venda de energia elétrica no país.",
      "fonte": "ia"
     },
     {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
+     "termo": "rateio",
+     "explicacao": "Divisão de um custo entre vários consumidores ou empresas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -1210,22 +1225,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
     }
    ],
-   "hash": "8dcb4b700233e8fc453e2bc292c3d6e8"
+   "hash": "3d951c0b175002b1bab3475d99c11485"
   },
   {
    "id": "camara:2647154",
@@ -1311,30 +1316,30 @@
    ],
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
-    "titulo": "Pessoas com dívidas em atraso poderão renegociar pelo Desenrola Brasil 3.0",
-    "abertura": "Pessoas físicas com dívidas em atraso poderão renegociar pelo Desenrola Brasil 3.0. A Câmara dos Deputados aprovou a medida, que agora segue para publicação.",
-    "detalhes": "A medida altera a Lei nº 14.690, de 3 de outubro de 2023, para criar a modalidade Desenrola Brasil 3.0 e prever medidas de crédito responsável. Ela também muda o prazo do programa Desenrola Adimplentes, criado pela Medida Provisória nº 1.373. A Câmara aprovou o texto em votação nominal em 15/12, com 365 votos sim, 105 não e 1 abstenção. Em 16/12, a Câmara rejeitou uma emenda do Senado Federal. O texto segue para publicação."
+    "titulo": "Pessoas com dívidas em atraso poderão renegociar pelo novo Desenrola Brasil",
+    "abertura": "Pessoas físicas com dívidas em atraso poderão renegociar suas contas pela nova modalidade Desenrola Brasil 3.0. A Câmara aprovou a medida por 365 votos a 105, e ela segue para sanção.",
+    "detalhes": "A medida altera a Lei 14.690, de 2023, e cria a modalidade emergencial de renegociação de dívidas. Também muda o prazo do Desenrola Adimplentes, programa para quem paga as contas em dia. A votação foi nominal, com 365 votos sim, 105 não e 1 abstenção, e a Câmara rejeitou as emendas 18, 19, 20 e 22. Em 16 de dezembro, a Câmara rejeitou uma emenda do Senado, e a medida segue para sanção do presidente."
    },
    "glossario": [
     {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Desenrola Adimplentes",
-     "explicacao": "Programa para quem paga as contas em dia, criado por medida anterior do governo.",
+     "explicacao": "Programa com novas regras de reequilíbrio financeiro para quem paga as contas em dia.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
     },
     {
      "termo": "Medida provisória",
      "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "emenda do Senado Federal",
-     "explicacao": "Mudança proposta pelo Senado a um texto que a Câmara já tinha aprovado.",
-     "fonte": "ia"
     },
     {
      "termo": "Projeto de lei de conversão",
@@ -1377,17 +1382,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     }
    ],
-   "hash": "259f7f1ff78143241752c521c49d2caf"
+   "hash": "9060eaff737df313341cb3237e632a13"
   },
   {
    "id": "camara:749470",
@@ -2386,8 +2386,38 @@
     "senadoIniciou": false
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.469, de 2024, que \"Dispõe sobre medidas excepcionais para concessão…",
-   "texto": null,
-   "glossario": [],
+   "texto": {
+    "titulo": "Congresso mantém veto e trecho sobre incêndios florestais continua fora da lei",
+    "abertura": "O trecho vetado da lei de combate a incêndios florestais continua fora da lei. Em sessão conjunta, o Congresso Nacional decidiu manter o veto, e não há próximo passo definido.",
+    "detalhes": "O veto parcial atinge trecho de lei sobre queimadas irregulares e incêndios florestais. A lei também autoriza a participação da União em um fundo de apoio à recuperação de áreas atingidas por eventos climáticos extremos e revoga duas medidas provisórias. A votação não tem placar registrado, e o Plenário manteve o veto ao trecho indicado."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntos para decidir temas como vetos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente recusa só uma parte de uma lei aprovada pelo Congresso. O resto da lei segue em vigor.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    }
+   ],
    "hash": "524d9b17219ba18421da27ca6b4d9dba"
   },
   {
@@ -2543,8 +2573,38 @@
     "senadoIniciou": false
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.352, de 2023, que \"Altera as Leis nºs 4.117, de…",
-   "texto": null,
-   "glossario": [],
+   "texto": {
+    "titulo": "Congresso mantém veto a mudanças nas regras das rádios",
+    "abertura": "Trechos da lei sobre rádios continuam vetados e não entram em vigor. Deputados e senadores, em sessão conjunta, decidiram manter o veto parcial.",
+    "detalhes": "Os trechos vetados mudavam a Lei das Rádios Comunitárias e o Código Brasileiro de Telecomunicações. Eles tratavam de mudanças técnicas, apresentação de documentos, renovação de outorga e recursos de acessibilidade em serviços de radiodifusão. O plenário já deliberou sobre o veto e manteve os dispositivos vetados."
+   },
+   "glossario": [
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente aceita parte de uma lei e recusa outra parte.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "outorga",
+     "explicacao": "Permissão do governo para uma rádio ou TV funcionar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "radiodifusão",
+     "explicacao": "Serviço de transmissão de sinais de rádio e TV para o público.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
    "hash": "cac2a0cda5809a7900edeba071926dee"
   },
   {
@@ -5062,25 +5122,15 @@
    ],
    "tituloEmenta": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução…",
    "texto": {
-    "titulo": "Presos poderão perder dias de pena já reduzidos pela remição",
-    "abertura": "Condenados poderão perder dias remidos, que já tinham sido descontados da pena, segundo nova regra. A Câmara aprovou o texto, e ele segue para o Senado Federal.",
-    "detalhes": "O texto altera o artigo 127 da Lei de Execução Penal, de 1984, para tratar da perda dos dias remidos. Essa lei trata da remição da pena, o desconto de dias por trabalho ou estudo na prisão. O texto também fala de critério e da decisão do juiz. Quatro requerimentos foram rejeitados. O substitutivo do relator na Comissão de Constituição e Justiça foi aprovado por votação simbólica, sem registro de voto de cada deputado. A redação final também foi aprovada de forma simbólica e segue para o Senado Federal."
+    "titulo": "Presos poderão perder dias de pena já descontados",
+    "abertura": "Presos poderão perder dias de pena já descontados, caso a mudança na Lei de Execução Penal entre em vigor. A Câmara aprovou a mudança, que agora segue para o Senado.",
+    "detalhes": "O texto altera o artigo 127 da Lei de Execução Penal, de 1984, sobre a perda dos dias remidos. A Câmara aprovou um substitutivo do relator da Comissão de Constituição e Justiça e de Cidadania, sem registro de voto de cada deputado, e também aprovou a redação final. A proposta foi enviada ao Senado Federal e aguarda análise da outra Casa."
    },
    "glossario": [
     {
-     "termo": "Lei de Execução Penal",
-     "explicacao": "Lei que organiza como a pena é cumprida no Brasil.",
+     "termo": "dias remidos",
+     "explicacao": "São dias que o preso ganha para diminuir o tempo de pena.",
      "fonte": "ia"
-    },
-    {
-     "termo": "remição da pena",
-     "explicacao": "Desconto de dias na pena de quem trabalha ou estuda na prisão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
     },
     {
      "termo": "Substitutivo",
@@ -5093,11 +5143,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
@@ -5106,9 +5151,14 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
     }
    ],
-   "hash": "4eed4aa1e2e314ddf682f47bffaba15b"
+   "hash": "a5df09fb386af2c630be21227ca1f1de"
   },
   {
    "id": "camara:2457270",
@@ -6036,19 +6086,19 @@
    ],
    "tituloEmenta": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da…",
    "texto": {
-    "titulo": "Servidores da Defensoria Pública da União têm reajuste salarial pendente no Senado",
-    "abertura": "Servidores da Defensoria Pública da União terão reajuste salarial, e o texto também cria cargos em comissão. A Câmara aprovou a medida, que agora segue para o Senado.",
-    "detalhes": "A mudança altera regras de salário do Plano de Carreiras e Cargos da Defensoria Pública da União, previsto na Lei nº 14.377, de 2022. Antes, a Câmara aprovou um requerimento de urgência por unanimidade. Depois, aprovou a proposta por votação simbólica, sem registro de voto de cada deputado. A redação final também foi aprovada por votação simbólica, com assinatura do relator, Dep. Defensor Stélio Dener (UNIÃO-RR)."
+    "titulo": "Servidores da Defensoria Pública da União terão reajuste salarial",
+    "abertura": "Servidores da Defensoria Pública da União terão reajuste de salário, e a instituição ganha novos cargos em comissão. A Câmara dos Deputados aprovou a medida, que ainda não virou lei.",
+    "detalhes": "A medida altera a Lei nº 14.377, de 22 de junho de 2022, que trata das carreiras da Defensoria Pública da União. Ela reajusta a remuneração de servidores, de cargos em comissão e de funções de confiança, e cria cargos em comissão no quadro de pessoal. Foi votação simbólica, sem registro de voto de cada deputado, após aprovação unânime de pedido de urgência e aprovação da redação final."
    },
    "glossario": [
     {
      "termo": "cargos em comissão",
-     "explicacao": "Cargos de confiança, preenchidos por indicação, e não por concurso público.",
+     "explicacao": "Vagas de confiança, preenchidas sem concurso público e ocupadas por indicação.",
      "fonte": "ia"
     },
     {
-     "termo": "requerimento de urgência",
-     "explicacao": "Pedido para que a proposta seja votada logo, sem seguir todas as etapas normais.",
+     "termo": "funções de confiança",
+     "explicacao": "Funções extras de chefia ou assessoria, pagas a servidores de carreira em troca de gratificação.",
      "fonte": "ia"
     },
     {
@@ -6057,13 +6107,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -6077,12 +6127,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     }
    ],
-   "hash": "94e3c46f8f9bf77aab3d981a1603bc01"
+   "hash": "986a9e04d8815d94445060ee16cee718"
   },
   {
    "id": "camara:2666639",
@@ -6480,6 +6530,11 @@
       "sigla": "PL",
       "numero": 10556,
       "ano": 2018
+     },
+     {
+      "sigla": "PL",
+      "numero": 1030,
+      "ano": 2026
      }
     ],
     "senadoIniciou": false
@@ -6841,7 +6896,13 @@
     }
    ],
    "ligacao": {
-    "naCamara": [],
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2413,
+      "ano": 2026
+     }
+    ],
     "senadoIniciou": true
    },
    "tituloEmenta": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir a triagem precoce obrigatória do…",
@@ -7804,24 +7865,29 @@
    ],
    "tituloEmenta": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25…",
    "texto": {
-    "titulo": "Escolas comunitárias poderão receber verba federal direta da merenda e do PDDE",
-    "abertura": "Escolas comunitárias poderão receber repasse direto de verbas do PNAE e do PDDE. A Câmara dos Deputados aprovou a mudança, que segue para o Senado Federal.",
-    "detalhes": "O texto altera a Lei nº 11.947, de 2009, e a Lei nº 14.113, de 2020. A votação foi simbólica, sem registro de voto de cada deputado. Os deputados aprovaram uma subemenda substitutiva do relator da Comissão de Educação e a redação final. O texto segue para o Senado Federal."
+    "titulo": "Escolas comunitárias poderão receber verba federal da alimentação escolar direto",
+    "abertura": "Escolas comunitárias poderão receber recursos do PNAE e do PDDE de forma direta. A Câmara dos Deputados aprovou a mudança e enviou o assunto ao Senado Federal.",
+    "detalhes": "A mudança altera a Lei n.º 11.947, de 2009, e a Lei n.º 14.113, de 2020. A Câmara aprovou por votação simbólica, sem registro do voto de cada deputado, uma subemenda substitutiva do relator da Comissão de Educação. Depois, aprovou a redação final. O próximo passo é a análise do Senado Federal."
    },
    "glossario": [
     {
      "termo": "PNAE",
-     "explicacao": "Programa Nacional de Alimentação Escolar, que trata da merenda das escolas.",
+     "explicacao": "Programa federal que ajuda a alimentar alunos nas escolas.",
      "fonte": "ia"
     },
     {
      "termo": "PDDE",
-     "explicacao": "Programa Dinheiro Direto na Escola, que envia recursos às escolas para despesas do dia a dia.",
+     "explicacao": "Programa que repassa dinheiro direto às escolas para despesas do dia a dia.",
      "fonte": "ia"
     },
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
      "termo": "subemenda substitutiva",
-     "explicacao": "Texto novo que troca o conteúdo de outro texto em discussão.",
+     "explicacao": "Texto novo que troca parte da proposta original antes da votação final.",
      "fonte": "ia"
     },
     {
@@ -7845,7 +7911,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c852d37cd712a8227bdee99dd83942e8"
+   "hash": "70c0817c768ea4ebaf5f26432b97dc94"
   },
   {
    "id": "camara:2515664",
@@ -8085,9 +8151,9 @@
    ],
    "tituloEmenta": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho…",
    "texto": {
-    "titulo": "Novas regras de trabalho e saúde mental para autistas adultos e adolescentes",
-    "abertura": "A Câmara dos Deputados aprovou novas regras para inclusão no trabalho, cuidado com a saúde mental e prevenção do suicídio de autistas. A proposta segue agora para o Senado Federal.",
-    "detalhes": "A mudança altera a Lei 12.764, de 2012, conhecida como Lei Berenice Piana. O texto aprovado é um substitutivo, versão nova que troca a original, adotada pela Comissão de Defesa dos Direitos das Pessoas com Deficiência. A votação foi simbólica: não há registro de voto de cada deputado nem placar. Os deputados também aprovaram a redação final, em 15/12/2026, e o texto segue para o Senado Federal."
+    "titulo": "Autistas adultos e adolescentes terão regras novas para trabalho e saúde mental",
+    "abertura": "A medida muda regras de trabalho e de atenção à saúde mental para autistas adolescentes e adultos. Os deputados decidiram sobre o assunto, e agora o tema segue para o Senado.",
+    "detalhes": "A medida altera a Lei 12.764, de 2012, que criou a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista. Trata de inclusão no trabalho, atenção à saúde mental e prevenção do suicídio. A Câmara aprovou um substitutivo, adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência, e depois a redação final, ambos por votação simbólica, sem placar. O assunto segue agora ao Senado Federal."
    },
    "glossario": [
     {
@@ -8096,22 +8162,27 @@
      "fonte": "curado"
     },
     {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
     }
    ],
-   "hash": "a841276f64e458d0104f2a49c8d35dab"
+   "hash": "a22a82524a495ce38e2a021a847c1af7"
   },
   {
    "id": "senado:166179",
@@ -9586,9 +9657,9 @@
    ],
    "tituloEmenta": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação…",
    "texto": {
-    "titulo": "Tratores e máquinas agrícolas podem circular no trânsito, em condições específicas",
-    "abertura": "Tratores e máquinas agrícolas ganham permissão para circular no trânsito, desde que cumpram condições específicas. A Câmara rejeitou as mudanças feitas pelo Senado, e o texto vai à sanção.",
-    "detalhes": "A mudança altera a Lei 9.503, de 1997, o Código de Trânsito Brasileiro. A votação foi simbólica, sem registro de voto de cada deputado. Em 16 de dezembro de 2026, a Câmara rejeitou as emendas do Senado a esse texto. Agora, a matéria segue para sanção."
+    "titulo": "Tratores e máquinas agrícolas poderão circular em vias, sob condições específicas",
+    "abertura": "Tratores e máquinas agrícolas poderão circular em vias, sob condições específicas. A Câmara rejeitou as mudanças feitas pelo Senado, e o texto segue para sanção.",
+    "detalhes": "A mudança altera o Código de Trânsito Brasileiro, Lei nº 9.503, de 1997. A votação foi simbólica, sem registro do voto de cada parlamentar. Os deputados rejeitaram as emendas do Senado ao Projeto de Lei nº 8.841, de 2017, e assim mantiveram o texto da Câmara. Agora o texto foi enviado à sanção."
    },
    "glossario": [
     {
@@ -9598,21 +9669,21 @@
     },
     {
      "termo": "emendas do Senado",
-     "explicacao": "Mudanças que o Senado propõe a um texto já aprovado pela Câmara.",
+     "explicacao": "Mudanças que o Senado propõe ao texto aprovado pela Câmara.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
     },
     {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
     }
    ],
-   "hash": "67c84334273cad025d27e590c7d4cef2"
+   "hash": "d619e6392aa5e6fbaf5e26fd17084166"
   },
   {
    "id": "senado:175267",
@@ -9770,7 +9841,7 @@
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176959",
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e185f4c1-b762-4bf1-b3b6-d27cd2663960",
    "resultado": "aprovado",
-   "resultadoTexto": "Parecer nº 292, de 2026, da Comissão Diretora, com a redação final: Aprovada a redação final.",
+   "resultadoTexto": "Transformada em Projeto de Resolução do Senado.",
    "destino": "A matéria vai à promulgação.",
    "placar": null,
    "etapas": [
@@ -9796,20 +9867,20 @@
    },
    "tituloEmenta": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal…",
    "texto": {
-    "titulo": "Brasil toma US$ 278 milhões do BID para modernizar a gestão fiscal",
-    "abertura": "O Brasil poderá contratar empréstimo de US$ 278 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado autorizou a operação, que financia o Programa de Modernização da Gestão Fiscal do Ministério da Fazenda, e a matéria vai à promulgação.",
-    "detalhes": "Trata-se de operação de crédito externo, com recursos do BID, para o PROFISCO-III. A autorização segue o artigo 52, incisos V e VII, da Constituição. A votação foi simbólica, sem registro de voto de cada senador. A urgência e a redação final também foram aprovadas da mesma forma."
+    "titulo": "União pode pegar US$ 278 milhões do BID para modernizar a Fazenda",
+    "abertura": "A União poderá contratar empréstimo de US$ 278 milhões com o Banco Interamericano de Desenvolvimento (BID). O Senado autorizou a operação, que financia a modernização da gestão fiscal do Ministério da Fazenda.",
+    "detalhes": "O dinheiro será usado no Programa de Modernização da Gestão Fiscal do Ministério da Fazenda, chamado PROFISCO-III. A decisão ocorreu em 15 de dezembro de 2026, em votação simbólica, sem registro do voto de cada senador. Os senadores aprovaram a urgência, a decisão e a redação final. A medida virou Projeto de Resolução do Senado e segue para promulgação."
    },
    "glossario": [
     {
-     "termo": "Promulgação",
-     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
-     "fonte": "curado"
+     "termo": "PROFISCO-III",
+     "explicacao": "Nome do programa que recebe o dinheiro para melhorar a gestão fiscal do Ministério da Fazenda.",
+     "fonte": "ia"
     },
     {
-     "termo": "operação de crédito externo",
-     "explicacao": "Empréstimo tomado de banco ou organismo de outro país.",
-     "fonte": "ia"
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -9822,17 +9893,32 @@
      "fonte": "curado"
     },
     {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "termo": "Projeto de Resolução do Senado",
+     "explicacao": "Tipo de decisão que o Senado toma sozinho, sem a Câmara e sem sanção do presidente.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de resolução",
+     "explicacao": "Regula assuntos internos da própria Casa, como regras de funcionamento, cargos e homenagens. Não passa pela sanção do presidente.",
      "fonte": "curado"
     },
     {
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
     }
    ],
-   "hash": "9a42197bb79762b7e93114f5743cf79c"
+   "hash": "951dc1979d60c0bdefd078b506c99944"
   },
   {
    "id": "camara:2589379",
@@ -10136,16 +10222,11 @@
    ],
    "tituloEmenta": "Cria a Bancada Cristã da Câmara dos Deputados",
    "texto": {
-    "titulo": "Câmara cria a Bancada Cristã e muda seu Regimento Interno",
-    "abertura": "A Câmara dos Deputados cria a Bancada Cristã e altera o seu Regimento Interno. O Plenário aprovou a mudança por votação simbólica, e a resolução já foi promulgada.",
-    "detalhes": "A mudança altera o Regimento Interno da Câmara para criar a Bancada Cristã e definir diretrizes para ela. Antes da decisão final, quatro requerimentos foram rejeitados. Depois, o substitutivo do relator da Mesa Diretora foi aprovado por votação simbólica, sem registro de voto de cada deputado. A redação final também foi aprovada assim. A resolução foi promulgada como Resolução nº 41, de 2026."
+    "titulo": "Câmara cria a Bancada Cristã e altera o Regimento Interno",
+    "abertura": "A Câmara passa a ter a Bancada Cristã, um grupo de deputados. O Plenário aprovou o texto por votação simbólica e agora ele aguarda publicação.",
+    "detalhes": "A proposta altera o Regimento Interno da Câmara dos Deputados para criar a Bancada Cristã. Antes da votação final, quatro requerimentos foram rejeitados. O Plenário aprovou um substitutivo do relator da Mesa Diretora por votação simbólica, sem registro de voto de cada deputado. A redação final também foi aprovada, e a situação atual é aguardando publicação."
    },
    "glossario": [
-    {
-     "termo": "Regimento Interno",
-     "explicacao": "Conjunto de regras que organiza o funcionamento da Câmara.",
-     "fonte": "ia"
-    },
     {
      "termo": "Plenário",
      "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
@@ -10157,9 +10238,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "Promulgação",
-     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
-     "fonte": "curado"
+     "termo": "Regimento Interno",
+     "explicacao": "São as regras que organizam o funcionamento da Câmara dos Deputados.",
+     "fonte": "ia"
     },
     {
      "termo": "Requerimento",
@@ -10187,7 +10268,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "83088c38707a53838300fefff9ec9d6c"
+   "hash": "1b4a32f3736b6a692234371ee1e2c8d4"
   },
   {
    "id": "senado:176847",
