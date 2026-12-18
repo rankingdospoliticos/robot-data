@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-17T16:00:26.489Z",
+ "geradoEm": "2026-12-18T00:58:09.609Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -546,7 +546,7 @@
    "presidente": {
     "chave": "camara:220703",
     "nome": "Neto Carletto",
-    "partido": "AVANTE",
+    "partido": "PODE",
     "uf": "BA"
    },
    "titulares": [
@@ -2949,7 +2949,7 @@
    "coordenador": {
     "chave": "camara:220573",
     "nome": "Dorinaldo Malafaia",
-    "partido": "PDT",
+    "partido": "PT",
     "uf": "AP"
    },
    "membros": 199
@@ -6317,17 +6317,6 @@
   }
  ],
  "relatores": {
-  "PL 1159/2026 Senado": {
-   "casa": "Senado",
-   "orgao": "CDH",
-   "relator": {
-    "chave": "senado:5977",
-    "nome": "Leany Lemos",
-    "partido": "PSB",
-    "uf": "DF"
-   },
-   "desde": "2026-11-13"
-  },
   "PL 2338/2023 Câmara": {
    "casa": "Câmara",
    "orgao": "PLEN",
@@ -6489,16 +6478,16 @@
    "senado": "2026-12-10T09:56:13.683Z"
   },
   "comissoes": {
-   "camara": "2026-12-17T01:54:22.290Z",
+   "camara": "2026-12-18T00:58:09.609Z",
    "senado": "2026-12-16T19:37:38.863Z"
   },
   "frentes": {
-   "camara": "2026-12-10T00:20:25.159Z",
+   "camara": "2026-12-18T00:58:09.609Z",
    "senado": null
   },
   "relatores": {
    "camara": "2026-12-17T16:00:26.489Z",
-   "senado": "2026-12-17T16:00:26.489Z"
+   "senado": "2026-12-18T00:58:09.609Z"
   }
  }
 }
