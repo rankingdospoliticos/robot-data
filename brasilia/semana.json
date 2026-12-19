@@ -1,227 +1,21 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-19T00:48:46.431Z",
+ "geradoEm": "2026-12-19T08:18:58.569Z",
  "fontes": {
   "camara": "ok",
-  "senado": "ok",
+  "senado": "falhou",
   "stf": "falhou"
  },
  "fontesSemRespostaDesde": {
+  "senado": "2026-12-19T08:18:58.569Z",
   "stf": "2026-12-07T02:59:59.000Z"
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-12-11",
-  "fim": "2026-12-18"
+  "inicio": "2026-12-12",
+  "fim": "2026-12-19"
  },
  "pautas": [
-  {
-   "id": "camara:2119881",
-   "casa": "Câmara",
-   "data": "2026-12-11",
-   "sigla": "PEC",
-   "numero": 287,
-   "ano": 2016,
-   "identificacao": "PEC 287/2016",
-   "tipo": "Proposta de Emenda à Constituição",
-   "apelido": null,
-   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2119881",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1514975",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
-   "destino": null,
-   "placar": {
-    "sim": 362,
-    "nao": 121,
-    "abstencao": 2
-   },
-   "etapas": [
-    {
-     "data": "2026-12-10",
-     "descricao": "Rejeitado o Requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-10",
-     "descricao": "Aprovado o Requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-10",
-     "descricao": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
-     "placar": {
-      "sim": 339,
-      "nao": 102,
-      "abstencao": 0
-     }
-    },
-    {
-     "data": "2026-12-10",
-     "descricao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
-     "placar": {
-      "sim": 356,
-      "nao": 116,
-      "abstencao": 3
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Mantido o texto. Sim: 358; Não: 122; Total: 480.",
-     "placar": {
-      "sim": 358,
-      "nao": 122,
-      "abstencao": 0
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387.",
-     "placar": {
-      "sim": 212,
-      "nao": 174,
-      "abstencao": 1
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Mantido o texto. Sim: 367; Não: 120; Total: 487.",
-     "placar": {
-      "sim": 367,
-      "nao": 120,
-      "abstencao": 0
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Mantido o texto. Sim: 421; Não: 38; Total: 459.",
-     "placar": {
-      "sim": 421,
-      "nao": 38,
-      "abstencao": 0
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Suprimido o texto. Sim: 10; Não: 446; Total: 456.",
-     "placar": {
-      "sim": 10,
-      "nao": 446,
-      "abstencao": 0
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Aprovado o requerimento nº 4663/2026, Do Sr. Paulo Pimenta que requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
-     "placar": {
-      "sim": 362,
-      "nao": 121,
-      "abstencao": 2
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
-     "placar": {
-      "sim": 14,
-      "nao": 418,
-      "abstencao": 1
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
-     "placar": {
-      "sim": 360,
-      "nao": 104,
-      "abstencao": 0
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
-     "placar": {
-      "sim": 342,
-      "nao": 145,
-      "abstencao": 3
-     }
-    },
-    {
-     "data": "2026-12-11",
-     "descricao": "Aprovada a Redação Final.",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a…",
-   "texto": {
-    "titulo": "Regras de aposentadoria e pensão podem mudar, com regras de transição",
-    "abertura": "Podem mudar as regras de aposentadoria e de pensão por morte, inclusive para servidores públicos. Os deputados aprovaram a mudança em dois turnos, com 362 votos sim e 121 não no segundo turno.",
-    "detalhes": "A proposta alterou trechos da Constituição sobre seguridade social e criou regras de transição. Em um dos votos, os deputados mantiveram o texto ao analisar destaques. A redação final foi aprovada por votação simbólica. A PEC 287 de 2016 foi arquivada e ligada a outra proposta, a PEC 26 de 2026, que foi a que seguiu na votação."
-   },
-   "glossario": [
-    {
-     "termo": "pensão por morte",
-     "explicacao": "Benefício pago à família de quem morre e deixa direito à pensão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "seguridade social",
-     "explicacao": "Conjunto de direitos de saúde, previdência e assistência social garantidos pelo Estado.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "regras de transição",
-     "explicacao": "Regras que definem como a mudança vale para quem já contribui ou trabalha antes de ela entrar em vigor.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Proposta de emenda à Constituição",
-     "explicacao": "Proposta que muda o texto da Constituição. Precisa de três quintos dos votos, em dois turnos, na Câmara (308 deputados) e no Senado (49 senadores). Não vai à sanção: é promulgada pelo próprio Congresso.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "facab28f232fd2656c74a9086e06e87f"
-  },
   {
    "id": "senado:172921",
    "casa": "Senado",
@@ -264,10 +58,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Altera o art. 51 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu…",
    "texto": {
     "titulo": "Entidades filantrópicas poderão manter imunidade plena de impostos na reforma tributária",
@@ -316,7 +106,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "66fd0e64ff65f435d1232870f2e78c99"
+   "hash": "66fd0e64ff65f435d1232870f2e78c99",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:176875",
@@ -360,10 +154,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto…",
    "texto": {
     "titulo": "Imposto sobre venda de produtos do campo poderá ser adiado entre empresas",
@@ -417,7 +207,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "37777e006cd562fb559e101b572604ad"
+   "hash": "37777e006cd562fb559e101b572604ad",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:177138",
@@ -461,16 +255,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 321,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no…",
    "texto": {
     "titulo": "Empresas que compram resíduos recicláveis ganham mais crédito de impostos",
@@ -529,7 +313,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3eecc28520c4696717ab9d37df9900a8"
+   "hash": "3eecc28520c4696717ab9d37df9900a8",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 321,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2660024",
@@ -911,10 +705,6 @@
      }
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 5.228, de 2019, que \"Altera a Consolidação das Leis do…",
    "texto": {
     "titulo": "Contrato de primeiro emprego para jovens volta a valer após veto derrubado",
@@ -953,7 +743,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b759ce6f32f07a6445c6e5d7be58f52a"
+   "hash": "b759ce6f32f07a6445c6e5d7be58f52a",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176760",
@@ -996,16 +790,6 @@
      }
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 230,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei Complementar nº 230 de 2025, que \"Altera a Lei Complementar nº…",
    "texto": {
     "titulo": "Congresso derruba veto e impede governo de travar verbas de telecomunicações",
@@ -1039,7 +823,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6f109778a9f14f619f9ddad2cd23d68f"
+   "hash": "6f109778a9f14f619f9ddad2cd23d68f",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 230,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2234260",
@@ -1574,16 +1368,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4675,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos…",
    "texto": {
     "titulo": "Empresas com relevância sistêmica em mercados digitais terão obrigações especiais",
@@ -1632,7 +1416,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "948231fdf5abbc03fab0ffa02ce384b9"
+   "hash": "948231fdf5abbc03fab0ffa02ce384b9",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4675,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:158351",
@@ -1676,16 +1470,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2720,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
    "texto": {
     "titulo": "Negar conta ou crédito a investigados e réus pode virar crime",
@@ -1729,7 +1513,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ccbbc43f970eeed414e7019af602042e"
+   "hash": "ccbbc43f970eeed414e7019af602042e",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2720,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2562481",
@@ -1989,10 +1783,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos…",
    "texto": {
     "titulo": "Congresso derruba parte do veto à Lei Geral do Esporte",
@@ -2021,7 +1811,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "436ba4543d52a5cf0e0b354a9aadf1c7"
+   "hash": "436ba4543d52a5cf0e0b354a9aadf1c7",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:165315",
@@ -2047,16 +1841,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6974,
-      "ano": 2013
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 5.979 de 2019 (nº 6.974/2013, na Câmara dos Deputados) que…",
    "texto": {
     "titulo": "Congresso derruba veto e eventos esportivos entram no vale-cultura",
@@ -2090,7 +1874,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1af35cb9031d35525e1a5a6f5e82b218"
+   "hash": "1af35cb9031d35525e1a5a6f5e82b218",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6974,
+      "ano": 2013
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:165364",
@@ -2116,10 +1910,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Substitutivo da Câmara dos Deputados nº 6, de 2016, ao Projeto de Lei do…",
    "texto": {
     "titulo": "Trechos sobre segurança privada continuam fora da lei após veto mantido",
@@ -2153,7 +1943,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f6780d1acc68d7744f21f03042553f27"
+   "hash": "f6780d1acc68d7744f21f03042553f27",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:165525",
@@ -2179,16 +1973,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2724,
-      "ano": 2015
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.829 de 2019 (nº 2.724/2015, na Câmara dos Deputados), que…",
    "texto": {
     "titulo": "Congresso mantém veto a trechos de lei sobre turismo e aeroportos",
@@ -2217,7 +2001,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "01054944df7b254c47b7187402adf0b1"
+   "hash": "01054944df7b254c47b7187402adf0b1",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2724,
+      "ano": 2015
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:166457",
@@ -2243,10 +2037,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.205, de 2024, que \"Altera a Lei nº 14.597, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho sobre benefício fiscal para entidades esportivas",
@@ -2285,7 +2075,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "41000ac7ffc4b1cdc2b7fcdfebfea406"
+   "hash": "41000ac7ffc4b1cdc2b7fcdfebfea406",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:168728",
@@ -2311,16 +2105,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5307,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.307 de 2019, que \"Institui a Política Nacional de Assistência…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho sobre presos com Doença de Crohn",
@@ -2359,7 +2143,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "58331ad4b009b4378a9058558206f288"
+   "hash": "58331ad4b009b4378a9058558206f288",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5307,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:168973",
@@ -2385,16 +2179,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3469,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.469, de 2024, que \"Dispõe sobre medidas excepcionais para concessão…",
    "texto": {
     "titulo": "Congresso mantém veto e trecho sobre incêndios florestais continua fora da lei",
@@ -2428,7 +2212,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "524d9b17219ba18421da27ca6b4d9dba"
+   "hash": "524d9b17219ba18421da27ca6b4d9dba",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3469,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:169686",
@@ -2454,16 +2248,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5688,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.688, de 2023, que \"Institui a Política Nacional de Enfrentamento…",
    "texto": {
     "titulo": "Trecho de política contra papilomavírus humano continua vetado",
@@ -2497,7 +2281,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "680e5b7216ed67d6afaa45437d0aa77a"
+   "hash": "680e5b7216ed67d6afaa45437d0aa77a",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5688,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:169703",
@@ -2523,16 +2317,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4870,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 4.870, de 2024, que \"Institui a Política Nacional de Incentivo…",
    "texto": {
     "titulo": "Trecho sobre visitas a unidades de conservação fica fora da lei",
@@ -2571,7 +2355,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ffbd2b364354ef4b2d10b81e9c3575bb"
+   "hash": "ffbd2b364354ef4b2d10b81e9c3575bb",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4870,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:169710",
@@ -2597,16 +2391,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2352,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.352, de 2023, que \"Altera as Leis nºs 4.117, de…",
    "texto": {
     "titulo": "Emissoras de rádio e TV seguem sem novas regras de renovação após veto mantido",
@@ -2625,7 +2409,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "9c80186f49d403c5806cdda0163d549a"
+   "hash": "9c80186f49d403c5806cdda0163d549a",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2352,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:170498",
@@ -2651,10 +2445,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.641, de 2019, que \"Altera a Lei nº 14.133, de…",
    "texto": {
     "titulo": "Novas regras para comprar equipamentos da saúde pública seguem vetadas",
@@ -2683,7 +2473,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "78a40f21078e1815955d5e8c1d94a546"
+   "hash": "78a40f21078e1815955d5e8c1d94a546",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:170525",
@@ -2709,10 +2503,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.628, de 2022, que \"Dispõe sobre a proteção de crianças…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho do Estatuto Digital das Crianças",
@@ -2741,7 +2531,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "50775187ad0e2014fc3f947eca9b1fda"
+   "hash": "50775187ad0e2014fc3f947eca9b1fda",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:171465",
@@ -2767,16 +2561,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2336,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.336, de 2023, que \"Dispõe sobre o exercício da atividade…",
    "texto": {
     "titulo": "Congresso derruba veto e trechos sobre condutor de ambulância passam a valer",
@@ -2805,7 +2589,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "66a49a761df1b50b48894b0fdd90b758"
+   "hash": "66a49a761df1b50b48894b0fdd90b758",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2336,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:171667",
@@ -2831,16 +2625,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6256,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 6.256, de 2019, que \"Institui a Política Nacional de Linguagem…",
    "texto": {
     "titulo": "Congresso mantém veto a trechos da Política de Linguagem Simples",
@@ -2869,7 +2653,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0d5fde3a4a21cb755fd1fc1e9e3a013b"
+   "hash": "0d5fde3a4a21cb755fd1fc1e9e3a013b",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6256,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:171828",
@@ -2895,16 +2689,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5696,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.696, de 2023, que \"Altera a Lei nº 9.394, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trechos que garantiriam água potável em escolas",
@@ -2933,7 +2717,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "1143ad80e7dbad4c48dd651c860f4c2e"
+   "hash": "1143ad80e7dbad4c48dd651c860f4c2e",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5696,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:171829",
@@ -2959,16 +2753,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2621,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 2.621, de 2023, que \"Altera a Lei nº 13.146, de…",
    "texto": {
     "titulo": "SUS passa a distribuir cordão de girassol para pessoas com deficiências ocultas",
@@ -2997,7 +2781,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6082c14e5cb51a4f64cfd5c7f02a44c1"
+   "hash": "6082c14e5cb51a4f64cfd5c7f02a44c1",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2621,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172248",
@@ -3023,16 +2817,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4750,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 4.750, de 2025, que \"Altera a Lei nº 11.416, de…",
    "texto": {
     "titulo": "Congresso derruba veto sobre salários de servidores do Judiciário federal",
@@ -3056,7 +2840,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "87e51234d890233b90131bfaa545fc02"
+   "hash": "87e51234d890233b90131bfaa545fc02",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4750,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172323",
@@ -3082,10 +2876,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 3.294, de 2021, que \"Institui o Símbolo Nacional de Acessibilidade…",
    "texto": {
     "titulo": "Novo símbolo para pessoas com visão monocular vai virar lei",
@@ -3109,7 +2899,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e7cec17e18e9aec587dbdaae0208227c"
+   "hash": "e7cec17e18e9aec587dbdaae0208227c",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172324",
@@ -3135,10 +2929,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.948, de 2023, que \"Altera a Lei nº 10.826, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho sobre porte de arma para policiais legislativos",
@@ -3172,7 +2962,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "dcb8627f0323bf0e8aa1de23ce97418b"
+   "hash": "dcb8627f0323bf0e8aa1de23ce97418b",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172338",
@@ -3198,16 +2992,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1469,
-      "ano": 2020
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 1.469, de 2020, que \"Altera a Lei nº 14.751, de…",
    "texto": {
     "titulo": "Congresso derruba veto e fixa idade máxima para polícias e bombeiros militares",
@@ -3241,7 +3025,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9e34021f604298fa80f038a355758bf1"
+   "hash": "9e34021f604298fa80f038a355758bf1",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1469,
+      "ano": 2020
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172343",
@@ -3267,10 +3061,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei 4.107, de 2019, que \"Altera a Lei nº 13.710, de 24…",
    "texto": {
     "titulo": "Trechos da política do cacau seguem vetados e não entram em vigor",
@@ -3294,7 +3084,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "59c7520bca21f18c503fd08408b0d4b6"
+   "hash": "59c7520bca21f18c503fd08408b0d4b6",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172686",
@@ -3320,10 +3114,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 12 de 2025 (oriundo da Medida Provisória…",
    "texto": {
     "titulo": "Trechos vetados do Auxílio Gás do Povo ficam fora da lei",
@@ -3357,7 +3147,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e2ffde90fd09cc7f09066cf11a515314"
+   "hash": "e2ffde90fd09cc7f09066cf11a515314",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172688",
@@ -3383,10 +3177,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 6.070 de 2025, que altera a Lei nº 12.300, de…",
    "texto": {
     "titulo": "Congresso mantém vetos a trechos sobre salários de servidores do Senado",
@@ -3415,7 +3205,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2d2a8dab2b343537d45178b3aedc19cf"
+   "hash": "2d2a8dab2b343537d45178b3aedc19cf",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172689",
@@ -3441,16 +3235,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2829,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.829 de 2025, que altera dispositivos da Lei nº 10.356…",
    "texto": {
     "titulo": "Trechos sobre gratificações e remuneração de servidores do TCU seguem vetados",
@@ -3484,7 +3268,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9a0070d1a13ec16c1929f9a3344a44e2"
+   "hash": "9a0070d1a13ec16c1929f9a3344a44e2",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2829,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173477",
@@ -3510,16 +3304,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3879,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.879, de 2024, que \"Estabelece o reajuste dos vencimentos básicos…",
    "texto": {
     "titulo": "Congresso derruba veto em lei sobre salários de servidores do Ministério Público",
@@ -3543,7 +3327,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9b9a04facb892355cb078ace10d03d20"
+   "hash": "9b9a04facb892355cb078ace10d03d20",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3879,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173677",
@@ -3574,10 +3368,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027",
    "texto": {
     "titulo": "Orçamento de 2027 ganha regras sobre metas fiscais, dívida e gastos públicos",
@@ -3616,7 +3406,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "879b87b1c07e2dc5f02552a852733f96"
+   "hash": "879b87b1c07e2dc5f02552a852733f96",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173741",
@@ -3642,10 +3436,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor do Ministério da Integração e do Desenvolvimento Regional, crédito suplementar…",
    "texto": {
     "titulo": "Governo recebe R$ 3,2 milhões extras para o Ministério da Integração",
@@ -3669,7 +3459,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "c203bf8377a90751c4d57989c3904165"
+   "hash": "c203bf8377a90751c4d57989c3904165",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174075",
@@ -3695,10 +3489,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor das Justiças Eleitoral e do Trabalho, crédito especial no valor…",
    "texto": {
     "titulo": "Justiça Eleitoral e do Trabalho ganham R$ 4,2 milhões extras do Orçamento",
@@ -3722,7 +3512,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "b5bd7aa641ca5dfff88bcd14a37f3897"
+   "hash": "b5bd7aa641ca5dfff88bcd14a37f3897",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174457",
@@ -3748,16 +3542,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 385,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 385, de 2024, que \"Altera a Lei nº 8.069, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trechos sobre perda de função de conselheiros",
@@ -3791,7 +3575,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "65926eb581abdaf90f971797f6338e4a"
+   "hash": "65926eb581abdaf90f971797f6338e4a",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 385,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174656",
@@ -3802,7 +3596,7 @@
    "ano": 2026,
    "identificacao": "VET 30/2026",
    "tipo": "Veto",
-   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.\ndispositivos 12 e 13 foram retirados",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.\ndispositivos 12 e 13 foram retir",
    "ementa": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte público coletivo urbano; e altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), a Lei nº 10.336, de 19 de dezembro de 2001, a Lei nº 10.636, de 30 de dezembro de 2002, e a Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana).\".",
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174656",
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c17e7cfc-d8b8-4d3d-be66-2059539676f2",
@@ -3817,10 +3611,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte…",
    "texto": {
     "titulo": "Congresso mantém vetos a trechos do marco do transporte público urbano",
@@ -3849,7 +3639,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a8eef0b07c59676ff62bf5bf744139db"
+   "hash": "a8eef0b07c59676ff62bf5bf744139db",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175219",
@@ -3875,10 +3669,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre ao Orçamento da Seguridade Social da União, em favor das Justiças Eleitoral e do Distrito Federal e…",
    "texto": {
     "titulo": "Justiça Eleitoral e Justiça do DF ganham R$ 2,3 milhões extras",
@@ -3902,7 +3692,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "5ed5e27de4572021ec421c392d2f4126"
+   "hash": "5ed5e27de4572021ec421c392d2f4126",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175623",
@@ -3928,10 +3722,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Estima a receita e fixa a despesa da União para o exercício financeiro de 2027",
    "texto": {
     "titulo": "Governo federal tem limite de gastos e arrecadação definido para 2027",
@@ -3970,7 +3760,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c4d819f20531139a1bdfaf3265e93ad7"
+   "hash": "c4d819f20531139a1bdfaf3265e93ad7",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175809",
@@ -3996,16 +3790,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 74,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei Complementar nº 74, de 2026, que \"Altera a Lei Complementar nº…",
    "texto": {
     "titulo": "Congresso derruba parte de veto sobre benefícios fiscais e repasses a municípios",
@@ -4049,7 +3833,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "1add86aeed55243c1110d33794f1b41c"
+   "hash": "1add86aeed55243c1110d33794f1b41c",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 74,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175844",
@@ -4075,16 +3869,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1482,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.482, de 2019, que \"Altera o Decreto-Lei nº 2.848, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho sobre furto e roubo de combustíveis",
@@ -4108,7 +3892,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "1cadc6596df1eab846eccfdb218f407e"
+   "hash": "1cadc6596df1eab846eccfdb218f407e",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1482,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175945",
@@ -4134,10 +3928,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Agricultura e Pecuária…",
    "texto": {
     "titulo": "Quatro ministérios ganham R$ 2,8 milhões extras no Orçamento",
@@ -4161,7 +3951,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "f13d68007d564a042df8e5c00ffae079"
+   "hash": "f13d68007d564a042df8e5c00ffae079",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175946",
@@ -4187,10 +3981,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar no valor…",
    "texto": {
     "titulo": "Conselho Nacional do Ministério Público ganha R$ 223 mil extras no orçamento",
@@ -4214,7 +4004,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "ff489f4fdacd6fe15adf1261d6403f7f"
+   "hash": "ff489f4fdacd6fe15adf1261d6403f7f",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175980",
@@ -4240,10 +4034,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Abre ao Orçamento de Investimento da União, em favor da BB Ativos S.A., Transportadora Brasileira Gasoduto Bolívia-Brasil S.A…",
    "texto": {
     "titulo": "Três empresas controladas pela União recebem R$ 15,3 milhões extras para investir",
@@ -4272,7 +4062,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "cc8607f39b8042e6d8b2df7292dceb63"
+   "hash": "cc8607f39b8042e6d8b2df7292dceb63",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175870",
@@ -4308,10 +4102,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
     "titulo": "Desenrola Brasil 3.0 permite renegociar dívidas em atraso de pessoas físicas",
@@ -4375,7 +4165,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7a915788fa935ff0260f7eb1d6153bb3"
+   "hash": "7a915788fa935ff0260f7eb1d6153bb3",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176994",
@@ -4406,10 +4200,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre a interoperabilidade de dados em saúde no âmbito do Sistema Único de Saúde (SUS), da Rede…",
    "texto": {
     "titulo": "Sistemas do SUS passam a trocar dados de saúde; venda é proibida",
@@ -4458,7 +4248,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "cfbdb32cd9ecabc8895a9955cfada339"
+   "hash": "cfbdb32cd9ecabc8895a9955cfada339",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:177004",
@@ -4497,16 +4291,6 @@
      }
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 150,
-      "ano": 2022
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui a Política Nacional de Bioeconomia",
    "texto": {
     "titulo": "Nova política de bioeconomia criará regras para compras públicas e fundos regionais",
@@ -4555,7 +4339,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "f3ce2223c81a2241d3229482e7ed81f0"
+   "hash": "f3ce2223c81a2241d3229482e7ed81f0",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 150,
+      "ano": 2022
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:163893",
@@ -4581,16 +4375,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2, de 2024, que \"Autoriza a concessão de quotas diferenciadas…",
    "texto": {
     "titulo": "Empresas poderão descontar mais rápido máquinas novas do Imposto de Renda",
@@ -4644,7 +4428,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4678ed0373481bf44f1544bcdf0bd93a"
+   "hash": "4678ed0373481bf44f1544bcdf0bd93a",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:169771",
@@ -4670,16 +4464,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1765,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto integral aposto ao Projeto de Lei nº 1.765, de 2019, que Altera a Lei nº 11.482, de…",
    "texto": {
     "titulo": "Frete para navegação no Norte e Nordeste segue sem adicional por mais tempo",
@@ -4703,7 +4487,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2ee085d29e2553cc26a43c5096befef9"
+   "hash": "2ee085d29e2553cc26a43c5096befef9",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1765,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174575",
@@ -4729,16 +4523,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 715,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 715, de 2023, que \"Altera as Leis nºs 5.889, de…",
    "texto": {
     "titulo": "Renda de contrato de safra deixa de contar em benefícios sociais",
@@ -4767,7 +4551,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "d743e49c965ea6032244d5171763acb4"
+   "hash": "d743e49c965ea6032244d5171763acb4",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 715,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174705",
@@ -4793,16 +4587,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 591,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 591, de 2026, que \"Cria, no âmbito do Conselho Nacional…",
    "texto": {
     "titulo": "Órgão de direitos humanos no Conselho Nacional de Justiça segue vetado",
@@ -4831,7 +4615,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d6b409d750bdf7639368e4291bdf5143"
+   "hash": "d6b409d750bdf7639368e4291bdf5143",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 591,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176246",
@@ -4857,10 +4651,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 14 de 2026 (oriundo da Medida Provisória…",
    "texto": {
     "titulo": "Trecho do novo exame de medicina segue vetado pelo Congresso",
@@ -4879,7 +4669,11 @@
      "fonte": "ia"
     }
    ],
-   "hash": "0a0ec881edea202f3f8b4bcbe3b61952"
+   "hash": "0a0ec881edea202f3f8b4bcbe3b61952",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2138680",
@@ -6391,16 +6185,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4514,
-      "ano": 2012
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a…",
    "texto": {
     "titulo": "Advogados poderão fazer sustentação oral em julgamentos de habeas corpus",
@@ -6449,7 +6233,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a3a87d2df72a2cff1fb3b5296597141d"
+   "hash": "a3a87d2df72a2cff1fb3b5296597141d",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4514,
+      "ano": 2012
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:170231",
@@ -6485,16 +6279,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1707,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 4.829, de 5 de novembro de 1965, para autorizar a utilização de recursos do…",
    "texto": {
     "titulo": "Cooperativas de energia solar poderão receber crédito rural e garantias de empréstimo",
@@ -6548,7 +6332,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3babdeb11b654381a7c69f244fc9bdde"
+   "hash": "3babdeb11b654381a7c69f244fc9bdde",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1707,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:172970",
@@ -6584,21 +6378,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 10556,
-      "ano": 2018
-     },
-     {
-      "sigla": "PL",
-      "numero": 1030,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre a denominação, a apresentação, a embalagem, a rotulagem, a publicidade e a comercialização de produtos similares…",
    "texto": {
     "titulo": "Regras limitam nomes de produtos parecidos com leite, carne e mel",
@@ -6637,7 +6416,22 @@
      "fonte": "curado"
     }
    ],
-   "hash": "32dd8fc208e50a22b759d00c717bbfda"
+   "hash": "32dd8fc208e50a22b759d00c717bbfda",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 10556,
+      "ano": 2018
+     },
+     {
+      "sigla": "PL",
+      "numero": 1030,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173900",
@@ -6673,16 +6467,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6088,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 5.868, de 12 de dezembro de 1972, para estabelecer em 5.000 m² (cinco mil…",
    "texto": {
     "titulo": "Terreno rural não poderá ser dividido em partes menores que 5.000 m²",
@@ -6726,7 +6510,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "16d61021036253ef19ca3c36fa7a6864"
+   "hash": "16d61021036253ef19ca3c36fa7a6864",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6088,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174059",
@@ -6762,16 +6556,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1024,
-      "ano": 2020
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 5.194, de 24 de dezembro de 1966, que regula o exercício das profissões de…",
    "texto": {
     "titulo": "Engenheiros, arquitetos e agrônomos terão novas regras para exercer a profissão",
@@ -6820,7 +6604,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "bcb8760d71aaf2b70fa88ba784d2eefb"
+   "hash": "bcb8760d71aaf2b70fa88ba784d2eefb",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1024,
+      "ano": 2020
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174073",
@@ -6856,16 +6650,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1874,
-      "ano": 2022
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade…",
    "texto": {
     "titulo": "País terá política para reduzir resíduos e reaproveitar materiais",
@@ -6914,7 +6698,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2117ac7ffc3859517604a599433b8a08"
+   "hash": "2117ac7ffc3859517604a599433b8a08",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1874,
+      "ano": 2022
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:174161",
@@ -6955,16 +6749,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2413,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir a triagem precoce obrigatória do…",
    "texto": {
     "titulo": "Crianças até 5 anos farão triagem obrigatória no SUS para detectar autismo",
@@ -7013,7 +6797,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5f73d7ada94adcfbf689aca8eebc8eff"
+   "hash": "5f73d7ada94adcfbf689aca8eebc8eff",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2413,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:174165",
@@ -7044,16 +6838,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6601,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre normas de proteção das atividades desenvolvidas por trabalhadores em unidades de fornecimento de refeições coletivas",
    "texto": {
     "titulo": "Trabalhadores de refeições coletivas ganham novas regras de proteção no trabalho",
@@ -7102,7 +6886,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "091d2234fb0ddd5f77115d765a0493c3"
+   "hash": "091d2234fb0ddd5f77115d765a0493c3",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6601,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176482",
@@ -7138,16 +6932,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5981,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui o Dia Nacional de Conscientização sobre as Doenças do Sangue e inclui data no calendário oficial de…",
    "texto": {
     "titulo": "Março passa a ser o mês de conscientização sobre doenças do sangue",
@@ -7186,7 +6970,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "df43b0f74c2323903b422d9dfd4bb325"
+   "hash": "df43b0f74c2323903b422d9dfd4bb325",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5981,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176611",
@@ -7217,16 +7011,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 8332,
-      "ano": 2015
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Cria cargos de Juiz do Trabalho Substituto e cargos de provimento efetivo no Tribunal Regional do Trabalho da…",
    "texto": {
     "titulo": "Justiça do Trabalho da 7ª Região ganha cargos de juiz e de servidor",
@@ -7265,7 +7049,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "55d4ca6f1f369d9b727ebf62d9315a63"
+   "hash": "55d4ca6f1f369d9b727ebf62d9315a63",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 8332,
+      "ano": 2015
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176612",
@@ -7296,16 +7090,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 956,
-      "ano": 2015
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Cria cargos de Juiz do Trabalho Substituto, cargos em comissão e funções comissionadas no Tribunal Regional do Trabalho…",
    "texto": {
     "titulo": "Tribunal do Trabalho de Porto Alegre ganha novos cargos de juiz",
@@ -7344,7 +7128,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "14b6056633687e50efd92b32de784315"
+   "hash": "14b6056633687e50efd92b32de784315",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 956,
+      "ano": 2015
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176739",
@@ -7380,21 +7174,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 8841,
-      "ano": 2017
-     },
-     {
-      "sigla": "PL",
-      "numero": 6124,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
    "texto": {
     "titulo": "Muda regras para tratores agrícolas nas vias públicas e para leiloeiros",
@@ -7433,7 +7212,22 @@
      "fonte": "curado"
     }
    ],
-   "hash": "49f2481491af345b5ecfd72d02e57ba6"
+   "hash": "49f2481491af345b5ecfd72d02e57ba6",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 8841,
+      "ano": 2017
+     },
+     {
+      "sigla": "PL",
+      "numero": 6124,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176752",
@@ -7464,16 +7258,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5621,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para…",
    "texto": {
     "titulo": "Famílias com criança ou adolescente com câncer terão prioridade no Minha Casa, Minha Vida",
@@ -7497,7 +7281,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6b274ab946f541f853ac654b6c3a934b"
+   "hash": "6b274ab946f541f853ac654b6c3a934b",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5621,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:177077",
@@ -7528,16 +7322,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5478,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui a Política Nacional de Diagnóstico e Vigilância Laboratorial (PNDVL) e estabelece diretrizes para sua implementação no Sistema…",
    "texto": {
     "titulo": "Muda regras de licitação do SUS e cria plano nacional de exames",
@@ -7571,7 +7355,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "26a62d17440a990100d01c7ef53f083f"
+   "hash": "26a62d17440a990100d01c7ef53f083f",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5478,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:177088",
@@ -7602,16 +7396,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6339,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira…",
    "texto": {
     "titulo": "Servidores da Câmara dos Deputados terão reajuste de salários e gratificações",
@@ -7645,7 +7429,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4596c09f6acbd865c9f768f6b4b41883"
+   "hash": "4596c09f6acbd865c9f768f6b4b41883",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6339,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:177136",
@@ -7676,16 +7470,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6275,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da…",
    "texto": {
     "titulo": "Servidores da Defensoria Pública da União ganham reajuste e novos cargos",
@@ -7719,7 +7503,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9463c402e79a897727c7d1f65c6cb35a"
+   "hash": "9463c402e79a897727c7d1f65c6cb35a",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6275,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:177154",
@@ -7750,16 +7544,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5808,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o…",
    "texto": {
     "titulo": "Muda funções gratificadas e em comissão do Tribunal de Contas da União",
@@ -7793,7 +7577,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7a0f68f66316eed427114dc2c2c3e366"
+   "hash": "7a0f68f66316eed427114dc2c2c3e366",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5808,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2224115",
@@ -8258,16 +8052,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4932,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de…",
    "texto": {
     "titulo": "Empresas de criptomoedas devem separar dinheiro dos clientes em contas individuais",
@@ -8321,7 +8105,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a9a7508c06b8074e018713045888aa3d"
+   "hash": "a9a7508c06b8074e018713045888aa3d",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4932,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:166290",
@@ -8357,16 +8151,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2926,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro",
    "texto": {
     "titulo": "Empresas que operam pagamentos e bolsas passam a ter regras novas e controle de riscos",
@@ -8415,7 +8199,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "62c496de8433ba896863228fa4768fec"
+   "hash": "62c496de8433ba896863228fa4768fec",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2926,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:169660",
@@ -8446,16 +8240,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 9348,
-      "ano": 2017
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 10.741…",
    "texto": {
     "titulo": "Operadoras de celular terão de enviar alerta de desaparecimento de crianças e idosos",
@@ -8494,7 +8278,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "fd88cfd4d4f96b0a6c01359e226d0051"
+   "hash": "fd88cfd4d4f96b0a6c01359e226d0051",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 9348,
+      "ano": 2017
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173350",
@@ -8530,16 +8324,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3630,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais)…",
    "texto": {
     "titulo": "Lojas poderão divulgar imagens e áudios de flagrante de crime",
@@ -8588,7 +8372,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9123d67cbf05cd6711af17e970121f61"
+   "hash": "9123d67cbf05cd6711af17e970121f61",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3630,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175223",
@@ -8624,16 +8418,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1361,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria…",
    "texto": {
     "titulo": "Empresas poderão deduzir mais do Imposto de Renda",
@@ -8687,7 +8471,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ab3a889912f08766b1871c4464144038"
+   "hash": "ab3a889912f08766b1871c4464144038",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1361,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175231",
@@ -8718,16 +8512,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4133,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira",
    "texto": {
     "titulo": "Compras e parcerias públicas poderão exigir produtos fabricados no Brasil",
@@ -8781,7 +8565,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "508258ab8cfe1ce7439077bd6ba7fb11"
+   "hash": "508258ab8cfe1ce7439077bd6ba7fb11",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4133,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176660",
@@ -8822,16 +8616,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6047,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município…",
    "texto": {
     "titulo": "Reservatório em Crateús (CE) ganha o nome de Lago Senador Eunício Oliveira",
@@ -8875,7 +8659,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3c374b9be69ba1e3eb499fe016efb5fc"
+   "hash": "3c374b9be69ba1e3eb499fe016efb5fc",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6047,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:176737",
@@ -8906,16 +8700,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3402,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento…",
    "texto": {
     "titulo": "BNDES muda regras para financiar inovação e digitalização com verba do FAT",
@@ -8939,7 +8723,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "8d225b06b5654b31e0275914a2679bb8"
+   "hash": "8d225b06b5654b31e0275914a2679bb8",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3402,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176988",
@@ -8970,16 +8764,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5742,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de…",
    "texto": {
     "titulo": "Copa Feminina de 2027 terá isenção de impostos e regras de importação",
@@ -9018,7 +8802,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1654db9de6fdc03bcb358a3796074529"
+   "hash": "1654db9de6fdc03bcb358a3796074529",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5742,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2153731",
@@ -9599,10 +9393,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Cria a Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER)",
    "texto": {
     "titulo": "Congresso cria comissão mista para temas de dados e inteligência artificial",
@@ -9631,7 +9421,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d110f33545b3fbdb9b17fc2d5effad2b"
+   "hash": "d110f33545b3fbdb9b17fc2d5effad2b",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176681",
@@ -9657,10 +9451,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre a continuidade do funcionamento da Comissão Permanente Mista de Combate à Violência contra a Mulher –…",
    "texto": {
     "titulo": "Três comissões do Congresso seguem funcionando com regras padronizadas",
@@ -9684,7 +9474,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "217f83611a4562008173f8a77f2b631e"
+   "hash": "217f83611a4562008173f8a77f2b631e",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2155928",
@@ -9774,10 +9568,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Solicita alteração da Resolução do Senado Federal nº 20, de 16 de novembro de 2004, com vistas a…",
    "texto": {
     "titulo": "Governo pode continuar emitindo títulos da dívida pública no exterior",
@@ -9826,7 +9616,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5be53439959ab85ce5e7c34daab01098"
+   "hash": "5be53439959ab85ce5e7c34daab01098",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176367",
@@ -9852,16 +9646,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PDL",
-      "numero": 557,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios…",
    "texto": {
     "titulo": "Brasil poderá aderir a regras internacionais para reciclagem segura de navios",
@@ -9880,7 +9664,17 @@
      "fonte": "ia"
     }
    ],
-   "hash": "78a257c2173d7093a1d02edb153f8805"
+   "hash": "78a257c2173d7093a1d02edb153f8805",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PDL",
+      "numero": 557,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176959",
@@ -9916,10 +9710,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal…",
    "texto": {
     "titulo": "União pode pegar US$ 278 milhões do BID para modernizar a Fazenda",
@@ -9973,7 +9763,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "951dc1979d60c0bdefd078b506c99944"
+   "hash": "951dc1979d60c0bdefd078b506c99944",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2589379",
@@ -10359,10 +10153,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Institui a Frente Parlamentar Mista da Medicina (FPMed)",
    "texto": {
     "titulo": "Congresso cria grupo de parlamentares ligado à medicina",
@@ -10406,7 +10196,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "64824411d0521ec92abb0afd42e1a003"
+   "hash": "64824411d0521ec92abb0afd42e1a003",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:166499",
@@ -10442,10 +10236,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre a realização periódica das pesquisas de amplo interesse público do Senado Federal",
    "texto": {
     "titulo": "Senado deverá fazer pesquisas periódicas sobre violência contra a mulher e fome",
@@ -10489,7 +10279,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0561ede325bddd33bdbfaef04b0cb50e"
+   "hash": "0561ede325bddd33bdbfaef04b0cb50e",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176205",
@@ -10525,10 +10319,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Cria, no âmbito do Senado Federal, o Observatório do Desenvolvimento Nacional, destinado ao acompanhamento de objetivos estratégicos, indicadores-chave…",
    "texto": {
     "titulo": "Senado cria observatório para acompanhar metas do desenvolvimento nacional",
@@ -10572,7 +10362,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d455c4aec14f0c8d1211d7446f62cf88"
+   "hash": "d455c4aec14f0c8d1211d7446f62cf88",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:177038",
@@ -10608,10 +10402,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da…",
    "texto": {
     "titulo": "Senado define regras para sua Advocacia e para cargos de servidores",
@@ -10660,7 +10450,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b7a23775fda79e68b9136f59555e417c"
+   "hash": "b7a23775fda79e68b9136f59555e417c",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   }
  ],
  "stf": [],
