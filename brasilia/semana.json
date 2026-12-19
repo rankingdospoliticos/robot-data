@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-18T21:20:30.339Z",
+ "geradoEm": "2026-12-19T00:48:46.431Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -2466,9 +2466,9 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.688, de 2023, que \"Institui a Política Nacional de Enfrentamento…",
    "texto": {
-    "titulo": "Congresso mantém veto a trecho de nova política contra o papilomavírus",
-    "abertura": "O trecho vetado da nova política contra o papilomavírus humano continua fora da lei. Em sessão conjunta, deputados e senadores decidiram manter o veto a esse ponto.",
-    "detalhes": "O veto parcial foi aplicado ao projeto de lei 5.688, de 2023, que institui a Política Nacional de Enfrentamento da Infecção por Papilomavírus Humano. A votação manteve um único trecho vetado, e não há placar informado para ela. A situação atual é incluída em Ordem do Dia."
+    "titulo": "Trecho de política contra papilomavírus humano continua vetado",
+    "abertura": "Um trecho da Política Nacional de Enfrentamento da Infecção por Papilomavírus Humano continua vetado. O Congresso Nacional, em sessão conjunta, decidiu manter o veto a esse trecho.",
+    "detalhes": "O Projeto de Lei 5.688, de 2023, institui a Política Nacional de Enfrentamento da Infecção por Papilomavírus Humano. Houve veto parcial ao texto, e os parlamentares decidiram manter o veto a um dispositivo. Não há placar registrado nessa votação. A situação atual é veto deliberado pelo Plenário."
    },
    "glossario": [
     {
@@ -2478,12 +2478,7 @@
     },
     {
      "termo": "sessão conjunta",
-     "explicacao": "É uma reunião da Câmara e do Senado juntos, para decidir temas como vetos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "É quando o presidente recusa só uma parte de um projeto aprovado pelo Congresso. O resto pode virar lei.",
+     "explicacao": "Reunião da Câmara dos Deputados e do Senado Federal ao mesmo tempo.",
      "fonte": "ia"
     },
     {
@@ -2492,12 +2487,17 @@
      "fonte": "curado"
     },
     {
-     "termo": "Ordem do Dia",
-     "explicacao": "É a lista de assuntos prontos para votação em uma sessão do Plenário.",
+     "termo": "veto parcial",
+     "explicacao": "Recusa de apenas uma parte de um projeto de lei aprovado pelo Congresso.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
     }
    ],
-   "hash": "81abc81d4955a5f36486f41b58bea764"
+   "hash": "680e5b7216ed67d6afaa45437d0aa77a"
   },
   {
    "id": "senado:169703",
@@ -4314,24 +4314,24 @@
    },
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
-    "titulo": "Desenrola Brasil 3.0 permite renegociar dívidas atrasadas de pessoas físicas e MEIs",
-    "abertura": "Pessoas físicas e microempreendedores com dívidas atrasadas poderão renegociá-las pelo Desenrola Brasil 3.0. O Senado aprovou a medida provisória, que agora segue para a Câmara dos Deputados.",
-    "detalhes": "Esta medida provisória muda a Lei nº 14.690, de 2023, e cria a renegociação emergencial de dívidas, com foco no crédito responsável. Ela também aumenta multas para alta de preço sem justa causa nos combustíveis, aprimora o Minha Casa, Minha Vida, amplia prazos do FCVS e prorroga por cinco anos o Auxílio Gás do Povo. Benefícios do INSS ficam fora da portabilidade automática de salários. A votação foi simbólica, sem placar, e os trechos destacados foram rejeitados; o texto segue para a Câmara dos Deputados."
+    "titulo": "Desenrola Brasil 3.0 permite renegociar dívidas em atraso de pessoas físicas",
+    "abertura": "Pessoas físicas e microempreendedores individuais com dívidas em atraso poderão renegociá-las em uma modalidade emergencial. O Senado aprovou a medida em votação simbólica, sem registro do voto de cada senador, e ela segue para a Câmara dos Deputados.",
+    "detalhes": "A medida cria a modalidade emergencial de renegociação de dívidas e prevê medidas de promoção do crédito responsável. Também muda o prazo do Desenrola Adimplentes e trata de outros temas, como multas para aumento de preço de combustíveis sem justa causa e o Auxílio Gás do Povo, cuja vigência fica prorrogada por cinco anos. No Senado, a votação foi simbólica, sem registro do voto de cada senador, e os trechos destacados foram rejeitados. Agora, a medida vai à Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
-     "termo": "FCVS",
-     "explicacao": "Fundo que cobre parte das dívidas de financiamentos de casa própria quando a renda das famílias cai.",
+     "termo": "crédito responsável",
+     "explicacao": "Conjunto de cuidados para que o cidadão tome empréstimos que consiga pagar.",
      "fonte": "ia"
     },
     {
-     "termo": "portabilidade automática de salários",
-     "explicacao": "Troca automática do banco que recebe o salário, sem ação do trabalhador.",
+     "termo": "Desenrola Adimplentes",
+     "explicacao": "Programa criado por medida anterior para pessoas que estão em dia com suas dívidas. A medida muda o prazo dele.",
      "fonte": "ia"
     },
     {
@@ -4347,6 +4347,11 @@
     {
      "termo": "Prejudicada",
      "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
      "fonte": "curado"
     },
     {
@@ -4370,7 +4375,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "981dc255d62dc0aa8a8f64fed48d6a08"
+   "hash": "7a915788fa935ff0260f7eb1d6153bb3"
   },
   {
    "id": "senado:176994",
@@ -4857,8 +4862,23 @@
     "senadoIniciou": false
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 14 de 2026 (oriundo da Medida Provisória…",
-   "texto": null,
-   "glossario": [],
+   "texto": {
+    "titulo": "Trecho do novo exame de medicina segue vetado pelo Congresso",
+    "abertura": "Um trecho da lei que cria o Exame Nacional de Avaliação da Formação Médica segue vetado e fica fora da lei. O Congresso Nacional manteve o veto em sessão conjunta.",
+    "detalhes": "A lei institui o Exame Nacional de Avaliação da Formação Médica e altera as Leis nºs 12.871, 3.268, 6.932, 13.959 e 10.861. A decisão foi tomada em 17 de dezembro de 2026, em veto parcial, ou seja, só parte da lei foi recusada. O dispositivo vetado foi mantido, e não há placar registrado. A decisão encerra a análise do veto."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "É quando o presidente recusa só uma parte de uma lei. O restante continua valendo.",
+     "fonte": "ia"
+    }
+   ],
    "hash": "0a0ec881edea202f3f8b4bcbe3b61952"
   },
   {
@@ -6111,24 +6131,34 @@
    ],
    "tituloEmenta": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da…",
    "texto": {
-    "titulo": "Servidores da Defensoria Pública da União terão reajuste salarial",
-    "abertura": "Servidores da Defensoria Pública da União terão reajuste de salário, e a instituição ganha novos cargos em comissão. A Câmara dos Deputados aprovou a medida, que ainda não virou lei.",
-    "detalhes": "A medida altera a Lei nº 14.377, de 22 de junho de 2022, que trata das carreiras da Defensoria Pública da União. Ela reajusta a remuneração de servidores, de cargos em comissão e de funções de confiança, e cria cargos em comissão no quadro de pessoal. Foi votação simbólica, sem registro de voto de cada deputado, após aprovação unânime de pedido de urgência e aprovação da redação final."
+    "titulo": "Servidores da Defensoria Pública da União recebem reajuste salarial",
+    "abertura": "Servidores da Defensoria Pública da União terão reajuste na remuneração. A Câmara aprovou o texto por votação simbólica, sem registro de voto de cada deputado, e o Senado comunicou o envio à sanção.",
+    "detalhes": "O texto reajusta a remuneração dos servidores do Plano de Carreiras e Cargos da Defensoria Pública da União, e de quem ocupa cargo em comissão ou função de confiança, conforme a Lei 14.377, de 2022. Ele também cria cargos em comissão no quadro de pessoal da Defensoria. A Câmara aprovou o requerimento de urgência por unanimidade e depois o projeto por votação simbólica, sem placar. A Redação Final foi assinada pelo relator, deputado Defensor Stélio Dener. Depois da sanção, o texto segue para ser promulgado."
    },
    "glossario": [
     {
-     "termo": "cargos em comissão",
-     "explicacao": "Vagas de confiança, preenchidas sem concurso público e ocupadas por indicação.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "funções de confiança",
-     "explicacao": "Funções extras de chefia ou assessoria, pagas a servidores de carreira em troca de gratificação.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "cargo em comissão",
+     "explicacao": "Cargo de chefia ou assessoria ocupado por indicação, sem concurso público.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "função de confiança",
+     "explicacao": "Posto de chefia ou assessoria dado a um servidor de carreira, sem ser cargo efetivo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     },
     {
@@ -6142,22 +6172,22 @@
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Relator",
      "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
     }
    ],
-   "hash": "986a9e04d8815d94445060ee16cee718"
+   "hash": "82c88dc76afd8bc9fe60efe5c8bf4176"
   },
   {
    "id": "camara:2666639",
@@ -6937,14 +6967,14 @@
    },
    "tituloEmenta": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir a triagem precoce obrigatória do…",
    "texto": {
-    "titulo": "Crianças até 5 anos terão triagem obrigatória do desenvolvimento no SUS",
-    "abertura": "Crianças de até 5 anos passariam a fazer triagem obrigatória do desenvolvimento pelo SUS. O Senado aprovou a medida com um substitutivo, e ela agora segue para a Câmara dos Deputados.",
-    "detalhes": "A medida altera a Lei nº 12.764, de 2012, que trata dos direitos da pessoa com Transtorno do Espectro Autista. A triagem busca identificar o autismo e outros transtornos do neurodesenvolvimento. A votação foi simbólica, sem registro do voto de cada senador, e o Senado também aprovou pedido de urgência."
+    "titulo": "Crianças até 5 anos farão triagem obrigatória no SUS para detectar autismo",
+    "abertura": "Crianças de até 5 anos passariam a fazer triagem obrigatória no SUS para identificar autismo e outro transtorno do neurodesenvolvimento. O Senado aprovou um substitutivo e enviou o texto à Câmara dos Deputados.",
+    "detalhes": "A mudança altera a Lei nº 12.764, de 2012, que trata dos direitos da pessoa com transtorno do espectro autista. O Senado também aprovou urgência e a tramitação em conjunto com o PL 3.124, de 2023, que trata do mesmo assunto. A votação foi simbólica, sem registro do voto de cada senador. Agora, o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
-     "termo": "triagem",
-     "explicacao": "É uma avaliação inicial para ver se a criança precisa de exames ou acompanhamento mais detalhado.",
+     "termo": "transtorno do neurodesenvolvimento",
+     "explicacao": "Condição que afeta o desenvolvimento do cérebro, como o modo de aprender, falar ou se relacionar.",
      "fonte": "ia"
     },
     {
@@ -6953,13 +6983,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "neurodesenvolvimento",
-     "explicacao": "É o processo de crescimento do cérebro e das habilidades da criança, como fala, movimento e interação.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     },
     {
@@ -6973,11 +7003,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Requerimento",
      "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
@@ -6988,7 +7013,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6a28267ec73618713fcb59f9e61b8f80"
+   "hash": "5f73d7ada94adcfbf689aca8eebc8eff"
   },
   {
    "id": "senado:174165",
