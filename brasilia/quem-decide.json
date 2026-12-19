@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-19T00:52:38.785Z",
+ "geradoEm": "2026-12-19T15:09:26.370Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -6337,7 +6337,7 @@
     "partido": "PP",
     "uf": "PB"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PL 3024/2026 Câmara": {
    "casa": "Câmara",
@@ -6348,7 +6348,7 @@
     "partido": "UNIÃO",
     "uf": "MG"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PL 3229/2026 Câmara": {
    "casa": "Câmara",
@@ -6359,7 +6359,7 @@
     "partido": "UNIÃO",
     "uf": "MG"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PL 4281/2023 Câmara": {
    "casa": "Câmara",
@@ -6370,7 +6370,7 @@
     "partido": "PL",
     "uf": "CE"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PL 5043/2026 Câmara": {
    "casa": "Câmara",
@@ -6403,7 +6403,7 @@
     "partido": "PP",
     "uf": "PI"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PL 5226/2026 Câmara": {
    "casa": "Câmara",
@@ -6447,7 +6447,7 @@
     "partido": "PP",
     "uf": "RJ"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PL 805/2024 Câmara": {
    "casa": "Câmara",
@@ -6458,7 +6458,7 @@
     "partido": "PP",
     "uf": "PI"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PL 8132/2014 Câmara": {
    "casa": "Câmara",
@@ -6469,7 +6469,7 @@
     "partido": "PL",
     "uf": "BA"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PLP 131/2026 Câmara": {
    "casa": "Câmara",
@@ -6480,7 +6480,7 @@
     "partido": "PODE",
     "uf": "SP"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   },
   "PLP 226/2025 Câmara": {
    "casa": "Câmara",
@@ -6491,7 +6491,7 @@
     "partido": "PSD",
     "uf": "GO"
    },
-   "reuniao": "2026-12-18"
+   "reuniao": "2026-12-21"
   }
  },
  "leitura": {
@@ -6508,7 +6508,7 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-19T00:52:38.785Z",
+   "camara": "2026-12-19T15:09:26.370Z",
    "senado": "2026-12-18T00:58:09.609Z"
   }
  }
