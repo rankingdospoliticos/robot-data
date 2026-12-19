@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-18T00:58:09.609Z",
+ "geradoEm": "2026-12-19T00:52:38.785Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -6317,6 +6317,17 @@
   }
  ],
  "relatores": {
+  "PL 1682/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CIDOSO",
+   "relator": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-21"
+  },
   "PL 2338/2023 Câmara": {
    "casa": "Câmara",
    "orgao": "PLEN",
@@ -6326,29 +6337,7 @@
     "partido": "PP",
     "uf": "PB"
    },
-   "reuniao": "2026-12-17"
-  },
-  "PL 2427/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:62881",
-    "nome": "Danilo Forte",
-    "partido": "PP",
-    "uf": "CE"
-   },
-   "reuniao": "2026-12-17"
-  },
-  "PL 2835/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CTUR",
-   "relator": {
-    "chave": "camara:221329",
-    "nome": "Ricardo Abrão",
-    "partido": "PSDB",
-    "uf": "RJ"
-   },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
   },
   "PL 3024/2026 Câmara": {
    "casa": "Câmara",
@@ -6359,7 +6348,7 @@
     "partido": "UNIÃO",
     "uf": "MG"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
   },
   "PL 3229/2026 Câmara": {
    "casa": "Câmara",
@@ -6370,18 +6359,7 @@
     "partido": "UNIÃO",
     "uf": "MG"
    },
-   "reuniao": "2026-12-17"
-  },
-  "PL 3492/2019 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:204395",
-    "nome": "Pedro Lupion",
-    "partido": "REPUBLICANOS",
-    "uf": "PR"
-   },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
   },
   "PL 4281/2023 Câmara": {
    "casa": "Câmara",
@@ -6392,7 +6370,29 @@
     "partido": "PL",
     "uf": "CE"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
+  },
+  "PL 5043/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CIDOSO",
+   "relator": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-21"
+  },
+  "PL 5065/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CIDOSO",
+   "relator": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-21"
   },
   "PL 5086/2026 Câmara": {
    "casa": "Câmara",
@@ -6403,18 +6403,40 @@
     "partido": "PP",
     "uf": "PI"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
   },
-  "PL 573/2024 Câmara": {
+  "PL 5226/2026 Câmara": {
    "casa": "Câmara",
-   "orgao": "PLEN",
+   "orgao": "CIDOSO",
    "relator": {
-    "chave": "camara:204494",
-    "nome": "Fred Costa",
-    "partido": "PRD",
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
     "uf": "MG"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-21"
+  },
+  "PL 5614/2026 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CIDOSO",
+   "relator": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-21"
+  },
+  "PL 5859/2025 Câmara": {
+   "casa": "Câmara",
+   "orgao": "CIDOSO",
+   "relator": {
+    "chave": "camara:160518",
+    "nome": "Weliton Prado",
+    "partido": "PSD",
+    "uf": "MG"
+   },
+   "reuniao": "2026-12-21"
   },
   "PL 6059/2026 Câmara": {
    "casa": "Câmara",
@@ -6425,29 +6447,29 @@
     "partido": "PP",
     "uf": "RJ"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
   },
-  "PL 6821/2025 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CTUR",
-   "relator": {
-    "chave": "camara:107970",
-    "nome": "Ana Paula Leão",
-    "partido": "PP",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-17"
-  },
-  "PL 896/2023 Câmara": {
+  "PL 805/2024 Câmara": {
    "casa": "Câmara",
    "orgao": "PLEN",
    "relator": {
-    "chave": "camara:204534",
-    "nome": "Tabata Amaral",
-    "partido": "PSB",
-    "uf": "SP"
+    "chave": "camara:66385",
+    "nome": "Julio Arcoverde",
+    "partido": "PP",
+    "uf": "PI"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
+  },
+  "PL 8132/2014 Câmara": {
+   "casa": "Câmara",
+   "orgao": "PLEN",
+   "relator": {
+    "chave": "camara:141458",
+    "nome": "João Carlos Bacelar",
+    "partido": "PL",
+    "uf": "BA"
+   },
+   "reuniao": "2026-12-18"
   },
   "PLP 131/2026 Câmara": {
    "casa": "Câmara",
@@ -6458,7 +6480,7 @@
     "partido": "PODE",
     "uf": "SP"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
   },
   "PLP 226/2025 Câmara": {
    "casa": "Câmara",
@@ -6469,7 +6491,7 @@
     "partido": "PSD",
     "uf": "GO"
    },
-   "reuniao": "2026-12-17"
+   "reuniao": "2026-12-18"
   }
  },
  "leitura": {
@@ -6486,7 +6508,7 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-17T16:00:26.489Z",
+   "camara": "2026-12-19T00:52:38.785Z",
    "senado": "2026-12-18T00:58:09.609Z"
   }
  }
