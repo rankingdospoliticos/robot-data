@@ -1,13 +1,13 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-21T09:22:34.301Z",
+ "geradoEm": "2026-12-21T19:56:13.774Z",
  "fontes": {
-  "camara": "ok",
-  "senado": "falhou",
+  "camara": "falhou",
+  "senado": "ok",
   "stf": "falhou"
  },
  "fontesSemRespostaDesde": {
-  "senado": "2026-12-21T09:22:34.301Z",
+  "camara": "2026-12-21T19:56:13.774Z",
   "stf": "2026-12-07T02:59:59.000Z"
  },
  "modelo": "claude-haiku-5-5",
@@ -58,6 +58,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 45,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   },
    "tituloEmenta": "Altera o art. 51 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu…",
    "texto": {
     "titulo": "Entidades filantrópicas poderão manter imunidade plena de impostos na reforma tributária",
@@ -106,11 +116,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "66fd0e64ff65f435d1232870f2e78c99",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": true
-   }
+   "hash": "66fd0e64ff65f435d1232870f2e78c99"
   },
   {
    "id": "senado:176875",
@@ -154,6 +160,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 342,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   },
    "tituloEmenta": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto…",
    "texto": {
     "titulo": "Imposto sobre venda de produtos do campo poderá ser adiado entre empresas",
@@ -207,11 +223,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "37777e006cd562fb559e101b572604ad",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": true
-   }
+   "hash": "37777e006cd562fb559e101b572604ad"
   },
   {
    "id": "senado:177138",
@@ -255,18 +267,23 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 321,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no…",
    "texto": {
-    "titulo": "Empresas que compram resíduos sólidos ganham mais crédito de impostos",
-    "abertura": "Empresas que compram resíduos sólidos de coletores incentivados passam a ter crédito presumido maior de Imposto sobre Bens e Serviços e de Contribuição Social sobre Bens e Serviços. O Senado aprovou o projeto e o texto vai à sanção.",
-    "detalhes": "A lei altera a Lei Complementar nº 214, de 2025, que criou o Imposto sobre Bens e Serviços e a Contribuição Social sobre Bens e Serviços. Ela eleva o crédito presumido nas compras de resíduos sólidos de coletores incentivados e cria o diferimento desses impostos na venda de resíduos sólidos e dos serviços que os coletores prestam. Também trata desses impostos na Copa do Mundo Feminina FIFA 2027 e exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 2025. A votação foi nominal, com 61 votos sim e 8 não, e a Emenda nº 3, de redação, foi aprovada."
+    "titulo": "Empresas ganham mais crédito de imposto ao comprar resíduos sólidos",
+    "abertura": "Empresas que compram resíduos sólidos de coletores incentivados terão mais crédito de IBS e CBS. O Senado aprovou o texto por 61 votos a 8 e a matéria vai à sanção.",
+    "detalhes": "A lei altera a Lei Complementar nº 214, de 2025, que criou o IBS e a CBS. Ela também adia o pagamento desses impostos no fornecimento de resíduos sólidos e nos serviços prestados por esses coletores. Trata ainda da CBS nas operações das entidades da Copa do Mundo Feminina FIFA 2027, muda o regime do transporte aéreo e tira incentivos à cultura e ao esporte da redução prevista na Lei Complementar nº 224, de 2025. A votação foi nominal: 61 sim, 8 não e nenhuma abstenção. A urgência e a redação final foram aprovadas de forma simbólica, sem registro de voto de cada senador."
    },
    "glossario": [
-    {
-     "termo": "crédito presumido",
-     "explicacao": "Desconto no imposto a pagar, calculado por uma regra fixa, sem comprovar cada gasto.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
@@ -278,9 +295,14 @@
      "fonte": "curado"
     },
     {
-     "termo": "diferimento",
-     "explicacao": "Adiamento do prazo para pagar um imposto.",
-     "fonte": "ia"
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
@@ -293,32 +315,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "5789e63bffba3c2fd39d4245d968c928",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 321,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "e9b8ce026d0f0a851acb0d2ff5e4ef56"
   },
   {
    "id": "camara:2660024",
@@ -700,6 +702,10 @@
      }
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 5.228, de 2019, que \"Altera a Consolidação das Leis do…",
    "texto": {
     "titulo": "Contrato de primeiro emprego para jovens volta a valer após veto derrubado",
@@ -738,11 +744,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "b759ce6f32f07a6445c6e5d7be58f52a",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "b759ce6f32f07a6445c6e5d7be58f52a"
   },
   {
    "id": "senado:176760",
@@ -785,6 +787,16 @@
      }
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 230,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei Complementar nº 230 de 2025, que \"Altera a Lei Complementar nº…",
    "texto": {
     "titulo": "Congresso derruba veto e impede bloqueio de verba para internet em escolas",
@@ -813,17 +825,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "a1e48071adfe26ea28517ee398778437",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 230,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "a1e48071adfe26ea28517ee398778437"
   },
   {
    "id": "camara:2234260",
@@ -1358,6 +1360,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4675,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos…",
    "texto": {
     "titulo": "Empresas com relevância sistêmica em mercados digitais terão obrigações especiais",
@@ -1406,17 +1418,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "948231fdf5abbc03fab0ffa02ce384b9",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4675,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "948231fdf5abbc03fab0ffa02ce384b9"
   },
   {
    "id": "senado:158351",
@@ -1460,6 +1462,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2720,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
    "texto": {
     "titulo": "Negar conta ou crédito a investigados e réus pode virar crime",
@@ -1503,17 +1515,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ccbbc43f970eeed414e7019af602042e",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2720,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "ccbbc43f970eeed414e7019af602042e"
   },
   {
    "id": "camara:2562481",
@@ -1773,16 +1775,20 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos…",
    "texto": {
-    "titulo": "Trechos vetados da Lei Geral do Esporte voltam a valer",
-    "abertura": "Parte dos trechos vetados da Lei Geral do Esporte volta a valer. O Congresso Nacional, em sessão conjunta, derrubou esses vetos, e os demais vetos foram mantidos.",
-    "detalhes": "Trata-se de veto parcial aposto à lei que institui a Lei Geral do Esporte. A votação não traz placar nem forma de registro de voto. Os trechos derrubados vão à promulgação, que é o ato final que põe a lei em vigor."
+    "titulo": "Trechos da Lei Geral do Esporte vetados voltam a valer",
+    "abertura": "Alguns trechos da Lei Geral do Esporte que estavam vetados vão voltar a valer. Em sessão conjunta, o Congresso Nacional rejeitou esses vetos e manteve os demais; os trechos rejeitados seguem para promulgação.",
+    "detalhes": "Trata-se de veto parcial à Lei Geral do Esporte. Na votação, o Congresso rejeitou alguns trechos vetados e manteve os demais. A votação não teve placar registrado. Os trechos rejeitados vão à promulgação."
    },
    "glossario": [
     {
      "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara e do Senado juntos, no mesmo dia.",
+     "explicacao": "Reunião de deputados e senadores no mesmo plenário.",
      "fonte": "ia"
     },
     {
@@ -1791,21 +1797,17 @@
      "fonte": "curado"
     },
     {
-     "termo": "veto parcial",
-     "explicacao": "Recusa de só uma parte de uma lei, e não da lei inteira.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa de só parte de uma lei. O resto da lei continua valendo.",
+     "fonte": "ia"
     }
    ],
-   "hash": "50add691df29b3d9f327599e7649e3b7",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "98541200a73240c1ede2805946b28dfc"
   },
   {
    "id": "senado:165315",
@@ -1831,6 +1833,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6974,
+      "ano": 2013
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 5.979 de 2019 (nº 6.974/2013, na Câmara dos Deputados) que…",
    "texto": {
     "titulo": "Congresso derruba veto e eventos esportivos entram no vale-cultura",
@@ -1864,17 +1876,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1af35cb9031d35525e1a5a6f5e82b218",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6974,
-      "ano": 2013
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "1af35cb9031d35525e1a5a6f5e82b218"
   },
   {
    "id": "senado:165364",
@@ -1900,11 +1902,15 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Substitutivo da Câmara dos Deputados nº 6, de 2016, ao Projeto de Lei do…",
    "texto": {
     "titulo": "Congresso mantém vetos a trechos do Estatuto da Segurança Privada",
-    "abertura": "Trechos vetados do Estatuto da Segurança Privada continuam fora da lei. A sessão conjunta do Congresso decidiu manter esses vetos ao novo estatuto, que trata de empresas de vigilância, transporte de valores e escolta.",
-    "detalhes": "O estatuto cria regras para empresas privadas de segurança e para a segurança das instituições financeiras. Ele também altera o Estatuto do Desarmamento e o Código Penal. Quatro dispositivos do veto parcial foram mantidos pelo Plenário. Os trechos que foram rejeitados vão à promulgação."
+    "abertura": "O Congresso manteve vetos a trechos do Estatuto da Segurança Privada e da Segurança das Instituições Financeiras. Os trechos que não foram mantidos seguem para promulgação, o ato que oficializa a parte derrubada.",
+    "detalhes": "Trata-se de veto parcial a um substitutivo da Câmara ao Projeto de Lei do Senado 135, de 2010. O texto regula empresas de vigilância, segurança de condomínios, transporte de valores e escolta, e altera o Estatuto do Desarmamento e o Código Penal. A votação foi em sessão conjunta e o resultado não traz placar. Os dispositivos rejeitados vão à promulgação."
    },
    "glossario": [
     {
@@ -1913,26 +1919,32 @@
      "fonte": "curado"
     },
     {
-     "termo": "veto parcial",
-     "explicacao": "O presidente recusa apenas alguns trechos de uma lei aprovada pelo Congresso.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente aprova uma lei, mas corta alguns trechos. O Congresso decide se mantém ou derruba esses cortes.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Estatuto do Desarmamento",
+     "explicacao": "Lei que trata da posse e do porte de armas de fogo.",
+     "fonte": "ia"
     }
    ],
-   "hash": "761fbe878cd86f365858793f78c58e8a",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "de963d295f67a2a89ddbcfce85060d9c"
   },
   {
    "id": "senado:165525",
@@ -1958,25 +1970,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.829 de 2019 (nº 2.724/2015, na Câmara dos Deputados), que…",
-   "texto": {
-    "titulo": "Congresso mantém veto e trechos da lei do turismo seguem sem valer",
-    "abertura": "Trechos da lei de modernização do turismo continuam sem valer, porque o Congresso manteve o veto. A decisão foi tomada em sessão conjunta de deputados e senadores.",
-    "detalhes": "O veto atinge trechos que mudam o Código Brasileiro de Aeronáutica, a Lei Geral do Turismo e o Estatuto da Pessoa com Deficiência. A lei também trata da transferência de empregados da Infraero. A votação foi pela manutenção do veto, e não há registro de placar para ela."
-   },
-   "glossario": [
-    {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião em que deputados e senadores decidem juntos sobre um assunto.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "5fb55a36834ee1cc7b6ca8e7f78d5914",
    "ligacao": {
     "naCamara": [
      {
@@ -1986,7 +1979,31 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.829 de 2019 (nº 2.724/2015, na Câmara dos Deputados), que…",
+   "texto": {
+    "titulo": "Congresso mantém veto e trechos da lei do turismo continuam fora da lei",
+    "abertura": "Trechos vetados da lei de modernização do turismo continuam fora da lei. Em sessão conjunta, o Congresso Nacional decidiu manter o veto parcial.",
+    "detalhes": "A lei de modernização do turismo muda o Código Brasileiro de Aeronáutica, a Lei Geral do Turismo e o Estatuto da Pessoa com Deficiência. Ela também trata da transferência de empregados da Infraero e revoga partes de outras leis. O veto parcial foi mantido, e a votação não tem placar registrado."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, na mesma sessão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa do presidente a apenas uma parte de uma lei aprovada pelo Congresso. O restante da lei segue.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "01054944df7b254c47b7187402adf0b1"
   },
   {
    "id": "senado:166457",
@@ -2012,6 +2029,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.205, de 2024, que \"Altera a Lei nº 14.597, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho sobre benefício fiscal para entidades esportivas",
@@ -2050,11 +2071,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "41000ac7ffc4b1cdc2b7fcdfebfea406",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "41000ac7ffc4b1cdc2b7fcdfebfea406"
   },
   {
    "id": "senado:168728",
@@ -2080,6 +2097,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5307,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.307 de 2019, que \"Institui a Política Nacional de Assistência…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho sobre presos com Doença de Crohn",
@@ -2118,17 +2145,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "58331ad4b009b4378a9058558206f288",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5307,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "58331ad4b009b4378a9058558206f288"
   },
   {
    "id": "senado:168973",
@@ -2154,6 +2171,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3469,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.469, de 2024, que \"Dispõe sobre medidas excepcionais para concessão…",
    "texto": {
     "titulo": "Congresso mantém veto e trecho sobre incêndios florestais continua fora da lei",
@@ -2187,17 +2214,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "524d9b17219ba18421da27ca6b4d9dba",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3469,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "524d9b17219ba18421da27ca6b4d9dba"
   },
   {
    "id": "senado:169686",
@@ -2223,6 +2240,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5688,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.688, de 2023, que \"Institui a Política Nacional de Enfrentamento…",
    "texto": {
     "titulo": "Trecho da Política Nacional contra o papilomavírus humano continua vetado",
@@ -2251,17 +2278,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e139c4ab8e957f2914acb6eaf175985e",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5688,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "e139c4ab8e957f2914acb6eaf175985e"
   },
   {
    "id": "senado:169703",
@@ -2287,25 +2304,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 4.870, de 2024, que \"Institui a Política Nacional de Incentivo…",
-   "texto": {
-    "titulo": "Congresso mantém veto a trecho sobre visitas a unidades de conservação",
-    "abertura": "Trecho da lei sobre visitas a unidades de conservação segue vetado. O Congresso Nacional, em sessão conjunta, manteve o veto.",
-    "detalhes": "A lei cria a Política Nacional de Incentivo à Visitação a Unidades de Conservação. Ela também autoriza a contratação de instituição financeira oficial para criar e gerir um fundo privado de apoio às visitas. A votação manteve o trecho vetado, que não passa a valer."
-   },
-   "glossario": [
-    {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara e do Senado juntos, para votar assuntos que dependem das duas Casas.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "479b5406b7821eca33a3d7f0b1fef1f6",
    "ligacao": {
     "naCamara": [
      {
@@ -2315,7 +2313,41 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 4.870, de 2024, que \"Institui a Política Nacional de Incentivo…",
+   "texto": {
+    "titulo": "Trecho sobre percentual de receitas para estados e municípios segue vetado",
+    "abertura": "O Congresso manteve o veto a um trecho que previa um percentual de receitas para estados e municípios ligado a unidades de conservação. A decisão foi tomada em sessão conjunta, e o trecho continua fora da lei.",
+    "detalhes": "Foi um veto parcial: só um trecho foi barrado, e o restante do Projeto de Lei nº 4.870, de 2024, segue. O projeto criaria a Política Nacional de Incentivo à Visitação a Unidades de Conservação e permitiria ao ICMBio e a órgãos estaduais e municipais contratar uma instituição financeira oficial para criar e gerir um fundo de apoio à visitação. Não há placar registrado para esta votação. O item vetado continua sem efeito."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Unidades de Conservação",
+     "explicacao": "Áreas naturais protegidas por lei, como parques e reservas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa de só uma parte de um projeto aprovado. O restante pode virar lei.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "instituição financeira oficial",
+     "explicacao": "Banco controlado pelo governo, que faz operações de crédito e administra recursos.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "ffbd2b364354ef4b2d10b81e9c3575bb"
   },
   {
    "id": "senado:169710",
@@ -2341,45 +2373,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.352, de 2023, que \"Altera as Leis nºs 4.117, de…",
-   "texto": {
-    "titulo": "Congresso mantém veto a trechos de lei sobre radiodifusão",
-    "abertura": "Trechos vetados da lei sobre radiodifusão continuam fora do texto. O Congresso Nacional, em sessão conjunta, decidiu manter o veto parcial ao projeto de lei.",
-    "detalhes": "O projeto altera o Código Brasileiro de Telecomunicações, a Lei das Rádios Comunitárias e outras três leis, e revoga a Lei nº 6.606, de 1978. Ele trata de mudanças técnicas em emissoras, apresentação de documentos, renovação de outorgas e recursos de acessibilidade. Não há placar registrado para esta votação. Todos os dispositivos vetados foram mantidos, e a decisão encerra a análise deste veto."
-   },
-   "glossario": [
-    {
-     "termo": "radiodifusão",
-     "explicacao": "Serviço de transmissão de rádio e TV para o público.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara dos Deputados e do Senado juntos.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "Recusa do presidente a apenas alguns trechos de um projeto de lei. Os trechos vetados não viram lei.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "outorgas",
-     "explicacao": "Permissões do governo para explorar um serviço, como uma rádio.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "cac2a0cda5809a7900edeba071926dee",
    "ligacao": {
     "naCamara": [
      {
@@ -2389,7 +2382,36 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.352, de 2023, que \"Altera as Leis nºs 4.117, de…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trechos sobre rádios e TVs",
+    "abertura": "Os trechos que mudavam regras de rádios e TVs, como mudanças técnicas e renovação de concessões, continuam fora da lei. Deputados e senadores, reunidos em sessão conjunta, decidiram manter o veto parcial feito pelo presidente.",
+    "detalhes": "O projeto altera o Código Brasileiro de Telecomunicações e a Lei das Rádios Comunitárias. Ele trata de mudanças técnicas, apresentação de documentos, renovação de outorgas e recursos de acessibilidade na radiodifusão. A votação foi feita por registro simbólico, sem placar de cada parlamentar. Os dispositivos vetados seguem fora da lei."
+   },
+   "glossario": [
+    {
+     "termo": "veto parcial",
+     "explicacao": "Recusa do presidente a apenas alguns trechos de uma lei aprovada pelo Congresso. O restante pode virar lei.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Código Brasileiro de Telecomunicações",
+     "explicacao": "Lei antiga que organiza os serviços de rádio, TV e telefonia no país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "outorgas",
+     "explicacao": "Autorizações do governo para que uma empresa explore um serviço, como uma rádio ou uma TV.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "radiodifusão",
+     "explicacao": "Serviço de transmissão de rádio e TV aberta para o público.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "9c80186f49d403c5806cdda0163d549a"
   },
   {
    "id": "senado:170498",
@@ -2415,39 +2437,29 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.641, de 2019, que \"Altera a Lei nº 14.133, de…",
    "texto": {
-    "titulo": "Regras para compra de equipamentos do SUS continuam fora da lei",
-    "abertura": "As regras para compra de equipamentos de diagnóstico e tratamento no SUS continuam fora da lei. O Congresso Nacional manteve o veto parcial em sessão conjunta.",
-    "detalhes": "O veto parcial foi aplicado ao Projeto de Lei 2.641, de 2019, que altera a Lei de Licitações e Contratos Administrativos. A mudança tratava de requisitos para a compra de equipamentos usados em procedimentos diagnósticos ou terapêuticos no Sistema Único de Saúde. Os parlamentares decidiram manter os trechos vetados. Não há registro de placar para essa decisão."
+    "titulo": "Compras de equipamentos do SUS seguem sem novas regras de licitação",
+    "abertura": "Compras de equipamentos do SUS seguem sem as novas regras de licitação. O Congresso, em sessão conjunta, manteve o veto a esse trecho da lei.",
+    "detalhes": "O trecho vetado mudava a Lei de Licitações e Contratos Administrativos para definir requisitos na compra de equipamentos usados em diagnósticos ou tratamentos no SUS. Os dispositivos vetados foram mantidos, então ficam fora da lei. A votação foi em sessão conjunta, com deputados e senadores reunidos, e não há registro de placar."
    },
    "glossario": [
     {
-     "termo": "veto parcial",
-     "explicacao": "Recusa de só alguns trechos de um projeto de lei aprovado pelo Congresso. O restante do texto pode virar lei.",
-     "fonte": "ia"
-    },
-    {
      "termo": "sessão conjunta",
-     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo plenário.",
+     "explicacao": "Reunião da Câmara e do Senado juntas, em um só plenário.",
      "fonte": "ia"
     },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
     }
    ],
-   "hash": "61dd82109171230313947e50251a209d",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "78a40f21078e1815955d5e8c1d94a546"
   },
   {
    "id": "senado:170525",
@@ -2473,11 +2485,15 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.628, de 2022, que \"Dispõe sobre a proteção de crianças…",
    "texto": {
-    "titulo": "Trecho do Estatuto Digital da Criança segue fora da lei",
-    "abertura": "Um trecho do Estatuto Digital da Criança e do Adolescente segue fora da lei, porque o Congresso manteve o veto. A decisão foi tomada em sessão conjunta de deputados e senadores, e não há próximo passo informado.",
-    "detalhes": "A lei trata da proteção de crianças e adolescentes em ambientes digitais. O veto foi parcial, ou seja, o presidente não aprovou apenas parte do texto. Os registros não dizem qual trecho foi vetado nem trazem placar, pois a forma da votação não foi informada. O trecho continua sem valer, e o destino da decisão não foi informado."
+    "titulo": "Congresso mantém veto a trecho da lei que protege crianças na internet",
+    "abertura": "Um trecho da lei que protege crianças e adolescentes em ambientes digitais segue vetado. O Congresso Nacional, em sessão conjunta, decidiu manter o veto.",
+    "detalhes": "O veto é parcial, ou seja, atinge só um trecho da lei, e não o conjunto. A votação foi para manter o trecho vetado, e não há registro de placar. A situação atual é de veto deliberado pelo Plenário, e não há próximo passo indicado."
    },
    "glossario": [
     {
@@ -2487,15 +2503,16 @@
     },
     {
      "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara e do Senado juntos, no mesmo dia e no mesmo local.",
+     "explicacao": "Reunião dos deputados e senadores juntos, no Congresso Nacional.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
     }
    ],
-   "hash": "3c5c4fd518de28941bc7e2dacb41cee1",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "50775187ad0e2014fc3f947eca9b1fda"
   },
   {
    "id": "senado:171465",
@@ -2521,18 +2538,23 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2336,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.336, de 2023, que \"Dispõe sobre o exercício da atividade…",
    "texto": {
-    "titulo": "Trechos vetados sobre condutor de ambulância voltam a valer",
-    "abertura": "Trechos vetados sobre a atividade de condutor de ambulância voltam a valer. Em sessão conjunta, o Congresso Nacional rejeitou o veto e os trechos seguem para promulgação.",
-    "detalhes": "O veto parcial atingia o Projeto de Lei nº 2.336, de 2023, que trata do exercício da atividade de condutor de ambulância. Os trechos rejeitados tratam de requisitos, competências e prazo para cumprimento, além da regulamentação pelo Executivo. A votação foi simbólica, sem registro do voto de cada parlamentar. Agora os trechos vão à promulgação."
+    "titulo": "Congresso derruba veto e trechos sobre condutor de ambulância voltam a valer",
+    "abertura": "Trechos sobre a atividade de condutor de ambulância, antes vetados, voltam a valer. Em sessão conjunta, o Congresso Nacional rejeitou o veto e os dispositivos seguem para promulgação.",
+    "detalhes": "O Poder Executivo vetou parte da lei sobre o exercício da atividade de condutor de ambulância. Os dispositivos vetados foram rejeitados em votação simbólica, sem registro de voto de cada parlamentar. Com isso, esses pontos voltam a valer. O próximo passo é a promulgação."
    },
    "glossario": [
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara e do Senado juntos para decidir um assunto.",
-     "fonte": "ia"
-    },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
@@ -2544,22 +2566,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     }
    ],
-   "hash": "f3516f456e6c275532685fa4d07f2d26",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2336,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "66a49a761df1b50b48894b0fdd90b758"
   },
   {
    "id": "senado:171667",
@@ -2585,40 +2597,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 6.256, de 2019, que \"Institui a Política Nacional de Linguagem…",
-   "texto": {
-    "titulo": "Trechos de linguagem simples para órgãos públicos continuam vetados",
-    "abertura": "Trechos da Política Nacional de Linguagem Simples continuam vetados e não passam a valer. Em sessão conjunta, o Congresso Nacional manteve o veto parcial.",
-    "detalhes": "A política trata de linguagem simples nos órgãos e entidades da administração pública de todos os Poderes da União, dos Estados, do Distrito Federal e dos Municípios. Na votação, deputados e senadores decidiram juntos, em sessão conjunta. Não há placar registrado para essa decisão. A situação atual é: veto deliberado pelo Plenário."
-   },
-   "glossario": [
-    {
-     "termo": "linguagem simples",
-     "explicacao": "É escrever textos oficiais de forma clara, para que o cidadão entenda sem esforço.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "É a reunião em que deputados e senadores votam juntos, no mesmo lugar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "É quando o presidente recusa só uma parte de um projeto aprovado pelo Congresso. O resto pode virar lei.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "0d5cc3906afe3ba9c9d2342d136c5852",
    "ligacao": {
     "naCamara": [
      {
@@ -2628,7 +2606,31 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 6.256, de 2019, que \"Institui a Política Nacional de Linguagem…",
+   "texto": {
+    "titulo": "Órgãos públicos ficam sem regras de linguagem simples nos trechos vetados",
+    "abertura": "Os trechos vetados ficam fora da lei sobre linguagem simples em órgãos públicos. O Congresso Nacional, em sessão conjunta, manteve o veto parcial à lei que cria a Política Nacional de Linguagem Simples.",
+    "detalhes": "A lei cria a Política Nacional de Linguagem Simples para órgãos e entidades da União, dos estados, do Distrito Federal e dos municípios. Ela trata de temas como designação de servidor encarregado, treinamento e supervisão. Os parlamentares mantiveram o veto aos trechos indicados na votação, e não há placar registrado. Esses trechos continuam fora da lei."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "É a reunião da Câmara e do Senado juntos, no mesmo dia.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "É quando o presidente aprova uma lei, mas corta só alguns trechos dela.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "0d5fde3a4a21cb755fd1fc1e9e3a013b"
   },
   {
    "id": "senado:171828",
@@ -2654,6 +2656,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5696,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.696, de 2023, que \"Altera a Lei nº 9.394, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trechos que garantiriam água potável em escolas",
@@ -2682,17 +2694,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "1143ad80e7dbad4c48dd651c860f4c2e",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5696,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "1143ad80e7dbad4c48dd651c860f4c2e"
   },
   {
    "id": "senado:171829",
@@ -2718,6 +2720,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2621,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 2.621, de 2023, que \"Altera a Lei nº 13.146, de…",
    "texto": {
     "titulo": "SUS passa a distribuir cordão de girassol para pessoas com deficiências ocultas",
@@ -2746,17 +2758,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6082c14e5cb51a4f64cfd5c7f02a44c1",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2621,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "6082c14e5cb51a4f64cfd5c7f02a44c1"
   },
   {
    "id": "senado:172248",
@@ -2782,6 +2784,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4750,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 4.750, de 2025, que \"Altera a Lei nº 11.416, de…",
    "texto": {
     "titulo": "Congresso derruba veto sobre salários de servidores do Judiciário federal",
@@ -2805,17 +2817,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "87e51234d890233b90131bfaa545fc02",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4750,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "87e51234d890233b90131bfaa545fc02"
   },
   {
    "id": "senado:172323",
@@ -2841,6 +2843,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 3.294, de 2021, que \"Institui o Símbolo Nacional de Acessibilidade…",
    "texto": {
     "titulo": "Novo símbolo para pessoas com visão monocular vai virar lei",
@@ -2864,11 +2870,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e7cec17e18e9aec587dbdaae0208227c",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "e7cec17e18e9aec587dbdaae0208227c"
   },
   {
    "id": "senado:172324",
@@ -2894,6 +2896,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 5.948, de 2023, que \"Altera a Lei nº 10.826, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trecho sobre porte de arma para policiais legislativos",
@@ -2927,11 +2933,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "dcb8627f0323bf0e8aa1de23ce97418b",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "dcb8627f0323bf0e8aa1de23ce97418b"
   },
   {
    "id": "senado:172338",
@@ -2957,6 +2959,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1469,
+      "ano": 2020
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 1.469, de 2020, que \"Altera a Lei nº 14.751, de…",
    "texto": {
     "titulo": "Congresso derruba veto e fixa idade máxima para polícias e bombeiros militares",
@@ -2990,17 +3002,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9e34021f604298fa80f038a355758bf1",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1469,
-      "ano": 2020
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "9e34021f604298fa80f038a355758bf1"
   },
   {
    "id": "senado:172343",
@@ -3026,14 +3028,34 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei 4.107, de 2019, que \"Altera a Lei nº 13.710, de 24…",
-   "texto": null,
-   "glossario": [],
-   "hash": "8f567be9fce37992c73d633ae777ec9d",
    "ligacao": {
     "naCamara": [],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei 4.107, de 2019, que \"Altera a Lei nº 13.710, de 24…",
+   "texto": {
+    "titulo": "Trechos da política do cacau de qualidade continuam fora da lei",
+    "abertura": "Trechos da política do cacau de qualidade continuam fora da lei. Em sessão conjunta, o Congresso decidiu manter o veto parcial feito a partes do projeto.",
+    "detalhes": "O veto parcial mexe na Lei nº 13.710, de 2018, que criou a Política Nacional de Incentivo à Produção de Cacau de Qualidade. O projeto que alterava essa lei buscava ampliar o mercado do cacau e incentivar a produtividade e a produção sustentável. Não há placar registrado para essa decisão. Com ela, os trechos mantidos seguem fora da lei."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores decidem juntos sobre um tema.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente recusa só algumas partes de um projeto aprovado e aceita o resto.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "59c7520bca21f18c503fd08408b0d4b6"
   },
   {
    "id": "senado:172686",
@@ -3059,6 +3081,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 12 de 2025 (oriundo da Medida Provisória…",
    "texto": {
     "titulo": "Trechos vetados do Auxílio Gás do Povo ficam fora da lei",
@@ -3092,11 +3118,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "e2ffde90fd09cc7f09066cf11a515314",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "e2ffde90fd09cc7f09066cf11a515314"
   },
   {
    "id": "senado:172688",
@@ -3122,11 +3144,15 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 6.070 de 2025, que altera a Lei nº 12.300, de…",
    "texto": {
-    "titulo": "Congresso mantém vetos em trechos da carreira de servidores do Senado",
-    "abertura": "Trechos do plano de carreira dos servidores do Senado seguem vetados e não entram em vigor. O Congresso Nacional, em sessão conjunta, manteve parte dos vetos, e os dispositivos rejeitados vão à promulgação.",
-    "detalhes": "O veto parcial foi aplicado ao Projeto de Lei 6.070, de 2025, que altera a Lei 12.300, de 28 de julho de 2010, para modificar o plano de carreira do Senado Federal. A votação ocorreu em 17 de dezembro de 2026, em sessão conjunta, e não há placar registrado. Os trechos mantidos continuam vetados, e os trechos rejeitados seguem para a promulgação."
+    "titulo": "Congresso mantém vetos em trechos da carreira dos servidores do Senado",
+    "abertura": "O Congresso manteve parte dos vetos a regras sobre salários, gratificações e licenças dos servidores do Senado. Os trechos rejeitados seguem para promulgação.",
+    "detalhes": "Trata-se de veto parcial a mudanças no plano de carreira do Senado, feitas pela Lei nº 12.300, de 28 de julho de 2010. Em 17 de dezembro de 2026, o Congresso Nacional, em sessão conjunta, decidiu manter alguns dispositivos vetados, e não há placar registrado. Os dispositivos rejeitados vão à promulgação."
    },
    "glossario": [
     {
@@ -3141,20 +3167,16 @@
     },
     {
      "termo": "veto parcial",
-     "explicacao": "Decisão do presidente que barra só alguns trechos de um projeto de lei, e não o projeto inteiro.",
+     "explicacao": "Recusa de apenas alguns trechos de uma lei, que o restante continua valendo.",
      "fonte": "ia"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no Congresso Nacional.",
+     "fonte": "ia"
     }
    ],
-   "hash": "c427b7d5bf1c3e643975c8679afa55a2",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "a13475251efde773b3fe9b2d8688e824"
   },
   {
    "id": "senado:172689",
@@ -3180,45 +3202,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.829 de 2025, que altera dispositivos da Lei nº 10.356…",
-   "texto": {
-    "titulo": "Congresso mantém veto a trechos sobre salários de servidores do TCU",
-    "abertura": "O Congresso manteve o veto a quatro trechos que mexiam em salários e gratificações dos servidores do TCU. A decisão foi tomada em sessão conjunta do Congresso Nacional.",
-    "detalhes": "Trata-se de um veto parcial, que barra só alguns trechos do projeto. O projeto altera a Lei 10.356, de 2001, que trata do Quadro de Pessoal e do Plano de Carreira do Tribunal de Contas da União. O projeto mexe em reajuste, remuneração, gratificação de desempenho e função em comissão. Os dispositivos rejeitados vão à promulgação."
-   },
-   "glossario": [
-    {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "Quando o Presidente aceita parte de um projeto de lei e recusa outras partes.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Quadro de Pessoal",
-     "explicacao": "Lista dos cargos e servidores de um órgão público.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "gratificação de desempenho",
-     "explicacao": "Valor extra pago ao servidor conforme o resultado do seu trabalho.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "função em comissão",
-     "explicacao": "Cargo de chefia ocupado por indicação, e não por concurso.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Promulgação",
-     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "07839926ad95d1733baa6f4ce3654628",
    "ligacao": {
     "naCamara": [
      {
@@ -3228,7 +3211,36 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.829 de 2025, que altera dispositivos da Lei nº 10.356…",
+   "texto": {
+    "titulo": "Congresso mantém veto a trechos sobre gratificações e pagamentos no TCU",
+    "abertura": "Trechos que tratam de pagamentos e gratificações de servidores do Tribunal de Contas da União continuam vetados. O Congresso Nacional manteve o veto, e os trechos rejeitados vão à promulgação.",
+    "detalhes": "O veto parcial recai sobre o projeto que altera a Lei nº 10.356, de 27 de dezembro de 2001, sobre o quadro de pessoal e o plano de carreira do TCU. Os trechos tratam de remuneração, vencimento básico, gratificações, reajuste, licenças, compensações e indenizações. Não há placar registrado para a votação, realizada em 17 de dezembro de 2026. Os dispositivos rejeitados seguem para a promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente recusa só alguns trechos de um projeto de lei, e o resto é aprovado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "vencimento básico",
+     "explicacao": "Parte fixa do salário do servidor, antes de somar adicionais e gratificações.",
+     "fonte": "ia"
+    }
+   ],
+   "hash": "26a7aad586f6ee66e3cf89a06f389a41"
   },
   {
    "id": "senado:173477",
@@ -3254,6 +3266,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3879,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.879, de 2024, que \"Estabelece o reajuste dos vencimentos básicos…",
    "texto": {
     "titulo": "Congresso derruba veto em lei sobre salários de servidores do Ministério Público",
@@ -3277,17 +3299,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9b9a04facb892355cb078ace10d03d20",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3879,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "9b9a04facb892355cb078ace10d03d20"
   },
   {
    "id": "senado:173677",
@@ -3318,6 +3330,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027",
    "texto": {
     "titulo": "Orçamento de 2027 ganha regras sobre metas fiscais, dívida e gastos públicos",
@@ -3356,11 +3372,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "879b87b1c07e2dc5f02552a852733f96",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "879b87b1c07e2dc5f02552a852733f96"
   },
   {
    "id": "senado:173741",
@@ -3386,6 +3398,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor do Ministério da Integração e do Desenvolvimento Regional, crédito suplementar…",
    "texto": {
     "titulo": "Governo recebe R$ 3,2 milhões extras para o Ministério da Integração",
@@ -3409,11 +3425,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "c203bf8377a90751c4d57989c3904165",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "c203bf8377a90751c4d57989c3904165"
   },
   {
    "id": "senado:174075",
@@ -3439,6 +3451,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor das Justiças Eleitoral e do Trabalho, crédito especial no valor…",
    "texto": {
     "titulo": "Justiça Eleitoral e do Trabalho ganham R$ 4,2 milhões extras do Orçamento",
@@ -3462,11 +3478,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "b5bd7aa641ca5dfff88bcd14a37f3897",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "b5bd7aa641ca5dfff88bcd14a37f3897"
   },
   {
    "id": "senado:174457",
@@ -3492,6 +3504,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 385,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 385, de 2024, que \"Altera a Lei nº 8.069, de…",
    "texto": {
     "titulo": "Congresso mantém veto a trechos sobre perda de função de conselheiros",
@@ -3525,17 +3547,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "65926eb581abdaf90f971797f6338e4a",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 385,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "65926eb581abdaf90f971797f6338e4a"
   },
   {
    "id": "senado:174656",
@@ -3546,7 +3558,7 @@
    "ano": 2026,
    "identificacao": "VET 30/2026",
    "tipo": "Veto",
-   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.\ndispositivos 12 e 13 foram retir",
+   "apelido": "Encontra-se sobrestando a pauta, nos termos do § 6° do art. 62 da Constituição Federal.\ndispositivos 12 e 13 foram retirados",
    "ementa": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte público coletivo urbano; e altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), a Lei nº 10.336, de 19 de dezembro de 2001, a Lei nº 10.636, de 30 de dezembro de 2002, e a Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana).\".",
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174656",
    "urlInteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c17e7cfc-d8b8-4d3d-be66-2059539676f2",
@@ -3561,13 +3573,22 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte…",
    "texto": {
-    "titulo": "Congresso mantém vetos a trechos do marco legal do transporte urbano",
-    "abertura": "Congresso mantém vetos a trechos do marco legal do transporte público coletivo urbano. Deputados e senadores decidiram em sessão conjunta, e os dispositivos rejeitados seguem para promulgação.",
-    "detalhes": "Trata-se de veto parcial ao projeto de lei que institui o marco legal do transporte público coletivo urbano. O projeto também altera o Estatuto da Cidade e a Lei de Mobilidade Urbana. Os dispositivos 12 e 13 foram retirados da votação. Os demais dispositivos vetados foram mantidos, e não há registro de placar para esta votação."
+    "titulo": "Trechos do marco do transporte urbano continuam vetados pelo Congresso",
+    "abertura": "Vários trechos do marco do transporte coletivo urbano continuam fora da lei. O Congresso Nacional, em sessão conjunta, manteve os vetos a esses trechos; os que não foram mantidos seguem para promulgação.",
+    "detalhes": "O marco define regras para o transporte coletivo urbano e altera o Estatuto da Cidade, a Lei de Mobilidade Urbana e outras leis. Trata-se de um veto parcial, votado em sessão conjunta, sem placar registrado. Os dispositivos 12 e 13 foram retirados. Os trechos vetados que não foram mantidos vão à promulgação."
    },
    "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntos, no mesmo dia e local.",
+     "fonte": "ia"
+    },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
@@ -3580,20 +3601,11 @@
     },
     {
      "termo": "veto parcial",
-     "explicacao": "Recusa de apenas algumas partes de um projeto de lei aprovado pelo Congresso.",
+     "explicacao": "Quando o presidente recusa só alguns trechos de uma lei, e não a lei inteira.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
     }
    ],
-   "hash": "1a4d6c19f055e25f3dce11f602b2adc0",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "a8eef0b07c59676ff62bf5bf744139db"
   },
   {
    "id": "senado:175219",
@@ -3619,6 +3631,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre ao Orçamento da Seguridade Social da União, em favor das Justiças Eleitoral e do Distrito Federal e…",
    "texto": {
     "titulo": "Justiça Eleitoral e Justiça do DF ganham R$ 2,3 milhões extras",
@@ -3642,11 +3658,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "5ed5e27de4572021ec421c392d2f4126",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "5ed5e27de4572021ec421c392d2f4126"
   },
   {
    "id": "senado:175623",
@@ -3672,6 +3684,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Estima a receita e fixa a despesa da União para o exercício financeiro de 2027",
    "texto": {
     "titulo": "Governo federal tem limite de gastos e arrecadação definido para 2027",
@@ -3710,11 +3726,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c4d819f20531139a1bdfaf3265e93ad7",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "c4d819f20531139a1bdfaf3265e93ad7"
   },
   {
    "id": "senado:175809",
@@ -3740,6 +3752,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PLP",
+      "numero": 74,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei Complementar nº 74, de 2026, que \"Altera a Lei Complementar nº…",
    "texto": {
     "titulo": "Congresso derruba parte de veto sobre benefícios fiscais e repasses a municípios",
@@ -3783,17 +3805,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "1add86aeed55243c1110d33794f1b41c",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PLP",
-      "numero": 74,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "1add86aeed55243c1110d33794f1b41c"
   },
   {
    "id": "senado:175844",
@@ -3819,40 +3831,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.482, de 2019, que \"Altera o Decreto-Lei nº 2.848, de…",
-   "texto": {
-    "titulo": "Congresso mantém veto a trecho sobre furto e roubo de combustíveis",
-    "abertura": "Trecho sobre furto e roubo de combustíveis segue vetado e não vira lei. O Congresso Nacional, em sessão conjunta, manteve o veto parcial do governo.",
-    "detalhes": "O Projeto de Lei nº 1.482, de 2019, mudava o Código Penal e a Lei nº 8.176, de 1991, sobre furto e roubo de petróleo, gás natural, álcool, combustíveis e óleos lubrificantes. Também criava novos crimes contra a ordem econômica. Foi mantido um dispositivo que o governo havia vetado. Não há placar registrado para essa votação."
-   },
-   "glossario": [
-    {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara e do Senado juntos, em um só plenário.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "Quando o presidente recusa só um trecho de um projeto aprovado pelo Congresso, e o resto segue para virar lei.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "ordem econômica",
-     "explicacao": "Conjunto de regras que cuidam do mercado, do comércio e da concorrência entre empresas.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "738fea80ba82dd23dd4a53946157ee9a",
    "ligacao": {
     "naCamara": [
      {
@@ -3862,7 +3840,41 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.482, de 2019, que \"Altera o Decreto-Lei nº 2.848, de…",
+   "texto": {
+    "titulo": "Trecho sobre furto e roubo de combustíveis continua fora da lei",
+    "abertura": "Trecho sobre furto e roubo de petróleo, gás e combustíveis continua fora da lei. O Congresso Nacional, em sessão conjunta, manteve o veto em 17 de dezembro de 2026, e não há placar registrado para essa votação.",
+    "detalhes": "A lei altera o Código Penal e a Lei nº 8.176, de 1991, sobre petróleo, gás natural, álcool combustível, biocombustíveis e óleos lubrificantes. Ela também cria novos crimes contra a ordem econômica. O Plenário manteve o dispositivo vetado, e o veto segue valendo. Nada indica o próximo passo."
+   },
+   "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo lugar.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Código Penal",
+     "explicacao": "Lei que define os crimes e as penas no Brasil.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "ordem econômica",
+     "explicacao": "Conjunto de regras que organizam o mercado e a disputa entre empresas.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "1cadc6596df1eab846eccfdb218f407e"
   },
   {
    "id": "senado:175945",
@@ -3888,6 +3900,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Agricultura e Pecuária…",
    "texto": {
     "titulo": "Quatro ministérios ganham R$ 2,8 milhões extras no Orçamento",
@@ -3911,11 +3927,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "f13d68007d564a042df8e5c00ffae079",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "f13d68007d564a042df8e5c00ffae079"
   },
   {
    "id": "senado:175946",
@@ -3941,6 +3953,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre ao Orçamento Fiscal da União, em favor do Conselho Nacional do Ministério Público, crédito suplementar no valor…",
    "texto": {
     "titulo": "Conselho Nacional do Ministério Público ganha R$ 223 mil extras no orçamento",
@@ -3964,11 +3980,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "ff489f4fdacd6fe15adf1261d6403f7f",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "ff489f4fdacd6fe15adf1261d6403f7f"
   },
   {
    "id": "senado:175980",
@@ -3994,6 +4006,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Abre ao Orçamento de Investimento da União, em favor da BB Ativos S.A., Transportadora Brasileira Gasoduto Bolívia-Brasil S.A…",
    "texto": {
     "titulo": "Três empresas controladas pela União recebem R$ 15,3 milhões extras para investir",
@@ -4022,11 +4038,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "cc8607f39b8042e6d8b2df7292dceb63",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "cc8607f39b8042e6d8b2df7292dceb63"
   },
   {
    "id": "senado:175870",
@@ -4062,16 +4074,25 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
    "texto": {
-    "titulo": "Desenrola Brasil 3.0 permite renegociar dívidas de pessoas físicas e MEIs inadimplentes",
-    "abertura": "Pessoas físicas e microempreendedores individuais com dívidas em atraso poderão renegociar essas dívidas pelo Desenrola Brasil 3.0. O Senado decidiu isso em votação simbólica, sem registro do voto de cada senador.",
-    "detalhes": "A medida altera a Lei nº 14.690, de 2023, e cria a modalidade de renegociação. Ela também muda a medida provisória nº 1.373, de 2026, e dá novo prazo ao Desenrola Adimplentes. O texto prorroga por cinco anos o Auxílio Gás do Povo e aumenta multas por alta de preço sem justa causa de combustíveis. Os dispositivos destacados foram rejeitados, e a redação final foi aprovada."
+    "titulo": "Pessoas com dívidas atrasadas poderão renegociar contas pelo Desenrola Brasil 3.0",
+    "abertura": "Pessoas físicas e microempreendedores individuais com dívidas atrasadas poderão renegociar essas dívidas pelo Desenrola Brasil 3.0. O Senado aprovou o texto, que segue para sanção do presidente.",
+    "detalhes": "A medida provisória 1393/2026 virou texto de lei aprovado pelo Senado. O texto cria a renegociação emergencial de dívidas, aumenta multas para quem eleva o preço de combustíveis sem justa causa e aprimora o Minha Casa, Minha Vida. Ele também amplia prazos para renegociar dívidas do FCVS, prorroga por cinco anos o Auxílio Gás do Povo e exclui da portabilidade automática de salários os benefícios pagos pelo INSS. A votação foi simbólica, sem registro de voto de cada senador, e os trechos destacados foram rejeitados."
    },
    "glossario": [
     {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "microempreendedores individuais",
+     "explicacao": "Pequenos empresários registrados que trabalham sozinhos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
@@ -4080,13 +4101,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "dispositivos destacados",
-     "explicacao": "Trechos do texto que um parlamentar pede para votar separadamente.",
+     "termo": "FCVS",
+     "explicacao": "Fundo de Compensação de Variações Salariais, ligado a financiamentos de imóveis.",
      "fonte": "ia"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "portabilidade automática de salários",
+     "explicacao": "Troca automática do banco onde o salário é depositado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
      "fonte": "curado"
     },
     {
@@ -4105,11 +4131,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
@@ -4118,13 +4139,14 @@
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
     }
    ],
-   "hash": "f2e21ef0fd822a067500be3eb2464788",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "7a915788fa935ff0260f7eb1d6153bb3"
   },
   {
    "id": "senado:176994",
@@ -4155,13 +4177,22 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre a interoperabilidade de dados em saúde no âmbito do Sistema Único de Saúde (SUS), da Rede…",
    "texto": {
-    "titulo": "Sistemas do SUS passam a trocar dados de saúde; venda é proibida",
-    "abertura": "Sistemas do SUS passam a trocar dados de saúde entre si. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "A lei trata da interoperabilidade de dados em saúde no SUS, na Rede Nacional de Dados em Saúde e nas plataformas SUS Digital. Ela define regras de acesso e sigilo, proíbe a comercialização de dados pessoais e dá à Autoridade Nacional de Proteção de Dados (ANPD) o papel de fiscalização. O Senado aprovou antes um requerimento de urgência e depois o substitutivo da Câmara dos Deputados, ambos por votação simbólica, sem placar. A matéria agora vai à sanção."
+    "titulo": "Dados de saúde do SUS passam a circular entre sistemas; venda é proibida",
+    "abertura": "Sistemas do SUS passam a trocar dados de saúde entre si, com padrões obrigatórios e sigilo garantido. O Senado aprovou o substitutivo da Câmara dos Deputados, e o texto segue para sanção do presidente.",
+    "detalhes": "O projeto dispõe sobre a interoperabilidade de dados em saúde no SUS, na Rede Nacional de Dados em Saúde (RNDS) e nas Plataformas SUS Digital. Fica proibida a comercialização de dados pessoais, e a Autoridade Nacional de Proteção de Dados (ANPD) fiscaliza o cumprimento. A votação foi simbólica, sem placar nominal: em 16/12/2026, o Senado aprovou primeiro a urgência e depois o substitutivo da Câmara dos Deputados."
    },
    "glossario": [
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
@@ -4173,19 +4204,14 @@
      "fonte": "ia"
     },
     {
-     "termo": "Rede Nacional de Dados em Saúde",
-     "explicacao": "Base nacional que reúne dados de saúde para uso no sistema público.",
+     "termo": "Rede Nacional de Dados em Saúde (RNDS)",
+     "explicacao": "Rede que reúne dados de saúde do país para uso do SUS.",
      "fonte": "ia"
     },
     {
      "termo": "Autoridade Nacional de Proteção de Dados (ANPD)",
-     "explicacao": "Órgão federal que cuida de fiscalizar o uso de dados pessoais.",
+     "explicacao": "Órgão federal que cuida da proteção de dados pessoais.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -4193,21 +4219,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
      "fonte": "curado"
     }
    ],
-   "hash": "cfbdb32cd9ecabc8895a9955cfada339",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "ef3676b480c517ed7f5a3e36f9c796bf"
   },
   {
    "id": "senado:177004",
@@ -4246,40 +4263,6 @@
      }
     }
    ],
-   "tituloEmenta": "Institui a Política Nacional de Bioeconomia",
-   "texto": {
-    "titulo": "Bioeconomia ganha política nacional e pode ter preferência em compras públicas",
-    "abertura": "Compras do governo poderão dar preferência a bens e serviços da bioeconomia. O Senado aprovou o projeto por 53 votos a zero e a matéria vai à sanção do presidente da República.",
-    "detalhes": "A proposta cria a Política Nacional de Bioeconomia e altera a Lei de Licitações (Lei nº 14.133, de 2021), com critérios de preferência para bens e serviços da bioeconomia. Também mexe nas leis da Sudam, da Sudene e da Sudeco sobre planos regionais, nos fundos FNO, FNE e FCO e na Política Nacional sobre Mudança do Clima. A votação foi nominal, com 53 votos sim, nenhum não e nenhuma abstenção, depois de um pedido de urgência aprovado por votação simbólica. Agora a matéria segue para sanção."
-   },
-   "glossario": [
-    {
-     "termo": "bioeconomia",
-     "explicacao": "Uso dos recursos da natureza, como plantas, animais e microrganismos, para criar produtos e renda sem destruir o meio ambiente.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "85f2672fe03ee364aebff1b90f76024e",
    "ligacao": {
     "naCamara": [
      {
@@ -4289,7 +4272,51 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Institui a Política Nacional de Bioeconomia",
+   "texto": {
+    "titulo": "Compras públicas poderão dar preferência a produtos da bioeconomia",
+    "abertura": "Órgãos públicos poderão dar preferência a bens e serviços da bioeconomia nas licitações. O Senado aprovou a medida por 53 votos sim e nenhum não, e ela vai à sanção.",
+    "detalhes": "A medida cria a Política Nacional de Bioeconomia e altera a Lei nº 14.133, de 1º de abril de 2021, que trata de licitações e contratos. Também mexe nas regras dos Fundos Constitucionais de Financiamento do Norte, do Nordeste e do Centro-Oeste. A votação final foi nominal, com 53 sim, nenhum não e nenhuma abstenção, depois de o Senado aprovar por votação simbólica o pedido de urgência. Agora a medida vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "bioeconomia",
+     "explicacao": "Uso dos recursos da natureza, como plantas e animais, para produzir bens e serviços de forma sustentável.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "licitações",
+     "explicacao": "Processo em que o governo escolhe quem vai vender produtos ou prestar serviços para ele.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Fundos Constitucionais de Financiamento",
+     "explicacao": "Fundos federais que emprestam dinheiro para empresas e projetos de regiões do país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "3ae4acf5079d411be697503b3e8156cf"
   },
   {
    "id": "senado:163893",
@@ -4315,6 +4342,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2, de 2024, que \"Autoriza a concessão de quotas diferenciadas…",
    "texto": {
     "titulo": "Empresas poderão abater máquinas novas do lucro mais rápido ao calcular imposto",
@@ -4343,17 +4380,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "b90e36c1c8157c82bfda092ea43df17c",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "b90e36c1c8157c82bfda092ea43df17c"
   },
   {
    "id": "senado:169771",
@@ -4379,6 +4406,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1765,
+      "ano": 2019
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto integral aposto ao Projeto de Lei nº 1.765, de 2019, que Altera a Lei nº 11.482, de…",
    "texto": {
     "titulo": "Frete para navegação no Norte e Nordeste segue sem adicional por mais tempo",
@@ -4402,17 +4439,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "2ee085d29e2553cc26a43c5096befef9",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1765,
-      "ano": 2019
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "2ee085d29e2553cc26a43c5096befef9"
   },
   {
    "id": "senado:174575",
@@ -4438,6 +4465,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 715,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto total aposto ao Projeto de Lei nº 715, de 2023, que \"Altera as Leis nºs 5.889, de…",
    "texto": {
     "titulo": "Renda de contrato de safra deixa de contar em benefícios sociais",
@@ -4466,17 +4503,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "d743e49c965ea6032244d5171763acb4",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 715,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "d743e49c965ea6032244d5171763acb4"
   },
   {
    "id": "senado:174705",
@@ -4502,6 +4529,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 591,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 591, de 2026, que \"Cria, no âmbito do Conselho Nacional…",
    "texto": {
     "titulo": "Órgão de direitos humanos no Conselho Nacional de Justiça segue vetado",
@@ -4530,17 +4567,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d6b409d750bdf7639368e4291bdf5143",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 591,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "d6b409d750bdf7639368e4291bdf5143"
   },
   {
    "id": "senado:176246",
@@ -4566,6 +4593,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei de Conversão (CN) nº 14 de 2026 (oriundo da Medida Provisória…",
    "texto": {
     "titulo": "Congresso mantém veto e trecho sobre estágios de medicina fica fora",
@@ -4589,11 +4620,7 @@
      "fonte": "ia"
     }
    ],
-   "hash": "2bee56b86f2323e6408da0fc97e772f9",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "2bee56b86f2323e6408da0fc97e772f9"
   },
   {
    "id": "camara:2138680",
@@ -6085,55 +6112,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a…",
-   "texto": {
-    "titulo": "Advogados poderão fazer sustentação oral em julgamentos de habeas corpus",
-    "abertura": "Advogados poderão falar diretamente aos juízes, em sustentação oral, nos julgamentos de habeas corpus. O Senado aprovou a mudança, e a matéria vai à sanção.",
-    "detalhes": "A mudança altera o Código de Processo Penal. Ela vale para o julgamento de habeas corpus e para o agravo interno contra decisão monocrática que extinguir habeas corpus ou negar seguimento a ele. A votação foi simbólica, sem registro de voto de cada senador. A aprovação veio com a Emenda nº 5, de redação, e a redação final foi aprovada no mesmo dia, 16/12/2026."
-   },
-   "glossario": [
-    {
-     "termo": "sustentação oral",
-     "explicacao": "É o momento em que o advogado fala ao tribunal antes do julgamento.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "habeas corpus",
-     "explicacao": "É um pedido para proteger a liberdade de quem está preso ou ameaçado de prisão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "agravo interno",
-     "explicacao": "É um recurso para levar a decisão de um juiz sozinho ao colegiado do tribunal.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "decisão monocrática",
-     "explicacao": "É a decisão tomada por um único juiz, sem votação dos demais.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "a3a87d2df72a2cff1fb3b5296597141d",
    "ligacao": {
     "naCamara": [
      {
@@ -6143,7 +6121,56 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a…",
+   "texto": {
+    "titulo": "Advogados poderão falar em julgamentos de habeas corpus no processo penal",
+    "abertura": "Advogados poderão fazer sustentação oral em julgamentos de habeas corpus e de recursos contra decisões de um único juiz. O Senado aprovou o texto por votação simbólica, e a matéria vai à sanção.",
+    "detalhes": "A mudança altera o Código de Processo Penal. Ela permite a sustentação oral no julgamento de habeas corpus. Também vale para o agravo interno contra decisão monocrática que extinguir habeas corpus ou negar seguimento a ele. A votação foi simbólica, sem registro de voto de cada senador. Após a aprovação, a redação final também foi aprovada e o texto segue para sanção."
+   },
+   "glossario": [
+    {
+     "termo": "sustentação oral",
+     "explicacao": "Momento em que o advogado fala diretamente aos julgadores, por poucos minutos, antes da decisão.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "habeas corpus",
+     "explicacao": "Ação que protege a liberdade de quem está preso ou ameaçado de prisão ilegal.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "agravo interno",
+     "explicacao": "Recurso para que o próprio tribunal reveja uma decisão tomada por um único juiz.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "c7a4da17da5945338a631b3d19df036b"
   },
   {
    "id": "senado:170231",
@@ -6179,21 +6206,26 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1707,
+      "ano": 2024
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 4.829, de 5 de novembro de 1965, para autorizar a utilização de recursos do…",
    "texto": {
-    "titulo": "Cooperativas de energia solar teriam acesso a crédito rural e garantia",
-    "abertura": "Cooperativas de geração compartilhada de energia solar poderiam usar recursos do crédito rural e receber garantia do Fundo Garantidor de Operações. O Senado aprovou um substitutivo, e o texto segue para a Câmara dos Deputados.",
-    "detalhes": "A proposta altera a Lei nº 4.829, de 1965, a Lei nº 12.087, de 2009, e a Lei nº 14.042, de 2020. Ela também cria o Programa Nacional de Desenvolvimento de Sistemas Agroflorestais de Base Agroecológica (PROSAFs) e o Programa Nacional de Florestas Produtivas. Em 16 de dezembro de 2026, o Senado aprovou um pedido de urgência e, depois, a Emenda nº 1, que é um substitutivo. A votação foi simbólica, sem registro do voto de cada senador."
+    "titulo": "Cooperativas de energia solar podem ter acesso a crédito rural e garantias",
+    "abertura": "Cooperativas de energia solar formadas por produtores rurais poderiam usar crédito rural e receber garantias de empréstimo. O Senado aprovou a medida com um substitutivo e ela segue para a Câmara dos Deputados.",
+    "detalhes": "O texto muda a Lei nº 4.829, de 1965, a Lei nº 12.087, de 2009, e a Lei nº 14.042, de 2020. Ele também cria o Programa Nacional de Desenvolvimento de Sistemas Agroflorestais de Base Agroecológica (PROSAFs) e o Programa Nacional de Florestas Produtivas. Os senadores aprovaram a urgência e um substitutivo em votação simbólica, sem placar. Com isso, o texto segue para a Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "crédito rural",
-     "explicacao": "Dinheiro emprestado a quem trabalha na produção agropecuária, com regras próprias de juros e prazo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Fundo Garantidor de Operações",
-     "explicacao": "Fundo que assume parte do risco de um empréstimo caso quem pegou o dinheiro não consiga pagar.",
+     "explicacao": "Dinheiro emprestado para atividades do campo, como plantar e criar animais.",
      "fonte": "ia"
     },
     {
@@ -6204,6 +6236,11 @@
     {
      "termo": "Regime de urgência",
      "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -6222,17 +6259,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "be64fac66c4918a3e1340115d3e61f42",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1707,
-      "ano": 2024
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "3babdeb11b654381a7c69f244fc9bdde"
   },
   {
    "id": "senado:172970",
@@ -6268,45 +6295,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Dispõe sobre a denominação, a apresentação, a embalagem, a rotulagem, a publicidade e a comercialização de produtos similares…",
-   "texto": {
-    "titulo": "Regras limitam nomes de produtos parecidos com leite, carne e mel",
-    "abertura": "O Senado aprovou um texto novo que limita o uso de nomes de leite, carne e mel em produtos feitos de vegetais. Agora a proposta segue para a Câmara dos Deputados.",
-    "detalhes": "O texto trata de nome, embalagem, rotulagem, propaganda e venda desses produtos. Ele prevê proibição de certos termos e penalidade para quem descumprir. A aprovação foi simbólica, sem registro do voto de cada senador. Com o texto substitutivo aprovado, a versão original ficou prejudicada."
-   },
-   "glossario": [
-    {
-     "termo": "texto substitutivo",
-     "explicacao": "Versão nova que troca o texto original em votação.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Prejudicada",
-     "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Substitutivo",
-     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "32dd8fc208e50a22b759d00c717bbfda",
    "ligacao": {
     "naCamara": [
      {
@@ -6321,7 +6309,51 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Dispõe sobre a denominação, a apresentação, a embalagem, a rotulagem, a publicidade e a comercialização de produtos similares…",
+   "texto": {
+    "titulo": "Senado define regras para rótulo de produtos parecidos com leite e carne",
+    "abertura": "Produtos parecidos com leite, carne e mel teriam regras para nome, embalagem, rótulo, propaganda e venda. Os senadores aprovaram um texto substitutivo, que agora segue para a Câmara dos Deputados.",
+    "detalhes": "Antes, a Comissão de Agricultura e Reforma Agrária pediu urgência, e o Senado aprovou o pedido por votação simbólica, sem registro do voto de cada senador. Depois, os senadores aprovaram a Emenda nº 1, um texto substitutivo, que troca o texto original, e este deixa de seguir. O texto também prevê penalidades para quem descumprir as regras, e a discussão terminou sem novas emendas. A proposta segue agora para a Câmara dos Deputados."
+   },
+   "glossario": [
+    {
+     "termo": "texto substitutivo",
+     "explicacao": "Texto novo que troca o original por inteiro.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Substitutivo",
+     "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Prejudicada",
+     "explicacao": "Proposta que deixa de ser votada porque perdeu o sentido, por exemplo quando outro texto sobre o mesmo ponto já foi aprovado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "b7748952397a27c60df4fbf47b9dc06b"
   },
   {
    "id": "senado:173900",
@@ -6357,16 +6389,31 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6088,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 5.868, de 12 de dezembro de 1972, para estabelecer em 5.000 m² (cinco mil…",
    "texto": {
-    "titulo": "Terreno rural não poderá ser dividido em partes menores que 5.000 m²",
-    "abertura": "Terreno rural não poderá ser dividido em partes menores que 5.000 m². O Senado aprovou a medida, com uma emenda, e o texto segue para a Câmara dos Deputados.",
-    "detalhes": "A regra altera a Lei nº 5.868, de 12 de dezembro de 1972, e fixa em 5.000 m² o tamanho mínimo para o parcelamento do imóvel rural. Os senadores aprovaram a urgência, o projeto com a Emenda nº 1 e a redação final, todos em votação simbólica, sem registro do voto de cada senador. Próximo passo: a Câmara dos Deputados."
+    "titulo": "Senado define mínimo de 5.000 m² para dividir terra rural",
+    "abertura": "Pelo texto aprovado, nenhum imóvel rural poderá ser dividido em partes menores que 5.000 m². O Senado aprovou a proposta com uma emenda, e agora o texto segue para a Câmara dos Deputados.",
+    "detalhes": "O texto altera a Lei nº 5.868, de 12 de dezembro de 1972. Antes da votação, o Plenário aprovou um pedido de urgência para a matéria. A votação foi simbólica, sem registro do voto de cada senador, e foi aprovada uma emenda. Depois, foi aprovada a redação final, e o texto vai à Câmara dos Deputados."
    },
    "glossario": [
     {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
      "fonte": "curado"
     },
     {
@@ -6377,11 +6424,6 @@
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
@@ -6400,17 +6442,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "16d61021036253ef19ca3c36fa7a6864",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6088,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "128f4d9145e547ff3a3d52cbd8982240"
   },
   {
    "id": "senado:174059",
@@ -6446,6 +6478,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1024,
+      "ano": 2020
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 5.194, de 24 de dezembro de 1966, que regula o exercício das profissões de…",
    "texto": {
     "titulo": "Engenheiros, arquitetos e agrônomos terão novas regras para exercer a profissão",
@@ -6494,17 +6536,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "bcb8760d71aaf2b70fa88ba784d2eefb",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1024,
-      "ano": 2020
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "bcb8760d71aaf2b70fa88ba784d2eefb"
   },
   {
    "id": "senado:174073",
@@ -6540,17 +6572,37 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1874,
+      "ano": 2022
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade…",
    "texto": {
-    "titulo": "Política nacional cria regras para reciclar e reduzir resíduos de empresas",
-    "abertura": "O texto cria a Política Nacional de Economia Circular, com regras para reciclar materiais e reduzir resíduos das empresas. O Senado aprovou a versão da Câmara dos Deputados, e a matéria vai à sanção.",
-    "detalhes": "O texto cria a Política Nacional de Economia Circular e prevê estímulos para empresas e para o consumo sustentável. Também altera leis sobre a CIDE, o Fundo Social e as sociedades anônimas. A votação foi simbólica, sem registro de voto de cada senador, e aprovou o substitutivo da Câmara dos Deputados e a redação final. A matéria vai à sanção."
+    "titulo": "País ganha política para reduzir resíduos e reciclar produtos",
+    "abertura": "Cria a Política Nacional de Economia Circular, com regras para reduzir resíduos, reciclar materiais e usar melhor os recursos. O Senado aprovou o texto da Câmara dos Deputados, que segue para sanção.",
+    "detalhes": "O texto estimula a responsabilidade das empresas na produção e no consumo sustentáveis. Ele também mexe em outras leis federais, como as de sociedade anônima, compras públicas e a CVM. A votação foi simbólica, sem registro de voto de cada senador. Os senadores aprovaram o substitutivo da Câmara na forma proposta pelo relator e, depois, a redação final."
    },
    "glossario": [
+    {
+     "termo": "economia circular",
+     "explicacao": "Modelo em que produtos e materiais voltam ao uso em vez de virar lixo.",
+     "fonte": "ia"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
+    },
+    {
+     "termo": "sociedade anônima",
+     "explicacao": "Tipo de empresa dividida em ações, comprada por investidores.",
+     "fonte": "ia"
     },
     {
      "termo": "Substitutivo",
@@ -6558,13 +6610,13 @@
      "fonte": "curado"
     },
     {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -6583,17 +6635,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "51b256b2c2e8629b73ba579b769fd00a",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1874,
-      "ano": 2022
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "2117ac7ffc3859517604a599433b8a08"
   },
   {
    "id": "senado:174161",
@@ -6634,6 +6676,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2413,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   },
    "tituloEmenta": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir a triagem precoce obrigatória do…",
    "texto": {
     "titulo": "Crianças até 5 anos farão triagem obrigatória no SUS para detectar autismo",
@@ -6682,17 +6734,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5f73d7ada94adcfbf689aca8eebc8eff",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2413,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": true
-   }
+   "hash": "5f73d7ada94adcfbf689aca8eebc8eff"
   },
   {
    "id": "senado:174165",
@@ -6723,26 +6765,36 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6601,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre normas de proteção das atividades desenvolvidas por trabalhadores em unidades de fornecimento de refeições coletivas",
    "texto": {
-    "titulo": "Trabalhadores de refeições coletivas ganham novas regras de proteção no trabalho",
-    "abertura": "Trabalhadores de unidades que fornecem refeições coletivas terão regras próprias de proteção, com piso salarial, adicional de insalubridade e adicional de periculosidade. O Senado aprovou o texto, e a matéria vai à sanção.",
-    "detalhes": "O texto altera a Consolidação das Leis do Trabalho, a CLT. Ele também trata de jornada de trabalho, contrato coletivo, acordo coletivo e aposentadoria especial. A votação foi simbólica, sem registro de voto de cada senador. Os senadores aprovaram uma emenda de redação e, no mesmo dia, 16 de dezembro de 2026, aprovaram a redação final."
+    "titulo": "Unidades que fornecem refeições coletivas terão novas regras de proteção ao trabalhador",
+    "abertura": "Unidades que fornecem refeições coletivas passam a ter normas sobre piso salarial, jornada, adicional de insalubridade e adicional de periculosidade. O Senado aprovou o texto, que agora vai à sanção.",
+    "detalhes": "A proposta altera a Consolidação das Leis do Trabalho (CLT), que reúne as regras do trabalho. Houve votação simbólica, sem registro do voto de cada senador. O texto foi aprovado com a Emenda nº 1, de redação, e a redação final foi aprovada no mesmo dia, 16 de dezembro de 2026. Agora a matéria vai à sanção."
    },
    "glossario": [
     {
      "termo": "piso salarial",
-     "explicacao": "É o valor mínimo que a lei obriga a pagar a uma categoria de trabalhadores.",
+     "explicacao": "Valor mínimo que a lei obriga a pagar por um tipo de trabalho.",
      "fonte": "ia"
     },
     {
      "termo": "adicional de insalubridade",
-     "explicacao": "É um valor extra pago a quem trabalha em condições que fazem mal à saúde.",
+     "explicacao": "Valor extra pago ao trabalhador exposto a condições que prejudicam a saúde.",
      "fonte": "ia"
     },
     {
      "termo": "adicional de periculosidade",
-     "explicacao": "É um valor extra pago a quem trabalha exposto a risco grave, como perigo de acidente.",
+     "explicacao": "Valor extra pago ao trabalhador exposto a riscos graves, como os de eletricidade ou inflamáveis.",
      "fonte": "ia"
     },
     {
@@ -6751,9 +6803,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "aposentadoria especial",
-     "explicacao": "É a aposentadoria com regras mais curtas para quem trabalha em atividades que oferecem risco à saúde.",
-     "fonte": "ia"
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
     },
     {
      "termo": "Emenda",
@@ -6771,17 +6823,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "091d2234fb0ddd5f77115d765a0493c3",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6601,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "6269d168d319e77548c5c1656afde9f2"
   },
   {
    "id": "senado:176482",
@@ -6817,13 +6859,28 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5981,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui o Dia Nacional de Conscientização sobre as Doenças do Sangue e inclui data no calendário oficial de…",
    "texto": {
-    "titulo": "Março passa a ser o mês de conscientização sobre doenças do sangue",
-    "abertura": "O Senado aprovou a criação do Dia Nacional de Conscientização sobre as Doenças do Sangue. A data entra no calendário oficial de eventos da saúde e a matéria vai à sanção.",
-    "detalhes": "O texto institui o Dia Nacional de Conscientização sobre as Doenças do Sangue e inclui a data no calendário oficial de eventos da saúde. A votação foi simbólica, sem registro de voto de cada senador. Os senadores aprovaram urgência, depois aprovaram o projeto com a Emenda nº 1, de redação, e por fim a redação final. O texto segue para sanção."
+    "titulo": "Dia Nacional de Conscientização sobre Doenças do Sangue passa a valer no calendário oficial",
+    "abertura": "Cria o Dia Nacional de Conscientização sobre as Doenças do Sangue e inclui a data no calendário oficial de eventos da saúde. O Senado aprovou o texto, que segue para sanção.",
+    "detalhes": "A proposta cria uma data para alertar a população sobre doenças do sangue. A votação foi simbólica, sem registro de voto de cada parlamentar. Antes, os senadores aprovaram pedido de urgência e uma emenda de redação. A redação final também foi aprovada. Depois disso, o texto vai à sanção."
    },
    "glossario": [
+    {
+     "termo": "Doenças do sangue",
+     "explicacao": "Problemas que afetam o sangue e as células que o formam.",
+     "fonte": "ia"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
@@ -6835,13 +6892,18 @@
      "fonte": "curado"
     },
     {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
+     "termo": "Emenda de redação",
+     "explicacao": "Mudança feita só para melhorar a escrita do texto, sem alterar o sentido.",
+     "fonte": "ia"
     },
     {
      "termo": "Redação final",
      "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
     },
     {
@@ -6855,17 +6917,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "df43b0f74c2323903b422d9dfd4bb325",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5981,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "0867386858eb94593fcd826066a45a6a"
   },
   {
    "id": "senado:176611",
@@ -6896,45 +6948,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Cria cargos de Juiz do Trabalho Substituto e cargos de provimento efetivo no Tribunal Regional do Trabalho da…",
-   "texto": {
-    "titulo": "Justiça do Trabalho da 7ª Região ganha cargos de juiz e de servidor",
-    "abertura": "Cria cargos de juiz do trabalho substituto e cargos de provimento efetivo na Justiça do Trabalho da 7ª Região, com sede em Fortaleza (CE). O Senado aprovou a matéria, que segue para sanção.",
-    "detalhes": "A lei cria cargos de juiz do trabalho substituto e cargos efetivos de servidor, como analista e técnico judiciário, no quadro de pessoal do tribunal. Antes da votação final, o Senado aprovou um requerimento de urgência para a matéria. O projeto foi aprovado por votação simbólica, sem registro do voto de cada senador. O próximo passo é a sanção."
-   },
-   "glossario": [
-    {
-     "termo": "juiz do trabalho substituto",
-     "explicacao": "Juiz em início de carreira na Justiça do Trabalho.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "requerimento de urgência",
-     "explicacao": "Pedido para que a matéria seja votada antes da fila normal.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "55d4ca6f1f369d9b727ebf62d9315a63",
    "ligacao": {
     "naCamara": [
      {
@@ -6944,7 +6957,36 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Cria cargos de Juiz do Trabalho Substituto e cargos de provimento efetivo no Tribunal Regional do Trabalho da…",
+   "texto": {
+    "titulo": "Justiça do Trabalho no Ceará terá novos cargos de juiz e servidor",
+    "abertura": "Cria novos cargos de juiz do trabalho e cargos efetivos no Tribunal Regional do Trabalho da 7ª Região, com sede em Fortaleza. O Senado aprovou a medida, e ela segue para a sanção do presidente da República.",
+    "detalhes": "A lei cria cargos de juiz do trabalho substituto e cargos de provimento efetivo no TRT da 7ª Região. Entre os cargos efetivos estão analista judiciário e técnico judiciário, que formam o quadro de pessoal. A votação foi simbólica, sem registro do voto de cada senador. A urgência foi aprovada antes, e o projeto foi aprovado em 16 de dezembro de 2026. A matéria vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "juiz do trabalho substituto",
+     "explicacao": "Cargo inicial da carreira de juiz na Justiça do Trabalho.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "b041ecf24b8d192a9355a5be7b591f94"
   },
   {
    "id": "senado:176612",
@@ -6975,27 +7017,42 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 956,
+      "ano": 2015
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Cria cargos de Juiz do Trabalho Substituto, cargos em comissão e funções comissionadas no Tribunal Regional do Trabalho…",
    "texto": {
-    "titulo": "Tribunal do Trabalho de Porto Alegre ganha novos cargos de juiz",
-    "abertura": "A medida cria novos cargos de juiz do trabalho substituto, cargos em comissão e funções comissionadas no Tribunal Regional do Trabalho da 4ª Região, com sede em Porto Alegre. O Senado aprovou a medida, que agora vai à sanção.",
-    "detalhes": "A medida também transforma cargos em comissão ligados aos gabinetes dos desembargadores. Os senadores aprovaram primeiro o pedido de urgência e depois a medida, ambas por votação simbólica, sem registro de voto de cada senador. Para virar lei, ainda precisa da sanção do presidente da República."
+    "titulo": "Tribunal do Trabalho da 4ª Região ganha cargos de juiz e assessor",
+    "abertura": "O Tribunal do Trabalho da 4ª Região, com sede em Porto Alegre, passa a ter novos cargos de juiz, cargos em comissão e funções comissionadas. O Senado aprovou a medida, que vai à sanção.",
+    "detalhes": "A proposta cria cargos de Juiz do Trabalho Substituto, cargos em comissão e funções comissionadas no tribunal. Ela também transforma cargos em comissão ligados aos gabinetes dos desembargadores. A votação foi simbólica, sem registro de voto de cada senador. Antes, o Senado aprovou um pedido de urgência, também por votação simbólica."
    },
    "glossario": [
     {
-     "termo": "juiz do trabalho substituto",
-     "explicacao": "Juiz que entra na carreira e atua onde há vaga ou afastamento de outro juiz.",
+     "termo": "cargos em comissão",
+     "explicacao": "Cargos de confiança, preenchidos por indicação, sem concurso público.",
      "fonte": "ia"
     },
     {
-     "termo": "cargos em comissão",
-     "explicacao": "Vagas de confiança, preenchidas por indicação e que podem ser extintas a qualquer momento.",
+     "termo": "funções comissionadas",
+     "explicacao": "Funções de chefia ou assessoria pagas a servidores efetivos, além do salário do cargo.",
      "fonte": "ia"
     },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Juiz do Trabalho Substituto",
+     "explicacao": "Cargo de juiz que atua em tribunais do trabalho quando há vaga ou afastamento de um titular.",
+     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -7013,17 +7070,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "14b6056633687e50efd92b32de784315",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 956,
-      "ano": 2015
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "c101d1d69181ae00af17f7a9ef074b21"
   },
   {
    "id": "senado:176739",
@@ -7059,45 +7106,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
-   "texto": {
-    "titulo": "Tratores agrícolas ganham novas regras para circular em estradas e vias públicas",
-    "abertura": "Tratores agrícolas e máquinas que eles puxam ganham regras novas para circular em vias públicas. O Senado aprovou o texto com emendas, e ele segue para a Câmara dos Deputados.",
-    "detalhes": "A lei que muda é o Código de Trânsito Brasileiro. O texto também trata da emissão da Carteira Nacional de Habilitação e das atividades privativas dos leiloeiros. Não houve registro de voto de cada senador, pois a votação foi simbólica. Os senadores aprovaram as Emendas nºs 1 a 3 e também a redação final."
-   },
-   "glossario": [
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "atividades privativas dos leiloeiros",
-     "explicacao": "Tarefas que só podem ser feitas por leiloeiros, profissionais que vendem bens em leilão.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "1192db547ecff85d52360269470432c6",
    "ligacao": {
     "naCamara": [
      {
@@ -7112,7 +7120,51 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre…",
+   "texto": {
+    "titulo": "Muda regras para tratores e máquinas agrícolas circularem em vias públicas",
+    "abertura": "O Senado aprovou mudanças nas regras para tratores e máquinas agrícolas circularem em vias públicas, além de mudanças na emissão da Carteira Nacional de Habilitação e nas atividades dos leiloeiros. Agora a proposta segue para a Câmara dos Deputados.",
+    "detalhes": "A proposta altera o Código de Trânsito Brasileiro, que é a Lei nº 9.503, de 1997. Também muda o regulamento de 1932 que trata dos leiloeiros e delimita suas atividades privativas. A votação foi simbólica, sem registro do voto de cada senador. Os senadores aprovaram a urgência, depois o projeto com as emendas nºs 1 a 3, e por fim a redação final."
+   },
+   "glossario": [
+    {
+     "termo": "Carteira Nacional de Habilitação",
+     "explicacao": "Documento que autoriza a pessoa a dirigir veículos.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Código de Trânsito Brasileiro",
+     "explicacao": "Lei que define as regras de trânsito no país.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "49f2481491af345b5ecfd72d02e57ba6"
   },
   {
    "id": "senado:176752",
@@ -7143,6 +7195,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5621,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para…",
    "texto": {
     "titulo": "Famílias com criança ou adolescente com câncer terão prioridade no Minha Casa, Minha Vida",
@@ -7166,17 +7228,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6b274ab946f541f853ac654b6c3a934b",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5621,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "6b274ab946f541f853ac654b6c3a934b"
   },
   {
    "id": "senado:177077",
@@ -7207,11 +7259,21 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5478,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui a Política Nacional de Diagnóstico e Vigilância Laboratorial (PNDVL) e estabelece diretrizes para sua implementação no Sistema…",
    "texto": {
-    "titulo": "País ganha política nacional de exames de laboratório no SUS",
-    "abertura": "Passa a existir uma política nacional de exames de laboratório no SUS, com regras para colocá-la em prática. O Senado decidiu, e a proposta segue para sanção.",
-    "detalhes": "A lei cria a Política Nacional de Diagnóstico e Vigilância Laboratorial, a PNDVL, e define diretrizes para aplicá-la no Sistema Único de Saúde. Ela também altera a Lei nº 14.133, de 2021, conhecida como Lei de Licitações e Contratos, e a Lei nº 15.233, de 2025. Nas compras públicas, amplia o papel do Ministério da Saúde no registro de preço e proíbe a revenda e a cessão de bens. A votação foi em duas etapas, ambas simbólicas, sem registro de voto de cada senador: primeiro um pedido de urgência e depois o mérito."
+    "titulo": "Nova política para exames de laboratório no SUS muda compras da saúde",
+    "abertura": "O Senado criou uma política nacional para exames de laboratório no SUS e mudou regras de licitação da saúde. A decisão foi aprovada e segue para sanção do presidente.",
+    "detalhes": "O texto cria a Política Nacional de Diagnóstico e Vigilância Laboratorial e define diretrizes para usá-la no SUS. Também altera a Lei nº 14.133, de 1º de abril de 2021, a Lei de Licitações e Contratos Administrativos, e a Lei nº 15.233, de 7 de outubro de 2025. A votação foi simbólica, sem registro do voto de cada senador. Antes, os líderes pediram urgência, e o pedido foi aprovado."
    },
    "glossario": [
     {
@@ -7220,18 +7282,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "Política Nacional de Diagnóstico e Vigilância Laboratorial",
-     "explicacao": "Conjunto de regras do governo federal para exames de laboratório e para acompanhar doenças pelos resultados.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Lei de Licitações e Contratos",
-     "explicacao": "Lei que define como o governo compra produtos e contrata serviços.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "registro de preço",
-     "explicacao": "Forma de compra em que o governo fixa preços por um período e compra conforme a necessidade.",
+     "termo": "vigilância laboratorial",
+     "explicacao": "Acompanhamento de exames feitos em laboratórios para detectar e controlar doenças.",
      "fonte": "ia"
     },
     {
@@ -7245,17 +7297,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ceefa302e5030c23a3209747390a0ee5",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5478,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "26a62d17440a990100d01c7ef53f083f"
   },
   {
    "id": "senado:177088",
@@ -7286,22 +7328,37 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6339,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira…",
    "texto": {
-    "titulo": "Servidores da Câmara dos Deputados terão reajuste de salários e gratificações",
-    "abertura": "Servidores da Câmara dos Deputados terão reajuste de salários e gratificações, com regras de tabela e cronograma. O Senado aprovou a mudança, e a matéria vai à sanção.",
-    "detalhes": "O texto altera a Lei nº 15.349, de 17 de fevereiro de 2026, sobre a modernização da Carreira Legislativa da Câmara dos Deputados. Ele trata de percentuais, tabelas e cronograma de reajuste, além de vencimentos, remuneração, cargos em comissão e funções gratificadas. Os senadores aprovaram primeiro um pedido de urgência e depois o projeto, ambos por votação simbólica, sem registro do voto de cada parlamentar. Agora a matéria vai à sanção."
+    "titulo": "Servidores da Câmara ganham novas regras de salário e reajuste",
+    "abertura": "Muda as regras de salário e de reajuste dos servidores da Câmara dos Deputados. O Senado aprovou a mudança, e a matéria vai à sanção.",
+    "detalhes": "A mudança altera a Lei nº 15.349, de 17 de fevereiro de 2026, sobre a modernização da Carreira Legislativa da Câmara dos Deputados. O texto trata de tabela de remuneração, cronograma e percentuais de reajuste, cargos em comissão, cargo de natureza especial, função gratificada e representação. Antes da votação, o Senado aprovou um pedido de urgência para a matéria, em 16 de dezembro de 2026. Depois, o projeto foi aprovado no mesmo dia, por votação simbólica, sem registro do voto de cada senador."
    },
    "glossario": [
-    {
-     "termo": "reajuste",
-     "explicacao": "Aumento no valor do salário para acompanhar mudanças no custo de vida ou regras de carreira.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
+    },
+    {
+     "termo": "cargo de natureza especial",
+     "explicacao": "Cargo de confiança com regras próprias de salário, definido em lei.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "função gratificada",
+     "explicacao": "Função de chefia que dá um valor extra sobre o salário.",
+     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -7319,17 +7376,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "4596c09f6acbd865c9f768f6b4b41883",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6339,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "217f961c4900cce6138cb72e98f02b4f"
   },
   {
    "id": "senado:177136",
@@ -7360,16 +7407,26 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6275,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da…",
    "texto": {
-    "titulo": "Servidores da Defensoria Pública da União ganham reajuste e novos cargos",
-    "abertura": "A medida aumenta a remuneração dos servidores da Defensoria Pública da União e cria cargos em comissão no quadro de pessoal. O Senado aprovou a medida, e ela vai à sanção.",
-    "detalhes": "O texto altera a Lei nº 14.377, de 22 de junho de 2022, que trata do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União (PCCDPU). Antes da votação final, os senadores aprovaram um requerimento de urgência, também por votação simbólica. A aprovação do projeto foi feita por votação simbólica, sem registro de voto de cada senador. Agora, a matéria vai à sanção."
+    "titulo": "Servidores da Defensoria Pública da União ganham reajuste salarial e novos cargos",
+    "abertura": "Servidores da Defensoria Pública da União terão reajuste de salário e novos cargos em comissão. O Senado aprovou a medida, que segue para sanção.",
+    "detalhes": "A medida reajusta a remuneração dos servidores da carreira da Defensoria e dos ocupantes de cargos em comissão e funções de confiança, previstos na Lei nº 14.377, de 2022. Também cria cargos em comissão no quadro permanente de pessoal da Defensoria. O Senado aprovou primeiro um pedido de urgência, por votação simbólica, sem registro de voto de cada senador. Depois aprovou o texto, também de forma simbólica, e ele vai à sanção."
    },
    "glossario": [
     {
      "termo": "cargos em comissão",
-     "explicacao": "São cargos de livre nomeação e saída. Não exigem concurso público.",
+     "explicacao": "Vagas de confiança, preenchidas por indicação e sem concurso público.",
      "fonte": "ia"
     },
     {
@@ -7378,9 +7435,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
+     "termo": "funções de confiança",
+     "explicacao": "Funções extras dadas a servidores efetivos, com gratificação, para tarefas de chefia ou assessoria.",
+     "fonte": "ia"
     },
     {
      "termo": "Regime de urgência",
@@ -7391,19 +7448,14 @@
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Requerimento",
+     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
+     "fonte": "curado"
     }
    ],
-   "hash": "9463c402e79a897727c7d1f65c6cb35a",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6275,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "b9ae911f31c173dc42e072fbd3e9e9b9"
   },
   {
    "id": "senado:177154",
@@ -7434,6 +7486,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5808,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o…",
    "texto": {
     "titulo": "Muda funções gratificadas e em comissão do Tribunal de Contas da União",
@@ -7467,17 +7529,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7a0f68f66316eed427114dc2c2c3e366",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5808,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "7a0f68f66316eed427114dc2c2c3e366"
   },
   {
    "id": "camara:2224115",
@@ -7942,6 +7994,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4932,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de…",
    "texto": {
     "titulo": "Empresas de criptomoedas devem separar dinheiro dos clientes em contas individuais",
@@ -7995,17 +8057,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a9a7508c06b8074e018713045888aa3d",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4932,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "a9a7508c06b8074e018713045888aa3d"
   },
   {
    "id": "senado:166290",
@@ -8041,6 +8093,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2926,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro",
    "texto": {
     "titulo": "Empresas que operam pagamentos e bolsas passam a ter regras novas e controle de riscos",
@@ -8089,17 +8151,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "62c496de8433ba896863228fa4768fec",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2926,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "62c496de8433ba896863228fa4768fec"
   },
   {
    "id": "senado:169660",
@@ -8130,6 +8182,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 9348,
+      "ano": 2017
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 10.741…",
    "texto": {
     "titulo": "Operadoras de celular terão de enviar alerta de desaparecimento de crianças e idosos",
@@ -8168,17 +8230,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "fd88cfd4d4f96b0a6c01359e226d0051",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 9348,
-      "ano": 2017
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "fd88cfd4d4f96b0a6c01359e226d0051"
   },
   {
    "id": "senado:173350",
@@ -8214,6 +8266,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3630,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais)…",
    "texto": {
     "titulo": "Lojas poderão divulgar imagens e áudios de flagrante de crime",
@@ -8262,17 +8324,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9123d67cbf05cd6711af17e970121f61",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3630,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "9123d67cbf05cd6711af17e970121f61"
   },
   {
    "id": "senado:175223",
@@ -8308,6 +8360,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1361,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria…",
    "texto": {
     "titulo": "Empresas poderão deduzir mais do Imposto de Renda",
@@ -8361,17 +8423,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ab3a889912f08766b1871c4464144038",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1361,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "ab3a889912f08766b1871c4464144038"
   },
   {
    "id": "senado:175231",
@@ -8402,55 +8454,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira",
-   "texto": {
-    "titulo": "Compras do governo passam a dar preferência a produtos fabricados no Brasil",
-    "abertura": "Licitações do governo passam a dar preferência a bens e serviços fabricados no Brasil. O Senado aprovou o texto com emendas e ele segue para sanção.",
-    "detalhes": "A lei altera a Lei de Licitações e Contratos Administrativos (Lei nº 14.133, de 2021) e regras de concessões e parcerias público-privadas. Ela também trata da política industrial, tecnológica, de inovação e de comércio exterior. A votação foi simbólica, sem registro de voto de cada senador. O Senado aprovou as Emendas nºs 1 e 4 a 12 e a redação final no dia 15 de dezembro de 2026."
-   },
-   "glossario": [
-    {
-     "termo": "licitações",
-     "explicacao": "Processo em que o governo escolhe quem vai vender produtos ou prestar serviços para ele.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "parcerias público-privadas",
-     "explicacao": "Contratos em que empresas privadas executam serviços ou obras em parceria com o governo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "02643c470869b044c3fc96a46c22acb7",
    "ligacao": {
     "naCamara": [
      {
@@ -8460,7 +8463,61 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira",
+   "texto": {
+    "titulo": "Compras e contratos públicos poderão exigir produtos fabricados no Brasil",
+    "abertura": "Compras e contratos públicos poderão exigir produtos fabricados no Brasil. O Senado aprovou o projeto que trata de política industrial, tecnológica, de inovação e de comércio exterior, e ele vai à sanção.",
+    "detalhes": "A lei altera a Lei de Licitações (Lei nº 14.133, de 2021), as regras de concessões (Lei nº 8.987, de 1995) e de parceria público-privada (Lei nº 11.079, de 2004). Também altera a Lei nº 15.122 e revoga um trecho da Lei nº 14.195. O Plenário aprovou em 15 de dezembro de 2026, por votação simbólica, sem placar, com emendas de redação e ajustes do relator. A redação final também foi aprovada por votação simbólica, e a matéria vai à sanção."
+   },
+   "glossario": [
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "parceria público-privada",
+     "explicacao": "Contrato em que o governo divide com empresa privada a execução e o custo de um serviço ou obra.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "emendas de redação",
+     "explicacao": "Mudanças só de escrita, sem alterar o sentido da proposta.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Parecer",
+     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "5a41eea7dd950c72b8c77712fba4a140"
   },
   {
    "id": "senado:176660",
@@ -8501,6 +8558,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6047,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   },
    "tituloEmenta": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município…",
    "texto": {
     "titulo": "Reservatório em Crateús (CE) ganha o nome de Lago Senador Eunício Oliveira",
@@ -8544,17 +8611,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3c374b9be69ba1e3eb499fe016efb5fc",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6047,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": true
-   }
+   "hash": "3c374b9be69ba1e3eb499fe016efb5fc"
   },
   {
    "id": "senado:176737",
@@ -8585,6 +8642,16 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3402,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento…",
    "texto": {
     "titulo": "BNDES muda regras para financiar inovação e digitalização com verba do FAT",
@@ -8608,17 +8675,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "8d225b06b5654b31e0275914a2679bb8",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3402,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "8d225b06b5654b31e0275914a2679bb8"
   },
   {
    "id": "senado:176988",
@@ -8649,32 +8706,42 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5742,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de…",
    "texto": {
-    "titulo": "Copa Feminina de 2027 terá isenção de impostos e regras de importação",
-    "abertura": "Impostos ligados à Copa passam a ser isentos ou suspensos, e as regras de importação mudam para o evento. O Senado aprovou a medida, que agora vai à sanção.",
-    "detalhes": "A medida trata de isenção fiscal e de regime aduaneiro para a Copa do Mundo Feminina da FIFA de 2027, no Brasil. Os benefícios alcançam a FIFA, empresas subsidiárias, confederações, associações, prestadores de serviço contratados e pessoas físicas. Também há desoneração tributária para a importação de bens e mercadorias. A votação foi simbólica, sem registro de voto de cada parlamentar, depois de o Senado aprovar a urgência."
+    "titulo": "Copa Feminina de 2027 terá isenção de tributos para importações e serviços",
+    "abertura": "A Copa do Mundo Feminina de 2027, no Brasil, terá isenção de tributos para importações e serviços ligados ao evento. O Senado aprovou a medida, que segue para a sanção do presidente da República.",
+    "detalhes": "A lei cria benefícios fiscais e regras de importação para a realização da Copa do Mundo Feminina da FIFA de 2027 no país. Entre os beneficiados estão a FIFA, suas subsidiárias, confederações, associações e prestadores de serviço contratados. A votação foi simbólica, sem registro do voto de cada senador, e antes houve um pedido de urgência aprovado. Agora a matéria segue para sanção."
    },
    "glossario": [
+    {
+     "termo": "isenção",
+     "explicacao": "Dispensa de pagar um imposto.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "tributos",
+     "explicacao": "Impostos e outras cobranças que o governo recebe.",
+     "fonte": "ia"
+    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
-     "termo": "isenção fiscal",
-     "explicacao": "Situação em que o governo deixa de cobrar um imposto de alguém.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "regime aduaneiro",
-     "explicacao": "Conjunto de regras para trazer mercadorias do exterior para o Brasil.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "desoneração tributária",
-     "explicacao": "Redução ou retirada de impostos sobre algo.",
-     "fonte": "ia"
+     "termo": "Benefício fiscal",
+     "explicacao": "Redução ou isenção de imposto dada a um setor, região ou atividade. Na prática, é dinheiro que o governo deixa de arrecadar.",
+     "fonte": "curado"
     },
     {
      "termo": "Regime de urgência",
@@ -8687,17 +8754,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "1654db9de6fdc03bcb358a3796074529",
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5742,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   }
+   "hash": "7b50284174c3f9add40c32955d3ca61f"
   },
   {
    "id": "camara:2153731",
@@ -9278,6 +9335,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Cria a Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER)",
    "texto": {
     "titulo": "Congresso cria comissão mista para temas de dados e inteligência artificial",
@@ -9306,11 +9367,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d110f33545b3fbdb9b17fc2d5effad2b",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "d110f33545b3fbdb9b17fc2d5effad2b"
   },
   {
    "id": "senado:176681",
@@ -9336,34 +9393,34 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre a continuidade do funcionamento da Comissão Permanente Mista de Combate à Violência contra a Mulher –…",
    "texto": {
-    "titulo": "Comissões sobre mulheres, clima e migração seguem funcionando com regras padronizadas",
-    "abertura": "As comissões do Congresso sobre violência contra a mulher, mudanças climáticas e migração seguem funcionando, com regras padronizadas. O Congresso Nacional, em sessão conjunta, aprovou a decisão, que agora vai à promulgação.",
-    "detalhes": "A decisão dá continuidade ao funcionamento da Comissão Mista de Combate à Violência contra a Mulher. Ela também padroniza as regras de organização dessa comissão, da Comissão Mista sobre Mudanças Climáticas e da Comissão Mista sobre Migrações Internacionais e Refugiados. As regras tratam da composição, da proporção de membros por partido, da eleição de presidente e vice-presidente e do mandato de dois anos. A votação foi simbólica, sem registro do voto de cada parlamentar. A decisão foi aprovada na Câmara dos Deputados e no Senado Federal, e segue para promulgação."
+    "titulo": "Comissões sobre mulheres, clima e migrantes continuam funcionando",
+    "abertura": "O Congresso, em sessão conjunta, decidiu manter em funcionamento três comissões mistas. Elas passam a seguir as mesmas regras para montar equipes e escolher presidentes; agora, segue para promulgação.",
+    "detalhes": "A resolução trata das comissões de Combate à Violência contra a Mulher, de Mudanças Climáticas e de Migrações Internacionais e Refugiados. Ela define como escolher os membros, respeitando a proporção dos partidos, e como eleger presidente e vice-presidente. A votação foi simbólica, sem registro de voto de cada parlamentar. Foi aprovada pela Câmara e pelo Senado e vai à promulgação."
    },
    "glossario": [
     {
      "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara e do Senado juntos, no mesmo dia e local.",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo plenário.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "comissões mistas",
+     "explicacao": "Grupos formados por deputados e senadores para estudar um tema específico.",
      "fonte": "ia"
     },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Comissão mista",
-     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
-     "fonte": "curado"
     }
    ],
-   "hash": "642d538098d7306e6b63b9df4f98c2d8",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "217f83611a4562008173f8a77f2b631e"
   },
   {
    "id": "camara:2155928",
@@ -9453,6 +9510,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Solicita alteração da Resolução do Senado Federal nº 20, de 16 de novembro de 2004, com vistas a…",
    "texto": {
     "titulo": "Governo pode continuar emitindo títulos da dívida pública no exterior",
@@ -9501,11 +9562,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "5be53439959ab85ce5e7c34daab01098",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "5be53439959ab85ce5e7c34daab01098"
   },
   {
    "id": "senado:176367",
@@ -9531,25 +9588,6 @@
      "placar": null
     }
    ],
-   "tituloEmenta": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios…",
-   "texto": {
-    "titulo": "Brasil poderá aderir a regras internacionais para reciclagem segura de navios",
-    "abertura": "O Brasil poderá aderir à Convenção de Hong Kong sobre reciclagem segura e ambientalmente adequada de navios. O Senado aprovou o texto, e a matéria vai à promulgação.",
-    "detalhes": "A decisão aprova o texto da Convenção Internacional de Hong Kong de 2009, que trata da reciclagem de navios. A votação foi simbólica, sem registro do voto de cada senador, em 16 de dezembro de 2026. O tema inclui segurança, proteção do meio ambiente e a Organização Marítima Internacional (IMO). Agora, a matéria vai à promulgação."
-   },
-   "glossario": [
-    {
-     "termo": "Promulgação",
-     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Convenção Internacional de Hong Kong",
-     "explicacao": "Acordo entre países sobre como desmontar navios com segurança e sem agredir o meio ambiente.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "78a257c2173d7093a1d02edb153f8805",
    "ligacao": {
     "naCamara": [
      {
@@ -9559,7 +9597,21 @@
      }
     ],
     "senadoIniciou": false
-   }
+   },
+   "tituloEmenta": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios…",
+   "texto": {
+    "titulo": "Brasil pode aderir a convenção internacional sobre reciclagem segura de navios",
+    "abertura": "O Brasil pode entrar em um acordo que define regras para desmontar navios com segurança e sem agredir o meio ambiente. O Senado concluiu a análise do texto, que agora segue para promulgação.",
+    "detalhes": "A convenção trata da reciclagem de navios, com regras de segurança e de proteção ambiental. A Organização Marítima Internacional (IMO) é citada como responsável pelo tema. O Senado votou de forma simbólica, sem registro do voto de cada senador, e o texto foi aprovado. Depois, a matéria vai à promulgação."
+   },
+   "glossario": [
+    {
+     "termo": "Promulgação",
+     "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "1b02d32b90eaabb6101ea4c036d8ae9e"
   },
   {
    "id": "senado:176959",
@@ -9595,6 +9647,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal…",
    "texto": {
     "titulo": "União pode pegar US$ 278 milhões do BID para modernizar a Fazenda",
@@ -9648,11 +9704,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "951dc1979d60c0bdefd078b506c99944",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "951dc1979d60c0bdefd078b506c99944"
   },
   {
    "id": "camara:2589379",
@@ -10038,31 +10090,25 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Institui a Frente Parlamentar Mista da Medicina (FPMed)",
    "texto": {
-    "titulo": "Congresso cria grupo de parlamentares ligado à medicina",
-    "abertura": "O Senado aprovou a criação da Frente Parlamentar Mista da Medicina, um grupo de parlamentares voltado ao tema. A votação foi simbólica, sem registro de voto de cada senador, e a matéria segue para promulgação.",
-    "detalhes": "A decisão cria uma frente parlamentar, que reúne deputados e senadores para discutir um assunto. Foi aprovada uma emenda ao texto e a redação final. Não houve placar, pois a votação foi simbólica. A matéria vai à promulgação."
+    "titulo": "Senado cria frente parlamentar para discutir temas da medicina",
+    "abertura": "O Senado aprovou a criação da Frente Parlamentar Mista da Medicina, o FPMed, um grupo de parlamentares voltado ao tema. A votação foi simbólica, sem registro de voto de cada senador, e a matéria segue para promulgação.",
+    "detalhes": "A proposta institui a Frente Parlamentar Mista da Medicina, com alcance no Congresso Nacional. O Senado aprovou o requerimento de urgência, aprovou o projeto com a Emenda nº 1 e aprovou a redação final, todos por votação simbólica. A matéria vai à promulgação."
    },
    "glossario": [
     {
-     "termo": "frente parlamentar",
-     "explicacao": "Grupo de deputados e senadores que se reúne para discutir um mesmo tema.",
+     "termo": "frente parlamentar mista",
+     "explicacao": "Grupo de deputados e senadores que se reúne para discutir um tema em comum.",
      "fonte": "ia"
     },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -10076,16 +10122,27 @@
      "fonte": "curado"
     },
     {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
     }
    ],
-   "hash": "64824411d0521ec92abb0afd42e1a003",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "b6bb03bfe6a2fdf27e00f5908b847b3d"
   },
   {
    "id": "senado:166499",
@@ -10121,6 +10178,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Dispõe sobre a realização periódica das pesquisas de amplo interesse público do Senado Federal",
    "texto": {
     "titulo": "Senado deverá fazer pesquisas periódicas sobre violência contra a mulher e fome",
@@ -10164,11 +10225,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0561ede325bddd33bdbfaef04b0cb50e",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "0561ede325bddd33bdbfaef04b0cb50e"
   },
   {
    "id": "senado:176205",
@@ -10204,6 +10261,10 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Cria, no âmbito do Senado Federal, o Observatório do Desenvolvimento Nacional, destinado ao acompanhamento de objetivos estratégicos, indicadores-chave…",
    "texto": {
     "titulo": "Senado cria observatório para acompanhar metas do desenvolvimento nacional",
@@ -10247,11 +10308,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d455c4aec14f0c8d1211d7446f62cf88",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "d455c4aec14f0c8d1211d7446f62cf88"
   },
   {
    "id": "senado:177038",
@@ -10287,11 +10344,15 @@
      "placar": null
     }
    ],
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   },
    "tituloEmenta": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da…",
    "texto": {
-    "titulo": "Senado define regras de cargos e remuneração da sua Advocacia",
-    "abertura": "A Advocacia do Senado passa a ter regras de cargos e remuneração definidas em resolução. O Plenário do Senado aprovou a matéria, que agora vai à promulgação.",
-    "detalhes": "A resolução ratifica atos já praticados pelo Senado com base no inciso XIII do art. 52 da Constituição. Ela também trata da organização da Advocacia, da representação judicial e da consultoria jurídica da Casa. A votação foi simbólica, sem registro do voto de cada senador. Antes, o Plenário aprovou um pedido de urgência e a redação final, feita pela Comissão Diretora."
+    "titulo": "Senado ratifica atos sobre cargos e remuneração de seus servidores",
+    "abertura": "O Senado confirma atos sobre criação de cargos e pagamento de seus servidores. O Plenário aprovou a medida por votação simbólica e ela segue para promulgação.",
+    "detalhes": "A medida ratifica atos já praticados pelo Senado nas suas atribuições constitucionais. Ela também define regras para a Advocacia do Senado, que cuida da representação judicial e da consultoria jurídica da Casa. A votação foi simbólica, sem registro do voto de cada senador, e houve pedido de urgência aprovado antes. A redação final também foi aprovada, e o texto vai à promulgação."
    },
    "glossario": [
     {
@@ -10300,13 +10361,18 @@
      "fonte": "curado"
     },
     {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
     },
     {
-     "termo": "representação judicial",
-     "explicacao": "Ação de defender a instituição em processos na Justiça.",
+     "termo": "Advocacia do Senado",
+     "explicacao": "Setor que representa o Senado na Justiça e dá orientação jurídica à Casa.",
      "fonte": "ia"
     },
     {
@@ -10330,11 +10396,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9c9121114a7ba599893af0a32863ed08",
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   }
+   "hash": "ff81da228d1df612922220c284841c8e"
   }
  ],
  "stf": [],

@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-17T21:27:33.878Z",
+ "geradoEm": "2026-12-21T19:56:13.776Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -3174,7 +3174,7 @@
   ]
  },
  "senado": {
-  "total": 81,
+  "total": 82,
   "partidos": [
    {
     "sigla": "PL",
@@ -3189,12 +3189,12 @@
     "n": 9
    },
    {
-    "sigla": "PT",
+    "sigla": "PP",
     "n": 9
    },
    {
-    "sigla": "PP",
-    "n": 8
+    "sigla": "PT",
+    "n": 9
    },
    {
     "sigla": "PSB",
@@ -3235,7 +3235,7 @@
   ],
   "fonte": "Senado Federal — Dados Abertos",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "lidoEm": "2026-12-15T21:53:38.971Z",
+  "lidoEm": "2026-12-21T19:57:19.311Z",
   "membros": [
    {
     "id": "senado:5672",
@@ -3308,6 +3308,12 @@
     "nome": "Cid Gomes",
     "partido": "PSB",
     "uf": "CE"
+   },
+   {
+    "id": "senado:739",
+    "nome": "Ciro Nogueira",
+    "partido": "PP",
+    "uf": "PI"
    },
    {
     "id": "senado:6337",
@@ -3415,7 +3421,7 @@
     "id": "senado:5900",
     "nome": "Gil Paraibano",
     "partido": "PP",
-    "uf": "PI"
+    "uf": ""
    },
    {
     "id": "senado:6008",
