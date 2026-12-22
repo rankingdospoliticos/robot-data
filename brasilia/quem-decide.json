@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-22T02:50:40.635Z",
+ "geradoEm": "2026-12-22T17:10:46.804Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -6317,184 +6317,7 @@
    "membros": 202
   }
  ],
- "relatores": {
-  "PL 1682/2025 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CIDOSO",
-   "relator": {
-    "chave": "camara:160518",
-    "nome": "Weliton Prado",
-    "partido": "PSD",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 2338/2023 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:160527",
-    "nome": "Aguinaldo Ribeiro",
-    "partido": "PP",
-    "uf": "PB"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 3024/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:141531",
-    "nome": "Rodrigo de Castro",
-    "partido": "UNIÃO",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 3229/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:141531",
-    "nome": "Rodrigo de Castro",
-    "partido": "UNIÃO",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 4281/2023 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:226075",
-    "nome": "Priscila Costa",
-    "partido": "PL",
-    "uf": "CE"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 5043/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CIDOSO",
-   "relator": {
-    "chave": "camara:160518",
-    "nome": "Weliton Prado",
-    "partido": "PSD",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 5065/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CIDOSO",
-   "relator": {
-    "chave": "camara:160518",
-    "nome": "Weliton Prado",
-    "partido": "PSD",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 5086/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:123086",
-    "nome": "Átila Lira",
-    "partido": "PP",
-    "uf": "PI"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 5226/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CIDOSO",
-   "relator": {
-    "chave": "camara:160518",
-    "nome": "Weliton Prado",
-    "partido": "PSD",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 5614/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CIDOSO",
-   "relator": {
-    "chave": "camara:160518",
-    "nome": "Weliton Prado",
-    "partido": "PSD",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 5859/2025 Câmara": {
-   "casa": "Câmara",
-   "orgao": "CIDOSO",
-   "relator": {
-    "chave": "camara:160518",
-    "nome": "Weliton Prado",
-    "partido": "PSD",
-    "uf": "MG"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 6059/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:204450",
-    "nome": "Doutor Luizinho",
-    "partido": "PP",
-    "uf": "RJ"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 805/2024 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:66385",
-    "nome": "Julio Arcoverde",
-    "partido": "PP",
-    "uf": "PI"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PL 8132/2014 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:141458",
-    "nome": "João Carlos Bacelar",
-    "partido": "PL",
-    "uf": "BA"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PLP 131/2026 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:220648",
-    "nome": "Marangoni",
-    "partido": "PODE",
-    "uf": "SP"
-   },
-   "reuniao": "2026-12-21"
-  },
-  "PLP 226/2025 Câmara": {
-   "casa": "Câmara",
-   "orgao": "PLEN",
-   "relator": {
-    "chave": "camara:220571",
-    "nome": "Daniel Agrobom",
-    "partido": "PSD",
-    "uf": "GO"
-   },
-   "reuniao": "2026-12-21"
-  }
- },
+ "relatores": {},
  "leitura": {
   "lideres": {
    "camara": "2026-12-04T15:28:02.757Z",
@@ -6509,7 +6332,7 @@
    "senado": null
   },
   "relatores": {
-   "camara": "2026-12-19T15:09:26.370Z",
+   "camara": "2026-12-22T17:10:46.804Z",
    "senado": "2026-12-18T00:58:09.609Z"
   }
  }
