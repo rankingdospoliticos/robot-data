@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-22T17:42:08.279Z",
+ "geradoEm": "2026-12-22T23:28:55.426Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -26,7 +26,7 @@
    },
    {
     "sigla": "REPUBLICANOS",
-    "n": 43
+    "n": 44
    },
    {
     "sigla": "MDB",
@@ -54,7 +54,7 @@
    },
    {
     "sigla": "PDT",
-    "n": 7
+    "n": 6
    },
    {
     "sigla": "PV",
@@ -91,7 +91,7 @@
   ],
   "fonte": "Câmara dos Deputados — Dados Abertos",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados",
-  "lidoEm": "2026-12-22T02:19:46.415Z",
+  "lidoEm": "2026-12-22T23:28:57.022Z",
   "membros": [
    {
     "id": "camara:204379",
@@ -1698,7 +1698,7 @@
    {
     "id": "camara:220578",
     "nome": "Josenildo",
-    "partido": "PDT",
+    "partido": "REPUBLICANOS",
     "uf": "AP"
    },
    {
