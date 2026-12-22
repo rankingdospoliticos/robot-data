@@ -1,11 +1,1519 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-21T19:48:36.169Z",
+ "geradoEm": "2026-12-22T17:32:19.490Z",
  "periodo": {
-  "inicio": "2026-10-23",
-  "fim": "2026-12-21"
+  "inicio": "2026-10-24",
+  "fim": "2026-12-22"
  },
  "discursos": [
+  {
+   "id": "camara:160575:2026-12-16T20:24",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:24",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Discussão",
+   "resumo": "A Deputada discutiu o Projeto de Lei nº 2.616, de 2024, que prevê a perda integral dos dias remidos por presos em caso de falta grave e apontou riscos ao contraditório e à avaliação individual das infrações. Além disso, questionou a possibilidade de um agente ou policial classificar uma conduta como…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T20:20",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:20",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada criticou o Projeto de Lei nº 2.616, de 2024, que trata da remição da pena por trabalho e das consequências disciplinares de faltas graves. Em seguida, questionou a ausência de dosimetria na aplicação de penalidades por falta grave no sistema prisional e defendeu a avaliação individual de…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T20:16",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:16",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou a votação do requerimento de adiamento da discussão do Projeto de Lei nº 2.616, de 2024, que altera a Lei de Execução Penal para estabelecer a perda integral dos dias remidos em caso de falta grave. Durante sua manifestação, questionou a ausência de dosimetria na aplicação da…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-16T20:12",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:12",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado apresentou parecer favorável ao Projeto de Lei nº 2.616, de 2024, que altera a Lei de Execução Penal para estabelecer a perda integral dos dias remidos em caso de falta grave cometida por pessoa privada de liberdade. Além disso, defendeu a medida como instrumento de disciplina nas…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T20:08",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:08",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou a votação do requerimento de retirada de pauta do Projeto de Lei nº 2.616, de 2024, que trata da remição da pena por trabalho e das consequências disciplinares de faltas graves. Em seguida, questionou a possibilidade de perda dos dias remidos em razão de condutas como…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204541:2026-12-16T20:04",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:04",
+   "parlamentar": {
+    "chave": "camara:204541",
+    "nome": "Eduardo Bismarck",
+    "partido": "PV",
+    "uf": "CE"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "O Deputado apresentou questão de ordem sobre a tramitação do Projeto de Lei nº 2.338, de 2023, que estabelece normas para o desenvolvimento, o uso e a governança da inteligência artificial no Brasil. Além disso, questionou a condição da Câmara dos Deputados como Casa iniciadora, uma vez que o Senado…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T20:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:00",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou o voto favorável à Subemenda Substitutiva oferecida ao Projeto de Lei nº 7.687, de 2017, de sua autoria, que estabelece medidas de responsabilização por atos de discriminação contra trabalhadores da limpeza urbana. Além disso, contestou os argumentos contrários à proposta e…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-16T20:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:00",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou voto contrário à Subemenda Substitutiva oferecida ao Projeto de Lei nº 7.687, de 2017, que estabelece medidas de combate à discriminação contra profissionais da limpeza pública. Argumentou que a proposta não contemplava trabalhadores da limpeza privada, embora exercessem…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-16T20:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "20:00",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou o voto favorável à Subemenda Substitutiva oferecida ao Projeto de Lei nº 7.687, de 2017, que estabelece medidas de responsabilização por atos de discriminação contra trabalhadores da limpeza urbana. Em seguida, cobrou do Governo Federal investimentos na manutenção das pontes das…",
+   "temas": [
+    "cidades"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T19:56",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:56",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou o voto favorável à Subemenda Substitutiva oferecida ao Projeto de Lei nº 7.687, de 2017, de sua autoria, que estabelece medidas de responsabilização por atos de discriminação contra trabalhadores da limpeza urbana. Além disso, relacionou a proposta ao assassinato do gari Laudemir…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-16T19:56",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:56",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou o voto favorável à Subemenda Substitutiva oferecida ao Projeto de Lei nº 7.687, de 2017, que estabelece medidas de responsabilização por atos de discriminação contra trabalhadores da limpeza urbana. Além disso, apelou aos Deputados Estaduais da Paraíba para que reservassem…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:141458:2026-12-16T19:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:48",
+   "parlamentar": {
+    "chave": "camara:141458",
+    "nome": "João Carlos Bacelar",
+    "partido": "PL",
+    "uf": "BA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado prestou homenagem ao Deputado Pedro Paulo e manifestou reconhecimento por sua atuação parlamentar e experiência na gestão pública. Além disso, destacou o conhecimento do colega nas áreas econômica e de urbanização, bem como sua contribuição para o desenvolvimento das cidades, com…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:141531:2026-12-16T19:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:48",
+   "parlamentar": {
+    "chave": "camara:141531",
+    "nome": "Rodrigo de Castro",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado homenageou o Deputado Pedro Paulo e reconheceu sua atuação em defesa dos interesses do povo do Rio de Janeiro (RJ). Além disso, destacou sua trajetória na Câmara dos Deputados, com a apresentação de pautas consideradas relevantes e inovadoras, relacionadas a temas que o Brasil precisava…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160161:2026-12-16T19:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:48",
+   "parlamentar": {
+    "chave": "camara:160161",
+    "nome": "Marcelo Queiroz",
+    "partido": "PSDB",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado prestou homenagem ao Deputado Pedro Paulo, destacando a parceria construída durante a atuação de ambos no Executivo municipal do Rio de Janeiro. Além disso, reconheceu a contribuição de Pedro Paulo para a gestão do Prefeito Eduardo Paes e sua influência na formação de quadros políticos…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220606:2026-12-16T19:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:48",
+   "parlamentar": {
+    "chave": "camara:220606",
+    "nome": "Reimont",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado apresentou parecer às emendas de Plenário oferecidas ao Projeto de Lei nº 7.687, de 2017, que trata do combate à discriminação contra profissionais da limpeza urbana. Além disso, homenageou Laudemir de Souza Fernandes, gari assassinado em Belo Horizonte (MG), e utilizou o caso para…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:69871:2026-12-16T19:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:48",
+   "parlamentar": {
+    "chave": "camara:69871",
+    "nome": "Bacelar",
+    "partido": "PV",
+    "uf": "BA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado prestou homenagem ao Deputado Pedro Paulo e manifestou reconhecimento por sua atuação parlamentar e experiência na gestão pública. Além disso, destacou o conhecimento do colega nas áreas econômica e de urbanização, bem como sua contribuição para o desenvolvimento das cidades, com…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-16T19:44",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "19:44",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado fez uma homenagem ao Deputado Pedro Paulo, lamentando sua saída da Câmara e a perda de um dos poucos fiscalistas a defender corte de gasto e equilíbrio fiscal. Destacou um diálogo de Pedro Paulo com outro Deputado como exemplo de civilidade na divergência e de debate qualificado e…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73778:2026-12-16T18:44",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:44",
+   "parlamentar": {
+    "chave": "camara:73778",
+    "nome": "Luiz Carlos Hauly",
+    "partido": "PODE",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado, em seu último pronunciamento, agradeceu a Deus, aos eleitores que o elegeram por oito mandatos consecutivos, à família e aos colaboradores do gabinete. Dirigindo-se ao próximo Congresso Nacional, recomendou o enfrentamento da taxa de juros, a manutenção da reforma tributária, o apoio ao…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220603:2026-12-16T18:40",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:40",
+   "parlamentar": {
+    "chave": "camara:220603",
+    "nome": "Dani Cunha",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada agradeceu ao Senado pela aprovação do Projeto de Lei nº 2.720, de 2023, de sua autoria, que tipifica crimes de discriminação contra pessoas expostas politicamente. Agradeceu também aos parlamentares que reconheceram a importância da matéria, com menção especial ao Deputado Orlando Silva…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-16T18:40",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:40",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Como líder",
+   "resumo": "A Deputada, na condição de líder do PCdoB, registrou os 50 anos da Chacina da Lapa, ocorrida em 16 de dezembro de 1976, durante o governo do General Ernesto Geisel, descrita como uma das mais violentas operações de extermínio político da ditadura militar contra a direção nacional do PCdoB. Recordou…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160674:2026-12-16T18:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:36",
+   "parlamentar": {
+    "chave": "camara:160674",
+    "nome": "Hugo Motta",
+    "partido": "REPUBLICANOS",
+    "uf": "PB"
+   },
+   "tipo": "Fala do presidente ou no exercício da presidência",
+   "resumo": "O Presidente, associou-se às homenagens prestadas ao Deputado Orlando Silva, destacando sua trajetória marcada por decência, honradez, equilíbrio e coerência, e sua atuação construtiva no plenário em temas de difícil debate. Ressaltou o papel do PCdoB na história da Casa e expressou confiança de que…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160665:2026-12-16T18:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:32",
+   "parlamentar": {
+    "chave": "camara:160665",
+    "nome": "Augusto Coutinho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado, pela bancada do Republicanos, homenageou o Deputado Orlando Silva, qualificando-o como homem de bem, grande Parlamentar e alguém que dignifica a boa política, e transmitiu abraço e admiração em nome da bancada.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73701:2026-12-16T18:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:32",
+   "parlamentar": {
+    "chave": "camara:73701",
+    "nome": "Benedita da Silva",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada homenageou o Deputado Orlando, agradecendo pelo companheirismo na política, pela atuação como Ministro e na Vice-Coordenadoria da Bancada Negra. Destacou que a Casa perdia representantes que acumularam ideias e defenderam políticas essenciais em favor de um Brasil soberano e melhor.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-16T18:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:32",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada homenageou o Deputado Orlando Silva, que não se reelegeu nas eleições em São Paulo, destacando sua trajetória de origem humilde na periferia de Salvador, sua militância como revolucionário e comunista, sua atuação em defesa da negritude e das causas populares, e os cargos que exerceu…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:92102:2026-12-16T18:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:32",
+   "parlamentar": {
+    "chave": "camara:92102",
+    "nome": "Leur Lomanto Júnior",
+    "partido": "UNIÃO",
+    "uf": "BA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado homenageou o Deputado Orlando Silva, descrevendo-o como comprometido, atuante e competente, ex-Ministro de Estado e conterrâneo da Bahia, com quem participou da Comissão de Constituição e Justiça. Por fim, manifestou votos de sucesso em novas missões.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:141531:2026-12-16T18:28",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:28",
+   "parlamentar": {
+    "chave": "camara:141531",
+    "nome": "Rodrigo de Castro",
+    "partido": "UNIÃO",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado cumprimentou o Deputado Orlando Silva, parabenizou sua vida pública e afirmou ter orgulho de ser seu companheiro de mandato, destacando o talento, o conhecimento, a garra e a dedicação de Orlando Silva às causas em que sempre acreditou, além de dizer que sua ausência fará falta no…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:98057:2026-12-16T18:28",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:28",
+   "parlamentar": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado prestou homenagem ao Deputado Orlando Silva, a quem qualificou como parlamentar de altíssimo gabarito, ressaltando que ele fará muita falta no Congresso Nacional.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178987:2026-12-16T18:20",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:20",
+   "parlamentar": {
+    "chave": "camara:178987",
+    "nome": "Orlando Silva",
+    "partido": "PCdoB",
+    "uf": "SP"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado proferiu seu último pronunciamento na Câmara dos Deputados, encerrando cerca de 40 anos de militância social e participação na política institucional. Destacou sua atuação como relator da Lei de Migrações, da Lei Geral de Proteção de Dados e de outras legislações, como a que combate a…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220651:2026-12-16T18:16",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:16",
+   "parlamentar": {
+    "chave": "camara:220651",
+    "nome": "Simone Marquetto",
+    "partido": "PP",
+    "uf": "SP"
+   },
+   "tipo": "Como líder",
+   "resumo": "A Deputada afirmou que sua trajetória na vida pública sempre foi sobre servir, recordou os dois mandatos como prefeita de Itapetininga (SP) e o mandato na Câmara dos Deputados, em que defendeu mulheres, crianças, idosos, famílias, saúde, educação, habitação, infraestrutura e o fortalecimento dos…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204425:2026-12-16T18:12",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:12",
+   "parlamentar": {
+    "chave": "camara:204425",
+    "nome": "Silvio Costa Filho",
+    "partido": "REPUBLICANOS",
+    "uf": "PE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado parabenizou o relator, Deputado Elmar Nascimento, pela apresentação do parecer ao Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, que veda a discriminação contra pessoas expostas politicamente (PEPs) na abertura ou manutenção de conta e na concessão de crédito. Dessa…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-16T18:12",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:12",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado informou que votou contra o Projeto de Lei nº 2.720, de 2023, que veda a discriminação contra pessoas expostas politicamente (PEPs) na abertura ou manutenção de conta e na concessão de crédito, em sua primeira votação na Câmara, por considerar que as penas por \"politicofobia\" não deveriam…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-16T18:08",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:08",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada manifestou restrições ao Projeto de Lei nº 2.720, de 2023, que veda a discriminação contra pessoas expostas politicamente (PEPs) na abertura ou manutenção de conta e na concessão de crédito, reconhecendo preocupações quanto à politização por parte de alguns Estados, mas avaliando que o…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-16T18:08",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:08",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado solicitou verificação de votação do Projeto de Lei nº 2.720, de 2023, que veda a discriminação contra pessoas expostas politicamente (PEPs) na abertura ou manutenção de conta e na concessão de crédito, em nome da Oposição. Além disso, manifestou preocupação com ação ajuizada no Supremo…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-16T18:08",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:08",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado afirmou que, embora as mudanças introduzidas pelo Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, que veda a discriminação contra pessoas expostas politicamente (PEPs) na abertura ou manutenção de conta e na concessão de crédito, tenham melhorado o texto, o PSOL…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178987:2026-12-16T18:04",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:04",
+   "parlamentar": {
+    "chave": "camara:178987",
+    "nome": "Orlando Silva",
+    "partido": "PCdoB",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado pediu ao Líder da Federação do PT, PCdoB e PV que liberasse a bancada na orientação e defendeu o texto reintroduzido pelo Deputado Elmar Nascimento no parecer do Projeto de Lei nº 2.720, de 2023, que veda a discriminação contra pessoas expostas politicamente (PEPs) na abertura ou…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204480:2026-12-16T18:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "18:00",
+   "parlamentar": {
+    "chave": "camara:204480",
+    "nome": "Rogério Correia",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023. Afirmou que o projeto é desnecessário, pois a legislação já impedia os bancos de discriminar pessoas politicamente expostas, e que o texto do Senado Federal merecia apoio. Entretanto, criticou a inclusão de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178854:2026-12-16T17:44",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:44",
+   "parlamentar": {
+    "chave": "camara:178854",
+    "nome": "Elmar Nascimento",
+    "partido": "UNIÃO",
+    "uf": "BA"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado apresentou parecer favorável ao Substitutivo do Senado Federal ao Projeto de Lei nº 2.720, de 2023, que veda a discriminação contra pessoas expostas politicamente (PEPs) na abertura ou manutenção de conta e na concessão de crédito, disciplina a identificação das PEPs, prevê hipóteses que…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178946:2026-12-16T17:40",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:40",
+   "parlamentar": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada anunciou a retirada do Destaque de bancada nº 9 ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares, a fim de conferir celeridade à votação. Ademais, elogiou o…",
+   "temas": [
+    "saude"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160548:2026-12-16T17:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:36",
+   "parlamentar": {
+    "chave": "camara:160548",
+    "nome": "Jonas Donizette",
+    "partido": "PSB",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou favoravelmente a bancada do Partido Socialista Brasileiro (PSB) na votação do Substitutivo apresentado ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178946:2026-12-16T17:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:36",
+   "parlamentar": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou contrariamente a votação da expressão \"regularmente autorizadas pela Agência Nacional de Vigilância Sanitária\", constante no art. 3º do Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e…",
+   "temas": [
+    "saude"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:122158:2026-12-16T17:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:32",
+   "parlamentar": {
+    "chave": "camara:122158",
+    "nome": "Pedro Paulo",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou favoravelmente o Bloco Parlamentar do Partido Social Democrático (PSD) na votação do Substitutivo apresentado ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T17:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:32",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada defendeu a aprovação do Substitutivo ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Ressaltou a importância do marco regulatório para assegurar a…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-16T17:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:32",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou contrariamente a bancada do Partido Missão na votação do Substitutivo apresentado ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Ademais, criticou a…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220559:2026-12-16T17:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:32",
+   "parlamentar": {
+    "chave": "camara:220559",
+    "nome": "Julia Zanatta",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou contrariamente a bancada da Minoria Parlamentar na votação do Substitutivo apresentado ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Ademais…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178946:2026-12-16T17:28",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:28",
+   "parlamentar": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou contrariamente a bancada do Partido Liberal (PL) na votação do Substitutivo apresentado ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Ademais…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204365:2026-12-16T17:28",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:28",
+   "parlamentar": {
+    "chave": "camara:204365",
+    "nome": "Gilson Marques",
+    "partido": "NOVO",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou contrariamente a bancada do Partido Novo na votação do Substitutivo apresentado ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Argumentou que o…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-16T17:28",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:28",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou contrariamente a bancada da Oposição na votação do Substitutivo apresentado ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Reconheceu os benefícios…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220559:2026-12-16T17:24",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:24",
+   "parlamentar": {
+    "chave": "camara:220559",
+    "nome": "Julia Zanatta",
+    "partido": "PL",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada agradeceu ao Presidente da Câmara dos Deputados, Hugo Motta, pela retirada de pauta do Projeto de Lei nº 896, de 2023, que dispõe sobre crimes praticados em razão de misoginia. Lamentou, contudo, o adiamento da votação da Proposta de Emenda à Constituição nº 32, de 2015, que reduz a…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:72442:2026-12-16T17:16",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:16",
+   "parlamentar": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado proferiu parecer contrário às Emendas de Plenário apresentadas ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Ademais, defendeu a manutenção do controle de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178946:2026-12-16T17:12",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:12",
+   "parlamentar": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Discussão",
+   "resumo": "A Deputada discutiu contrariamente o Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Ademais, criticou a exigência de autorização da Agência Nacional de Vigilância Sanitária…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-16T17:08",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:08",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Manifestou-se favoravelmente à transparência das informações nos rótulos e ao aumento das penas por…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-16T17:04",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:04",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu favoravelmente o Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares. Defendeu a regulamentação do setor para proteger os consumidores contra a…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160604:2026-12-16T17:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:00",
+   "parlamentar": {
+    "chave": "camara:160604",
+    "nome": "Pedro Uczai",
+    "partido": "PT",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado homenageou os Deputados Chico Alencar e Patrus Ananias por ocasião de suas despedidas da Câmara dos Deputados, destacando a importância de ambos para a democracia brasileira. Enalteceu, particularmente, a trajetória política de Patrus Ananias, marcada pela ética, pela coerência e pela…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178873:2026-12-16T17:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:00",
+   "parlamentar": {
+    "chave": "camara:178873",
+    "nome": "Helder Salomão",
+    "partido": "PT",
+    "uf": "ES"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado homenageou o Deputado Patrus Ananias por ocasião de sua despedida da Câmara dos Deputados, enaltecendo sua conduta ética e sua sensibilidade social. Destacou sua trajetória política, especialmente à frente do Ministério do Desenvolvimento Social e Combate à Fome. Por fim, ressaltou o…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220632:2026-12-16T17:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "17:00",
+   "parlamentar": {
+    "chave": "camara:220632",
+    "nome": "Ana Pimentel",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada homenageou o Deputado Patrus Ananias por ocasião de sua despedida da Câmara dos Deputados, enaltecendo sua trajetória política. Destacou sua atuação no combate à fome e à miséria e sua gestão à frente da Prefeitura de Belo Horizonte (MG), voltada à promoção da justiça social. Por fim…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74160:2026-12-16T16:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:48",
+   "parlamentar": {
+    "chave": "camara:74160",
+    "nome": "Patrus Ananias",
+    "partido": "PT",
+    "uf": "MG"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado despediu-se da Câmara dos Deputados, apresentando um balanço de sua trajetória política, marcada pela formação cristã e pela militância no Partido dos Trabalhadores (PT). Destacou sua atuação como Vereador e Prefeito de Belo Horizonte (MG), especialmente na implantação do orçamento…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74295:2026-12-16T16:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:48",
+   "parlamentar": {
+    "chave": "camara:74295",
+    "nome": "Inácio Arruda",
+    "partido": "PCdoB",
+    "uf": "CE"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado homenageou o Deputado Chico Alencar por ocasião de sua despedida da Câmara dos Deputados. Recordou a atuação de ambos na resistência à ditadura militar. Por fim, enalteceu a trajetória política e poética do Parlamentar e seu empenho no enfrentamento dos desafios nacionais.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T16:44",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:44",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada parabenizou Chico Alencar e destacou seu exemplo na defesa de uma sociedade mais fraterna, pautada pelo amor, pela dignidade e pelo respeito. Também transmitiu o agradecimento dos servidores e servidoras da taquigrafia pela oportunidade de registrar, em seus discursos e em sua atuação…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-16T16:44",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:44",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado elogiou a atuação parlamentar de Chico Alencar, destacando o respeito às divergências políticas, o diálogo e a defesa democrática de diferentes posições no Congresso. Também ressaltou o respeito entre integrantes de partidos distintos e parabenizou o colega por sua trajetória parlamentar.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220669:2026-12-16T16:44",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:44",
+   "parlamentar": {
+    "chave": "camara:220669",
+    "nome": "Lula da Fonte",
+    "partido": "PP",
+    "uf": "PE"
+   },
+   "tipo": "Fala do presidente ou no exercício da presidência",
+   "resumo": "O Presidente registrou homenagem ao Deputado Chico Alencar, afirmando que sua marca sempre foi o respeito, a competência e o estudo das pautas, e disse ter sido uma honra ser Deputado com ele, a quem considerou inspiração para as próximas gerações e com quem espera um “até logo”; em seguida, pediu…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178873:2026-12-16T16:40",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:40",
+   "parlamentar": {
+    "chave": "camara:178873",
+    "nome": "Helder Salomão",
+    "partido": "PT",
+    "uf": "ES"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado homenageia Chico Alencar, destacado como companheiro, líder político de firmeza, diálogo e generosidade, ligado às comunidades eclesiais de base, ao movimento Fé e Política e ao grupo Fratelli Tutti. Registra a despedida após 20 anos de mandato, com um “até breve”, e afirma confiança de…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178946:2026-12-16T16:40",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:40",
+   "parlamentar": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada destacou a influência de Chico Alencar desde sua chegada à Comissão de Finanças e Tributação, ressaltando sua defesa do debate democrático, do dissenso e da discussão fundamentada em ideias e conteúdos. Enalteceu seu estilo professoral, o respeito ao ser humano e sua capacidade de…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204455:2026-12-16T16:40",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:40",
+   "parlamentar": {
+    "chave": "camara:204455",
+    "nome": "Luiz Lima",
+    "partido": "NOVO",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado agradeceu a Chico Alencar pela convivência respeitosa ao longo dos anos, apesar das divergências e da condição de adversários políticos no plenário. Destacou sua disciplina, assiduidade e dedicação à defesa dos eleitores do Rio de Janeiro, além da educação e paciência com que conduziu os…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160604:2026-12-16T16:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:36",
+   "parlamentar": {
+    "chave": "camara:160604",
+    "nome": "Pedro Uczai",
+    "partido": "PT",
+    "uf": "SC"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado, em nome da bancada do Partido dos Trabalhadores e das Trabalhadoras, agradeceu a convivência com Chico Alencar e destacou sua coerência entre pensamento e ação, além de sua conduta ética. Manifestou profunda admiração por sua trajetória, suas convicções e utopias, e prestou homenagem…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-16T16:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:36",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada agradeceu a Chico Alencar pelo exemplo de ética, integridade e valores. Reconheceu as divergências entre ambos, mas ressaltou as convergências em diversas pautas defendidas no Parlamento e a capacidade de atuarem em favor do País com cordialidade, apesar das diferentes visões de mundo. Ao…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73701:2026-12-16T16:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:36",
+   "parlamentar": {
+    "chave": "camara:73701",
+    "nome": "Benedita da Silva",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada homenageou Chico Alencar, a quem descreveu como poeta, excelente professor e companheiro presente nas lutas políticas. Destacou que sua atuação ultrapassou o Rio de Janeiro e alcançou reconhecimento nacional e internacional, além de ressaltar sua capacidade de lidar com vitórias e…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-16T16:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:36",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada relembrou que conhecia Chico Alencar desde antes de seus cabelos brancos e destacou sua trajetória no movimento comunitário, na educação, na historiografia e na luta democrática e política. Ressaltou que ele manteve a militância dentro e fora do Parlamento, com coragem, coerência…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:152605:2026-12-16T16:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:32",
+   "parlamentar": {
+    "chave": "camara:152605",
+    "nome": "Glauber Braga",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado homenageou Chico Alencar, a quem considerou uma referência na luta política e uma inspiração para as mobilizações populares. Relatou um episódio em uma manifestação na Esplanada dos Ministérios, quando, apesar dos efeitos do gás lacrimogêneo e da repressão policial, Chico demonstrou…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-16T16:32",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:32",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado declarou-se eterno aprendiz de Chico Alencar e relembrou que votou nele em diversas eleições, além de ter sido seu colega na Câmara de Vereadores do Rio de Janeiro e, posteriormente, na Câmara dos Deputados. Agradeceu-lhe pela inspiração e pelo exemplo de ética, correção e militância…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-16T16:28",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:28",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado prestou homenagem a Chico Alencar, a quem reconheceu pela dedicação ao mandato, pela assiduidade e pelo estudo aprofundado das matérias. Embora tivesse divergências ideológicas e raramente votasse com ele, declarou grande respeito por sua trajetória, seriedade e qualificação parlamentar.",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:122158:2026-12-16T16:20",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:20",
+   "parlamentar": {
+    "chave": "camara:122158",
+    "nome": "Pedro Paulo",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado registrou ser autor do Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares, destacando parceria construída com o Deputado Felipe Carreras para regulamentar a produção…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74171:2026-12-16T16:20",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "16:20",
+   "parlamentar": {
+    "chave": "camara:74171",
+    "nome": "Chico Alencar",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Como líder",
+   "resumo": "O Deputado fez um pronunciamento de despedida após cinco mandatos, agradeceu aos eleitores, à família, às equipes e aos servidores da Câmara. Apresentou um balanço de sua atuação, com 247 projetos de lei e 220 requerimentos de informação, e reafirmou seu compromisso com a democracia, a…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:72442:2026-12-16T15:56",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "15:56",
+   "parlamentar": {
+    "chave": "camara:72442",
+    "nome": "Felipe Carreras",
+    "partido": "PSB",
+    "uf": "PE"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado apresentou parecer ao Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares, destacando a expansão do mercado, a necessidade de regularização sanitária prévia, controle…",
+   "temas": [
+    "saude"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-16T15:52",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "15:52",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação do Projeto de Lei nº 6.275, de 2026, que reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União (PCCDPU) e dos cargos em comissão e das funções de confiança da…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178946:2026-12-16T15:52",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "15:52",
+   "parlamentar": {
+    "chave": "camara:178946",
+    "nome": "Soraya Santos",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada comentou o requerimento de retirada de pauta do Projeto de Lei nº 5.229, de 2025, que dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares, afirmando que o projeto tem natureza de proteção ao consumidor…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-16T15:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "15:48",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Projeto de Lei nº 6.275, de 2026, que reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União (PCCDPU) e dos cargos em comissão e das funções de confiança da…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220606:2026-12-16T15:48",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "15:48",
+   "parlamentar": {
+    "chave": "camara:220606",
+    "nome": "Reimont",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Projeto de Lei nº 6.275, de 2026, que reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União (PCCDPU) e dos cargos em comissão e das funções de confiança da…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204460:2026-12-16T13:08",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "13:08",
+   "parlamentar": {
+    "chave": "camara:204460",
+    "nome": "Carlos Jordy",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Parlamentar, em seu último pronunciamento como Deputado Federal antes de ser diplomado Senador, manifestou indignação e repúdio à decisão do Ministro do Supremo Tribunal Federal (STF) Flávio Dino de suspender a diplomação do Senador eleito Deltan Dallagnol, eleito com quase três milhões de votos…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74041:2026-12-16T13:04",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "13:04",
+   "parlamentar": {
+    "chave": "camara:74041",
+    "nome": "Luiz Couto",
+    "partido": "PT",
+    "uf": "PB"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado declarou que sua fé, cultivada desde a infância, conduziu-o ao sacerdócio, à militância política e ao Congresso Nacional, onde dedicou anos à defesa da dignidade humana e da justiça social. Manifestou, ainda, repúdio ao que descreveu como articulações para o seu afastamento de espaços…",
+   "temas": [],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:171617:2026-12-16T13:00",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "13:00",
+   "parlamentar": {
+    "chave": "camara:171617",
+    "nome": "Paulão",
+    "partido": "PT",
+    "uf": "AL"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado prestou homenagem póstuma ao advogado e ex-Deputado Federal Constituinte José Costa, falecido no dia do pronunciamento, destacando seu legado no Direito e no combate ao autoritarismo durante a ditadura militar, e solicitou que a Casa preste homenagem ao alagoano natural de Palmeira dos…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:205476:2026-12-16T12:56",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "12:56",
+   "parlamentar": {
+    "chave": "camara:205476",
+    "nome": "Charles Fernandes",
+    "partido": "PSD",
+    "uf": "BA"
+   },
+   "tipo": "Fala do presidente ou no exercício da presidência",
+   "resumo": "O Presidente deu as boas-vindas ao Deputado Estadual Manuel Rocha, filho do Deputado José Rocha e ex-Prefeito de Coribe (BA), eleito Deputado Federal, e que assumirá o mandato em 1º de fevereiro do próximo ano. Por fim, destacou a parceria entre ambos em Municípios da Bahia e desejou-lhe sucesso .",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204455:2026-12-16T12:52",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "12:52",
+   "parlamentar": {
+    "chave": "camara:204455",
+    "nome": "Luiz Lima",
+    "partido": "NOVO",
+    "uf": "RJ"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado manifestou indignação com a suspensão da diplomação de Deltan Dallagnol, senador eleito pelo Paraná, determinada pelo Ministro do Supremo Tribunal Federal Flávio Dino na véspera da diplomação. Questionou se a medida constitui vingança política ou pressão para influenciar a eleição à…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204558:2026-12-16T12:40",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "12:40",
+   "parlamentar": {
+    "chave": "camara:204558",
+    "nome": "Marcelo Nilo",
+    "partido": "REPUBLICANOS",
+    "uf": "BA"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado realizou o que considera possivelmente seu último discurso na Câmara dos Deputados, traçando um panorama de sua trajetória, desde a origem humilde no sertão baiano até a formação em Engenharia Civil, a Presidência da Empresa Baiana de Águas e Saneamento (Embasa) e oito mandatos como…",
+   "temas": [],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:98148:2026-12-16T12:36",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "hora": "12:36",
+   "parlamentar": {
+    "chave": "camara:98148",
+    "nome": "Cobalchini",
+    "partido": "MDB",
+    "uf": "SC"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado tratou da falta de sinal de celular e de internet no campo e nas estradas de Santa Catarina, afirmando que a cobertura urbana chega a 90%, mas no meio rural é de 48%, o que dificulta o trabalho do agricultor, o acesso a serviços, a segurança, o estudo dos jovens e a sucessão familiar da…",
+   "temas": [
+    "cidades"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=17%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
   {
    "id": "camara:204528:2026-12-15T23:00",
    "casa": "Câmara",
@@ -547,6 +2055,24 @@
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
+   "id": "camara:204528:2026-12-15T21:20",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:20",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação do requerimento de adiamento da discussão do Projeto de Lei nº 1.893, de 2026, que dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
    "id": "camara:220641:2026-12-15T21:20",
    "casa": "Câmara",
    "data": "2026-12-15",
@@ -561,6 +2087,654 @@
    "resumo": "O Deputado orientou a bancada na votação do requerimento de adiamento de discussão Projeto de Lei nº 1.893, de 2026, que dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos.",
    "temas": [
     "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74400:2026-12-15T21:20",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:20",
+   "parlamentar": {
+    "chave": "camara:74400",
+    "nome": "Paulo Pimenta",
+    "partido": "PT",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de adiamento da discussão do Projeto de Lei nº 1.893, de 2026, que dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T21:16",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:16",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do requerimento de adiamento da discussão do Projeto de Lei nº 1.893, de 2026, que dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:133439:2026-12-15T21:08",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:08",
+   "parlamentar": {
+    "chave": "camara:133439",
+    "nome": "André Figueiredo",
+    "partido": "PDT",
+    "uf": "CE"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado proferiu parecer favorável ao Projeto de Lei nº 1.893, de 2026, que dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T21:04",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:04",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da Emenda de Comissão nº 20, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T21:04:2",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:04",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado encaminhou a votação da Emenda de Comissão nº 22, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T21:00",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:00",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O Deputado encaminhou a votação da Emenda de Comissão nº 18, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T21:00:2",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "21:00",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 10 do Projeto de Lei de Conversão nº 17, de 2026, apresentado à Medida Provisória nº 1.393, de 2026, que \"Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160548:2026-12-15T20:56",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:56",
+   "parlamentar": {
+    "chave": "camara:160548",
+    "nome": "Jonas Donizette",
+    "partido": "PSB",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado afirmou que a oradora que o antecedeu apresentou interpretação contrária ao conteúdo do Art. 10 do Projeto de Lei de Conversão nº 17, de 2026, apresentado à Medida Provisória nº 1.393, de 2026, em debate, o qual, segundo ele, visa proteger os aposentados ao impedir sua migração para…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T20:56",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:56",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação do Art. 10 do Projeto de Lei de Conversão nº 17, de 2026, apresentado à Medida Provisória nº 1.393, de 2026, que \"Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-15T20:56",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:56",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Art. 10 do Projeto de Lei de Conversão nº 17, de 2026, apresentado à Medida Provisória nº 1.393, de 2026, que \"Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T20:52",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:52",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A Deputada encaminhou a votação do Art. 10 do Projeto de Lei de Conversão nº 17, de 2026, apresentado à Medida Provisória nº 1.393, de 2026, que \"Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220686:2026-12-15T20:52",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:52",
+   "parlamentar": {
+    "chave": "camara:220686",
+    "nome": "Duarte Jr.",
+    "partido": "AVANTE",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado informou que o Projeto de Lei nº 2.374, de 2023, sobre escolas comunitárias, de sua autoria, já tem relatório, com leitura prevista, e acordo entre Governo e Oposição, e pediu sua votação em seguida, para fortalecer as escolas comunitárias por meio do Programa Dinheiro Direto na Escola.",
+   "temas": [
+    "educacao"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-15T20:48",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:48",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação da Emenda de Comissão nº 19, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220686:2026-12-15T20:48",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:48",
+   "parlamentar": {
+    "chave": "camara:220686",
+    "nome": "Duarte Jr.",
+    "partido": "AVANTE",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da Emenda de Comissão nº 19, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:98057:2026-12-15T20:48",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:48",
+   "parlamentar": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da Eenda de Comissão nº 19, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204374:2026-12-15T20:44",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:44",
+   "parlamentar": {
+    "chave": "camara:204374",
+    "nome": "Bia Kicis",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A deputada encaminhou a votação da Emenda de Comissão nº 19 apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0. Na oportunidade, defendeu…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T20:44",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:44",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da Eenda de Comissão nº 19, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220606:2026-12-15T20:44",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:44",
+   "parlamentar": {
+    "chave": "camara:220606",
+    "nome": "Reimont",
+    "partido": "PT",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação da Eenda de Comissão nº 19, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74856:2026-12-15T20:44",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:44",
+   "parlamentar": {
+    "chave": "camara:74856",
+    "nome": "Laura Carneiro",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação da Emenda de Comissão nº 19, de 2026, apresentada à Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:143084:2026-12-15T20:40",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:40",
+   "parlamentar": {
+    "chave": "camara:143084",
+    "nome": "Tiago Dimas",
+    "partido": "PODE",
+    "uf": "TO"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado homenageou o Padre Bruno Rodrigues, que dirigiu o Hospital Dom Orione, em Araguaína (TO), desde 2021 e partiria para Manaus (AM). Na oportunidade, ressaltou os avanços da instituição durante a gestão do religioso. Por fim, mencionou a destinação de recursos de emenda parlamentar para…",
+   "temas": [
+    "saude"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204460:2026-12-15T20:40",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:40",
+   "parlamentar": {
+    "chave": "camara:204460",
+    "nome": "Carlos Jordy",
+    "partido": "PL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, atribuiu o endividamento das famílias…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-15T20:36",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:36",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A deputada orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, defendeu a redução da taxa de juros e a…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T20:36",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:36",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A deputada orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, criticou o Desenrola por considerar que…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-15T20:36",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:36",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, criticou a terceira edição do…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T20:36",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:36",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, criticou a terceira edição do Desenrola…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160548:2026-12-15T20:32",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:32",
+   "parlamentar": {
+    "chave": "camara:160548",
+    "nome": "Jonas Donizette",
+    "partido": "PSB",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, rejeitou a alegação de inclusão de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160575:2026-12-15T20:32",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:32",
+   "parlamentar": {
+    "chave": "camara:160575",
+    "nome": "Erika Kokay",
+    "partido": "PT",
+    "uf": "DF"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A deputada orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, ressaltou a importância da renegociação…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220686:2026-12-15T20:32",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:32",
+   "parlamentar": {
+    "chave": "camara:220686",
+    "nome": "Duarte Jr.",
+    "partido": "AVANTE",
+    "uf": "MA"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, analisou a proposta de renegociação de…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T20:28",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:28",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A deputada encaminhou a votação do requerimento de retirada da Ordem do Dia da Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0. Na oportunidade…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T20:28",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:28",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação do Projeto de Lei de Conversão nº 17, de 2026, que institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0. Na oportunidade, criticou a política econômica do…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T20:24",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:24",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "A deputada encaminhou a votação do requerimento de votação pelo processo nominal do requerimento de retirada de pauta da Medida Provisória nº 1.393, de 2026, que altera a Lei nº 14.690, de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T20:20",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:20",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Questão de ordem",
+   "resumo": "A deputada levantou Questão de Ordem com fundamento no art. 95 do Regimento Interno da Câmara dos Deputados, combinado com o art. 4º, § 4º, da Resolução nº 1, de 2002, e com os arts. 59, parágrafo único, e 52, § 10, da Constituição Federal, para impugnar dispositivos do Projeto de Lei de Conversão…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178986:2026-12-15T20:16",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:16",
+   "parlamentar": {
+    "chave": "camara:178986",
+    "nome": "Nilto Tatto",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Emenda de Plenário nº 8 apresentada ao Projeto de Lei Complementar nº 321, de 2026, que altera legislação tributária. Na oportunidade, ressaltou o acordo firmado para fomentar o cooperativismo, promover a inclusão produtiva dos catadores e contribuir para…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:98057:2026-12-15T20:16",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:16",
+   "parlamentar": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado orientou a bancada na votação da Emenda de Plenário nº 8 apresentada ao Projeto de Lei Complementar nº 321, de 2026, que altera legislação tributária. Na oportunidade, criticou o Governo por restabelecer os patamares anteriores de incentivos à cultura, ao audiovisual e ao esporte, sem…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204494:2026-12-15T20:12",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:12",
+   "parlamentar": {
+    "chave": "camara:204494",
+    "nome": "Fred Costa",
+    "partido": "PRD",
+    "uf": "MG"
+   },
+   "tipo": "Encaminhamento de votação",
+   "resumo": "O deputado encaminhou a votação da Emenda de Plenário nº 8 apresentada ao Projeto de Lei Complementar nº 321, de 2026, que altera legislação tributária. Na oportunidade, elogiou o trabalho do Relator, Deputado Arnaldo Jardim, e defendeu o restabelecimento dos patamares anteriores de incentivos…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:156190:2026-12-15T20:08",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:08",
+   "parlamentar": {
+    "chave": "camara:156190",
+    "nome": "Marcel van Hattem",
+    "partido": "NOVO",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado informou sobre a suposta retirada de pauta do processo contra ele no Supremo Tribunal Federal (STF) pelo uso da tribuna. Criticou a decisão do Ministro Flávio Dino de negar o ingresso do Senado e da Ordem dos Advogados do Brasil (OAB) no processo como amicus curiae e solicitou a atuação…",
+   "temas": [
+    "seguranca"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -597,6 +2771,24 @@
    "resumo": "O Deputado afirmou que o Governo vota “não” às emendas de plenário apresentadas ao Projeto de Lei Complementar nº 321, de 2026, e destacou que a excepcionalidade ao esporte, à cultura e ao audiovisual é uma conquista da sociedade brasileira.",
    "temas": [
     "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:98057:2026-12-15T20:08",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "20:08",
+   "parlamentar": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O deputado mencionou sugestão do Deputado Fred Costa ao Projeto de Lei Complementar nº 321, de 2026, sobre tributação, que visava beneficiar pessoas com câncer, idosos e pessoas com deficiência, sem comprometer as garantias já asseguradas à cultura e ao esporte.",
+   "temas": [
+    "contas"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -907,6 +3099,600 @@
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
   {
+   "id": "camara:220574:2026-12-15T19:44",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:44",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado orientou a bancada na votação do Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74856:2026-12-15T19:44",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:44",
+   "parlamentar": {
+    "chave": "camara:74856",
+    "nome": "Laura Carneiro",
+    "partido": "PSD",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada orientou a bancada na votação do Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:141391:2026-12-15T19:36",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:36",
+   "parlamentar": {
+    "chave": "camara:141391",
+    "nome": "Arnaldo Jardim",
+    "partido": "CIDADANIA",
+    "uf": "SP"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado Arnaldo Jardim proferiu parecer sobre as emendas de Plenário ao Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178962:2026-12-15T19:32",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:32",
+   "parlamentar": {
+    "chave": "camara:178962",
+    "nome": "Carlos Gomes",
+    "partido": "REPUBLICANOS",
+    "uf": "RS"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado discutiu o Projeto de Lei Complementar nº 321, de 2026 (que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204536:2026-12-15T19:28",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:28",
+   "parlamentar": {
+    "chave": "camara:204536",
+    "nome": "Kim Kataguiri",
+    "partido": "MISSÃO",
+    "uf": "SP"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:98057:2026-12-15T19:28",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:28",
+   "parlamentar": {
+    "chave": "camara:98057",
+    "nome": "Lafayette de Andrada",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado discutiu o Projeto de Lei Complementar (PLP) nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T19:24",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:24",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei Complementar (PLP) nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73778:2026-12-15T19:24",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:24",
+   "parlamentar": {
+    "chave": "camara:73778",
+    "nome": "Luiz Carlos Hauly",
+    "partido": "PODE",
+    "uf": "PR"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74848:2026-12-15T19:20",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:20",
+   "parlamentar": {
+    "chave": "camara:74848",
+    "nome": "Jandira Feghali",
+    "partido": "PCdoB",
+    "uf": "RJ"
+   },
+   "tipo": "Discussão",
+   "resumo": "A Deputada discutiu o Projeto de Lei Complementar (PLP) nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:178884:2026-12-15T19:16",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:16",
+   "parlamentar": {
+    "chave": "camara:178884",
+    "nome": "Hildo Rocha",
+    "partido": "MDB",
+    "uf": "MA"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-15T19:12",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:12",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Discussão",
+   "resumo": "O Deputado discutiu o Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73778:2026-12-15T19:08",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "19:08",
+   "parlamentar": {
+    "chave": "camara:73778",
+    "nome": "Luiz Carlos Hauly",
+    "partido": "PODE",
+    "uf": "PR"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado afirmou que o Projeto de Lei Complementar nº 321, de 2026 (que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:141391:2026-12-15T18:52",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:52",
+   "parlamentar": {
+    "chave": "camara:141391",
+    "nome": "Arnaldo Jardim",
+    "partido": "CIDADANIA",
+    "uf": "SP"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado proferiu parecer ao Projeto de Lei Complementar nº 321, de 2026, que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220598:2026-12-15T18:48",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:48",
+   "parlamentar": {
+    "chave": "camara:220598",
+    "nome": "Tarcísio Motta",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado registrou que a bancada do PSOL tem discordâncias quanto à proporcionalidade das penas relacionadas ao Projeto de Lei nº 2.500, de 2025, que altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73579:2026-12-15T18:44",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:44",
+   "parlamentar": {
+    "chave": "camara:73579",
+    "nome": "Alberto Fraga",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "tipo": "Parecer",
+   "resumo": "O Deputado proferiu parecer à emenda de Plenário apresentada ao Projeto de Lei nº 2.500, de 2025, que altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para endurecer os requisitos de progressão de regime e…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:160758:2026-12-15T18:40",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:40",
+   "parlamentar": {
+    "chave": "camara:160758",
+    "nome": "Domingos Sávio",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado despediu-se da Câmara rumo ao Senado da República, onde comprometeu-se a trabalhar pelo resgate da plenitude do processo legislativo e a plena democracia. Manifestou preocupação com a aprovação de emenda constitucional em menos de uma semana, sem passagem pela CCJC e pela Comissão…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220698:2026-12-15T18:36",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:36",
+   "parlamentar": {
+    "chave": "camara:220698",
+    "nome": "Beto Preto",
+    "partido": "PSD",
+    "uf": "PR"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado manifestou indignação com as condições da BR-376 (Rodovia do Café), no Paraná, e de trecho da BR-277, onde percorreu 720 quilômetros, ida e volta entre Apucarana (PR) e Curitiba (PR), e pagou 125 reais e 80 centavos em pedágios, além de duas praças de free flow (17 centavos por…",
+   "temas": [
+    "cidades"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74171:2026-12-15T18:32",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:32",
+   "parlamentar": {
+    "chave": "camara:74171",
+    "nome": "Chico Alencar",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado criticou o atraso de mais de 7 horas da sessão plenária, sem o início da Ordem do Dia, afirmando estar ocorrendo uma dinâmica sem previsibilidade, sem reunião formal do Colégio de Líderes e com matérias de última hora. Questionou possíveis acordos de bastidores e criticou matérias de…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T18:28",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:28",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "A Deputada criticou a demora para abertura da Ordem do Dia, informando que o Plenário aguardava há mais de 7 horas sem aviso de horário, e afirmando tratar-se de desrespeito ao trabalho dos Parlamentares, ao contribuinte e ao rito legislativo. Ainda, cobrou do Presidente Hugo Motta o…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T18:28",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:28",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado Cabo Gilberto Silva manifestou solidariedade à Deputada Clarissa Tércio, afirmando que ela vem sendo atacada por apoiadores do governo Lula após discurso na tribuna. Lembrou a inviolabilidade civil e penal prevista no art. 53 da Constituição, dispositivo que afirmou vir sendo rasgado pela…",
+   "temas": [
+    "estado"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:221338:2026-12-15T18:24",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:24",
+   "parlamentar": {
+    "chave": "camara:221338",
+    "nome": "Professora Luciene Cavalcante",
+    "partido": "PSOL",
+    "uf": "SP"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "A Deputada criticou o Governador de São Paulo, Tarcísio de Freitas, atribuindo-lhe a prática de \"machismo institucional\", por ter ordenado à Secretaria de Educação a retirada de aulas de professoras em licença-gestante. Apontou, ainda, que diretores de escola foram orientados a não oferecer as aulas…",
+   "temas": [
+    "educacao"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204520:2026-12-15T18:20",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:20",
+   "parlamentar": {
+    "chave": "camara:204520",
+    "nome": "Junio Amaral",
+    "partido": "PL",
+    "uf": "MG"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado criticou o repúdio do Ministério do Esporte à fala da Deputada Clarissa Tércio sobre futebol feminino, declarou solidariedade à Parlamentar e disse haver tentativa de criminalizar sua manifestação por meio do Projeto de Lei nº 896, de 2023, que dispõe sobre crimes praticados em razão de…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T18:20",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:20",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado afirmou que é necessário restabelecer a verdade diante de fake news do Governo e aliados, e negou que a Oposição seja responsável pelo “jabuti da escala 6 por 1” no desajuste fiscal, declarando, ainda, que o relator do projeto do ajuste fiscal no Senado Federal era um “superministro do…",
+   "temas": [
+    "contas"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204528:2026-12-15T18:16",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:16",
+   "parlamentar": {
+    "chave": "camara:204528",
+    "nome": "Adriana Ventura",
+    "partido": "NOVO",
+    "uf": "SP"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "A Deputada apelou ao Presidente da Câmara dos Deputados, Deputado Hugo Motta, e ao Relator do Projeto de Lei nº 2.338, de 2023, que dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial, para que o projeto não seja votado sem amplo debate, pois o texto…",
+   "temas": [
+    "economia"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220590:2026-12-15T18:16",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:16",
+   "parlamentar": {
+    "chave": "camara:220590",
+    "nome": "Coronel Ulysses",
+    "partido": "UNIÃO",
+    "uf": "AC"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado manifestou repúdio à ação ajuizada pelo Advogado-Geral da União, Jorge Messias, para impedir que a Segunda Turma do Supremo Tribunal Federal (STF) julgue a permanência no cargo do Diretor-Geral da Polícia Federal e do Diretor-Geral da Agência Brasileira de Inteligência (Abin). Classificou…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:73579:2026-12-15T18:12",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:12",
+   "parlamentar": {
+    "chave": "camara:73579",
+    "nome": "Alberto Fraga",
+    "partido": "PL",
+    "uf": "DF"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado afirmou que a Polícia Federal realizou busca e apreensão na residência do ex-Governador do Distrito Federal Ibaneis Rocha, apreendendo dois carros e celular, no âmbito do escândalo do Banco Master, que, segundo o Parlamentar, quebrou o Banco de Brasília (BRB) e o Distrito Federal. Alegou…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220529:2026-12-15T18:08",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:08",
+   "parlamentar": {
+    "chave": "camara:220529",
+    "nome": "Gilson Daniel",
+    "partido": "PODE",
+    "uf": "ES"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado referiu-se à destinação de aproximadamente trinta milhões de reais em emendas parlamentares para a compra de mais de cinco mil bicicletas elétricas para agentes comunitários de saúde e agentes de combate às endemias do Espírito Santo, contemplando Municípios capixabas e o Governo do…",
+   "temas": [
+    "saude"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:141398:2026-12-15T18:04",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:04",
+   "parlamentar": {
+    "chave": "camara:141398",
+    "nome": "Carlos Zarattini",
+    "partido": "PT",
+    "uf": "SP"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado saudou a decisão do Supremo Tribunal Federal (STF) que formou maioria de seis votos favoráveis ao fim da escala 6 por 1 e à redução da jornada de trabalho para quarenta horas semanais em até um ano, classificando-a como vitória dos trabalhadores e das trabalhadoras, que frequentemente…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:204388:2026-12-15T18:00",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "18:00",
+   "parlamentar": {
+    "chave": "camara:204388",
+    "nome": "Bibo Nunes",
+    "partido": "PL",
+    "uf": "RS"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado avaliou 2026 como o ano do fiasco e fracasso do Supremo Tribunal Federal (STF), atribuindo ao Ministro Alexandre de Moraes responsabilidade por aquilo que classifica como vergonha para o Poder Judiciário. Manifestou expectativa de punição de Alexandre de Moraes e outros, associando essa…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220574:2026-12-15T17:56",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "17:56",
+   "parlamentar": {
+    "chave": "camara:220574",
+    "nome": "Cabo Gilberto Silva",
+    "partido": "PL",
+    "uf": "PB"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado afirmou que o Brasil foi exposto internacionalmente após, segundo alegou, ter sido excluído no comunicado oficial do Grupo dos Vinte (G20), e o Presidente Lula aparentar estar deslocado na hora da foto oficial. Afirmou, ainda, que o Governo envergonha a Nação brasileira nas relações…",
+   "temas": [
+    "mundo"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220630:2026-12-15T17:56",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "17:56",
+   "parlamentar": {
+    "chave": "camara:220630",
+    "nome": "Pedro Aihara",
+    "partido": "PP",
+    "uf": "MG"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado informou que está prevista para a semana a apreciação do Veto nº 01, de 2026, aposto ao Projeto de Lei nº 1.469, de 2020, que trata da idade-limite para o ingresso nas carreiras das Polícias Militares e Corpo de Bombeiros Militares. Destacou a sua participação, ao lado dos Deputados…",
+   "temas": [
+    "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:220556:2026-12-15T17:52",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "17:52",
+   "parlamentar": {
+    "chave": "camara:220556",
+    "nome": "Ana Paula Lima",
+    "partido": "PT",
+    "uf": "SC"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "A Deputada manifestou indignação com a fala de uma parlamentar que, segundo afirmou, desmereceu o futebol feminino e defendeu que o esporte deve ser praticado somente por homens. Avaliou como lamentável que falas dessa natureza empobreçam a luta das mulheres e recorda que, durante quarenta anos…",
+   "temas": [
+    "homenagens"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:74171:2026-12-15T17:52",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "17:52",
+   "parlamentar": {
+    "chave": "camara:74171",
+    "nome": "Chico Alencar",
+    "partido": "PSOL",
+    "uf": "RJ"
+   },
+   "tipo": "Pela ordem",
+   "resumo": "O Deputado criticou a decisão do Presidente em exercício Geraldo Alckmin de não enviar ao Congresso Nacional o projeto para acabar com os supersalários no serviço público, contrariando compromisso anterior assumido pelo Presidente Lula. Apontou que, embora o teto constitucional seja de R$ 46.366,19…",
+   "temas": [
+    "trabalho"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
    "id": "camara:204388:2026-12-15T17:48",
    "casa": "Câmara",
    "data": "2026-12-15",
@@ -921,6 +3707,24 @@
    "resumo": "O Deputado manifestou apoio à redução da maioridade penal para dezesseis anos e anunciou a apresentação de emenda para penalizar menores a partir dos quatorze anos nos casos de crimes hediondos, argumentando que os jovens de hoje têm pleno conhecimento para distinguir o certo do errado…",
    "temas": [
     "seguranca"
+   ],
+   "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
+  },
+  {
+   "id": "camara:209189:2026-12-15T17:48",
+   "casa": "Câmara",
+   "data": "2026-12-15",
+   "hora": "17:48",
+   "parlamentar": {
+    "chave": "camara:209189",
+    "nome": "Joseildo Ramos",
+    "partido": "PT",
+    "uf": "BA"
+   },
+   "tipo": "Breves comunicações",
+   "resumo": "O Deputado manifestou apoio à eleição de Lula para o seu quarto mandato, afirmando que o Presidente tem dado provas de que voltará com políticas públicas para priorizar quem mais precisa. Considerou, ainda, a atuação de Lula no Grupo dos Vinte (G20) como a de um estadista. Por fim, declarou que a…",
+   "temas": [
+    "estado"
    ],
    "url": "https://imagem.camara.gov.br/dc_20b.asp?largura=&altura=&tipoForm=diarios&selCodColecaoCsv=D&Datain=16%2F12%2F2026&txPagina=&txSuplemento=&enviar=Pesquisar"
   },
@@ -23267,7 +26071,7 @@
   }
  ],
  "leitura": {
-  "camara": "2026-12-21T19:48:36.169Z",
+  "camara": "2026-12-22T17:32:19.490Z",
   "senado": "2026-12-21T19:48:36.169Z"
  }
 }
