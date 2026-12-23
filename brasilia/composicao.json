@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-22T23:28:55.426Z",
+ "geradoEm": "2026-12-23T23:24:32.285Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -34,7 +34,7 @@
    },
    {
     "sigla": "PODE",
-    "n": 30
+    "n": 31
    },
    {
     "sigla": "PSB",
@@ -65,12 +65,12 @@
     "n": 5
    },
    {
-    "sigla": "AVANTE",
+    "sigla": "SOLIDARIEDADE",
     "n": 4
    },
    {
-    "sigla": "SOLIDARIEDADE",
-    "n": 4
+    "sigla": "AVANTE",
+    "n": 3
    },
    {
     "sigla": "REDE",
@@ -91,7 +91,7 @@
   ],
   "fonte": "Câmara dos Deputados — Dados Abertos",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados",
-  "lidoEm": "2026-12-22T23:28:57.022Z",
+  "lidoEm": "2026-12-23T23:24:33.966Z",
   "membros": [
    {
     "id": "camara:204379",
@@ -2406,7 +2406,7 @@
    {
     "id": "camara:204553",
     "nome": "Pastor Sargento Isidório",
-    "partido": "AVANTE",
+    "partido": "PODE",
     "uf": "BA"
    },
    {
