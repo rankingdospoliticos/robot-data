@@ -1,18 +1,18 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-22T23:28:57.693Z",
+ "geradoEm": "2026-12-23T08:59:06.089Z",
  "periodo": {
-  "inicio": "2026-11-22",
-  "fim": "2026-12-22"
+  "inicio": "2026-11-23",
+  "fim": "2026-12-23"
  },
  "leitura": {
   "camara": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-22T23:28:57.693Z"
+   "lidoEm": "2026-12-23T08:59:06.089Z"
   },
   "senado": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-22T23:28:57.693Z"
+   "lidoEm": "2026-12-23T08:59:06.089Z"
   }
  },
  "eventos": [
@@ -32,6 +32,23 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668437",
    "tema": "agro",
    "visto": "2026-12-22T23:28:57.693Z"
+  },
+  {
+   "id": "camara:2498081:t37",
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 1719,
+   "ano": 2025,
+   "identificacao": "PL 1719/2025",
+   "idCamara": 2498081,
+   "codigoSenado": null,
+   "data": "2026-12-22",
+   "hora": "19:04",
+   "tipo": "parecer",
+   "descricao": "Parecer da Relatora, Dep. Laura Carneiro (PSD-RJ), pela aprovação com substitutivo.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498081",
+   "tema": "direitos",
+   "visto": "2026-12-23T08:59:06.089Z"
   },
   {
    "id": "camara:2668436:t1",
@@ -831,6 +848,23 @@
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177247",
    "tema": "ambiente",
    "visto": "2026-12-22T23:28:57.693Z"
+  },
+  {
+   "id": "senado:177254:nova",
+   "casa": "Senado",
+   "sigla": "PEC",
+   "numero": 29,
+   "ano": 2026,
+   "identificacao": "PEC 29/2026",
+   "idCamara": null,
+   "codigoSenado": 177254,
+   "data": "2026-12-22",
+   "hora": null,
+   "tipo": "apresentada",
+   "descricao": "Apresentada: Inclui a proteção e a inclusão dos idosos entre os direitos sociais previstos no art. 6º da Constituição Federal.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177254",
+   "tema": "direitos",
+   "visto": "2026-12-23T08:59:06.089Z"
   },
   {
    "id": "camara:2668182:t1",
