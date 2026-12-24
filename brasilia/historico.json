@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-23T23:24:32.283Z",
+ "geradoEm": "2026-12-24T03:36:24.418Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-24",
-  "fim": "2026-12-23"
+  "inicio": "2026-09-25",
+  "fim": "2026-12-24"
  },
  "pautas": [
   {
@@ -2084,163 +2084,6 @@
    "hash": "3d951c0b175002b1bab3475d99c11485"
   },
   {
-   "id": "camara:2647154",
-   "casa": "Câmara",
-   "data": "2026-12-16",
-   "sigla": "MPV",
-   "numero": 1393,
-   "ano": 2026,
-   "identificacao": "MPV 1393/2026",
-   "tipo": "Medida Provisória",
-   "apelido": null,
-   "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647154",
-   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182103",
-   "resultado": "aprovado",
-   "resultadoTexto": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
-   "destino": null,
-   "placar": {
-    "sim": 365,
-    "nao": 105,
-    "abstencao": 1
-   },
-   "etapas": [
-    {
-     "data": "2026-12-15",
-     "descricao": "Rejeitado o Requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Rejeitado o Requerimento.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
-     "placar": {
-      "sim": 365,
-      "nao": 105,
-      "abstencao": 1
-     }
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Rejeitada a Emenda n. 19.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Mantido o texto.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Rejeitada a Emenda n. 18.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Rejeitada a Emenda n. 20.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Rejeitada a Emenda n. 22.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-15",
-     "descricao": "Aprovada a Redação Final.",
-     "placar": null
-    },
-    {
-     "data": "2026-12-16",
-     "descricao": "Rejeitada a Emenda do Senado Federal ao Projeto de Lei de Conversão nº 17, de 2026.",
-     "placar": null
-    }
-   ],
-   "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
-   "texto": {
-    "titulo": "Pessoas com dívidas em atraso poderão renegociar pelo novo Desenrola Brasil",
-    "abertura": "Pessoas físicas com dívidas em atraso poderão renegociar suas contas pela nova modalidade Desenrola Brasil 3.0. A Câmara aprovou a medida por 365 votos a 105, e ela segue para sanção.",
-    "detalhes": "A medida altera a Lei 14.690, de 2023, e cria a modalidade emergencial de renegociação de dívidas. Também muda o prazo do Desenrola Adimplentes, programa para quem paga as contas em dia. A votação foi nominal, com 365 votos sim, 105 não e 1 abstenção, e a Câmara rejeitou as emendas 18, 19, 20 e 22. Em 16 de dezembro, a Câmara rejeitou uma emenda do Senado, e a medida segue para sanção do presidente."
-   },
-   "glossario": [
-    {
-     "termo": "Sanção",
-     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Desenrola Adimplentes",
-     "explicacao": "Programa com novas regras de reequilíbrio financeiro para quem paga as contas em dia.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Emenda",
-     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Medida provisória",
-     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei de conversão",
-     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Comissão mista",
-     "explicacao": "Comissão formada por deputados e senadores. Entre outras tarefas, analisa as medidas provisórias antes do Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Pressupostos constitucionais",
-     "explicacao": "Os dois requisitos que a Constituição exige de uma medida provisória: relevância e urgência. Sem eles, a medida nem é analisada.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "9060eaff737df313341cb3237e632a13"
-  },
-  {
    "id": "camara:749470",
    "casa": "Câmara",
    "data": "2026-12-16",
@@ -2522,16 +2365,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2720,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo…",
    "texto": {
     "titulo": "Negar conta ou crédito a investigados e réus pode virar crime",
@@ -2575,7 +2408,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ccbbc43f970eeed414e7019af602042e"
+   "hash": "ccbbc43f970eeed414e7019af602042e",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2720,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176914",
@@ -10118,11 +9961,6 @@
    "placar": null,
    "etapas": [
     {
-     "data": "2026-12-15",
-     "descricao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
-     "placar": null
-    },
-    {
      "data": "2026-12-16",
      "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 1.893, de 2026, adotada pelo relator da Comissão de Administração e Serviço Público, ressalvado o destaque.",
      "placar": null
@@ -10140,34 +9978,24 @@
    ],
    "tituloEmenta": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e…",
    "texto": {
-    "titulo": "Servidores públicos terão regras novas para negociar condições de trabalho com governos",
-    "abertura": "Servidores e empregados públicos terão regras para negociação coletiva de trabalho e representação sindical. A Câmara dos Deputados aprovou uma nova versão, e o texto aguarda a preparação final na Mesa.",
-    "detalhes": "A lei alterada é a Lei nº 8.112, de 1990, que trata do regime dos servidores públicos civis da União. Antes, os deputados aprovaram um requerimento por 252 votos a 167, com 2 abstenções. Depois, aprovaram por votação simbólica uma subemenda substitutiva, sem registro de voto de cada deputado, e mantiveram o texto. A redação final foi assinada pelo relator, deputado André Figueiredo (PDT-CE), e o caso aguarda a preparação final na Mesa."
+    "titulo": "Servidores passam a ter regras para negociar com órgãos públicos e sindicatos",
+    "abertura": "Servidores e empregados públicos passam a ter novas regras para negociar condições de trabalho e para a representação sindical. A Câmara dos Deputados aprovou a mudança por votação simbólica, sem registro do voto de cada parlamentar.",
+    "detalhes": "O texto altera a Lei nº 8.112, de 1990, que trata do regime dos servidores civis da União. Ele também trata do direito à livre associação sindical, da licença remunerada e do mandato sindical. Foram três votações simbólicas: a subemenda substitutiva, a manutenção do texto e a redação final, assinada pelo relator. Um destaque ficou de fora dessa aprovação. A situação atual é de aguardar o envio do texto final."
    },
    "glossario": [
-    {
-     "termo": "negociação coletiva de trabalho",
-     "explicacao": "É a discussão entre o governo e os representantes dos servidores sobre as condições de trabalho.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "representação sindical",
-     "explicacao": "É o direito de os servidores serem representados por um sindicato, que fala em nome deles.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Requerimento",
-     "explicacao": "Pedido formal de parlamentares, líderes ou comissões, por exemplo para acelerar, adiar ou juntar projetos. Sozinho, não muda nenhuma lei.",
-     "fonte": "curado"
-    },
     {
      "termo": "Votação simbólica",
      "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
      "fonte": "curado"
     },
     {
+     "termo": "mandato sindical",
+     "explicacao": "Período em que um servidor atua como dirigente de seu sindicato.",
+     "fonte": "ia"
+    },
+    {
      "termo": "subemenda substitutiva",
-     "explicacao": "É uma versão nova de um texto que troca o conteúdo original por outro.",
+     "explicacao": "Versão nova de um trecho que troca o texto original por outro.",
      "fonte": "ia"
     },
     {
@@ -10181,6 +10009,11 @@
      "fonte": "curado"
     },
     {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Emenda",
      "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
      "fonte": "curado"
@@ -10189,14 +10022,9 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
     }
    ],
-   "hash": "088dd8024162e4d6b3cd3a76f3c729c2"
+   "hash": "94355bbf04a351f33204c81273ef83d2"
   },
   {
    "id": "camara:2624348",
@@ -12747,16 +12575,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4932,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de…",
    "texto": {
     "titulo": "Empresas de criptomoedas devem separar dinheiro dos clientes em contas individuais",
@@ -12810,7 +12628,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a9a7508c06b8074e018713045888aa3d"
+   "hash": "a9a7508c06b8074e018713045888aa3d",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4932,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:166290",
@@ -12846,16 +12674,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 2926,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro",
    "texto": {
     "titulo": "Empresas que operam pagamentos e mercado financeiro passam a ter regras novas",
@@ -12904,7 +12722,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "c2781a4d32787fe1110450e15af1d01c"
+   "hash": "c2781a4d32787fe1110450e15af1d01c",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 2926,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:169660",
@@ -12935,16 +12763,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 9348,
-      "ano": 2017
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 10.741…",
    "texto": {
     "titulo": "Operadoras de celular terão de enviar alerta de desaparecimento de crianças e idosos",
@@ -12983,7 +12801,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "fd88cfd4d4f96b0a6c01359e226d0051"
+   "hash": "fd88cfd4d4f96b0a6c01359e226d0051",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 9348,
+      "ano": 2017
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:173350",
@@ -13019,16 +12847,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3630,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais)…",
    "texto": {
     "titulo": "Lojas poderão divulgar imagens e áudios de flagrante de crime",
@@ -13077,7 +12895,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "9123d67cbf05cd6711af17e970121f61"
+   "hash": "9123d67cbf05cd6711af17e970121f61",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3630,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175223",
@@ -13113,16 +12941,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 1361,
-      "ano": 2025
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria…",
    "texto": {
     "titulo": "Empresas poderão deduzir mais do Imposto de Renda",
@@ -13176,7 +12994,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ab3a889912f08766b1871c4464144038"
+   "hash": "ab3a889912f08766b1871c4464144038",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 1361,
+      "ano": 2025
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:175231",
@@ -13207,16 +13035,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 4133,
-      "ano": 2023
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira",
    "texto": {
     "titulo": "Compras do governo poderão exigir produtos fabricados no Brasil",
@@ -13265,7 +13083,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "6bba8ab2e48c2923ad9b348f551b107f"
+   "hash": "6bba8ab2e48c2923ad9b348f551b107f",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 4133,
+      "ano": 2023
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176660",
@@ -13306,16 +13134,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 6047,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": true
-   },
    "tituloEmenta": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município…",
    "texto": {
     "titulo": "Reservatório em Crateús (CE) ganha o nome de Lago Senador Eunício Oliveira",
@@ -13359,7 +13177,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "3c374b9be69ba1e3eb499fe016efb5fc"
+   "hash": "3c374b9be69ba1e3eb499fe016efb5fc",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 6047,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": true
+   }
   },
   {
    "id": "senado:176737",
@@ -13390,16 +13218,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 3402,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento…",
    "texto": {
     "titulo": "BNDES muda regras para financiar inovação e digitalização com verba do FAT",
@@ -13423,7 +13241,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "8d225b06b5654b31e0275914a2679bb8"
+   "hash": "8d225b06b5654b31e0275914a2679bb8",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 3402,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176988",
@@ -13454,16 +13282,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [
-     {
-      "sigla": "PL",
-      "numero": 5742,
-      "ano": 2026
-     }
-    ],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de…",
    "texto": {
     "titulo": "Copa Feminina de 2027 terá isenção de tributos para importações e serviços",
@@ -13502,7 +13320,17 @@
      "fonte": "curado"
     }
    ],
-   "hash": "7b50284174c3f9add40c32955d3ca61f"
+   "hash": "7b50284174c3f9add40c32955d3ca61f",
+   "ligacao": {
+    "naCamara": [
+     {
+      "sigla": "PL",
+      "numero": 5742,
+      "ano": 2026
+     }
+    ],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2153731",
@@ -20062,6 +19890,75 @@
    "hash": "d619e6392aa5e6fbaf5e26fd17084166"
   },
   {
+   "id": "camara:2647154",
+   "casa": "Câmara",
+   "data": "2026-12-16",
+   "sigla": "MPV",
+   "numero": 1393,
+   "ano": 2026,
+   "identificacao": "MPV 1393/2026",
+   "tipo": "Medida Provisória",
+   "apelido": null,
+   "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647154",
+   "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182103",
+   "resultado": "outro",
+   "resultadoTexto": "Rejeitada a Emenda do Senado Federal ao Projeto de Lei de Conversão nº 17, de 2026.",
+   "destino": null,
+   "placar": null,
+   "etapas": [
+    {
+     "data": "2026-12-16",
+     "descricao": "Rejeitada a Emenda do Senado Federal ao Projeto de Lei de Conversão nº 17, de 2026.",
+     "placar": null
+    }
+   ],
+   "tituloEmenta": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação…",
+   "texto": {
+    "titulo": "Pessoas com dívidas em atraso poderão renegociar contas pelo Desenrola Brasil 3.0",
+    "abertura": "Pessoas físicas inadimplentes poderão renegociar dívidas pelo Desenrola Brasil 3.0, com novas regras de crédito responsável. A Câmara rejeitou a emenda do Senado e a medida segue para sanção do presidente.",
+    "detalhes": "A medida cria a modalidade emergencial de renegociação de dívidas e prevê medidas de crédito responsável. Ela também altera a Lei nº 14.690 e a Medida Provisória nº 1.373, que criou o Desenrola Adimplentes, para dar novo prazo ao programa. Os deputados rejeitaram a emenda do Senado em votação simbólica, sem registro do voto de cada parlamentar. Agora a decisão vai à sanção do presidente."
+   },
+   "glossario": [
+    {
+     "termo": "inadimplentes",
+     "explicacao": "Pessoas que estão com contas em atraso.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Emenda",
+     "explicacao": "Proposta de mudança em um trecho do texto que está sendo analisado.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Sanção",
+     "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Medida provisória",
+     "explicacao": "Norma com força de lei editada pelo presidente da República. Vale desde a publicação, mas perde a validade se o Congresso não a aprovar em até 120 dias.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Votação simbólica",
+     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei de conversão",
+     "explicacao": "O texto de uma medida provisória com as mudanças feitas pelo Congresso. Se aprovado, segue para sanção no lugar da medida original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
+    }
+   ],
+   "hash": "45b418a52ee97b7c418a1e2484a06549"
+  },
+  {
    "id": "senado:175267",
    "casa": "Senado",
    "data": "2026-12-16",
@@ -20232,10 +20129,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal…",
    "texto": {
     "titulo": "União pode pegar US$ 278 milhões do BID para modernizar a Fazenda",
@@ -20289,7 +20182,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "951dc1979d60c0bdefd078b506c99944"
+   "hash": "951dc1979d60c0bdefd078b506c99944",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "camara:2589379",
@@ -21865,10 +21762,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Dispõe sobre a realização periódica das pesquisas de amplo interesse público do Senado Federal",
    "texto": {
     "titulo": "Senado deverá fazer pesquisas periódicas sobre violência contra a mulher e fome",
@@ -21912,7 +21805,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "0561ede325bddd33bdbfaef04b0cb50e"
+   "hash": "0561ede325bddd33bdbfaef04b0cb50e",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176205",
@@ -21948,10 +21845,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Cria, no âmbito do Senado Federal, o Observatório do Desenvolvimento Nacional, destinado ao acompanhamento de objetivos estratégicos, indicadores-chave…",
    "texto": {
     "titulo": "Senado cria observatório para acompanhar metas do desenvolvimento nacional",
@@ -21995,7 +21888,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "d455c4aec14f0c8d1211d7446f62cf88"
+   "hash": "d455c4aec14f0c8d1211d7446f62cf88",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:177038",
@@ -22031,10 +21928,6 @@
      "placar": null
     }
    ],
-   "ligacao": {
-    "naCamara": [],
-    "senadoIniciou": false
-   },
    "tituloEmenta": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da…",
    "texto": {
     "titulo": "Senado ratifica atos sobre cargos, salários e a Advocacia do Senado",
@@ -22078,7 +21971,11 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ff81da228d1df612922220c284841c8e"
+   "hash": "ff81da228d1df612922220c284841c8e",
+   "ligacao": {
+    "naCamara": [],
+    "senadoIniciou": false
+   }
   },
   {
    "id": "senado:176798",
@@ -25465,95 +25362,11 @@
    ],
    "hash": "db35efe570996b981315afcc6a785c58",
    "tema": "seguranca"
-  },
-  {
-   "id": "stf:166488",
-   "data": "2026-09-24",
-   "situacao": "decidido",
-   "processo": "ADI 7903",
-   "tituloOficial": "STF garante contagem de serviço leve para promoção de policiais militares no Ceará",
-   "url": "https://noticias.stf.jus.br/postsnoticias/stf-garante-contagem-de-servico-leve-para-promocao-de-policiais-militares-no-ceara/",
-   "texto": {
-    "titulo": "Policiais militares do Ceará com serviço leve passam a ter tempo contado para promoção",
-    "abertura": "Policiais militares do Ceará que ficaram em serviços leves terão esse tempo contado para promoção, mesmo se a doença não for ligada ao trabalho. O STF decidiu por unanimidade que a regra estadual era inconstitucional.",
-    "detalhes": "A decisão declara inconstitucional trecho da Lei estadual 15.797/2015, que não contava o tempo em serviços leves como serviço arregimentado. Para o relator, ministro Cristiano Zanin, a regra tratava de forma diferente militares que exercem as mesmas funções, sem justificativa para a progressão. A decisão vale a partir da publicação da ata de julgamento e preserva as promoções já feitas e os Quadros de Acesso homologados até essa data."
-   },
-   "glossario": [
-    {
-     "termo": "Inconstitucional",
-     "explicacao": "Contrário à Constituição. Uma norma declarada inconstitucional pelo STF deixa de valer.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "serviço arregimentado",
-     "explicacao": "Atuação direta em funções operacionais ou de tropa, exigida para entrar no Quadro de Acesso Geral e para ser promovido.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "f288a495d36fd61ecaa59106ad1e4159",
-   "tema": "trabalho"
-  },
-  {
-   "id": "stf:166496",
-   "data": "2026-09-24",
-   "situacao": "decidido",
-   "processo": "ADIs 7822",
-   "tituloOficial": "Estados não podem encerrar unilateralmente benefício de ICMS firmado em convênio do Confaz, decide STF",
-   "url": "https://noticias.stf.jus.br/postsnoticias/estados-nao-podem-encerrar-unilateralmente-beneficio-de-icms-firmado-em-convenio-do-confaz-decide-stf/",
-   "texto": {
-    "titulo": "Estados não podem cancelar sozinhos isenção de imposto acordada entre eles",
-    "abertura": "Quem envia mercadorias para Áreas de Livre Comércio da Região Norte segue com isenção de imposto. O STF invalidou a regra de São Paulo que encerrava esse benefício sem acordo entre os estados.",
-    "detalhes": "A regra paulista acabava, em 31 de dezembro de 2024, com uma isenção criada por convênio que não tinha prazo final. Pela Lei Complementar 24/1975, cortar esse benefício exige aprovação de pelo menos quatro quintos dos representantes no Conselho Nacional de Política Fazendária (Confaz). O caso começou no Plenário Virtual e foi ao Plenário presencial após pedido de destaque do ministro Luiz Fux, e venceu o voto da relatora, ministra Cármen Lúcia. Ficaram vencidos Fux, André Mendonça e Nunes Marques."
-   },
-   "glossario": [
-    {
-     "termo": "Áreas de Livre Comércio",
-     "explicacao": "Locais com regras comerciais especiais, onde produtos podem ser vendidos ou transformados.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Lei complementar",
-     "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Conselho Nacional de Política Fazendária",
-     "explicacao": "Grupo que reúne os secretários de Fazenda dos estados para decidir sobre impostos em conjunto.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Plenário virtual",
-     "explicacao": "Sessão em que os ministros do STF votam por um sistema eletrônico, ao longo de alguns dias, sem reunião presencial.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "c5429e1f6517ff4bf14bd23072093b39",
-   "tema": "contas"
   }
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-23"
+  "fim": "2026-12-24"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
