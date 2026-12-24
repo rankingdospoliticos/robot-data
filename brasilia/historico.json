@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-24T17:25:34.887Z",
+ "geradoEm": "2026-12-24T22:10:16.604Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -3207,11 +3207,16 @@
    },
    "tituloEmenta": "Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos…",
    "texto": {
-    "titulo": "Trechos vetados da Lei Geral do Esporte passam a valer",
-    "abertura": "Trechos vetados da Lei Geral do Esporte passam a valer, porque o Congresso rejeitou o veto a eles. Deputados e senadores decidiram em conjunto, e os trechos seguem para promulgação.",
-    "detalhes": "A decisão trata de veto parcial à Lei Geral do Esporte, que institui regras para o esporte no país. Na votação, o Congresso manteve o veto à maior parte dos trechos listados e rejeitou o veto a alguns deles. Os trechos rejeitados vão à promulgação, que é o ato final que faz a lei valer. Não há placar registrado nesta votação."
+    "titulo": "Trechos vetados da Lei Geral do Esporte voltam a valer",
+    "abertura": "Trechos da Lei Geral do Esporte que tinham sido vetados voltam a valer. Em sessão conjunta, o Congresso rejeitou parte dos vetos e manteve os demais, e os trechos rejeitados seguem para promulgação.",
+    "detalhes": "A decisão trata do veto parcial à Lei Geral do Esporte, lei que institui regras para o esporte no país. O Congresso manteve o veto aos demais dispositivos vetados e rejeitou o veto a alguns deles. Não há placar registrado para essa votação. Os dispositivos rejeitados vão à promulgação."
    },
    "glossario": [
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião da Câmara e do Senado juntos, para decidir sobre vetos e outros assuntos.",
+     "fonte": "ia"
+    },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
@@ -3224,11 +3229,11 @@
     },
     {
      "termo": "veto parcial",
-     "explicacao": "Quando o presidente aceita parte de uma lei e recusa outra parte.",
+     "explicacao": "Quando o presidente aceita a lei, mas barra só alguns trechos dela.",
      "fonte": "ia"
     }
    ],
-   "hash": "bc58d52328fc37221197ec6ed559f529"
+   "hash": "b9ffe9b63c2a1cee8619c2b48a0b26a2"
   },
   {
    "id": "senado:165315",
@@ -5000,25 +5005,15 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte…",
    "texto": {
-    "titulo": "Congresso mantém vetos a trechos do marco legal do transporte público urbano",
-    "abertura": "Trechos do marco legal do transporte público urbano seguem vetados. Sessão conjunta do Congresso manteve parte dos vetos, e os dispositivos rejeitados vão à promulgação.",
-    "detalhes": "O veto parcial foi analisado em sessão conjunta do Congresso Nacional, em 17 de dezembro de 2026. Os dispositivos 12 e 13 foram retirados, e parte dos trechos vetados foi mantida. A lei vetada é o Projeto de Lei nº 3.278, de 2021, que cria o marco legal do transporte público coletivo urbano e altera o Estatuto da Cidade e a Lei de Mobilidade Urbana. Não há registro de placar nesta votação."
+    "titulo": "Congresso mantém vetos a trechos do novo marco do transporte público urbano",
+    "abertura": "Congresso manteve vetos a trechos das regras para o transporte público coletivo urbano. Os trechos em que o veto foi rejeitado seguem para promulgação.",
+    "detalhes": "A nova regra altera o Estatuto da Cidade e a Lei de Mobilidade Urbana, entre outras leis. A decisão foi tomada em sessão conjunta da Câmara e do Senado. Os dispositivos 12 e 13 foram retirados da análise. Não há placar registrado para essa votação."
    },
    "glossario": [
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião em que deputados e senadores votam juntos.",
-     "fonte": "ia"
-    },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
      "fonte": "curado"
-    },
-    {
-     "termo": "dispositivos",
-     "explicacao": "Trechos ou artigos específicos de uma lei.",
-     "fonte": "ia"
     },
     {
      "termo": "Promulgação",
@@ -5026,17 +5021,17 @@
      "fonte": "curado"
     },
     {
-     "termo": "veto parcial",
-     "explicacao": "Quando o presidente rejeita só alguns trechos de uma lei e aprova o resto.",
+     "termo": "Estatuto da Cidade",
+     "explicacao": "Lei federal que trata de regras para as cidades e o uso do solo urbano.",
      "fonte": "ia"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
+     "termo": "Lei de Mobilidade Urbana",
+     "explicacao": "Lei federal que define regras para o deslocamento de pessoas nas cidades.",
+     "fonte": "ia"
     }
    ],
-   "hash": "ca5d11a453fdc2f18c4871c9b5af83d4"
+   "hash": "824d33a1ccbd7d77ef58b4205d9a5f99"
   },
   {
    "id": "senado:175219",
@@ -9122,33 +9117,33 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 591, de 2026, que \"Cria, no âmbito do Conselho Nacional…",
    "texto": {
-    "titulo": "Congresso mantém veto a trecho que criaria departamento para acompanhar decisões internacionais",
-    "abertura": "Parte da lei que criaria um departamento no Conselho Nacional de Justiça para fiscalizar decisões internacionais de direitos humanos continua vetada. O Congresso Nacional, em sessão conjunta, decidiu manter o veto.",
-    "detalhes": "O veto parcial atinge o Projeto de Lei nº 591, de 2026, que cria o Departamento de Monitoramento e Fiscalização das Decisões dos Sistemas Internacionais de Direitos Humanos (DDH). Na votação de 17 de dezembro de 2026, o Congresso manteve o trecho vetado. Não há placar registrado para essa votação. A situação atual é de veto deliberado pelo Plenário."
+    "titulo": "Congresso mantém veto parcial a lei que cria departamento no CNJ",
+    "abertura": "O Congresso manteve o veto parcial à lei que cria, no CNJ, um departamento para fiscalizar decisões de sistemas internacionais de direitos humanos. A decisão foi tomada em sessão conjunta do Congresso Nacional.",
+    "detalhes": "O veto foi parcial, ou seja, só parte do texto foi barrada pelo presidente. Na votação, o dispositivo indicado no registro oficial foi mantido vetado. Não há registro de placar para esta votação. Com isso, a parte vetada não entra na lei."
    },
    "glossario": [
+    {
+     "termo": "veto parcial",
+     "explicacao": "O presidente recusa só uma parte da lei. O resto pode valer normalmente.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo lugar.",
+     "fonte": "ia"
+    },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
      "fonte": "curado"
     },
     {
-     "termo": "veto parcial",
-     "explicacao": "Recusa de apenas uma parte de um projeto de lei aprovado pelo Congresso. O trecho vetado não vira lei, a menos que o Congresso derrube o veto.",
+     "termo": "dispositivo",
+     "explicacao": "Trecho específico de uma lei, como um artigo ou parágrafo.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
     }
    ],
-   "hash": "d6b409d750bdf7639368e4291bdf5143"
+   "hash": "c82607dcff8dcf8d7ddc53be63f05a64"
   },
   {
    "id": "senado:176246",
@@ -11150,29 +11145,34 @@
    },
    "tituloEmenta": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade…",
    "texto": {
-    "titulo": "Recursos de contribuição federal podem financiar inovação em economia circular",
-    "abertura": "Parte de uma contribuição federal poderá bancar pesquisa e inovação em economia circular, modelo que reaproveita materiais e reduz resíduos. O Senado aprovou a Política Nacional de Economia Circular, que agora vai à sanção.",
-    "detalhes": "A lei cria regras nacionais para reduzir resíduos, reciclar e reaproveitar produtos, com mais responsabilidade das empresas. Ela também altera a lei do Fundo Nacional sobre Mudança do Clima, a lei das sociedades anônimas e as competências da Comissão de Valores Mobiliários. A votação foi simbólica, sem registro de voto de cada senador, e o Senado aprovou o substitutivo da Câmara dos Deputados. A matéria vai à sanção."
+    "titulo": "Nova política federal estimula reciclagem e reduz resíduos de empresas e produtos",
+    "abertura": "Empresas e produtos terão regras para reduzir resíduos e reaproveitar materiais. O Senado aprovou o texto vindo da Câmara dos Deputados, e a matéria vai à sanção.",
+    "detalhes": "A lei cria a política de economia circular, com estímulos e regras de responsabilidade para empresas, produção e consumo sustentáveis. Também altera leis sobre sociedades anônimas, a CIDE, o Fundo Nacional sobre Mudança do Clima e competências da CVM. A votação foi simbólica, sem registro de voto de cada parlamentar. Em 16 de dezembro de 2026, os senadores aprovaram a urgência, o substitutivo da Câmara dos Deputados e a redação final."
    },
    "glossario": [
-    {
-     "termo": "contribuição federal",
-     "explicacao": "Tributo cobrado pela União, cujo dinheiro é destinado a fins específicos previstos em lei.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "economia circular",
-     "explicacao": "Modelo em que produtos e materiais são usados por mais tempo, reaproveitados e reciclados, em vez de virarem lixo logo após o uso.",
-     "fonte": "ia"
-    },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
     },
     {
+     "termo": "economia circular",
+     "explicacao": "Modelo em que produtos e materiais são reaproveitados, em vez de virar lixo.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Regime de urgência",
+     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     },
     {
@@ -11186,22 +11186,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Regime de urgência",
-     "explicacao": "Regime que acelera a tramitação: o projeto dispensa prazos e etapas e pode ser votado direto no Plenário.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Parecer",
      "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     }
    ],
-   "hash": "23a64e405fbe9ad09db16cd518de31cf"
+   "hash": "fdeae3b6cf2e4cd2b79c660b26bf2694"
   },
   {
    "id": "senado:174161",
