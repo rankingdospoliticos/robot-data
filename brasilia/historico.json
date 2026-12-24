@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-24T03:36:24.418Z",
+ "geradoEm": "2026-12-24T17:25:34.887Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -9914,15 +9914,20 @@
    ],
    "tituloEmenta": "Institui o Dia Nacional do Ceará e do Cearense e da Cearense",
    "texto": {
-    "titulo": "Março passa a ser o mês do Dia Nacional do Ceará e do Cearense",
-    "abertura": "A Câmara aprovou a criação do Dia Nacional do Ceará e do Cearense e da Cearense, data comemorativa ligada ao mês de março. A proposta segue agora para o Senado Federal.",
-    "detalhes": "O texto cria uma data comemorativa nacional para o Ceará e para os cearenses. A votação foi simbólica, sem registro de voto de cada deputado. Depois, a redação final foi aprovada, também de forma simbólica. A matéria foi enviada ao Senado Federal, que precisa analisá-la antes de virar lei."
+    "titulo": "Março passa a ter Dia Nacional do Ceará e do Cearense",
+    "abertura": "A lei cria uma data comemorativa em homenagem ao Ceará e aos cearenses, em março. A Câmara dos Deputados aprovou o texto, que agora aguarda decisão do Senado Federal.",
+    "detalhes": "A votação foi simbólica, sem registro do voto de cada deputado. Depois, a relatora Luizianne Lins (REDE/CE) assinou a redação final. A Câmara também comunicou ao Senado um erro no texto enviado, e o caso segue em análise."
    },
    "glossario": [
     {
-     "termo": "Data comemorativa",
-     "explicacao": "Dia criado para lembrar um fato, grupo ou lugar, sem feriado.",
+     "termo": "Senado Federal",
+     "explicacao": "Casa do Congresso Nacional que analisa projetos depois da Câmara dos Deputados.",
      "fonte": "ia"
+    },
+    {
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "fonte": "curado"
     },
     {
      "termo": "Redação final",
@@ -9933,14 +9938,9 @@
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
     }
    ],
-   "hash": "fddcc451182bd1295ac51c92b6b5af09"
+   "hash": "19e21633224f286154f50cef5ca016c3"
   },
   {
    "id": "camara:2617268",

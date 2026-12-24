@@ -1,12 +1,12 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-23T23:24:32.285Z",
+ "geradoEm": "2026-12-24T17:25:34.889Z",
  "camara": {
   "total": 513,
   "partidos": [
    {
     "sigla": "PL",
-    "n": 98
+    "n": 97
    },
    {
     "sigla": "PT",
@@ -18,7 +18,7 @@
    },
    {
     "sigla": "PSD",
-    "n": 48
+    "n": 49
    },
    {
     "sigla": "PP",
@@ -91,7 +91,7 @@
   ],
   "fonte": "Câmara dos Deputados — Dados Abertos",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados",
-  "lidoEm": "2026-12-23T23:24:33.966Z",
+  "lidoEm": "2026-12-24T17:25:36.365Z",
   "membros": [
    {
     "id": "camara:204379",
@@ -1360,6 +1360,12 @@
     "uf": "PB"
    },
    {
+    "id": "camara:74383",
+    "nome": "Giacobo",
+    "partido": "PSD",
+    "uf": "PR"
+   },
+   {
     "id": "camara:204491",
     "nome": "Gilberto Abramo",
     "partido": "REPUBLICANOS",
@@ -1544,12 +1550,6 @@
     "nome": "Isnaldo Bulhões Jr.",
     "partido": "MDB",
     "uf": "AL"
-   },
-   {
-    "id": "camara:225846",
-    "nome": "Itamar Paim",
-    "partido": "PL",
-    "uf": "PR"
    },
    {
     "id": "camara:220696",
