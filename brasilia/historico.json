@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-25T09:14:31.657Z",
+ "geradoEm": "2026-12-25T22:01:21.873Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -1859,30 +1859,25 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei Complementar nº 230 de 2025, que \"Altera a Lei Complementar nº…",
    "texto": {
-    "titulo": "Congresso derruba veto e impede bloqueio de verba do Fust",
-    "abertura": "Fica proibido travar o dinheiro do Fust, fundo de telecomunicações, por meio de limitação de empenho. Os parlamentares rejeitaram o veto parcial em sessão conjunta, e os trechos seguem para promulgação.",
-    "detalhes": "A Lei de Responsabilidade Fiscal passa a proibir a limitação de empenho das despesas do Fundo de Universalização dos Serviços de Telecomunicações (Fust). A Lei 9.998, de 2000, também muda para os fins que especifica. Na Câmara, a votação nominal teve 167 sim, 275 não e 2 abstenções. No Senado, teve 15 sim, 51 não e 1 abstenção. Os dispositivos rejeitados vão à promulgação."
+    "titulo": "Governo fica proibido de limitar gastos do fundo de telecomunicações",
+    "abertura": "O governo fica proibido de limitar gastos do Fundo de Universalização dos Serviços de Telecomunicações. Em sessão conjunta, os parlamentares rejeitaram os trechos vetados, e eles seguem para promulgação.",
+    "detalhes": "A mudança altera a Lei de Responsabilidade Fiscal e a Lei nº 9.998, de 2000. Ela impede a limitação de empenho e de movimentação financeira das despesas do fundo. Na Câmara, o placar foi 167 sim, 275 não e 2 abstenções. No Senado, foi 15 sim, 51 não e 1 abstenção, ambos em votação nominal em 17 de dezembro de 2026."
    },
    "glossario": [
-    {
-     "termo": "Fust",
-     "explicacao": "Fundo de Universalização dos Serviços de Telecomunicações, usado para levar serviços de telecomunicações a mais lugares.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "limitação de empenho",
-     "explicacao": "Bloqueio de parte do gasto previsto no orçamento, feito pelo governo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "Recusa de só alguns trechos de uma lei. O restante da lei continua valendo.",
-     "fonte": "ia"
-    },
     {
      "termo": "Promulgação",
      "explicacao": "Ato que declara a lei ou a emenda constitucional pronta e oficial, antes da publicação.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Lei de Responsabilidade Fiscal",
+     "explicacao": "Lei que define regras para o governo gastar dinheiro público com cuidado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "limitação de empenho",
+     "explicacao": "Corte temporário de gastos que já estavam previstos no orçamento.",
+     "fonte": "ia"
     },
     {
      "termo": "Votação nominal",
@@ -1890,7 +1885,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "a1e48071adfe26ea28517ee398778437"
+   "hash": "54c799cd0e0c4d4193e273f33eff0637"
   },
   {
    "id": "camara:2234260",
@@ -3403,23 +3398,33 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 1.829 de 2019 (nº 2.724/2015, na Câmara dos Deputados), que…",
    "texto": {
-    "titulo": "Congresso mantém veto a trechos da lei de modernização do turismo",
-    "abertura": "Trechos da lei de modernização do turismo continuam vetados e ficam fora das regras. Em sessão conjunta, o Congresso Nacional manteve o veto parcial feito pelo Presidente da República.",
-    "detalhes": "A lei original mexia no Código Brasileiro de Aeronáutica, na Lei Geral do Turismo e no Estatuto da Pessoa com Deficiência. Ela também tratava da transferência de empregados da Infraero. Não há registro de placar para esta votação. O resultado foi a manutenção dos trechos vetados."
+    "titulo": "Congresso mantém veto a trechos de lei que moderniza o turismo",
+    "abertura": "Trechos da lei que moderniza o turismo continuam vetados. Em sessão conjunta, o Plenário do Congresso Nacional manteve o veto parcial.",
+    "detalhes": "A lei mexe no Código Brasileiro de Aeronáutica, na Lei Geral do Turismo e no Estatuto da Pessoa com Deficiência. Ela também trata da transferência de empregados da Infraero. A votação não tem placar registrado. Não há próximo passo informado."
    },
    "glossario": [
     {
      "termo": "sessão conjunta",
-     "explicacao": "É a reunião em que deputados e senadores votam juntos no Congresso Nacional.",
+     "explicacao": "Reunião da Câmara dos Deputados e do Senado Federal juntos.",
      "fonte": "ia"
     },
     {
-     "termo": "veto parcial",
-     "explicacao": "É quando o Presidente da República rejeita só alguns trechos de uma lei aprovada pelo Congresso.",
+     "termo": "Plenário",
+     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Infraero",
+     "explicacao": "Empresa Brasileira de Infraestrutura Aeroportuária, estatal que cuida de aeroportos.",
      "fonte": "ia"
     }
    ],
-   "hash": "143196ae9d29eae53052d2d37c8faa20"
+   "hash": "9a7ac29c7880529e57aa22f42033a2ac"
   },
   {
    "id": "senado:166457",
@@ -3786,33 +3791,33 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 2.352, de 2023, que \"Altera as Leis nºs 4.117, de…",
    "texto": {
-    "titulo": "Trechos vetados sobre rádios e TVs seguem fora da lei",
-    "abertura": "Os trechos vetados continuam sem valer para rádios e TVs. A sessão conjunta do Congresso Nacional decidiu manter o veto parcial a esses trechos.",
-    "detalhes": "O veto é parcial: só alguns trechos da lei foram barrados. Os trechos tratam de serviços de radiodifusão, como mudanças nas características técnicas, apresentação de documentos, renovação de outorgas e recursos de acessibilidade. A votação não tem placar registrado. Não consta próximo passo registrado."
+    "titulo": "Congresso mantém vetos a regras para renovar concessões de rádio e TV",
+    "abertura": "O Congresso manteve vetos a trechos de uma lei sobre rádios e TVs, que tratam de renovação de concessões, critérios e acessibilidade. A decisão foi tomada em sessão conjunta da Câmara e do Senado, e os trechos vetados ficam fora da lei.",
+    "detalhes": "O texto altera o Código Brasileiro de Telecomunicações, a Lei das Rádios Comunitárias e outras leis, e revoga a Lei nº 6.606, de 1978. Os trechos tratam de critérios para renovar outorgas, apresentar documentos, mudar características técnicas e oferecer recursos de acessibilidade. A votação foi um veto parcial, e não há placar informado para ela. Não há próximo passo registrado."
    },
    "glossario": [
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião de deputados e senadores juntos, no mesmo dia e lugar.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "Quando o presidente aprova uma lei, mas barra só alguns trechos dela.",
-     "fonte": "ia"
-    },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
      "fonte": "curado"
     },
     {
-     "termo": "radiodifusão",
-     "explicacao": "Serviço de transmissão de sinal de rádio e TV para o público.",
+     "termo": "Código Brasileiro de Telecomunicações",
+     "explicacao": "É a lei de 1962 que organiza os serviços de telecomunicações no Brasil, como rádio e TV.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "outorgas",
+     "explicacao": "São autorizações do governo para uma empresa usar um serviço público, como uma rádio ou uma TV, por prazo determinado.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "É quando o presidente rejeita só alguns trechos de uma lei aprovada pelo Congresso, e o resto segue.",
      "fonte": "ia"
     }
    ],
-   "hash": "9c80186f49d403c5806cdda0163d549a"
+   "hash": "d412429af87a6176303339ef1e2452d1"
   },
   {
    "id": "senado:170498",
@@ -4465,28 +4470,28 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei 4.107, de 2019, que \"Altera a Lei nº 13.710, de 24…",
    "texto": {
-    "titulo": "Trechos vetados da lei do cacau continuam sem valer",
-    "abertura": "Trechos vetados da lei do cacau continuam sem valer. Em sessão conjunta, o Congresso Nacional decidiu manter o veto parcial.",
-    "detalhes": "A lei alterada é a Lei 13.710, de 24 de agosto de 2018, que criou a Política Nacional de Incentivo à Produção de Cacau de Qualidade. A mudança busca ampliar o mercado do cacau e estimular a produtividade e a produção sustentável. Na votação, o Congresso manteve o veto, e os trechos vetados seguem sem valer. Não há registro de placar nem indicação do próximo passo."
+    "titulo": "Congresso mantém veto e trechos da lei do cacau seguem sem valer",
+    "abertura": "Trechos da lei do cacau continuam sem valer, porque o Congresso manteve o veto. Deputados e senadores, reunidos em sessão conjunta, decidiram manter o veto parcial ao projeto que altera a lei.",
+    "detalhes": "O projeto altera a Lei 13.710, de 2018, que trata da Política Nacional de Incentivo à Produção de Cacau de Qualidade. Ele queria ampliar o mercado do cacau e estimular a produtividade e a produção sustentável do cacaueiro. A decisão foi tomada em 17 de dezembro de 2026 e manteve os pontos vetados citados na votação. Não há placar registrado para essa votação."
    },
    "glossario": [
-    {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião em que deputados e senadores se juntam para decidir assuntos do Congresso Nacional.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "veto parcial",
-     "explicacao": "Quando o presidente recusa só uma parte de uma lei aprovada pelo Congresso. O restante continua valendo.",
-     "fonte": "ia"
-    },
     {
      "termo": "Veto",
      "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
      "fonte": "curado"
+    },
+    {
+     "termo": "sessão conjunta",
+     "explicacao": "Reunião em que deputados e senadores votam juntos, no mesmo local e no mesmo dia.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "veto parcial",
+     "explicacao": "Quando o chefe do Executivo recusa só alguns trechos de um projeto de lei, e o resto segue para valer.",
+     "fonte": "ia"
     }
    ],
-   "hash": "59c7520bca21f18c503fd08408b0d4b6"
+   "hash": "8f567be9fce37992c73d633ae777ec9d"
   },
   {
    "id": "senado:172686",
@@ -5000,20 +5005,15 @@
    },
    "tituloEmenta": "Veto parcial aposto ao Projeto de Lei nº 3.278, de 2021, que \"Institui o marco legal do transporte…",
    "texto": {
-    "titulo": "Congresso mantém vetos a trechos do transporte público coletivo urbano",
-    "abertura": "Congresso manteve parte do veto parcial ao marco legal do transporte público coletivo urbano. Os trechos vetados que não foram mantidos seguem para promulgação.",
-    "detalhes": "A decisão foi tomada em sessão conjunta do Congresso Nacional. Ela mantém vetos a trechos da lei que cria o marco legal do transporte público coletivo urbano e altera o Estatuto da Cidade e a Lei de Mobilidade Urbana. Alguns trechos foram retirados do veto antes da votação. Não há registro de placar nessa votação, e os trechos rejeitados vão à promulgação."
+    "titulo": "Congresso mantém vetos a trechos do marco do transporte público urbano",
+    "abertura": "O Congresso manteve vetos do presidente a trechos do marco do transporte público coletivo urbano, e esses pontos ficam de fora da lei. Os trechos cujo veto foi derrubado seguem agora para promulgação.",
+    "detalhes": "O veto parcial bloqueia só alguns trechos de um projeto aprovado no Congresso. Nesta sessão conjunta, os dispositivos 2, 4 a 11, 17 e 18 do veto foram mantidos, e os dispositivos 12 e 13 foram retirados. O projeto de lei nº 3.278, de 2021, cria o marco legal do transporte público coletivo urbano e altera o Estatuto da Cidade e a Lei de Mobilidade Urbana. Não há placar registrado para essa votação."
    },
    "glossario": [
     {
-     "termo": "veto parcial",
-     "explicacao": "Recusa do presidente a apenas alguns trechos de uma lei aprovada pelo Congresso.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "marco legal",
-     "explicacao": "Lei que organiza de forma ampla um tema, como uma área inteira de políticas públicas.",
-     "fonte": "ia"
+     "termo": "Veto",
+     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "fonte": "curado"
     },
     {
      "termo": "Promulgação",
@@ -5021,17 +5021,22 @@
      "fonte": "curado"
     },
     {
-     "termo": "sessão conjunta",
-     "explicacao": "Reunião da Câmara e do Senado juntos para decidir certos assuntos.",
+     "termo": "veto parcial",
+     "explicacao": "Quando o presidente barra só alguns trechos de um projeto, e não o texto inteiro.",
      "fonte": "ia"
     },
     {
-     "termo": "Veto",
-     "explicacao": "Recusa do presidente da República a um projeto aprovado, no todo ou em parte. O Congresso pode derrubar o veto com o voto de 257 deputados e 41 senadores.",
+     "termo": "dispositivos",
+     "explicacao": "Cada artigo, parágrafo ou inciso de um projeto de lei.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     }
    ],
-   "hash": "550ef5ffb0ad749426b2c64c20440991"
+   "hash": "5d12ccd4eafd98d44a9aa25a7db81018"
   },
   {
    "id": "senado:175219",
