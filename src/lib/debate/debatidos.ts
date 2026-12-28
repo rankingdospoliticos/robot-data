@@ -89,24 +89,29 @@ export function provaDoDebate(d: Pick<Debatido, "discursos" | "noticias" | "voto
   ].filter(Boolean).join(", com ");
 }
 
-/** Uma frase inteira para as respostas do Pergunte: selo, prova e onde o projeto está. */
-export function fraseDoDebate(d: Debatido): string {
+/** O que vai para a tela: `onde` já é frase ("Situação: aguardando votação no Plenário", "Hoje é a Lei 15.270/2025") ou vazio. */
+export type ResumoDoDebate = { agora: boolean; selo: string; prova: string; onde: string };
+export function resumoDoDebate(d: Debatido): ResumoDoDebate {
   const onde = ondeEsta(d);
-  return `${seloDoDebate(d)}: ${provaDoDebate(d)}.${onde ? ` ${virouLei(d) ? `Hoje ${onde}` : `Situação: ${onde}`}.` : ""}`;
+  return { agora: d.agora, selo: seloDoDebate(d), prova: provaDoDebate(d), onde: onde && `${virouLei(d) ? "Hoje" : "Situação:"} ${onde}` };
 }
+
+/** Uma frase inteira para as respostas do Pergunte: selo, prova e onde o projeto está. */
+export const fraseDoDebate = (r: ResumoDoDebate) => `${r.selo}: ${r.prova}.${r.onde ? ` ${r.onde}.` : ""}`;
 
 /* ---------------- Projeto citado num texto ---------------- */
 
 const CITADO = /\b(PL|PLP|PEC|MPV|PDL)\s+(?:n[º°o]\.?\s*)?(\d{1,3}(?:\.\d{3})+|\d{1,6})\/(\d{4})\b/g;
 
-/** O texto em pedaços: o que é número de projeto vem com o rótulo ("PL 2338/2023"), para virar link. */
+/** O texto em pedaços: o que é número de projeto vem com o rótulo ("PL 2338/2023"), mais a Casa se o texto diz, para virar link. */
 export function partesComProjetos(t: string): { texto: string; projeto?: string }[] {
   const partes: { texto: string; projeto?: string }[] = [];
   let fim = 0;
   for (const m of t.matchAll(CITADO)) {
     if (m.index > fim) partes.push({ texto: t.slice(fim, m.index) });
-    partes.push({ texto: m[0], projeto: `${m[1]} ${Number(m[2]!.replaceAll(".", ""))}/${m[3]}` });
     fim = m.index + m[0].length;
+    const casa = /^,? n[ao] (Câmara|Senado)\b/.exec(t.slice(fim, fim + 14))?.[1];
+    partes.push({ texto: m[0], projeto: `${m[1]} ${Number(m[2]!.replaceAll(".", ""))}/${m[3]}${casa ? ` ${casa}` : ""}` });
   }
   if (fim < t.length) partes.push({ texto: t.slice(fim) });
   return partes;
@@ -117,11 +122,17 @@ export const projetosCitados = (t: string): string[] => [...new Set(partesComPro
 /** Quantos projetos ganham a frase no fim da resposta: mais que isso vira lista. */
 const MAX_FRASES = 3;
 
-/** A resposta escrita pela IA cita projeto muito debatido e não diz isso: entra uma linha com o selo e a prova. */
+/** A resposta escrita pela IA cita projeto muito debatido e não diz isso dele: entra uma linha com o selo e a prova. */
 export function comDebate(resposta: string, lista: readonly Debatido[]): string {
-  if (/debatid/i.test(resposta)) return resposta;
-  const achados = projetosCitados(resposta).flatMap((r) => (Number(r.slice(-4)) >= 2019 ? acharDebatido(lista, r) ?? [] : [])).slice(0, MAX_FRASES);
-  return achados.length ? `${resposta}\n\n${achados.map((d) => `${d.rotulo}. ${fraseDoDebate(d)}`).join("\n")}` : resposta;
+  // Dizer que o assunto é debatido não basta: vale a frase que cita o projeto ou a seguinte.
+  const escritas = resposta.split(/(?<=[.!?])\s+|\n+/);
+  const jaDito = new Set(escritas.flatMap((f, i) => (/debatid/i.test(`${f} ${escritas[i + 1] ?? ""}`) ? projetosCitados(f) : [])));
+  const achados = new Set(projetosCitados(resposta).filter((p) => !jaDito.has(p)).flatMap((p) => {
+    const [, rotulo, casa] = /^(\S+ \S+)(?: (.+))?$/.exec(p)!;
+    return acharDebatido(lista, rotulo!, casa) ?? [];
+  }));
+  const frases = [...achados].slice(0, MAX_FRASES).map((d) => `${d.rotulo}, ${minuscula(fraseDoDebate(resumoDoDebate(d)))}`);
+  return frases.length ? `${resposta}\n\n${frases.join("\n")}` : resposta;
 }
 
 /* ---------------- Coleta (partes puras do robô) ---------------- */
