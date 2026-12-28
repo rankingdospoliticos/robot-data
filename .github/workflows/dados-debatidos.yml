@@ -3,6 +3,7 @@ name: Dados dos projetos mais debatidos
 # Lê a busca do portal da Câmara e a consulta pública do Senado e publica brasilia/debatidos.json no ramo "dados":
 # os projetos do Congresso mais citados em discursos e notícias da Câmara e mais votados no e-Cidadania, um a um (o número
 # exato do projeto, não o tema). Roda uma vez por dia, às 5h55 de Brasília. Leva cerca de 1 minuto.
+# Uma ficha por projeto citado em discurso nos últimos 4 anos (cerca de 1.600, 20 por página, 4 páginas ao mesmo tempo).
 # Sem chave e sem dado de usuário. Câmara fora do ar: o job falha e o arquivo publicado fica como está.
 
 on:
