@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-27T09:00:42.153Z",
+ "geradoEm": "2026-12-28T09:58:45.382Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-28",
-  "fim": "2026-12-27"
+  "inicio": "2026-09-29",
+  "fim": "2026-12-28"
  },
  "pautas": [
   {
@@ -25290,48 +25290,11 @@
    ],
    "hash": "8f8fab489a5fab00322a30bcecc1105b",
    "tema": "seguranca"
-  },
-  {
-   "id": "stf:166593",
-   "data": "2026-09-28",
-   "situacao": "decidido",
-   "processo": "AP 1053",
-   "tituloOficial": "STF condena Eduardo Bolsonaro a um ano de detenção por difamar deputada Tabata Amaral",
-   "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-eduardo-bolsonaro-a-um-ano-de-detencao-por-difamar-deputada-tabata-amaral/",
-   "texto": {
-    "titulo": "Eduardo Bolsonaro é condenado por difamar a deputada Tabata Amaral",
-    "abertura": "Ele deve cumprir um ano de detenção em regime inicial aberto e pagar 39 dias-multa. Por maioria, o Plenário do STF o condenou por difamar a deputada Tabata Amaral.",
-    "detalhes": "A pena base era de três meses e subiu porque o crime atingiu uma parlamentar no exercício de suas funções públicas. A internet ampliou o alcance e o dano das ofensas. Cada dia-multa tem o valor de dois salários mínimos. Ficaram vencidos os ministros André Mendonça, Nunes Marques e Luiz Fux, que entendem que as falas estão protegidas pela imunidade parlamentar."
-   },
-   "glossario": [
-    {
-     "termo": "regime inicial aberto",
-     "explicacao": "Forma de começar a cumprir a pena com menos controle, em geral fora de prisão fechada.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "dia-multa",
-     "explicacao": "Forma de multa em que o valor total é calculado por dias. Cada dia tem um valor fixo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "imunidade parlamentar",
-     "explicacao": "Proteção que impede punição de deputados e senadores por certas falas feitas no exercício do mandato.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "db35efe570996b981315afcc6a785c58",
-   "tema": "seguranca"
   }
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-27"
+  "fim": "2026-12-28"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
