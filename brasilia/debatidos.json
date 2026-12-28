@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-28T13:32:33.508Z",
+ "geradoEm": "2026-12-28T13:42:24.546Z",
  "projetos": [
   {
    "rotulo": "PL 5064/2023",
@@ -393,7 +393,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 157304,
+   "votos": 157305,
    "agora": false,
    "situacao": ""
   },
@@ -1570,7 +1570,7 @@
    "apelido": "tecnicos",
    "discursos": 14,
    "noticias": 8,
-   "votos": 25852,
+   "votos": 25853,
    "agora": true,
    "situacao": "No Senado Federal"
   },
