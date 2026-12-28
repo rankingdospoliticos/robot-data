@@ -119,20 +119,24 @@ export function partesComProjetos(t: string): { texto: string; projeto?: string 
 
 export const projetosCitados = (t: string): string[] => [...new Set(partesComProjetos(t).flatMap((p) => p.projeto ?? []))];
 
-/** Quantos projetos ganham a frase no fim da resposta: mais que isso vira lista. */
-const MAX_FRASES = 3;
+/** Quantos projetos ganham a linha no fim da resposta (a IA cita de dois a quatro). */
+const MAX_LINHAS = 4;
 
-/** A resposta escrita pela IA cita projeto muito debatido e não diz isso dele: entra uma linha com o selo e a prova. */
+/**
+ * A resposta escrita pela IA ganha uma linha curta por projeto citado que é ou foi muito debatido, com a prova. O modelo não
+ * recebe essa contagem, então ela não sai repetida. O que já virou lei fica de fora: quem diz isso é a resposta.
+ */
 export function comDebate(resposta: string, lista: readonly Debatido[]): string {
-  // Dizer que o assunto é debatido não basta: vale a frase que cita o projeto ou a seguinte.
-  const escritas = resposta.split(/(?<=[.!?])\s+|\n+/);
-  const jaDito = new Set(escritas.flatMap((f, i) => (/debatid/i.test(`${f} ${escritas[i + 1] ?? ""}`) ? projetosCitados(f) : [])));
-  const achados = new Set(projetosCitados(resposta).filter((p) => !jaDito.has(p)).flatMap((p) => {
+  const achados = new Set(projetosCitados(resposta).flatMap((p) => {
     const [, rotulo, casa] = /^(\S+ \S+)(?: (.+))?$/.exec(p)!;
-    return acharDebatido(lista, rotulo!, casa) ?? [];
+    const d = acharDebatido(lista, rotulo!, casa);
+    return d && !virouLei(d) ? d : [];
   }));
-  const frases = [...achados].slice(0, MAX_FRASES).map((d) => `${d.rotulo}, ${minuscula(fraseDoDebate(resumoDoDebate(d)))}`);
-  return frases.length ? `${resposta}\n\n${frases.join("\n")}` : resposta;
+  const linhas = [...achados].slice(0, MAX_LINHAS).map((d) => {
+    const prova = provaDoDebate(d);
+    return `${d.rotulo}: ${minuscula(seloDoDebate(d))}, ${/^\d/.test(prova) ? "com " : ""}${prova}.`;
+  });
+  return linhas.length ? `${resposta}\n\n${linhas.join("\n")}` : resposta;
 }
 
 /* ---------------- Coleta (partes puras do robô) ---------------- */
