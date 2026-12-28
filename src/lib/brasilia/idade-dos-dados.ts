@@ -19,6 +19,7 @@ export const REGRAS_DE_IDADE: { arquivo: string; maxHoras: number }[] = [
   { arquivo: "brasilia/votos.json", maxHoras: 48 },
   { arquivo: "brasilia/discursos.json", maxHoras: 48 },
   { arquivo: "dou/dou.json", maxHoras: 48 },
+  { arquivo: "brasilia/debatidos.json", maxHoras: 48 },
   // Só muda quando entra nota nova: fim de semana e feriado prolongado não podem alarmar.
   { arquivo: "cota/cota.json", maxHoras: 120 },
   // Regravado em toda execução (uma por dia, com a data de leitura de cada fonte): parado quer dizer robô parado.

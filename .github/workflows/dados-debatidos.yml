@@ -1,0 +1,80 @@
+name: Dados dos projetos mais debatidos
+
+# Lê a busca do portal da Câmara e a consulta pública do Senado e publica brasilia/debatidos.json no ramo "dados":
+# os projetos do Congresso mais citados em discursos e notícias da Câmara e mais votados no e-Cidadania, um a um (o número
+# exato do projeto, não o tema). Roda uma vez por dia, às 5h55 de Brasília. Leva cerca de 1 minuto.
+# Sem chave e sem dado de usuário. Câmara fora do ar: o job falha e o arquivo publicado fica como está.
+
+on:
+  schedule:
+    - cron: "55 8 * * *" # 5h55 de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/robos/debatidos.ts
+      - src/lib/debate/**
+      - .github/workflows/dados-debatidos.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-dados # o mesmo dos outros robôs: um de cada vez no ramo dados
+  cancel-in-progress: false
+
+jobs:
+  debatidos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Ações fixadas pelo commit (não pela etiqueta, que pode ser movida): este job escreve no repositório.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22.x" # 22.18+ lê o .ts direto
+
+      - name: Prepara o ramo de dados
+        run: |
+          git config user.name "robot-data-bot"
+          git config user.email "robot-data-bot@users.noreply.github.com"
+          # Só cria o ramo do zero se ele não existe (código 2). Falha de rede ou do GitHub derruba o job aqui,
+          # em vez de começar com um ramo vazio, refazer a carga inteira e ter o push recusado no fim.
+          achou=0
+          git ls-remote --exit-code --heads origin dados >/dev/null || achou=$?
+          if [ "$achou" -ne 0 ] && [ "$achou" -ne 2 ]; then
+            echo "Não foi possível consultar o ramo dados (código $achou): parando sem coletar nada."
+            exit 1
+          fi
+          if [ "$achou" -eq 0 ]; then
+            git fetch origin dados:dados
+            git worktree add ../dados dados
+          else
+            git worktree add --detach ../dados
+            cd ../dados
+            git checkout --orphan dados
+            git rm -rf --quiet . || true
+          fi
+
+      - name: Coleta e escreve
+        run: node scripts/robos/debatidos.ts --saida ../dados/brasilia/debatidos.json
+
+      - name: Publica no ramo dados
+        run: |
+          cd ../dados
+          git add brasilia/debatidos.json
+          if git diff --cached --quiet; then
+            echo "Sem mudanças."
+            exit 0
+          fi
+          git commit -m "dados: mais debatidos $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # Outros robôs também publicam neste ramo (emendas/, brasilia/): rebase sobre a versão mais nova antes do push.
+          for i in 1 2 3; do
+            if git ls-remote --exit-code --heads origin dados >/dev/null; then
+              git pull --rebase origin dados
+            fi
+            git push origin dados && exit 0
+            sleep 5
+          done
+          exit 1
