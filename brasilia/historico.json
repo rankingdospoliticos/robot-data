@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-28T09:58:45.382Z",
+ "geradoEm": "2026-12-28T20:57:35.450Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -3114,9 +3114,9 @@
    ],
    "tituloEmenta": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e…",
    "texto": {
-    "titulo": "Mudam as regras para emendas parlamentares ao Orçamento anual",
-    "abertura": "Muda o jeito como parlamentares propõem e executam emendas ao Orçamento anual do governo. A Câmara aprovou a mudança, e o texto segue agora para o Senado Federal.",
-    "detalhes": "A mudança altera a Lei Complementar 210, de 2024, que trata das emendas parlamentares na lei orçamentária anual. Na primeira votação, o substitutivo do relator da Comissão de Saúde foi aprovado por 385 votos sim, 6 não e 1 abstenção, em votação nominal, ressalvado um destaque. Depois, o texto foi mantido por 400 votos sim, 13 não e 1 abstenção. A redação final, assinada pelo relator Dep. Daniel Agrobom (PSD-GO), foi aprovada por votação simbólica. A proposta agora vai ao Senado Federal com o número PLP 226-A/2025."
+    "titulo": "Muda regras de emendas de parlamentares ao orçamento da saúde e assistência",
+    "abertura": "Muda as regras das emendas de parlamentares ao orçamento e trata dos fundos de saúde e de assistência social. A Câmara dos Deputados aprovou a proposta por 385 votos a 6, com 1 abstenção, e ela segue para o Senado Federal.",
+    "detalhes": "A proposta altera a Lei Complementar 210, de 25 de novembro de 2024, que trata das emendas parlamentares. Na primeira votação, nominal, foi aprovado um substitutivo do relator da Comissão de Saúde, com destaque ressalvado, por 385 sim, 6 não e 1 abstenção. Depois, o texto foi mantido por 400 votos a 13, com 1 abstenção. A redação final foi aprovada por votação simbólica e a proposta aguarda apreciação do Senado Federal."
    },
    "glossario": [
     {
@@ -3130,11 +3130,6 @@
      "fonte": "curado"
     },
     {
-     "termo": "lei orçamentária anual",
-     "explicacao": "Lei que define quanto o governo vai receber e gastar em cada ano.",
-     "fonte": "ia"
-    },
-    {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
      "fonte": "curado"
@@ -3145,14 +3140,9 @@
      "fonte": "curado"
     },
     {
-     "termo": "Votação nominal",
-     "explicacao": "Cada parlamentar vota no painel eletrônico, e o voto de cada um fica registrado e público.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Destaque",
-     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
-     "fonte": "curado"
+     "termo": "destaque ressalvado",
+     "explicacao": "Pedido para votar separadamente uma parte do texto, que fica de fora da votação geral.",
+     "fonte": "ia"
     },
     {
      "termo": "Redação final",
@@ -3170,12 +3160,17 @@
      "fonte": "curado"
     },
     {
+     "termo": "Destaque",
+     "explicacao": "Pedido para votar em separado um trecho do texto ou uma emenda. Primeiro se vota o texto principal; depois, cada destaque.",
+     "fonte": "curado"
+    },
+    {
      "termo": "Projeto de lei",
      "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
      "fonte": "curado"
     }
    ],
-   "hash": "cce500e5d2ae227288b96b30c872387b"
+   "hash": "6a622141601621ff4ccb4fc874fd7300"
   },
   {
    "id": "senado:158163",
@@ -8150,20 +8145,15 @@
    ],
    "tituloEmenta": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas…",
    "texto": {
-    "titulo": "Associações profissionais poderão oferecer planos de saúde a associados e dependentes",
-    "abertura": "A Câmara aprovou regras para associações profissionais oferecerem planos de saúde e outros benefícios a associados e dependentes. A medida segue agora para o Senado Federal.",
-    "detalhes": "A regra cria um regime jurídico próprio para associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social. O texto trata de contribuição associativa paga pelos associados e de benefícios assistenciais, como a assistência à saúde. A votação foi simbólica, sem registro do voto de cada deputado, e a redação final também foi aprovada. A decisão segue para o Senado Federal."
+    "titulo": "Associações de classe poderão ter regras próprias para ajuda mútua e saúde",
+    "abertura": "Associações de classe profissional que oferecem ajuda mútua e assistência à saúde a seus associados poderão ter regras próprias. A Câmara dos Deputados aprovou a proposta, que segue agora para o Senado Federal.",
+    "detalhes": "O texto trata de regras para associados pessoas físicas e seus dependentes, de contribuição associativa e de benefícios de assistência à saúde. Também cita planos de saúde e situações que descaracterizam a entidade. A votação foi simbólica, sem registro de voto de cada deputado, e aprovou o substitutivo do relator da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, além da redação final. Agora a proposta aguarda análise do Senado Federal."
    },
    "glossario": [
     {
-     "termo": "beneficência e assistência mútua",
-     "explicacao": "Ajuda entre membros de um grupo, paga com contribuições dos próprios participantes.",
+     "termo": "contribuição associativa",
+     "explicacao": "Valor pago por quem faz parte de uma associação para mantê-la.",
      "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
-     "fonte": "curado"
     },
     {
      "termo": "Substitutivo",
@@ -8171,17 +8161,22 @@
      "fonte": "curado"
     },
     {
-     "termo": "Projeto de lei",
-     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
-     "fonte": "curado"
-    },
-    {
      "termo": "Relator",
      "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
+    },
+    {
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "fonte": "curado"
+    },
+    {
+     "termo": "Projeto de lei",
+     "explicacao": "Proposta de lei comum (ordinária). É aprovada pela maioria dos votos, desde que a maioria dos membros da Casa esteja presente.",
+     "fonte": "curado"
     }
    ],
-   "hash": "df73ce6143a938661db7f4e79dad7993"
+   "hash": "5188bb0cd5872f650ffc84649b1d6fe9"
   },
   {
    "id": "camara:2655687",
@@ -8324,15 +8319,10 @@
    "tituloEmenta": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros…",
    "texto": {
     "titulo": "Academias deverão exigir atestado médico e questionário de saúde dos alunos",
-    "abertura": "Academias e centros de treinamento deverão pedir atestado médico e questionário de saúde antes das atividades físicas. A Câmara dos Deputados aprovou a medida em votação simbólica, e ela segue para o Senado Federal.",
-    "detalhes": "A medida trata de prevenção e segurança em academias de ginástica, centros de treinamento e estabelecimentos similares. Ela também prevê checagem de aptidão física e cuidados para emergências médicas. A votação simbólica não registra como cada deputado votou. Foram aprovados um substitutivo adotado pelo relator da Comissão de Saúde e a redação final, assinada pelo relator, Dep. Doutor Luizinho (PP-RJ). O próximo passo é o Senado Federal."
+    "abertura": "Academias deverão exigir atestado médico e questionário de saúde dos alunos antes de treinar. A Câmara dos Deputados aprovou o texto, que agora segue para o Senado Federal.",
+    "detalhes": "O texto aprovado é um substitutivo, uma versão nova feita pelo relator da Comissão de Saúde. A votação foi simbólica, ou seja, não há registro do voto de cada deputado. Depois, a redação final foi assinada pelo relator, Dep. Doutor Luizinho (PP-RJ). O texto também cita aptidão física e emergência médica."
    },
    "glossario": [
-    {
-     "termo": "Votação simbólica",
-     "explicacao": "Votação sem registro individual: o presidente pede que quem concorda permaneça como está e anuncia o resultado. Não se sabe como cada parlamentar votou.",
-     "fonte": "curado"
-    },
     {
      "termo": "Substitutivo",
      "explicacao": "Nova versão completa do projeto, escrita pelo relator, que toma o lugar do texto original.",
@@ -8354,7 +8344,7 @@
      "fonte": "curado"
     }
    ],
-   "hash": "ae65641c5892f780d14e4c59a6e1cb67"
+   "hash": "11b40fd5fd87c2ac6a56bcc98455ffc7"
   },
   {
    "id": "camara:796251",

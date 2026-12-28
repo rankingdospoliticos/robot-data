@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-28T09:58:47.484Z",
+ "geradoEm": "2026-12-28T20:57:37.422Z",
  "periodo": {
   "inicio": "2026-11-28",
   "fim": "2026-12-28"
@@ -8,14 +8,31 @@
  "leitura": {
   "camara": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-28T09:58:47.484Z"
+   "lidoEm": "2026-12-28T20:57:37.422Z"
   },
   "senado": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-28T09:58:47.484Z"
+   "lidoEm": "2026-12-28T20:57:37.422Z"
   }
  },
  "eventos": [
+  {
+   "id": "senado:177256:s177:2026-12-28:1616",
+   "casa": "Congresso",
+   "sigla": "MPV",
+   "numero": 1409,
+   "ano": 2026,
+   "identificacao": "MPV 1409/2026",
+   "idCamara": null,
+   "codigoSenado": 177256,
+   "data": "2026-12-28",
+   "hora": null,
+   "tipo": "despacho",
+   "descricao": "Matéria despachada. Mesa Diretora do Congresso Nacional.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177256",
+   "tema": "orcamento",
+   "visto": "2026-12-28T20:57:37.422Z"
+  },
   {
    "id": "camara:2640910:t18",
    "casa": "Câmara",
