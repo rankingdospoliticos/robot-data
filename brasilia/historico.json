@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-28T20:57:35.450Z",
+ "geradoEm": "2026-12-29T03:49:03.490Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-09-29",
-  "fim": "2026-12-28"
+  "inicio": "2026-09-30",
+  "fim": "2026-12-29"
  },
  "pautas": [
   {
@@ -25191,100 +25191,11 @@
    ],
    "hash": "5a6a3353fa084fa6ca5a30d7166e4eac",
    "tema": "contas"
-  },
-  {
-   "id": "stf:166616",
-   "data": "2026-09-29",
-   "situacao": "decidido",
-   "processo": "ADPF 637",
-   "tituloOficial": "Supremo mantém regra da Alesp sobre designação de relator especial",
-   "url": "https://noticias.stf.jus.br/postsnoticias/supremo-mantem-regra-da-alesp-sobre-designacao-de-relator-especial/",
-   "texto": {
-    "titulo": "Alesp pode nomear relator especial se comissão não der parecer no prazo",
-    "abertura": "A Assembleia de São Paulo pode seguir com propostas mesmo sem parecer de comissão no prazo. Por unanimidade, o STF decidiu manter a regra, que segue valendo.",
-    "detalhes": "O STF julgou improcedente a ação do PT contra dispositivos do Regimento Interno da Alesp. A votação foi unânime no Plenário virtual, encerrado em 18 de setembro, com voto do relator, ministro Flávio Dino. O relator especial só atua quando a comissão deixa o prazo passar, e seu parecer é opinativo. A decisão final continua com o plenário da Alesp."
-   },
-   "glossario": [
-    {
-     "termo": "Parecer",
-     "explicacao": "Opinião formal do relator ou de uma comissão sobre a proposta, que orienta a votação.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "improcedente",
-     "explicacao": "Diz que o pedido feito na ação foi rejeitado pelo tribunal.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Plenário virtual",
-     "explicacao": "Sessão em que os ministros do STF votam por um sistema eletrônico, ao longo de alguns dias, sem reunião presencial.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Plenário",
-     "explicacao": "Reunião de todos os deputados, ou de todos os senadores. É onde acontecem as votações finais de cada Casa.",
-     "fonte": "curado"
-    }
-   ],
-   "hash": "e3fdecb0cad2a97a3fec9759d37294e2",
-   "tema": "estado"
-  },
-  {
-   "id": "stf:166623",
-   "data": "2026-09-29",
-   "situacao": "decidido",
-   "processo": "ADI 7855",
-   "tituloOficial": "STF valida leis do Rio Grande do Sul que tratam da estrutura da Polícia Militar",
-   "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-leis-do-rio-grande-do-sul-que-tratam-da-estrutura-da-policia-militar/",
-   "texto": {
-    "titulo": "Regras da carreira de policiais e bombeiros gaúchos são mantidas pelo STF",
-    "abertura": "As regras que organizam a carreira de policiais e bombeiros militares do Rio Grande do Sul continuam valendo. O Supremo Tribunal Federal decidiu, por unanimidade, que as leis estaduais não violam a competência da União.",
-    "detalhes": "O STF analisou a Ação Direta de Inconstitucionalidade (ADI) 7855, apresentada pelo PSOL contra as Leis Complementares estaduais 10.990/1997 e 10.992/1997. O relator, ministro Gilmar Mendes, afirmou que a União cria normas gerais, mas os estados podem criar regras suplementares. Para ele, as leis gaúchas seguem essas normas gerais e se justificam por questões locais. A decisão foi unânime, na sessão virtual encerrada em 18 de setembro."
-   },
-   "glossario": [
-    {
-     "termo": "competência da União",
-     "explicacao": "Poder que a Constituição dá à União para decidir sobre certos temas.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Ação direta de inconstitucionalidade",
-     "explicacao": "Ação que pede ao STF para declarar que uma lei ou norma contraria a Constituição.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Lei complementar",
-     "explicacao": "Tipo de lei que a Constituição exige para certos temas, como finanças públicas e impostos. Só é aprovada com o voto de mais da metade de todos os membros de cada Casa.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "normas gerais",
-     "explicacao": "Regras amplas que a União cria e que valem para todo o país.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "regras suplementares",
-     "explicacao": "Regras extras que um estado cria para se adaptar às suas necessidades.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "8f8fab489a5fab00322a30bcecc1105b",
-   "tema": "seguranca"
   }
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-28"
+  "fim": "2026-12-29"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
