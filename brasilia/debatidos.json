@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-28T13:42:24.546Z",
+ "geradoEm": "2026-12-29T16:50:24.881Z",
  "projetos": [
   {
    "rotulo": "PL 5064/2023",
@@ -8,7 +8,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 2015172,
+   "votos": 2015178,
    "agora": false,
    "situacao": ""
   },
@@ -52,7 +52,7 @@
    "apelido": "",
    "discursos": 6,
    "noticias": 4,
-   "votos": 623664,
+   "votos": 623672,
    "agora": true,
    "situacao": ""
   },
@@ -101,17 +101,6 @@
    "situacao": "Arquivada"
   },
   {
-   "rotulo": "PL 5555/2020",
-   "casa": "Senado",
-   "ementa": "Altera o Código Penal para tipificar as condutas de não submissão a vacinação obrigatória, disseminação de notícias falsas sobre a eficácia da vacina e de desestimulo à adesão a programa de vacinação.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 560663,
-   "agora": false,
-   "situacao": ""
-  },
-  {
    "rotulo": "PL 2564/2020",
    "casa": "Câmara",
    "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para instituir o piso salarial nacional do Enfermeiro, do Técnico de Enfermagem, do Auxiliar de Enfermagem e da Parteira.",
@@ -129,7 +118,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 513827,
+   "votos": 513829,
    "agora": true,
    "situacao": ""
   },
@@ -140,7 +129,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 509899,
+   "votos": 509905,
    "agora": true,
    "situacao": ""
   },
@@ -154,17 +143,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Ordinária 15270/2025"
-  },
-  {
-   "rotulo": "PL 3018/2021",
-   "casa": "Senado",
-   "ementa": "Altera a Lei nº 7.713, de 22 de dezembro de 1988, para isentar do Imposto sobre a Renda das Pessoas Físicas a remuneração da atividade de professor em efetivo exercício na educação infantil, fundamental, média e superior.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 413861,
-   "agora": false,
-   "situacao": ""
   },
   {
    "rotulo": "PL 2630/2020",
@@ -283,7 +261,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 246325,
+   "votos": 246329,
    "agora": false,
    "situacao": ""
   },
@@ -305,7 +283,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 211236,
+   "votos": 211241,
    "agora": false,
    "situacao": ""
   },
@@ -330,17 +308,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Complementar 227/2026"
-  },
-  {
-   "rotulo": "PEC 3/2022",
-   "casa": "Senado",
-   "ementa": "Revoga o inciso VII do caput do art. 20 da Constituição Federal e o § 3º do art. 49 do Ato das Disposições Constitucionais Transitórias; e dá outras providências.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 194168,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "PEC 66/2023",
@@ -387,28 +354,6 @@
    "situacao": "Aguardando a criação da comissão especial pela Mesa Diretora"
   },
   {
-   "rotulo": "PL 1338/2022",
-   "casa": "Senado",
-   "ementa": "Altera as Leis nºs 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), e 8.069, de 13 de julho de 1990, (Estatuto da Criança e do Adolescente), para dispor sobre a possibilidade de oferta domiciliar da educação básica.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 157305,
-   "agora": false,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PEC 11/2022",
-   "casa": "Câmara",
-   "ementa": "Institui o piso salarial nacional do enfermeiro, do técnico de enfermagem, do auxiliar de enfermagem e da parteira.",
-   "apelido": "",
-   "discursos": 141,
-   "noticias": 12,
-   "votos": 0,
-   "agora": false,
-   "situacao": "Transformada na Emenda Constitucional 124/2022"
-  },
-  {
    "rotulo": "PLP 299/2026",
    "casa": "Câmara",
    "ementa": "Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
@@ -420,11 +365,22 @@
    "situacao": "Transformada na Lei Complementar 239/2026"
   },
   {
+   "rotulo": "PL 5230/2023",
+   "casa": "Câmara",
+   "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, e define diretrizes para a política nacional de ensino médio. NOVA EMENTA: Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), a fim de definir diretrizes para o ensino médio, e as Leis nºs 14.818, de 16 de janeiro de 2024, 12.711, de 29 de agosto de 2012, 11.096, de 13 de janeiro de 2005, e 14.640, de 31 de julho de 2023.",
+   "apelido": "",
+   "discursos": 140,
+   "noticias": 7,
+   "votos": 0,
+   "agora": false,
+   "situacao": "Transformada na Lei Ordinária 14945/2024"
+  },
+  {
    "rotulo": "PL 2628/2022",
    "casa": "Câmara",
    "ementa": "Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais.",
    "apelido": "",
-   "discursos": 125,
+   "discursos": 126,
    "noticias": 17,
    "votos": 0,
    "agora": false,
@@ -640,28 +596,6 @@
    "situacao": "Transformada na Lei Ordinária 15077/2024"
   },
   {
-   "rotulo": "PL 4968/2019",
-   "casa": "Câmara",
-   "ementa": "Institui o Programa de Fornecimento de Absorventes Higiênicos nas escolas públicas que ofertam anos finais de ensino fundamental e ensino médio. NOVA EMENTA Institui o Programa de Proteção e Promoção da Saúde Menstrual; e altera a Lei nº 11.346, de 15 de setembro de 2006.",
-   "apelido": "veto distribuicao gratuita",
-   "discursos": 105,
-   "noticias": 10,
-   "votos": 0,
-   "agora": false,
-   "situacao": "Transformada na Lei Ordinária 14214/2021"
-  },
-  {
-   "rotulo": "PL 1304/2020",
-   "casa": "Câmara",
-   "ementa": "Altera a Lei n° 10.304, de 5 de novembro de 2001, que transfere ao domínio dos Estados de Roraima e do Amapá terras pertencentes à União e a Lei n° 6.634, de 2 de maio de 1979. que dispõe sobre a Faixa de Fronteira , altera o Decreto-lei n° 1.135, de 3 de dezembro de 1970, e dá outras providências. NOVA EMENTA: Altera a Lei nº 10.304, de 5 de novembro de 2001, que transfere ao domínio dos Estados de Roraima e do Amapá terras pertencentes à União, e a Lei nº 6.634, de 2 de maio de 1979, que dispõe sobre a Faixa de Fronteira",
-   "apelido": "",
-   "discursos": 110,
-   "noticias": 4,
-   "votos": 0,
-   "agora": false,
-   "situacao": "Transformada na Lei Ordinária 14004/2020"
-  },
-  {
    "rotulo": "PEC 8/2025",
    "casa": "Câmara",
    "ementa": "Dá nova redação ao inciso XIII, do artigo 7° da Constituição Federal para dispor sobre a redução da jornada de trabalho para quatro dias por semana no Brasil.",
@@ -690,7 +624,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 106973,
+   "votos": 106977,
    "agora": true,
    "situacao": ""
   },
@@ -866,7 +800,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 83292,
+   "votos": 83293,
    "agora": true,
    "situacao": ""
   },
@@ -926,17 +860,6 @@
    "situacao": "Aguardando despacho do Presidente"
   },
   {
-   "rotulo": "PL 675/2022",
-   "casa": "Senado",
-   "ementa": "Altera a Lei nº 8.212, de 24 de julho de 1991, para dispor sobre a contribuição previdenciária de estudantes bolsistas das entidades federais de ensino e dá outras providências.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 78942,
-   "agora": true,
-   "situacao": ""
-  },
-  {
    "rotulo": "PL 21/2020",
    "casa": "Câmara",
    "ementa": "Estabelece princípios, direitos e deveres para o uso de inteligência artificial no Brasil, e dá outras providências. NOVA EMENTA: Estabelece fundamentos, princípios e diretrizes para o desenvolvimento e a aplicação da inteligência artificial no Brasil; e dá outras providências.",
@@ -965,7 +888,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 76456,
+   "votos": 76457,
    "agora": false,
    "situacao": ""
   },
@@ -998,7 +921,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 74876,
+   "votos": 74879,
    "agora": true,
    "situacao": ""
   },
@@ -1036,6 +959,17 @@
    "situacao": "No Senado Federal"
   },
   {
+   "rotulo": "PL 1707/2024",
+   "casa": "Câmara",
+   "ementa": "Altera a Lei nº 12.087, de 11 de novembro de 2009, para incluir cooperativas solares entre as entidades elegíveis para a garantia de risco às operações de crédito do Fundo de Garantia de Operações - FGO, nas condições que especifica.",
+   "apelido": "",
+   "discursos": 68,
+   "noticias": 3,
+   "votos": 0,
+   "agora": true,
+   "situacao": ""
+  },
+  {
    "rotulo": "PLP 186/2026",
    "casa": "Câmara",
    "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para dispor sobre o limite de receita bruta anual e o número de empregados do Microempreendedor Individual.",
@@ -1045,17 +979,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Complementar 238/2026"
-  },
-  {
-   "rotulo": "PL 1707/2024",
-   "casa": "Câmara",
-   "ementa": "Altera a Lei nº 12.087, de 11 de novembro de 2009, para incluir cooperativas solares entre as entidades elegíveis para a garantia de risco às operações de crédito do Fundo de Garantia de Operações - FGO, nas condições que especifica.",
-   "apelido": "",
-   "discursos": 67,
-   "noticias": 3,
-   "votos": 0,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "PDL 3/2025",
@@ -1077,7 +1000,7 @@
    "noticias": 5,
    "votos": 0,
    "agora": true,
-   "situacao": ""
+   "situacao": "Aguardando a designação de relator na Comissão de Constituição e Justiça e de Cidadania"
   },
   {
    "rotulo": "PL 2614/2024",
@@ -1212,17 +1135,6 @@
    "situacao": "No Senado Federal"
   },
   {
-   "rotulo": "PL 9327/2017",
-   "casa": "Câmara",
-   "ementa": "Dispõe sobre a emissão de duplicata sob a forma escritural. NOVA EMENTA: Dispõe sobre a emissão de duplicata sob a forma escritural; altera a Lei nº 9.492, de 10 de setembro de 1997; e dá outras providências",
-   "apelido": "regulamenta duplicatas eletronicas",
-   "discursos": 44,
-   "noticias": 20,
-   "votos": 0,
-   "agora": false,
-   "situacao": "Transformada na Lei Ordinária 13775/2018"
-  },
-  {
    "rotulo": "PLP 234/2024",
    "casa": "Câmara",
    "ementa": "Dispõe sobre incentivos e benefícios para fomentar as atividades de caráter desportivo e dá outras providências.",
@@ -1240,7 +1152,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 62751,
+   "votos": 62754,
    "agora": false,
    "situacao": ""
   },
@@ -1267,13 +1179,24 @@
    "situacao": "Transformada na Lei Ordinária 15142/2025"
   },
   {
+   "rotulo": "PL 2338/2023",
+   "casa": "Câmara",
+   "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+   "apelido": "",
+   "discursos": 35,
+   "noticias": 27,
+   "votos": 0,
+   "agora": true,
+   "situacao": "Aguardando votação no Plenário"
+  },
+  {
    "rotulo": "PEC 70/2023",
    "casa": "Senado",
    "ementa": "Altera o Ato das Disposições Constitucionais Transitórias para conceder anistia aos envolvidos nos atos de 8 de janeiro de 2023 e restaurar os direitos políticos dos cidadãos declarados inelegíveis em face de atos relacionados às Eleições de 2022.",
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 61370,
+   "votos": 61374,
    "agora": false,
    "situacao": ""
   },
@@ -1322,17 +1245,6 @@
    "situacao": "No Senado Federal"
   },
   {
-   "rotulo": "PL 2338/2023",
-   "casa": "Câmara",
-   "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
-   "apelido": "",
-   "discursos": 31,
-   "noticias": 27,
-   "votos": 0,
-   "agora": true,
-   "situacao": "Aguardando votação no Plenário"
-  },
-  {
    "rotulo": "PL 4187/2024",
    "casa": "Câmara",
    "ementa": "Institui o dia 17 de fevereiro como Dia Nacional da Axé Music.",
@@ -1350,7 +1262,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 57207,
+   "votos": 57227,
    "agora": true,
    "situacao": ""
   },
@@ -1363,7 +1275,7 @@
    "noticias": 4,
    "votos": 0,
    "agora": true,
-   "situacao": "Aguardando Envio à Sanção"
+   "situacao": "Aguardando sanção pelo Presidente da República"
   },
   {
    "rotulo": "PL 3935/2008",
@@ -1427,7 +1339,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 54281,
+   "votos": 54339,
    "agora": true,
    "situacao": ""
   },
@@ -1498,17 +1410,6 @@
    "situacao": "Transformada na Lei Ordinária 15263/2025"
   },
   {
-   "rotulo": "PL 5595/2020",
-   "casa": "Senado",
-   "ementa": "Reconhece a educação básica e a educação superior, em formato presencial, como serviços e atividades essenciais e estabelece diretrizes para o retorno seguro às aulas presenciais.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 50444,
-   "agora": false,
-   "situacao": ""
-  },
-  {
    "rotulo": "PL 1856/2025",
    "casa": "Câmara",
    "ementa": "Denomina “Viaduto Papa Francisco” o viaduto rodoviário localizado no Km 2,3 da rodovia BR-488, no Município de Aparecida, Estado de São Paulo.",
@@ -1570,7 +1471,7 @@
    "apelido": "tecnicos",
    "discursos": 14,
    "noticias": 8,
-   "votos": 25853,
+   "votos": 25862,
    "agora": true,
    "situacao": "No Senado Federal"
   },
@@ -1608,24 +1509,13 @@
    "situacao": "No Senado Federal"
   },
   {
-   "rotulo": "PL 192/2022",
-   "casa": "Senado",
-   "ementa": "Altera o art. 20 da Lei nº 7.716, de 5 de janeiro de 1989, para tipificar como crime a apologia ao nazismo, a prática de saudações nazistas e a negação, a diminuição, a justificação ou a aprovação do holocausto.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 45791,
-   "agora": false,
-   "situacao": ""
-  },
-  {
    "rotulo": "PL 1181/2025",
    "casa": "Senado",
    "ementa": "Veda o fornecimento de planos corporativos de linhas telefônicas e a compra de aparelhos móvel pagos com recursos públicos aos agentes políticos nas esferas federal, estadual e municipal e ao Judiciário nas esferas federal e estadual.",
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 45072,
+   "votos": 45077,
    "agora": false,
    "situacao": ""
   },
@@ -1768,7 +1658,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 41918,
+   "votos": 41920,
    "agora": true,
    "situacao": ""
   },
@@ -1779,7 +1669,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 41278,
+   "votos": 41283,
    "agora": true,
    "situacao": ""
   },
@@ -1828,13 +1718,24 @@
    "situacao": "Transformada na Lei Ordinária 15463/2026"
   },
   {
+   "rotulo": "PL 4750/2025",
+   "casa": "Câmara",
+   "ementa": "Altera a Lei n° 11.416, de 15 de dezembro de 2006, que dispõe sobre as Carreiras dos Servidores do Poder Judiciário da União.",
+   "apelido": "",
+   "discursos": 37,
+   "noticias": 3,
+   "votos": 0,
+   "agora": false,
+   "situacao": "Transformada na Lei Ordinária 15293/2025"
+  },
+  {
    "rotulo": "PL 5346/2026",
    "casa": "Senado",
    "ementa": "Altera a Lei nº 4.950-A, de 22 de abril de 1966, que trata da remuneração de profissionais diplomados em Engenharia, Química, Arquitetura, Agronomia e Veterinária, para atualizar o regime jurídico do salário-mínimo profissional, disciplinar sua aplicação às categorias vinculadas ao Sistema Confea/Crea e estabelecer critérios de atualização anual.",
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 39692,
+   "votos": 39696,
    "agora": true,
    "situacao": ""
   },
@@ -1922,7 +1823,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 38582,
+   "votos": 38585,
    "agora": false,
    "situacao": ""
   },
@@ -1966,7 +1867,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 36002,
+   "votos": 36004,
    "agora": false,
    "situacao": ""
   },
@@ -2002,17 +1903,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Aguardando constituição de comissão especial pela Mesa"
-  },
-  {
-   "rotulo": "PL 4750/2025",
-   "casa": "Câmara",
-   "ementa": "Altera a Lei n° 11.416, de 15 de dezembro de 2006, que dispõe sobre as Carreiras dos Servidores do Poder Judiciário da União.",
-   "apelido": "",
-   "discursos": 33,
-   "noticias": 3,
-   "votos": 0,
-   "agora": false,
-   "situacao": "Transformada na Lei Ordinária 15293/2025"
   },
   {
    "rotulo": "PL 5688/2023",
@@ -2092,28 +1982,6 @@
    "situacao": "No Senado Federal"
   },
   {
-   "rotulo": "PL 2745/2021",
-   "casa": "Senado",
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tipificar a conduta de divulgar ou propalar, por qualquer meio ou forma, informações falsas sobre as vacinas.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 34873,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PL 1365/2022",
-   "casa": "Senado",
-   "ementa": "Modifica o salário-mínimo dos médicos e cirurgiões dentistas, previsto na Lei nº 3.999, de 15 de dezembro de 1961, e majora os valores da hora extra e do adicional noturno dos referidos profissionais.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 34253,
-   "agora": true,
-   "situacao": ""
-  },
-  {
    "rotulo": "PL 2564/2025",
    "casa": "Câmara",
    "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para regular a aplicação de medidas administrativas cautelares e para dispor sobre a garantia à ampla defesa e ao contraditório.",
@@ -2145,28 +2013,6 @@
    "votos": 0,
    "agora": true,
    "situacao": "No Senado Federal"
-  },
-  {
-   "rotulo": "PEC 31/2020",
-   "casa": "Senado",
-   "ementa": "Altera o art. 150 da Constituição Federal para garantir a imunidade tributária aos livros, jornais, periódicos e o papel destinado a sua impressão.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 33291,
-   "agora": false,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PDL 55/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto 10.630, de 12 de fevereiro de 2021, que altera o Decreto nº 9.847, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro, o porte e a comercialização de armas de fogo e de munição e sobre o Sistema Nacional de Armas e o Sistema de Gerenciamento Militar de Armas.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 33126,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "PEC 34/2024",
@@ -2378,6 +2224,17 @@
    "situacao": "Transformada na Lei Ordinária 15163/2025"
   },
   {
+   "rotulo": "PL 715/2023",
+   "casa": "Câmara",
+   "ementa": "Dispõe sobre a compatibilidade entre o contrato de trabalho por safra e a condição de titular de benefícios sociais.",
+   "apelido": "trabalhador bolsa familia contratado",
+   "discursos": 25,
+   "noticias": 7,
+   "votos": 0,
+   "agora": true,
+   "situacao": "Aguardando análise de veto pelo Congresso Nacional"
+  },
+  {
    "rotulo": "PL 920/2023",
    "casa": "Câmara",
    "ementa": "Destina parcela das arrecadações de recursos financeiros advindos do pagamento de multas por crimes e infrações ambientais; do pagamento de compensações ambientais; e dos advindos de acordos judiciais e extrajudiciais de reparação de danos socioambientais para o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil – Funcap. NOVA EMENTA: Altera as Leis nºs 12.340, de 1º de dezembro de 2010, e 9.605, de 12 de fevereiro de 1998, para destinar parcela das arrecadações de recursos financeiros advindos do pagamento de multas por crimes e infrações ambientais e de acordos judiciais e extrajudiciais de reparação de danos socioambientais para o Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil (Funcap).",
@@ -2409,17 +2266,6 @@
    "votos": 0,
    "agora": true,
    "situacao": "No Senado Federal"
-  },
-  {
-   "rotulo": "PEC 13/2022",
-   "casa": "Senado",
-   "ementa": "Define como Instituições permanentes de Estado o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA e o Instituto Chico Mendes de Conservação da Biodiversidade – ICMBio, e dá outras providências.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 31248,
-   "agora": false,
-   "situacao": ""
   },
   {
    "rotulo": "MPV 1292/2025",
@@ -2565,24 +2411,13 @@
    "situacao": "No Senado Federal"
   },
   {
-   "rotulo": "PL 715/2023",
-   "casa": "Câmara",
-   "ementa": "Dispõe sobre a compatibilidade entre o contrato de trabalho por safra e a condição de titular de benefícios sociais.",
-   "apelido": "trabalhador bolsa familia contratado",
-   "discursos": 23,
-   "noticias": 7,
-   "votos": 0,
-   "agora": true,
-   "situacao": "Aguardando análise de veto pelo Congresso Nacional"
-  },
-  {
    "rotulo": "PL 5638/2026",
    "casa": "Senado",
    "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, para impedir o exercício da advocacia por membros do Poder Legislativo, em seus diferentes níveis, em processos judiciais ou procedimentos relacionados a crimes contra a vida (Lei Ana Clara).",
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 29551,
+   "votos": 29553,
    "agora": true,
    "situacao": ""
   },
@@ -2607,6 +2442,17 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Ordinária 15511/2026"
+  },
+  {
+   "rotulo": "PL 3879/2024",
+   "casa": "Câmara",
+   "ementa": "Altera a Lei nº 13.316, de 20 de julho de 2016, que dispõe sobre as carreiras dos servidores do Ministério Público da União e as carreiras dos servidores do Conselho Nacional do Ministério Público.",
+   "apelido": "",
+   "discursos": 26,
+   "noticias": 3,
+   "votos": 0,
+   "agora": false,
+   "situacao": "Transformada na Lei Ordinária 15373/2026"
   },
   {
    "rotulo": "PLP 150/2022",
@@ -2945,7 +2791,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 25148,
+   "votos": 25154,
    "agora": true,
    "situacao": ""
   },
@@ -3016,17 +2862,6 @@
    "situacao": "Transformada na Lei Ordinária 15251/2025"
   },
   {
-   "rotulo": "PL 3879/2024",
-   "casa": "Câmara",
-   "ementa": "Altera a Lei nº 13.316, de 20 de julho de 2016, que dispõe sobre as carreiras dos servidores do Ministério Público da União e as carreiras dos servidores do Conselho Nacional do Ministério Público.",
-   "apelido": "",
-   "discursos": 22,
-   "noticias": 3,
-   "votos": 0,
-   "agora": false,
-   "situacao": "Transformada na Lei Ordinária 15373/2026"
-  },
-  {
    "rotulo": "PL 4962/2025",
    "casa": "Câmara",
    "ementa": "Altera a Lei n° 7.210, de 11 de julho de 1984, para dispor sobre a execução indireta de atividades desenvolvidas nos estabelecimentos penais, e dá outras providências.",
@@ -3058,17 +2893,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Complementar 221/2025"
-  },
-  {
-   "rotulo": "PDL 69/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto nº 10.627, de 12 de fevereiro de 2021, que “altera o Anexo I ao Decreto nº 10.030, de 30 de setembro de 2019, que aprova o Regulamento de Produtos Controlados”, o Decreto nº 10.628, de 12 de fevereiro de 2021, que “altera o Decreto nº 9.845, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro e a posse de armas de fogo e de munição”, o Decreto nº 10.629, de 12 de fevereiro de 2021, que “altera o Decreto nº 9.846, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre o registro, o cadastro, e a aquisição de armas e de munições por caçadores, colecionadores e atiradores.” e o Decreto nº 10.630, de 12 de fevereiro de 2021, “que altera o Decreto nº 9.847, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro, o porte e a comercialização de armas de fogo e de munição e sobre o Sistema Nacional de Armas e o Sistema de Gerenciamento Militar de Armas”.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 24893,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "PL 1893/2026",
@@ -3146,17 +2970,6 @@
    "votos": 0,
    "agora": true,
    "situacao": "No Senado Federal"
-  },
-  {
-   "rotulo": "PL 591/2021",
-   "casa": "Senado",
-   "ementa": "Dispõe sobre o marco regulatório, a organização e a manutenção do Sistema Nacional de Serviços Postais (SNSP); altera as Leis nºs 5.070, de 7 de julho de 1966, 6.538, de 22 de junho de 1978, 9.472, de 16 de julho de 1997, 10.871, de 20 de maio de 2004, 11.890, de 24 de dezembro de 2008, e 13.326, de 29 de julho de 2016; e revoga as Leis nºs 498, de 28 de novembro de 1948, 937, de 30 de novembro de 1949, 1.882, de 9 de junho de 1953, e 2.610, de 22 de setembro de 1955, e os Decretos-Lei nºs 2.621, de 24 de setembro de 1940, 4.030, de 19 de janeiro de 1942, 6.613, de 22 de junho de 1944, 8.308, de 6 de dezembro de 1945, 8.867, de 24 de janeiro de 1946, e 8.988, de 16 de fevereiro de 1946.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 23994,
-   "agora": false,
-   "situacao": ""
   },
   {
    "rotulo": "PEC 2/2026",
@@ -3280,17 +3093,6 @@
    "situacao": "Transformada na Lei Complementar 219/2025"
   },
   {
-   "rotulo": "PL 2693/2020",
-   "casa": "Senado",
-   "ementa": "Altera a Lei nº 8.662, de 7 de junho de 1993, para instituir o piso salarial nacional do Assistente Social.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 22909,
-   "agora": false,
-   "situacao": ""
-  },
-  {
    "rotulo": "MPV 1305/2025",
    "casa": "Câmara",
    "ementa": "Dispõe sobre a isenção da cobrança da taxa de verificação inicial e subsequente de taxímetro.",
@@ -3363,7 +3165,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 21871,
+   "votos": 21872,
    "agora": true,
    "situacao": ""
   },
@@ -3885,6 +3687,17 @@
    "situacao": "No Senado Federal"
   },
   {
+   "rotulo": "PL 1469/2020",
+   "casa": "Câmara",
+   "ementa": "Altera o Decreto-Lei n. 667, de 2 de julho de 1969, para regrar, em âmbito nacional, a idade-limite para o ingresso nas carreiras das Polícias Militares e Corpo de Bombeiros Militares.",
+   "apelido": "fixa maxima",
+   "discursos": 13,
+   "noticias": 5,
+   "votos": 0,
+   "agora": true,
+   "situacao": "Aguardando análise de veto pelo Congresso Nacional"
+  },
+  {
    "rotulo": "PL 170/2024",
    "casa": "Câmara",
    "ementa": "Estabelece que as lojas de materiais de construção prestam serviço essencial, estando submetidas a regime especial de funcionamento, nos termos em que especifica.",
@@ -4182,28 +3995,6 @@
    "situacao": ""
   },
   {
-   "rotulo": "PL 3093/2021",
-   "casa": "Senado",
-   "ementa": "Proíbe a exportação de animais vivos para abate no exterior e dá outras providências.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 17621,
-   "agora": false,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PDL 57/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto 10.628, de 12 de fevereiro de 2021, que Altera o Decreto nº 9.845, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro e a posse de armas de fogo e de munição.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 17407,
-   "agora": true,
-   "situacao": ""
-  },
-  {
    "rotulo": "MPV 1265/2024",
    "casa": "Câmara",
    "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 383.000.000,00, para o fim que especifica.",
@@ -4369,6 +4160,17 @@
    "situacao": "Transformada na Lei Ordinária 15279/2025"
   },
   {
+   "rotulo": "PL 5228/2019",
+   "casa": "Câmara",
+   "ementa": "Lei do Primeiro Emprego. NOVA EMENTA: Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir o contrato de primeiro emprego e o contrato de recolocação profissional.",
+   "apelido": "",
+   "discursos": 15,
+   "noticias": 2,
+   "votos": 0,
+   "agora": true,
+   "situacao": "No Senado Federal"
+  },
+  {
    "rotulo": "PL 68/2025",
    "casa": "Câmara",
    "ementa": "Altera a Lei nº 14.192, de 2021, que dispõe sobre a violência política de gênero, e a Lei nº 4.737, de 1965 (Código Eleitoral), para incluir medidas específicas de proteção e apoio a mulheres em espaços de poder que sofram violência política de gênero.",
@@ -4402,6 +4204,17 @@
    "situacao": "Apensado ao PLP 133/2022"
   },
   {
+   "rotulo": "PLP 230/2025",
+   "casa": "Câmara",
+   "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+   "apelido": "",
+   "discursos": 15,
+   "noticias": 2,
+   "votos": 0,
+   "agora": false,
+   "situacao": "Transformada na Lei Complementar 240/2026"
+  },
+  {
    "rotulo": "PLP 262/2019",
    "casa": "Câmara",
    "ementa": "Altera a Medida Provisória nº 2.156-5, de 24 de agosto de 2001, a Medida Provisória nº 2.157-5, de 24 de agosto de 2001, e a Lei Complementar nº 129, de 8 de janeiro de 2009, para permitir que as cooperativas sejam beneficiárias dos recursos do Fundo de Desenvolvimento do Nordeste (FDNE), do Fundo de Desenvolvimento da Amazônia (FDA) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO).",
@@ -4411,28 +4224,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Complementar 231/2026"
-  },
-  {
-   "rotulo": "PL 2524/2022",
-   "casa": "Senado",
-   "ementa": "Estabelece regras relativas à economia circular do plástico; altera a Lei nº 9.605, de 12 de fevereiro de 1998, para dar coercitividade à nova Lei, tipificando condutas relativas ao seu descumprimento; e altera a Lei nº 14.119, de 13 de janeiro de 2021, para incluir as atividades das cooperativas e associações de catadores de materiais reutilizáveis e recicláveis no Programa Federal de Pagamento por Serviços Ambientais.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 16893,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PDL 74/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto 10.629, de 12 de fevereiro de 2021, que altera o Decreto nº 9.846, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre o registro, o cadastro, e a aquisição de armas e de munições por caçadores, colecionadores e atiradores.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 16457,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "MPV 1309/2025",
@@ -4663,7 +4454,7 @@
    "noticias": 2,
    "votos": 0,
    "agora": true,
-   "situacao": "Aguardando envio ao Senado Federal"
+   "situacao": "No Senado Federal"
   },
   {
    "rotulo": "PL 1721/2026",
@@ -4675,17 +4466,6 @@
    "votos": 11950,
    "agora": true,
    "situacao": "No Senado Federal"
-  },
-  {
-   "rotulo": "PDL 58/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto 10.627, de 12 de fevereiro de 2021, que altera o Anexo I ao Decreto nº 10.030, de 30 de setembro de 2019, que aprova o Regulamento de Produtos Controlados.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 15585,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "PEC 25/2022",
@@ -4719,17 +4499,6 @@
    "votos": 0,
    "agora": true,
    "situacao": "Aguardando a designação de relator na Comissão de Constituição e Justiça e de Cidadania"
-  },
-  {
-   "rotulo": "PL 1469/2020",
-   "casa": "Câmara",
-   "ementa": "Altera o Decreto-Lei n. 667, de 2 de julho de 1969, para regrar, em âmbito nacional, a idade-limite para o ingresso nas carreiras das Polícias Militares e Corpo de Bombeiros Militares.",
-   "apelido": "fixa maxima",
-   "discursos": 11,
-   "noticias": 4,
-   "votos": 0,
-   "agora": true,
-   "situacao": "Aguardando análise de veto pelo Congresso Nacional"
   },
   {
    "rotulo": "PL 2163/2003",
@@ -4864,6 +4633,17 @@
    "situacao": "No Senado Federal"
   },
   {
+   "rotulo": "PL 657/2025",
+   "casa": "Câmara",
+   "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
+   "apelido": "inclusiva aluno atendimento alunos",
+   "discursos": 6,
+   "noticias": 9,
+   "votos": 0,
+   "agora": true,
+   "situacao": "Aguardando envio ao Senado Federal"
+  },
+  {
    "rotulo": "PL 892/2025",
    "casa": "Câmara",
    "ementa": "Institui o Programa Especial de Sustentabilidade da Indústria Química - PRESIQ e dá outras providências.",
@@ -4884,17 +4664,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Apensado ao PLP 86/2022"
-  },
-  {
-   "rotulo": "PDL 62/2021",
-   "casa": "Senado",
-   "ementa": "Susta, nos termos do art. 49, inciso V, da Constituição Federal, o Decreto nº 10.628, de 12 de fevereiro de 2021, que altera o Decreto nº 9.845, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro e a posse de armas de fogo e de munição.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 14923,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "MPV 1366/2026",
@@ -5194,17 +4963,6 @@
    "situacao": "No Senado Federal"
   },
   {
-   "rotulo": "PL 657/2025",
-   "casa": "Câmara",
-   "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
-   "apelido": "inclusiva aluno atendimento alunos",
-   "discursos": 5,
-   "noticias": 9,
-   "votos": 0,
-   "agora": true,
-   "situacao": "Aguardando envio ao Senado Federal"
-  },
-  {
    "rotulo": "PL 780/2023",
    "casa": "Câmara",
    "ementa": "Denomina Ponte Heitor Miranda dos Santos o trecho brasileiro da ponte sobre o Rio Paraguai, entre Porto Murtinho e Carmelo Peralta, na divisa da República Federativa do Brasil com a República do Paraguai.",
@@ -5225,50 +4983,6 @@
    "votos": 0,
    "agora": true,
    "situacao": "No Senado Federal"
-  },
-  {
-   "rotulo": "PLP 230/2025",
-   "casa": "Câmara",
-   "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
-   "apelido": "",
-   "discursos": 12,
-   "noticias": 2,
-   "votos": 0,
-   "agora": false,
-   "situacao": "Transformada na Lei Complementar 240/2026"
-  },
-  {
-   "rotulo": "PEC 28/2022",
-   "casa": "Senado",
-   "ementa": "Altera o art. 144 da Constituição Federal, para incluir as guardas municipais no rol dos órgãos de segurança pública.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 13546,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PDL 63/2021",
-   "casa": "Senado",
-   "ementa": "Susta, nos termos do art. 49, inciso V, da Constituição Federal, o Decreto nº 10.627, de 12 de fevereiro de 2021, que altera o Anexo I ao Decreto nº 10.030, de 30 de setembro de 2019, que aprova o Regulamento de Produtos Controlados.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 13545,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PL 479/2021",
-   "casa": "Senado",
-   "ementa": "Altera a Lei nº 9.504, de 30 de dezembro de 1997, para vedar doações em dinheiro ou estimáveis em dinheiro para campanhas eleitorais procedentes de pessoas físicas ligadas à indústria e comércio de armas e munições, clubes e associações de tiro.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 13462,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "MPV 1341/2026",
@@ -5368,28 +5082,6 @@
    "votos": 0,
    "agora": true,
    "situacao": "No Senado Federal"
-  },
-  {
-   "rotulo": "PDL 64/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto 10.630, de 12 de fevereiro de 2021, que altera o Decreto nº 9.847, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro, o porte e a comercialização de armas de fogo e de munição e sobre o Sistema Nacional de Armas e o Sistema de Gerenciamento Militar de Armas.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 12719,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PDL 558/2020",
-   "casa": "Senado",
-   "ementa": "Susta os efeitos do Decreto nº 10.578 de 15 de dezembro de 2020, que dispõe sobre a dissolução societária do Centro Nacional de Tecnologia Eletrônica Avançada S.A. e a publicização das atividades direcionadas à pesquisa científica, ao desenvolvimento tecnológico e à inovação no setor de microeletrônica.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 12112,
-   "agora": false,
-   "situacao": ""
   },
   {
    "rotulo": "PDL 308/2024",
@@ -5676,50 +5368,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Complementar 237/2026"
-  },
-  {
-   "rotulo": "PDL 65/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto 10.629, de 12 de fevereiro de 2021, que altera o Decreto nº 9.846, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre o registro, o cadastro, e a aquisição de armas e de munições por caçadores, colecionadores e atiradores.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 11967,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PDL 66/2021",
-   "casa": "Senado",
-   "ementa": "Susta o Decreto 10.628, de 12 de fevereiro de 2021, que Altera o Decreto nº 9.845, de 25 de junho de 2019, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro e a posse de armas de fogo e de munição.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 11700,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PDL 73/2021",
-   "casa": "Senado",
-   "ementa": "Susta, nos termos do inciso V do art. 49 da Constituição Federal, os efeitos dos Decretos nº 10.627, 10.628, 10.629 e 10.630, de 2021.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 11648,
-   "agora": true,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PL 5143/2025",
-   "casa": "Senado",
-   "ementa": "Altera a Lei nº 7.713, de 22 de dezembro de 1988, para conceder isenção do Imposto sobre a Renda da Pessoa Física aos professores da educação básica ou no ensino superior com remuneração mensal de até R$ 10.000,00.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 11542,
-   "agora": true,
-   "situacao": ""
   },
   {
    "rotulo": "MPV 1284/2024",
@@ -6019,17 +5667,6 @@
    "situacao": ""
   },
   {
-   "rotulo": "PL 2634/2021",
-   "casa": "Senado",
-   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para possibilitar a concessão de habilitação em todas as categorias de pessoas surdas ou com deficiência auditiva.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 10836,
-   "agora": false,
-   "situacao": ""
-  },
-  {
    "rotulo": "PL 1372/2023",
    "casa": "Senado",
    "ementa": "Revoga a Lei nº 12.318, de 26 de agosto de 2010, que dispõe sobre a alienação parental.",
@@ -6037,17 +5674,6 @@
    "discursos": 0,
    "noticias": 0,
    "votos": 10277,
-   "agora": false,
-   "situacao": ""
-  },
-  {
-   "rotulo": "PL 2734/2021",
-   "casa": "Senado",
-   "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, e a Lei nº 10.826, de 22 de dezembro de 2003, para conceder porte de arma de fogo aos advogados, para defesa pessoal.",
-   "apelido": "",
-   "discursos": 0,
-   "noticias": 0,
-   "votos": 10038,
    "agora": false,
    "situacao": ""
   },
