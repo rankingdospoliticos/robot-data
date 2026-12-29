@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-29T18:10:57.092Z",
+ "geradoEm": "2026-12-29T23:49:08.154Z",
  "periodo": {
   "inicio": "2026-11-29",
   "fim": "2026-12-29"
@@ -8,11 +8,11 @@
  "leitura": {
   "camara": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-29T18:10:57.092Z"
+   "lidoEm": "2026-12-29T23:49:08.154Z"
   },
   "senado": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-29T18:10:57.092Z"
+   "lidoEm": "2026-12-29T23:49:08.154Z"
   }
  },
  "eventos": [
@@ -34,6 +34,23 @@
    "visto": "2026-12-29T18:10:57.092Z"
   },
   {
+   "id": "senado:158351:s57:2026-12-29:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 2720,
+   "ano": 2023,
+   "identificacao": "PL 2720/2023",
+   "idCamara": null,
+   "codigoSenado": 158351,
+   "data": "2026-12-29",
+   "hora": null,
+   "tipo": "enviada_sancao",
+   "descricao": "Remetida à sanção.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351",
+   "tema": "seguranca",
+   "visto": "2026-12-29T23:49:08.154Z"
+  },
+  {
    "id": "senado:159375:s92:2026-12-29:0",
    "casa": "Senado",
    "sigla": "PL",
@@ -49,6 +66,23 @@
    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159375",
    "tema": "geral",
    "visto": "2026-12-29T18:10:57.092Z"
+  },
+  {
+   "id": "senado:162652:s57:2026-12-29:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 805,
+   "ano": 2024,
+   "identificacao": "PL 805/2024",
+   "idCamara": null,
+   "codigoSenado": 162652,
+   "data": "2026-12-29",
+   "hora": null,
+   "tipo": "enviada_sancao",
+   "descricao": "Remetida à sanção.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/162652",
+   "tema": "economia",
+   "visto": "2026-12-29T23:49:08.154Z"
   },
   {
    "id": "senado:171069:s64:2026-12-29:0",
