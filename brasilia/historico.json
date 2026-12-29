@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-29T03:49:03.490Z",
+ "geradoEm": "2026-12-29T18:10:55.177Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -8224,25 +8224,25 @@
    ],
    "tituloEmenta": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir…",
    "texto": {
-    "titulo": "Consumidor terá direito ao reparo e fabricante não poderá programar quebras",
-    "abertura": "Consumidores terão direito ao reparo de produtos, e fabricantes não poderão planejar quebras antecipadas. A Câmara dos Deputados aprovou o texto, que segue para sanção.",
-    "detalhes": "O texto altera o Código de Defesa do Consumidor, a lei de 1990 que protege quem compra. Ele combate a obsolescência programada e regula o direito ao reparo. A votação foi simbólica, sem registro do voto de cada deputado; as emendas do Plenário foram rejeitadas e uma emenda de redação foi aprovada. Depois, a redação final segue para sanção."
+    "titulo": "Consumidor ganha direito a consertar produtos e combate a obsolescência programada",
+    "abertura": "O consumidor ganha direito ao reparo de produtos e a obsolescência programada passa a ser coibida. A Câmara dos Deputados aprovou a medida, que agora aguarda sanção.",
+    "detalhes": "A mudança altera o Código de Defesa do Consumidor, de 1990. A votação foi simbólica, sem registro do voto de cada deputado e sem placar. Foram rejeitadas as emendas de Plenário e aprovada a Emenda de Redação nº 1. O texto final foi assinado pelo relator, deputado Julio Arcoverde (PP/PI)."
    },
    "glossario": [
     {
      "termo": "direito ao reparo",
-     "explicacao": "Direito de o consumidor consertar o produto, em vez de comprar outro.",
+     "explicacao": "É a possibilidade de consertar um produto comprado, sem depender só do fabricante.",
+     "fonte": "ia"
+    },
+    {
+     "termo": "obsolescência programada",
+     "explicacao": "É a prática de fabricar produtos para durarem menos, forçando a troca por um novo.",
      "fonte": "ia"
     },
     {
      "termo": "Sanção",
      "explicacao": "Aprovação do projeto pelo presidente da República, que o transforma em lei. O presidente tem 15 dias úteis para sancionar ou vetar.",
      "fonte": "curado"
-    },
-    {
-     "termo": "obsolescência programada",
-     "explicacao": "Prática de criar produtos feitos para durar menos e precisar ser trocados mais cedo.",
-     "fonte": "ia"
     },
     {
      "termo": "Emenda",
@@ -8255,13 +8255,8 @@
      "fonte": "curado"
     },
     {
-     "termo": "emenda de redação",
-     "explicacao": "Mudança feita só no texto, para deixar a escrita correta, sem mudar o sentido.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Redação final",
-     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
+     "termo": "Relator",
+     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
      "fonte": "curado"
     },
     {
@@ -8280,12 +8275,12 @@
      "fonte": "curado"
     },
     {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
+     "termo": "Redação final",
+     "explicacao": "Texto definitivo, já com todas as mudanças aprovadas. Votar a redação final só confere a forma do texto; o conteúdo já foi decidido antes.",
      "fonte": "curado"
     }
    ],
-   "hash": "09e67ba18d898a7cf1725547cdc03266"
+   "hash": "ddd5b8f9a7035d57c01504d19f72479d"
   },
   {
    "id": "camara:2661182",
