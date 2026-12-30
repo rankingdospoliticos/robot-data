@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-29T16:50:24.881Z",
+ "geradoEm": "2026-12-30T16:38:52.739Z",
  "projetos": [
   {
    "rotulo": "PL 5064/2023",
@@ -8,7 +8,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 2015178,
+   "votos": 2015182,
    "agora": false,
    "situacao": ""
   },
@@ -52,7 +52,7 @@
    "apelido": "",
    "discursos": 6,
    "noticias": 4,
-   "votos": 623672,
+   "votos": 623675,
    "agora": true,
    "situacao": ""
   },
@@ -118,7 +118,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 513829,
+   "votos": 513830,
    "agora": true,
    "situacao": ""
   },
@@ -129,7 +129,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 509905,
+   "votos": 509910,
    "agora": true,
    "situacao": ""
   },
@@ -261,7 +261,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 246329,
+   "votos": 246356,
    "agora": false,
    "situacao": ""
   },
@@ -283,7 +283,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 211241,
+   "votos": 211246,
    "agora": false,
    "situacao": ""
   },
@@ -624,7 +624,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 106977,
+   "votos": 106978,
    "agora": true,
    "situacao": ""
   },
@@ -800,7 +800,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 83293,
+   "votos": 83295,
    "agora": true,
    "situacao": ""
   },
@@ -921,7 +921,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 74879,
+   "votos": 74881,
    "agora": true,
    "situacao": ""
   },
@@ -1196,7 +1196,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 61374,
+   "votos": 61376,
    "agora": false,
    "situacao": ""
   },
@@ -1262,7 +1262,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 57227,
+   "votos": 57228,
    "agora": true,
    "situacao": ""
   },
@@ -1339,7 +1339,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 54339,
+   "votos": 54378,
    "agora": true,
    "situacao": ""
   },
@@ -1383,7 +1383,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 53749,
+   "votos": 53750,
    "agora": true,
    "situacao": ""
   },
@@ -1471,7 +1471,7 @@
    "apelido": "tecnicos",
    "discursos": 14,
    "noticias": 8,
-   "votos": 25862,
+   "votos": 25864,
    "agora": true,
    "situacao": "No Senado Federal"
   },
@@ -1515,7 +1515,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 45077,
+   "votos": 45080,
    "agora": false,
    "situacao": ""
   },
@@ -1669,7 +1669,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 41283,
+   "votos": 41290,
    "agora": true,
    "situacao": ""
   },
@@ -1735,7 +1735,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 39696,
+   "votos": 39700,
    "agora": true,
    "situacao": ""
   },
@@ -1823,7 +1823,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 38585,
+   "votos": 38586,
    "agora": false,
    "situacao": ""
   },
@@ -1867,7 +1867,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 36004,
+   "votos": 36005,
    "agora": false,
    "situacao": ""
   },
@@ -2791,7 +2791,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 25154,
+   "votos": 25155,
    "agora": true,
    "situacao": ""
   },
@@ -3165,7 +3165,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 21872,
+   "votos": 21873,
    "agora": true,
    "situacao": ""
   },
@@ -3398,7 +3398,7 @@
    "noticias": 10,
    "votos": 0,
    "agora": true,
-   "situacao": "No Senado Federal"
+   "situacao": "Aguardando sanção pelo Presidente da República"
   },
   {
    "rotulo": "PL 6051/2026",
@@ -5673,7 +5673,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 10277,
+   "votos": 10279,
    "agora": false,
    "situacao": ""
   },
