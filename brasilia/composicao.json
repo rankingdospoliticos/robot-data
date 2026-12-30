@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-24T17:25:34.889Z",
+ "geradoEm": "2026-12-30T17:50:54.453Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -91,7 +91,7 @@
   ],
   "fonte": "Câmara dos Deputados — Dados Abertos",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados",
-  "lidoEm": "2026-12-24T17:25:36.365Z",
+  "lidoEm": "2026-12-30T17:50:55.986Z",
   "membros": [
    {
     "id": "camara:204379",
@@ -1498,12 +1498,6 @@
     "uf": "MG"
    },
    {
-    "id": "camara:178884",
-    "nome": "Hildo Rocha",
-    "partido": "MDB",
-    "uf": "MA"
-   },
-   {
     "id": "camara:141450",
     "nome": "Hugo Leal",
     "partido": "PSD",
@@ -2804,6 +2798,12 @@
     "nome": "Rosângela Reis",
     "partido": "PL",
     "uf": "MG"
+   },
+   {
+    "id": "camara:73806",
+    "nome": "Roseana Sarney",
+    "partido": "MDB",
+    "uf": "MA"
    },
    {
     "id": "camara:74371",

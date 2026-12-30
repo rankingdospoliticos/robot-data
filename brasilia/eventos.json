@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-30T09:36:42.739Z",
+ "geradoEm": "2026-12-30T17:50:56.471Z",
  "periodo": {
   "inicio": "2026-11-30",
   "fim": "2026-12-30"
@@ -8,14 +8,82 @@
  "leitura": {
   "camara": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-30T09:36:42.739Z"
+   "lidoEm": "2026-12-30T17:50:56.471Z"
   },
   "senado": {
    "desde": "2026-12-01",
-   "lidoEm": "2026-12-30T09:36:42.739Z"
+   "lidoEm": "2026-12-30T17:50:56.471Z"
   }
  },
  "eventos": [
+  {
+   "id": "senado:169660:s64:2026-12-30:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 3543,
+   "ano": 2025,
+   "identificacao": "PL 3543/2025",
+   "idCamara": null,
+   "codigoSenado": 169660,
+   "data": "2026-12-30",
+   "hora": null,
+   "tipo": "sancionada",
+   "descricao": "Transformada em norma jurídica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169660",
+   "tema": "direitos",
+   "visto": "2026-12-30T17:50:56.471Z"
+  },
+  {
+   "id": "senado:173897:s64:2026-12-30:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 1134,
+   "ano": 2025,
+   "identificacao": "PL 1134/2025",
+   "idCamara": null,
+   "codigoSenado": 173897,
+   "data": "2026-12-30",
+   "hora": null,
+   "tipo": "sancionada",
+   "descricao": "Transformada em norma jurídica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173897",
+   "tema": "cidades",
+   "visto": "2026-12-30T17:50:56.471Z"
+  },
+  {
+   "id": "senado:176752:s64:2026-12-30:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 5621,
+   "ano": 2023,
+   "identificacao": "PL 5621/2023",
+   "idCamara": null,
+   "codigoSenado": 176752,
+   "data": "2026-12-30",
+   "hora": null,
+   "tipo": "sancionada",
+   "descricao": "Transformada em norma jurídica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176752",
+   "tema": "cidades",
+   "visto": "2026-12-30T17:50:56.471Z"
+  },
+  {
+   "id": "senado:176988:s64:2026-12-30:0",
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 5742,
+   "ano": 2026,
+   "identificacao": "PL 5742/2026",
+   "idCamara": null,
+   "codigoSenado": 176988,
+   "data": "2026-12-30",
+   "hora": null,
+   "tipo": "sancionada",
+   "descricao": "Transformada em norma jurídica.",
+   "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176988",
+   "tema": "contas",
+   "visto": "2026-12-30T17:50:56.471Z"
+  },
   {
    "id": "senado:154396:s64:2026-12-29:0",
    "casa": "Senado",
