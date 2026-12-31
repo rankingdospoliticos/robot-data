@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-30T16:38:52.739Z",
+ "geradoEm": "2026-12-31T16:49:52.448Z",
  "projetos": [
   {
    "rotulo": "PL 5064/2023",
@@ -8,8 +8,8 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 2015182,
-   "agora": false,
+   "votos": 2015186,
+   "agora": true,
    "situacao": ""
   },
   {
@@ -52,7 +52,7 @@
    "apelido": "",
    "discursos": 6,
    "noticias": 4,
-   "votos": 623675,
+   "votos": 623678,
    "agora": true,
    "situacao": ""
   },
@@ -118,7 +118,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 513830,
+   "votos": 513832,
    "agora": true,
    "situacao": ""
   },
@@ -129,7 +129,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 509910,
+   "votos": 509913,
    "agora": true,
    "situacao": ""
   },
@@ -261,7 +261,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 246356,
+   "votos": 246362,
    "agora": false,
    "situacao": ""
   },
@@ -283,7 +283,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 211246,
+   "votos": 211250,
    "agora": false,
    "situacao": ""
   },
@@ -911,7 +911,7 @@
    "discursos": 73,
    "noticias": 3,
    "votos": 0,
-   "agora": false,
+   "agora": true,
    "situacao": "No Senado Federal"
   },
   {
@@ -921,7 +921,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 74881,
+   "votos": 74883,
    "agora": true,
    "situacao": ""
   },
@@ -1153,7 +1153,7 @@
    "discursos": 0,
    "noticias": 0,
    "votos": 62754,
-   "agora": false,
+   "agora": true,
    "situacao": ""
   },
   {
@@ -1164,7 +1164,7 @@
    "discursos": 59,
    "noticias": 3,
    "votos": 0,
-   "agora": false,
+   "agora": true,
    "situacao": "No Senado Federal"
   },
   {
@@ -1262,7 +1262,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 57228,
+   "votos": 57229,
    "agora": true,
    "situacao": ""
   },
@@ -1339,7 +1339,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 54378,
+   "votos": 54398,
    "agora": true,
    "situacao": ""
   },
@@ -1383,7 +1383,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 53750,
+   "votos": 53752,
    "agora": true,
    "situacao": ""
   },
@@ -1471,7 +1471,7 @@
    "apelido": "tecnicos",
    "discursos": 14,
    "noticias": 8,
-   "votos": 25864,
+   "votos": 25867,
    "agora": true,
    "situacao": "No Senado Federal"
   },
@@ -1515,7 +1515,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 45080,
+   "votos": 45081,
    "agora": false,
    "situacao": ""
   },
@@ -1658,7 +1658,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 41920,
+   "votos": 41921,
    "agora": true,
    "situacao": ""
   },
@@ -1735,7 +1735,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 39700,
+   "votos": 39709,
    "agora": true,
    "situacao": ""
   },
@@ -1813,7 +1813,7 @@
    "discursos": 35,
    "noticias": 4,
    "votos": 0,
-   "agora": false,
+   "agora": true,
    "situacao": "No Senado Federal"
   },
   {
@@ -1823,7 +1823,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 38586,
+   "votos": 38587,
    "agora": false,
    "situacao": ""
   },
@@ -2352,7 +2352,7 @@
    "discursos": 0,
    "noticias": 0,
    "votos": 30224,
-   "agora": false,
+   "agora": true,
    "situacao": ""
   },
   {
@@ -2791,7 +2791,7 @@
    "apelido": "",
    "discursos": 0,
    "noticias": 0,
-   "votos": 25155,
+   "votos": 25157,
    "agora": true,
    "situacao": ""
   },
@@ -3067,7 +3067,7 @@
    "discursos": 20,
    "noticias": 3,
    "votos": 0,
-   "agora": false,
+   "agora": true,
    "situacao": "No Senado Federal"
   },
   {
@@ -3907,6 +3907,17 @@
    "situacao": "Transformada na Lei Ordinária 15284/2025"
   },
   {
+   "rotulo": "PL 5228/2019",
+   "casa": "Câmara",
+   "ementa": "Lei do Primeiro Emprego. NOVA EMENTA: Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir o contrato de primeiro emprego e o contrato de recolocação profissional.",
+   "apelido": "",
+   "discursos": 15,
+   "noticias": 3,
+   "votos": 0,
+   "agora": true,
+   "situacao": "No Senado Federal"
+  },
+  {
    "rotulo": "PL 5760/2023",
    "casa": "Câmara",
    "ementa": "Dispõe sobre a assistência às mulheres vítimas do trabalho escravo ou análogo à escravidão, resgatadas pelas equipes compostas por órgãos do governo e parceiros oficiais.",
@@ -4158,17 +4169,6 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Ordinária 15279/2025"
-  },
-  {
-   "rotulo": "PL 5228/2019",
-   "casa": "Câmara",
-   "ementa": "Lei do Primeiro Emprego. NOVA EMENTA: Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para instituir o contrato de primeiro emprego e o contrato de recolocação profissional.",
-   "apelido": "",
-   "discursos": 15,
-   "noticias": 2,
-   "votos": 0,
-   "agora": true,
-   "situacao": "No Senado Federal"
   },
   {
    "rotulo": "PL 68/2025",
@@ -4567,6 +4567,17 @@
    "situacao": "Pronta para entrar na pauta de votações no Plenário"
   },
   {
+   "rotulo": "PL 3402/2026",
+   "casa": "Câmara",
+   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+   "apelido": "",
+   "discursos": 13,
+   "noticias": 2,
+   "votos": 0,
+   "agora": true,
+   "situacao": "No Senado Federal"
+  },
+  {
    "rotulo": "PL 3436/2021",
    "casa": "Câmara",
    "ementa": "Altera a Lei n° 9.797, de 6 de maio de 1999, que dispõe sobre a obrigatoriedade da cirurgia plástica reparadora da mama pela rede de unidades integrantes do Sistema Único de Saúde-SUS nos casos de mutilação decorrentes de tratamento de câncer, para incluir a garantia de assistência fisioterapêutica aos pacientes submetidos à cirurgia de mastectomia. NOVA EMENTA: Altera a Lei nº 9.797, de 6 de maio de 1999, para incluir a garantia de assistência fisioterapêutica aos pacientes submetidos a cirurgia de mastectomia.",
@@ -4853,17 +4864,6 @@
    "situacao": "No Senado Federal"
   },
   {
-   "rotulo": "PL 3402/2026",
-   "casa": "Câmara",
-   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
-   "apelido": "",
-   "discursos": 13,
-   "noticias": 1,
-   "votos": 0,
-   "agora": true,
-   "situacao": "No Senado Federal"
-  },
-  {
    "rotulo": "PL 3444/2023",
    "casa": "Câmara",
    "ementa": "Define a atividade de influência em meio eletrônico, altera a Lei 8.069, de 13 de julho de 1990 para impor a necessidade de autorização judicial para participação de crianças em gravações audiovisuais a título oneroso, estabelece regras relativas a publicidade e uso de imagem e obrigações para agentes e provedores digitais.",
@@ -5060,6 +5060,17 @@
    "votos": 0,
    "agora": false,
    "situacao": "Arquivada"
+  },
+  {
+   "rotulo": "PL 4558/2019",
+   "casa": "Câmara",
+   "ementa": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras.",
+   "apelido": "assistencia integral sus vitimas",
+   "discursos": 9,
+   "noticias": 4,
+   "votos": 0,
+   "agora": true,
+   "situacao": "Aguardando sanção pelo Presidente da República"
   },
   {
    "rotulo": "PL 539/2024",
@@ -5260,17 +5271,6 @@
    "situacao": "Apensado ao PL 3781/2019"
   },
   {
-   "rotulo": "PL 4558/2019",
-   "casa": "Câmara",
-   "ementa": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências. NOVA EMENTA: Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras.",
-   "apelido": "",
-   "discursos": 9,
-   "noticias": 3,
-   "votos": 0,
-   "agora": true,
-   "situacao": "Aguardando sanção pelo Presidente da República"
-  },
-  {
    "rotulo": "PL 4952/2026",
    "casa": "Câmara",
    "ementa": "Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de Ciência e Inovação de Minas Gerais e na Universidade Federal de Ciência e Inovação do Rio de Janeiro, e altera a Lei nº 11.892, de 29 de dezembro de 2008",
@@ -5456,6 +5456,17 @@
    "votos": 0,
    "agora": false,
    "situacao": "Transformada na Lei Ordinária 15261/2025"
+  },
+  {
+   "rotulo": "PL 2653/2026",
+   "casa": "Câmara",
+   "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+   "apelido": "",
+   "discursos": 8,
+   "noticias": 3,
+   "votos": 0,
+   "agora": true,
+   "situacao": "Aguardando sanção pelo Presidente da República"
   },
   {
    "rotulo": "PL 2810/2025",
@@ -5841,17 +5852,6 @@
    "votos": 0,
    "agora": true,
    "situacao": "No Senado Federal"
-  },
-  {
-   "rotulo": "PL 2653/2026",
-   "casa": "Câmara",
-   "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
-   "apelido": "",
-   "discursos": 8,
-   "noticias": 2,
-   "votos": 0,
-   "agora": true,
-   "situacao": "Aguardando sanção pelo Presidente da República"
   },
   {
    "rotulo": "PL 2874/2019",
