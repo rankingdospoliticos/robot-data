@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-30T17:15:40.749Z",
+ "geradoEm": "2027-01-01T02:04:50.270Z",
  "lideres": [
   {
    "casa": "Câmara",
@@ -1960,7 +1960,7 @@
    ],
    "presidente": {
     "chave": "senado:5422",
-    "nome": "Marcos Rogério",
+    "nome": "Deputado Marcos Rogério",
     "partido": "PL",
     "uf": "RO"
    },
@@ -6324,7 +6324,7 @@
   },
   "comissoes": {
    "camara": "2026-12-30T17:15:40.749Z",
-   "senado": "2026-12-16T19:37:38.863Z"
+   "senado": "2027-01-01T02:04:50.270Z"
   },
   "frentes": {
    "camara": "2026-12-18T00:58:09.609Z",
