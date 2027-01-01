@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-31T23:47:35.672Z",
+ "geradoEm": "2027-01-01T09:56:38.383Z",
  "camara": {
   "total": 513,
   "partidos": [
@@ -3174,15 +3174,15 @@
   ]
  },
  "senado": {
-  "total": 82,
+  "total": 81,
   "partidos": [
-   {
-    "sigla": "PL",
-    "n": 15
-   },
    {
     "sigla": "PSD",
     "n": 15
+   },
+   {
+    "sigla": "PL",
+    "n": 14
    },
    {
     "sigla": "MDB",
@@ -3235,7 +3235,7 @@
   ],
   "fonte": "Senado Federal — Dados Abertos",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "lidoEm": "2026-12-31T23:47:36.873Z",
+  "lidoEm": "2027-01-01T09:56:40.641Z",
   "membros": [
    {
     "id": "senado:5672",
@@ -3355,7 +3355,7 @@
     "id": "senado:6021",
     "nome": "Dr. Samuel Araújo",
     "partido": "PSD",
-    "uf": ""
+    "uf": "RO"
    },
    {
     "id": "senado:5906",
@@ -3554,12 +3554,6 @@
     "nome": "Marcos do Val",
     "partido": "AVANTE",
     "uf": "ES"
-   },
-   {
-    "id": "senado:5422",
-    "nome": "Marcos Rogério",
-    "partido": "PL",
-    "uf": ""
    },
    {
     "id": "senado:5985",

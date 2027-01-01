@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-31T09:37:31.884Z",
+ "geradoEm": "2027-01-01T09:56:38.381Z",
  "fontes": {
   "camara": "ok",
   "senado": "ok",
@@ -11,8 +11,8 @@
  },
  "modelo": "claude-haiku-5-5",
  "periodo": {
-  "inicio": "2026-10-02",
-  "fim": "2026-12-31"
+  "inicio": "2026-10-03",
+  "fim": "2027-01-01"
  },
  "pautas": [
   {
@@ -25080,43 +25080,11 @@
    ],
    "hash": "f7584ef16dca6e52fbc31feb75877a80",
    "tema": "trabalho"
-  },
-  {
-   "id": "stf:166739",
-   "data": "2026-10-02",
-   "situacao": "decidido",
-   "processo": "ADI 3973",
-   "tituloOficial": "Subvenção para tarifa social de energia não pode ser tributada pelo ICMS, decide STF",
-   "url": "https://noticias.stf.jus.br/postsnoticias/subvencao-para-tarifa-social-de-energia-nao-pode-ser-tributada-pelo-icms-decide-stf/",
-   "texto": {
-    "titulo": "Bahia e Rondônia não podem cobrar imposto sobre subsídio de luz social",
-    "abertura": "A União paga às empresas de energia um repasse para baratear a conta de famílias de baixa renda. Esse repasse não pode ser taxado por Bahia e Rondônia.",
-    "detalhes": "O repasse é uma subvenção econômica que a União paga às concessionárias para baratear a tarifa de baixa renda. O relator, ministro Luiz Fux, entendeu que esse valor não entra na base de cálculo do ICMS sobre a energia. A decisão afasta uma cláusula do Convênio ICMS 60/2007 que permitia a cobrança. Os ministros Flávio Dino e Gilmar Mendes ficaram vencidos."
-   },
-   "glossario": [
-    {
-     "termo": "subvenção econômica",
-     "explicacao": "Dinheiro público pago a empresas para cobrir parte de um custo.",
-     "fonte": "ia"
-    },
-    {
-     "termo": "Relator",
-     "explicacao": "Parlamentar (ou ministro, no STF) encarregado de analisar o caso e propor como decidir.",
-     "fonte": "curado"
-    },
-    {
-     "termo": "Convênio ICMS 60/2007",
-     "explicacao": "Acordo entre os estados sobre regras do imposto ICMS.",
-     "fonte": "ia"
-    }
-   ],
-   "hash": "77c73910611dd2641718902c9f46103a",
-   "tema": "contas"
   }
  ],
  "cobertura": {
   "inicio": "2026-08-22",
-  "fim": "2026-12-31"
+  "fim": "2027-01-01"
  },
  "cargaTentadaEm": "2026-11-20",
  "stfIgnoradas": [
